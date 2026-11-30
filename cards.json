@@ -28,6 +28,476 @@
         "about-fibonacci"
       ]
     },
+    "bibliography/archimedes-circle": {
+      "id": "bibliography/archimedes-circle",
+      "docname": "bibliography/archimedes-circle",
+      "type": "reference",
+      "title": "Measurement of a Circle (Dimensio Circuli) (archimedes:circle)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/archimedes-circle.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Archimedes of Syracuse (c. 287 – 212 BCE) Edition / Locus: ed. J. L. Heiberg; Latin trans. Gerard of Cremona; GEOMETOR Archimedes Codex",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Measurement of a Circle (Dimensio Circuli) (archimedes:circle)",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-212",
+        "year_sort": -212,
+        "year_label": "ca. 212 BCE",
+        "year_display": "ca. 212 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_circle"
+      },
+      "labels": [
+        "cite-archimedes-circle"
+      ]
+    },
+    "bibliography/archimedes-sphere": {
+      "id": "bibliography/archimedes-sphere",
+      "docname": "bibliography/archimedes-sphere",
+      "type": "reference",
+      "title": "On the Sphere and Cylinder, Books I–II (archimedes:sphere)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/archimedes-sphere.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Archimedes of Syracuse (c. 287 – 212 BCE) Edition / Locus: ed. J. L. Heiberg; transmitted via Banū Mūsā Verba filiorum",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "On the Sphere and Cylinder, Books I–II (archimedes:sphere)",
+      "facets": {
+        "author": "Archimedes of Syracuse",
+        "year": "-212",
+        "year_sort": -212,
+        "year_label": "ca. 212 BCE",
+        "year_display": "ca. 212 BCE"
+      },
+      "bib": {
+        "citation_key": "archimedes_sphere"
+      },
+      "labels": [
+        "cite-archimedes-sphere"
+      ]
+    },
+    "bibliography/euclid-divisions": {
+      "id": "bibliography/euclid-divisions",
+      "docname": "bibliography/euclid-divisions",
+      "type": "reference",
+      "title": "On Divisions of Figures (Peri Diaireseōn Bibliōn) (euclid:divisions)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/euclid-divisions.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Euclid of Alexandria (fl. c. 300 BCE) Edition / Locus: Restored from Arabic MS Paris BN 2457.14 and Fibonacci’s Practica Geometriae Dist. IV by R. C. Archibald (Cambridge University Press, 1915)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "On Divisions of Figures (Peri Diaireseōn Bibliōn) (euclid:divisions)",
+      "facets": {
+        "author": "Euclid of Alexandria",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1915"
+      },
+      "bib": {
+        "citation_key": "euclid_divisions"
+      },
+      "labels": [
+        "cite-euclid-divisions"
+      ]
+    },
+    "bibliography/euclid-elements": {
+      "id": "bibliography/euclid-elements",
+      "docname": "bibliography/euclid-elements",
+      "type": "reference",
+      "title": "Elements (Books I–XIII, with Book XIV by Hypsicles) (euclid:elements)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/euclid-elements.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Euclid of Alexandria (fl. c. 300 BCE) & Hypsicles (2nd century BCE) Edition / Locus: ed. J. L. Heiberg (Teubner, 1883–1888); trans. T. L. Heath (Cambridge, 1926); GEOMETOR Euclid Codex",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Elements (Books I–XIII, with Book XIV by Hypsicles) (euclid:elements)",
+      "facets": {
+        "author": "Euclid of Alexandria (fl. c. 300 BCE) & Hypsicles (2nd century BCE)",
+        "year": "-300",
+        "year_sort": -300,
+        "year_label": "ca. 300 BCE",
+        "year_display": "ca. 300 BCE",
+        "edition_year": "1926"
+      },
+      "bib": {
+        "citation_key": "euclid_elements"
+      },
+      "labels": [
+        "cite-euclid-elements"
+      ]
+    },
+    "bibliography/fibonacci-flos": {
+      "id": "bibliography/fibonacci-flos",
+      "docname": "bibliography/fibonacci-flos",
+      "type": "reference",
+      "title": "Flos super solutionibus quarumdam quaestionum (fibonacci:flos)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-flos.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1225) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 227–247",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Flos super solutionibus quarumdam quaestionum (fibonacci:flos)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1225",
+        "year_sort": 1225,
+        "year_display": "1225",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_flos"
+      },
+      "labels": [
+        "cite-fibonacci-flos"
+      ]
+    },
+    "bibliography/fibonacci-pg-1": {
+      "id": "bibliography/fibonacci-pg-1",
+      "docname": "bibliography/fibonacci-pg-1",
+      "type": "reference",
+      "title": "Practica Geometriae — Distinctio I (fibonacci:pg-1)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-pg-1.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1220) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 5–18 (fol. 3v–11v)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Practica Geometriae — Distinctio I (fibonacci:pg-1)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_pg_1"
+      },
+      "labels": [
+        "cite-fibonacci-pg-1"
+      ]
+    },
+    "bibliography/fibonacci-pg-2": {
+      "id": "bibliography/fibonacci-pg-2",
+      "docname": "bibliography/fibonacci-pg-2",
+      "type": "reference",
+      "title": "Practica Geometriae — Distinctio II (fibonacci:pg-2)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-pg-2.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1220) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 18–30 (fol. 11v–18v)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Practica Geometriae — Distinctio II (fibonacci:pg-2)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_pg_2"
+      },
+      "labels": [
+        "cite-fibonacci-pg-2"
+      ]
+    },
+    "bibliography/fibonacci-pg-3": {
+      "id": "bibliography/fibonacci-pg-3",
+      "docname": "bibliography/fibonacci-pg-3",
+      "type": "reference",
+      "title": "Practica Geometriae — Distinctio III (fibonacci:pg-3)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-pg-3.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1220) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 30–110 (fol. 18v–67v; Heron’s proof pp. 40–41; Circle bounds pp. 88–91)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Practica Geometriae — Distinctio III (fibonacci:pg-3)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_pg_3"
+      },
+      "labels": [
+        "cite-fibonacci-pg-3"
+      ]
+    },
+    "bibliography/fibonacci-pg-4": {
+      "id": "bibliography/fibonacci-pg-4",
+      "docname": "bibliography/fibonacci-pg-4",
+      "type": "reference",
+      "title": "Practica Geometriae — Distinctio IV (fibonacci:pg-4)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-pg-4.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1220) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 110–148 (fol. 67v–92v)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Practica Geometriae — Distinctio IV (fibonacci:pg-4)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_pg_4"
+      },
+      "labels": [
+        "cite-fibonacci-pg-4"
+      ]
+    },
+    "bibliography/fibonacci-pg-5": {
+      "id": "bibliography/fibonacci-pg-5",
+      "docname": "bibliography/fibonacci-pg-5",
+      "type": "reference",
+      "title": "Practica Geometriae — Distinctio V (fibonacci:pg-5)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-pg-5.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1220) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 148–158 (fol. 92v–100r)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Practica Geometriae — Distinctio V (fibonacci:pg-5)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_pg_5"
+      },
+      "labels": [
+        "cite-fibonacci-pg-5"
+      ]
+    },
+    "bibliography/fibonacci-pg-6": {
+      "id": "bibliography/fibonacci-pg-6",
+      "docname": "bibliography/fibonacci-pg-6",
+      "type": "reference",
+      "title": "Practica Geometriae — Distinctio VI (fibonacci:pg-6)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-pg-6.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1220) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 159–202 (fol. 100v–130v; Five regular polyhedra pp. 190–202)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Practica Geometriae — Distinctio VI (fibonacci:pg-6)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_pg_6"
+      },
+      "labels": [
+        "cite-fibonacci-pg-6"
+      ]
+    },
+    "bibliography/fibonacci-pg-7": {
+      "id": "bibliography/fibonacci-pg-7",
+      "docname": "bibliography/fibonacci-pg-7",
+      "type": "reference",
+      "title": "Practica Geometriae — Distinctio VII (fibonacci:pg-7)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-pg-7.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1220) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 202–206 (fol. 131r–133v)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Practica Geometriae — Distinctio VII (fibonacci:pg-7)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_pg_7"
+      },
+      "labels": [
+        "cite-fibonacci-pg-7"
+      ]
+    },
+    "bibliography/fibonacci-pg-8": {
+      "id": "bibliography/fibonacci-pg-8",
+      "docname": "bibliography/fibonacci-pg-8",
+      "type": "reference",
+      "title": "Practica Geometriae — Distinctio VIII (fibonacci:pg-8)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-pg-8.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1220) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 207–224 (fol. 134r–148r)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Practica Geometriae — Distinctio VIII (fibonacci:pg-8)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_pg_8"
+      },
+      "labels": [
+        "cite-fibonacci-pg-8"
+      ]
+    },
+    "bibliography/fibonacci-pg-prol": {
+      "id": "bibliography/fibonacci-pg-prol",
+      "docname": "bibliography/fibonacci-pg-prol",
+      "type": "reference",
+      "title": "Practica Geometriae — Prologus et Introductoria (fibonacci:pg-prol)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-pg-prol.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1220) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 1–5 (fol. 1r–3v)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Practica Geometriae — Prologus et Introductoria (fibonacci:pg-prol)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_pg_prol"
+      },
+      "labels": [
+        "cite-fibonacci-pg-prol"
+      ]
+    },
+    "bibliography/fibonacci-quadratorum": {
+      "id": "bibliography/fibonacci-quadratorum",
+      "docname": "bibliography/fibonacci-quadratorum",
+      "type": "reference",
+      "title": "Liber Quadratorum (fibonacci:quadratorum)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/fibonacci-quadratorum.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (1225) Edition / Locus: ed. Boncompagni, Vol. II (1862), pp. 253–279 —-",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Liber Quadratorum (fibonacci:quadratorum)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1225",
+        "year_sort": 1225,
+        "year_display": "1225",
+        "edition_year": "1862"
+      },
+      "bib": {
+        "citation_key": "fibonacci_quadratorum"
+      },
+      "labels": [
+        "cite-fibonacci-quadratorum"
+      ]
+    },
+    "bibliography/heron-metrica": {
+      "id": "bibliography/heron-metrica",
+      "docname": "bibliography/heron-metrica",
+      "type": "reference",
+      "title": "Metrica, Books I–III (heron:metrica)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/heron-metrica.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Heron of Alexandria (1st century CE) Edition / Locus: ed. H. Schöne (Teubner, 1903); Book I.8 (area of triangle); Book III (division of figures)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Metrica, Books I–III (heron:metrica)",
+      "facets": {
+        "author": "Heron of Alexandria (1st century CE)",
+        "year": "60",
+        "year_sort": 60,
+        "year_label": "ca. 60 CE",
+        "year_display": "ca. 60 CE",
+        "edition_year": "1903"
+      },
+      "bib": {
+        "citation_key": "heron_metrica"
+      },
+      "labels": [
+        "cite-heron-metrica"
+      ]
+    },
+    "bibliography/index": {
+      "id": "bibliography/index",
+      "docname": "bibliography/index",
+      "type": "article",
+      "title": "Bibliography",
+      "url": "https://geometor.github.io/fibonacci/bibliography/",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Works cited and referenced inside the original treatises (through 1250).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Bibliography",
+      "labels": [
+        "bibliography",
+        "bibliographia-et-fontes"
+      ]
+    },
+    "bibliography/ptolemy-almagest": {
+      "id": "bibliography/ptolemy-almagest",
+      "docname": "bibliography/ptolemy-almagest",
+      "type": "reference",
+      "title": "Almagest, Book I, Ch. 10 (ptolemy:almagest)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/ptolemy-almagest.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Claudius Ptolemy (c. 100 – c. 170 CE) Edition / Locus: Latin trans. Gerard of Cremona (Toledo, 1175)",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Almagest, Book I, Ch. 10 (ptolemy:almagest)",
+      "facets": {
+        "author": "Claudius Ptolemy",
+        "year": "170",
+        "year_sort": 170,
+        "year_label": "ca. 170 CE",
+        "year_display": "ca. 170 CE",
+        "edition_year": "1175"
+      },
+      "bib": {
+        "citation_key": "ptolemy_almagest"
+      },
+      "labels": [
+        "cite-ptolemy-almagest"
+      ]
+    },
+    "bibliography/savasorda-embadorum": {
+      "id": "bibliography/savasorda-embadorum",
+      "docname": "bibliography/savasorda-embadorum",
+      "type": "reference",
+      "title": "Liber embadorum (savasorda:embadorum)",
+      "url": "https://geometor.github.io/fibonacci/bibliography/savasorda-embadorum.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Abraham bar Ḥiyya / Savasorda (Latin trans. Plato of Tivoli, 1145) Edition / Locus: ed. M. Curtze (Teubner, 1902), pp. 1–183",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Liber embadorum (savasorda:embadorum)",
+      "facets": {
+        "author": "Abraham bar Ḥiyya / Savasorda",
+        "year": "1145",
+        "year_sort": 1145,
+        "year_display": "1145",
+        "edition_year": "1902"
+      },
+      "bib": {
+        "citation_key": "savasorda_embadorum"
+      },
+      "labels": [
+        "cite-savasorda-embadorum"
+      ]
+    },
     "changelog": {
       "id": "changelog",
       "docname": "changelog",
@@ -41,6 +511,23 @@
       "image_alt": "Changelog",
       "labels": [
         "changelog"
+      ]
+    },
+    "concordance": {
+      "id": "concordance",
+      "docname": "concordance",
+      "type": "article",
+      "title": "Concordance",
+      "url": "https://geometor.github.io/fibonacci/concordance.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following fibonacci.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Concordance",
+      "labels": [
+        "fibonacci-concordance",
+        "cite-banu-musa-verba",
+        "cite-pacioli-divina"
       ]
     },
     "demos/index": {
@@ -441,44 +928,6 @@
       "image_alt": "Python API Reference",
       "labels": [
         "modules"
-      ]
-    },
-    "practica_geometriae/bibliography": {
-      "id": "practica_geometriae/bibliography",
-      "docname": "practica_geometriae/bibliography",
-      "type": "article",
-      "title": "Bibliography",
-      "url": "https://geometor.github.io/fibonacci/practica_geometriae/bibliography.html",
-      "kicker": "GEOMETOR • fibonacci",
-      "description": "Every inline :cite: tag across geometor-fibonacci resolves directly to its #cite-<slug> anchor below. All Latin source transcriptions in this Codex derive exclusively from Baldassarre Boncompagni’s public-domain 1857–1862 Rome editions…",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
-      "image_alt": "Bibliography",
-      "labels": [
-        "bibliography",
-        "bibliographia-et-fontes",
-        "cite-boncompagni-1862",
-        "cite-boncompagni-1857",
-        "cite-fibonacci-pg-prol",
-        "cite-fibonacci-pg-1",
-        "cite-fibonacci-pg-2",
-        "cite-fibonacci-pg-3",
-        "cite-fibonacci-pg-4",
-        "cite-fibonacci-pg-5",
-        "cite-fibonacci-pg-6",
-        "cite-fibonacci-pg-7",
-        "cite-fibonacci-pg-8",
-        "cite-fibonacci-flos",
-        "cite-fibonacci-quadratorum",
-        "cite-euclid-elements",
-        "cite-euclid-divisions",
-        "cite-archimedes-circle",
-        "cite-archimedes-sphere",
-        "cite-heron-metrica",
-        "cite-ptolemy-almagest",
-        "cite-banu-musa-verba",
-        "cite-savasorda-embadorum",
-        "cite-pacioli-divina"
       ]
     },
     "practica_geometriae/concordance": {
@@ -1871,6 +2320,30 @@
         "practica-geometriae-title-la"
       ]
     },
+    "sources/boncompagni-1857": {
+      "id": "sources/boncompagni-1857",
+      "docname": "sources/boncompagni-1857",
+      "type": "source_record",
+      "title": "Scritti di Leonardo Pisano — Vol. I: Il Liber Abbaci (boncompagni:1857)",
+      "url": "https://geometor.github.io/fibonacci/sources/boncompagni-1857.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (ed. Baldassarre Boncompagni, 1857) Edition / Locus: Roma: Tipografia delle Scienze Matematiche e Fisiche, 1857 (Biblioteca Nazionale Centrale di Roma, CC Public Domain Mark 1.0…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Scritti di Leonardo Pisano — Vol. I: Il Liber Abbaci (boncompagni:1857)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1857",
+        "year_sort": 1857,
+        "year_display": "1857"
+      },
+      "bib": {
+        "citation_key": "boncompagni_1857"
+      },
+      "labels": [
+        "cite-boncompagni-1857"
+      ]
+    },
     "sources/boncompagni-1857-vol1": {
       "id": "sources/boncompagni-1857-vol1",
       "docname": "sources/boncompagni-1857-vol1",
@@ -1895,6 +2368,30 @@
       },
       "labels": [
         "source-boncompagni-1857-vol1"
+      ]
+    },
+    "sources/boncompagni-1862": {
+      "id": "sources/boncompagni-1862",
+      "docname": "sources/boncompagni-1862",
+      "type": "source_record",
+      "title": "Scritti di Leonardo Pisano — Vol. II: Practica Geometriae ed Opuscoli (boncompagni:1862)",
+      "url": "https://geometor.github.io/fibonacci/sources/boncompagni-1862.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Author / Editor: Leonardo Pisano (ed. Baldassarre Boncompagni, 1862) Edition / Locus: Roma: Tipografia delle Scienze Matematiche e Fisiche, 1862 (Biblioteca Nazionale Centrale di Roma, CC Public Domain Mark 1.0…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Scritti di Leonardo Pisano — Vol. II: Practica Geometriae ed Opuscoli (boncompagni:1862)",
+      "facets": {
+        "author": "Leonardo Pisano",
+        "year": "1862",
+        "year_sort": 1862,
+        "year_display": "1862"
+      },
+      "bib": {
+        "citation_key": "boncompagni_1862"
+      },
+      "labels": [
+        "cite-boncompagni-1862"
       ]
     },
     "sources/boncompagni-1862-vol2": {
@@ -1957,7 +2454,30 @@
     "about": "about/index",
     "about-index": "about/index",
     "about-fibonacci": "about/index",
+    "cite-archimedes-circle": "bibliography/archimedes-circle",
+    "cite-archimedes-sphere": "bibliography/archimedes-sphere",
+    "cite-euclid-divisions": "bibliography/euclid-divisions",
+    "cite-euclid-elements": "bibliography/euclid-elements",
+    "cite-fibonacci-flos": "bibliography/fibonacci-flos",
+    "cite-fibonacci-pg-1": "bibliography/fibonacci-pg-1",
+    "cite-fibonacci-pg-2": "bibliography/fibonacci-pg-2",
+    "cite-fibonacci-pg-3": "bibliography/fibonacci-pg-3",
+    "cite-fibonacci-pg-4": "bibliography/fibonacci-pg-4",
+    "cite-fibonacci-pg-5": "bibliography/fibonacci-pg-5",
+    "cite-fibonacci-pg-6": "bibliography/fibonacci-pg-6",
+    "cite-fibonacci-pg-7": "bibliography/fibonacci-pg-7",
+    "cite-fibonacci-pg-8": "bibliography/fibonacci-pg-8",
+    "cite-fibonacci-pg-prol": "bibliography/fibonacci-pg-prol",
+    "cite-fibonacci-quadratorum": "bibliography/fibonacci-quadratorum",
+    "cite-heron-metrica": "bibliography/heron-metrica",
+    "bibliography": "bibliography/index",
+    "bibliographia-et-fontes": "bibliography/index",
+    "cite-ptolemy-almagest": "bibliography/ptolemy-almagest",
+    "cite-savasorda-embadorum": "bibliography/savasorda-embadorum",
     "changelog": "changelog",
+    "fibonacci-concordance": "concordance",
+    "cite-banu-musa-verba": "concordance",
+    "cite-pacioli-divina": "concordance",
     "demos": "demos/index",
     "cap-01-en": "liber_abbaci/cap_01/index",
     "liber-abbaci-cap1-en": "liber_abbaci/cap_01/index",
@@ -1996,30 +2516,6 @@
     "liber-abbaci-title-la": "liber_abbaci/title-la",
     "log": "log/index",
     "modules": "modules/index",
-    "bibliography": "practica_geometriae/bibliography",
-    "bibliographia-et-fontes": "practica_geometriae/bibliography",
-    "cite-boncompagni-1862": "practica_geometriae/bibliography",
-    "cite-boncompagni-1857": "practica_geometriae/bibliography",
-    "cite-fibonacci-pg-prol": "practica_geometriae/bibliography",
-    "cite-fibonacci-pg-1": "practica_geometriae/bibliography",
-    "cite-fibonacci-pg-2": "practica_geometriae/bibliography",
-    "cite-fibonacci-pg-3": "practica_geometriae/bibliography",
-    "cite-fibonacci-pg-4": "practica_geometriae/bibliography",
-    "cite-fibonacci-pg-5": "practica_geometriae/bibliography",
-    "cite-fibonacci-pg-6": "practica_geometriae/bibliography",
-    "cite-fibonacci-pg-7": "practica_geometriae/bibliography",
-    "cite-fibonacci-pg-8": "practica_geometriae/bibliography",
-    "cite-fibonacci-flos": "practica_geometriae/bibliography",
-    "cite-fibonacci-quadratorum": "practica_geometriae/bibliography",
-    "cite-euclid-elements": "practica_geometriae/bibliography",
-    "cite-euclid-divisions": "practica_geometriae/bibliography",
-    "cite-archimedes-circle": "practica_geometriae/bibliography",
-    "cite-archimedes-sphere": "practica_geometriae/bibliography",
-    "cite-heron-metrica": "practica_geometriae/bibliography",
-    "cite-ptolemy-almagest": "practica_geometriae/bibliography",
-    "cite-banu-musa-verba": "practica_geometriae/bibliography",
-    "cite-savasorda-embadorum": "practica_geometriae/bibliography",
-    "cite-pacioli-divina": "practica_geometriae/bibliography",
     "concordance": "practica_geometriae/concordance",
     "dist-01-en": "practica_geometriae/dist_01/index",
     "unit-1-en": "practica_geometriae/dist_01/index",
@@ -2241,7 +2737,9 @@
     "person-savasorda": "practica_geometriae/people/savasorda",
     "person-theodorus": "practica_geometriae/people/theodorus",
     "practica-geometriae-title-la": "practica_geometriae/title-la",
+    "cite-boncompagni-1857": "sources/boncompagni-1857",
     "source-boncompagni-1857-vol1": "sources/boncompagni-1857-vol1",
+    "cite-boncompagni-1862": "sources/boncompagni-1862",
     "source-boncompagni-1862-vol2": "sources/boncompagni-1862-vol2",
     "sources": "sources/index",
     "usage": "usage/index"

@@ -55,7 +55,6 @@ Scholarly Apparatus
    :caption: Apparatus & Concordance
 
    concordance
-   bibliography
    people/index
    glossary
 

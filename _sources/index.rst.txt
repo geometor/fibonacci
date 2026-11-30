@@ -58,7 +58,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People <practica_geometriae/people/index>` — Profiles of Leonardo Pisano, Baldassarre Boncompagni, Michael Scot, Euclid, and Archimedes
-      * :doc:`Bibliography <practica_geometriae/bibliography>` — Boncompagni *Scritti* (1857, 1862) and medieval manuscript witnesses
+      * :doc:`Bibliography </bibliography/index>` — Boncompagni *Scritti* (1857, 1862) and medieval manuscript witnesses
       * :doc:`Concordance <practica_geometriae/concordance>` & :doc:`Glossary <practica_geometriae/glossary>` — Cross-corpus links and Pisan metrology lexicon
 
    .. container:: home-col
@@ -76,9 +76,10 @@ Reference & Project
    practica_geometriae/index
    liber_abbaci/index
    practica_geometriae/people/index
-   practica_geometriae/bibliography
+   bibliography/index
    about/index
    usage/index
    demos/index
    log/index
    modules/index
+   concordance
