@@ -10,7 +10,8 @@
 Liber embadorum (savasorda:embadorum)
 =====================================
 
-* **Author / Editor**: Abraham bar Ḥiyya / Savasorda (Latin trans. Plato of Tivoli, 1145)
+**Author / Editor**: Abraham bar Ḥiyya / Savasorda (Latin trans. Plato of Tivoli, 1145)
+
 * **Edition / Locus**: ed. M. Curtze (Teubner, 1902), pp. 1–183
 
 .. citation-formats::

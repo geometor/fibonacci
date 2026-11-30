@@ -10,7 +10,8 @@
 Measurement of a Circle (Dimensio Circuli) (archimedes:circle)
 ==============================================================
 
-* **Author / Editor**: Archimedes of Syracuse (c. 287 – 212 BC)
+**Author / Editor**: Archimedes of Syracuse (c. 287 – 212 BC)
+
 * **Edition / Locus**: ed. J. L. Heiberg; Latin trans. Gerard of Cremona; GEOMETOR Archimedes Codex
 
 .. citation-formats::

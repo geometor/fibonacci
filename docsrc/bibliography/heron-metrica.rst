@@ -11,7 +11,8 @@
 Metrica, Books I–III (heron:metrica)
 ====================================
 
-* **Author / Editor**: Heron of Alexandria (1st century AD)
+**Author / Editor**: Heron of Alexandria (1st century AD)
+
 * **Edition / Locus**: ed. H. Schöne (Teubner, 1903); Book I.8 (area of triangle); Book III (division of figures)
 
 .. citation-formats::

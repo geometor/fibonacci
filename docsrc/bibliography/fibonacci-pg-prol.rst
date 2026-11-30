@@ -10,7 +10,8 @@
 Practica Geometriae — Prologus et Introductoria (fibonacci:pg-prol)
 ===================================================================
 
-* **Author / Editor**: Leonardo Pisano (1220)
+**Author / Editor**: Leonardo Pisano (1220)
+
 * **Edition / Locus**: ed. Boncompagni, Vol. II (1862), pp. 1–5 (``fol. 1r–3v``)
 
 .. citation-formats::

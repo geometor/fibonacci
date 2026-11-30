@@ -10,7 +10,8 @@
 Liber Quadratorum (fibonacci:quadratorum)
 =========================================
 
-* **Author / Editor**: Leonardo Pisano (1225)
+**Author / Editor**: Leonardo Pisano (1225)
+
 * **Edition / Locus**: ed. Boncompagni, Vol. II (1862), pp. 253–279
 
 ----
