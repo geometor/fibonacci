@@ -513,20 +513,70 @@
         "changelog"
       ]
     },
-    "concordance": {
-      "id": "concordance",
-      "docname": "concordance",
+    "concordance/banu-musa-verba": {
+      "id": "concordance/banu-musa-verba",
+      "docname": "concordance/banu-musa-verba",
+      "type": "reference",
+      "title": "Banu Musa Verba",
+      "url": "https://geometor.github.io/fibonacci/concordance/banu-musa-verba.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Banū Mūsā (9th century; Latin trans. Gerard of Cremona) (1964) — Verba filiorum Moysi filii Sekir (banu-musa:verba) Author / Editor: Banū Mūsā (9th century; Latin trans. Gerard of Cremona) Edition / Locus: ed.…",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Banu Musa Verba",
+      "facets": {
+        "year": "1964",
+        "year_sort": 1964,
+        "year_display": "1964",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "banu_musa_verba"
+      },
+      "labels": [
+        "cite-banu-musa-verba"
+      ]
+    },
+    "concordance/index": {
+      "id": "concordance/index",
+      "docname": "concordance/index",
       "type": "article",
       "title": "Concordance",
-      "url": "https://geometor.github.io/fibonacci/concordance.html",
+      "url": "https://geometor.github.io/fibonacci/concordance/",
       "kicker": "GEOMETOR • fibonacci",
       "description": "Cross-corpus geometric concordances and subsequent mathematical lineage following fibonacci.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "Concordance",
       "labels": [
-        "fibonacci-concordance",
-        "cite-banu-musa-verba",
+        "fibonacci-concordance"
+      ]
+    },
+    "concordance/pacioli-divina": {
+      "id": "concordance/pacioli-divina",
+      "docname": "concordance/pacioli-divina",
+      "type": "reference",
+      "title": "Pacioli Divina",
+      "url": "https://geometor.github.io/fibonacci/concordance/pacioli-divina.html",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Luca Pacioli, O.F.M. (1509) — De Divina Proportione (pacioli:divina) Author / Editor: Luca Pacioli, O.F.M. (1509) Edition / Locus: Venice: Paganino Paganini, 1509; GEOMETOR Pacioli Codex",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Pacioli Divina",
+      "facets": {
+        "year": "1509",
+        "year_sort": 1509,
+        "year_display": "1509",
+        "kinds": [
+          "Subsequent Lineage"
+        ]
+      },
+      "bib": {
+        "citation_key": "pacioli_divina"
+      },
+      "labels": [
         "cite-pacioli-divina"
       ]
     },
@@ -2366,6 +2416,9 @@
           "Latin"
         ]
       },
+      "bib": {
+        "citation_key": "boncompagni_1857_vol1"
+      },
       "labels": [
         "source-boncompagni-1857-vol1"
       ]
@@ -2415,6 +2468,9 @@
         "languages": [
           "Latin"
         ]
+      },
+      "bib": {
+        "citation_key": "boncompagni_1862_vol2"
       },
       "labels": [
         "source-boncompagni-1862-vol2"
@@ -2475,9 +2531,9 @@
     "cite-ptolemy-almagest": "bibliography/ptolemy-almagest",
     "cite-savasorda-embadorum": "bibliography/savasorda-embadorum",
     "changelog": "changelog",
-    "fibonacci-concordance": "concordance",
-    "cite-banu-musa-verba": "concordance",
-    "cite-pacioli-divina": "concordance",
+    "cite-banu-musa-verba": "concordance/banu-musa-verba",
+    "fibonacci-concordance": "concordance/index",
+    "cite-pacioli-divina": "concordance/pacioli-divina",
     "demos": "demos/index",
     "cap-01-en": "liber_abbaci/cap_01/index",
     "liber-abbaci-cap1-en": "liber_abbaci/cap_01/index",

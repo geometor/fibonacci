@@ -10,7 +10,8 @@
 On the Sphere and Cylinder, Books I–II (archimedes:sphere)
 ==========================================================
 
-* **Author / Editor**: Archimedes of Syracuse (c. 287 – 212 BC)
+**Author / Editor**: Archimedes of Syracuse (c. 287 – 212 BC)
+
 * **Edition / Locus**: ed. J. L. Heiberg; transmitted via Banū Mūsā *Verba filiorum*
 
 .. citation-formats::

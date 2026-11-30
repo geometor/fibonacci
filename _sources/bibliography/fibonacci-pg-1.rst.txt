@@ -10,7 +10,8 @@
 Practica Geometriae — Distinctio I (fibonacci:pg-1)
 ===================================================
 
-* **Author / Editor**: Leonardo Pisano (1220)
+**Author / Editor**: Leonardo Pisano (1220)
+
 * **Edition / Locus**: ed. Boncompagni, Vol. II (1862), pp. 5–18 (``fol. 3v–11v``)
 
 .. citation-formats::

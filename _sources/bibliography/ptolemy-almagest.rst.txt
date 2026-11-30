@@ -12,7 +12,8 @@
 Almagest, Book I, Ch. 10 (ptolemy:almagest)
 ===========================================
 
-* **Author / Editor**: Claudius Ptolemy (c. 100 – c. 170 AD)
+**Author / Editor**: Claudius Ptolemy (c. 100 – c. 170 AD)
+
 * **Edition / Locus**: Latin trans. Gerard of Cremona (Toledo, 1175)
 
 .. citation-formats::

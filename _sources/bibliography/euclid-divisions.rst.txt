@@ -12,7 +12,8 @@
 On Divisions of Figures (Peri Diaireseōn Bibliōn) (euclid:divisions)
 ====================================================================
 
-* **Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
+**Author / Editor**: Euclid of Alexandria (fl. c. 300 BC)
+
 * **Edition / Locus**: Restored from Arabic MS Paris BN 2457.14 and Fibonacci's *Practica Geometriae* Dist. IV by R. C. Archibald (Cambridge University Press, 1915)
 
 .. citation-formats::
