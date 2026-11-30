@@ -17,39 +17,13 @@ Leonardo Pisano (Fibonacci)
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero
+.. card:: practica_geometriae/index
+   :layout: hero
+   :highlights: Distinctio I (Pisan Metrology) <practica_geometriae/dist_01/index>, Symbolic Demos <demos/index>
 
-   .. container:: home-book-thumb
-
-      .. image:: _static/figures/dodecahedron_golden_chord.svg
-         :alt: Fibonacci Practica Geometriae Distinctio VI golden ratio division and dodecahedron chord
-         :target: practica_geometriae/index.html
-
-   .. container:: home-book-body
-
-      .. rubric:: Latin & English Edition · 1220 (ed. Boncompagni, 1862) · 8 Distinctions · 4 Tracks
-
-      **Practice of Geometry** (*Practica Geometriae*) — Fibonacci's complete eight-distinction treatise on Pisan metrology, Heron's incenter proof, 96-gon circle bounds, field divisions (*De divisione camporum*), and regular polyhedra in a sphere, paired with **10 calibrated interactive SVG plates**.
-
-      .. container:: home-actions
-
-         * :doc:`Open Practica Geometriae → <practica_geometriae/index>`
-         * :doc:`Distinctio I (Pisan Metrology) → <practica_geometriae/dist_01/index>`
-         * :doc:`Symbolic Demos → <demos/index>`
-
-.. container:: home-book-hero no-thumb
-
-   .. container:: home-book-body
-
-      .. rubric:: Latin & English Edition · 1202 / 1228 (ed. Boncompagni, 1857) · Chapters I & XII · 4 Tracks
-
-      **The Book of Calculation** (*Liber Abbaci*) — The historic opening chapter on the nine Indian figures and zero (*zephirum*) paired with Chapter XII.7's famous rabbit problem (*Quot paria coniculorum*), tracing the recurrence :math:`F_{n+1} = F_n + F_{n-1}` and its convergence to :math:`\phi`.
-
-      .. container:: home-actions
-
-         * :doc:`Open Liber Abbaci → <liber_abbaci/index>`
-         * :doc:`Chapter I (Nine Indian Figures) → <liber_abbaci/cap_01/index>`
-         * :doc:`Chapter XII.7 (The Rabbit Problem) → <liber_abbaci/cap_12/index>`
+.. card:: liber_abbaci/index
+   :layout: hero
+   :highlights: Chapter I (Nine Indian Figures) <liber_abbaci/cap_01/index>, Chapter XII.7 (The Rabbit Problem) <liber_abbaci/cap_12/index>
 
 Key Features
 ------------
