@@ -11,6 +11,8 @@
 :year: 1202
 :tracks: English: index | Latin: title-la
 :excerpt: Leonardo Pisano's revolutionary 1202/1228 treatise introducing Indo-Arabic numerals, commercial arithmetic, and the golden rabbit sequence to the Latin West.
+:kicker: Latin & English Edition · 1202 / 1228 (ed. Boncompagni, 1857) · Chapters I & XII · 4 Tracks
+:description: The Book of Calculation (Liber Abbaci) — The historic opening chapter on the nine Indian figures.
 
 .. _liber-abbaci:
 .. _liber-abbaci-index:
