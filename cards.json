@@ -17,6 +17,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/fibonacci/about/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "GEOMETOR fibonacci reconstructs the mathematical corpus of Leonardo Pisano (c. 1170 – c. 1245), widely known as Fibonacci, focusing primarily on his monumental 1220 treatise Practica Geometriae alongside foundational passages from Liber…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -33,6 +34,7 @@
       "type": "article",
       "title": "Changelog",
       "url": "https://geometor.github.io/fibonacci/changelog.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Rebuilt codex documentation with photon-platform/publish v0.4.6 so every inline .euclid-graphic SVG carries explicit viewBox pixel dimensions, per-diagram scoped <style> rules, and Nocturnal Codex dark/light theme parity.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -47,6 +49,7 @@
       "type": "article",
       "title": "Exact Symbolic Demonstrations",
       "url": "https://geometor.github.io/fibonacci/demos/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "In strict accordance with GEOMETOR’s separation of archival treatise text and executable code, all symbolic constructions, polynomial verifications, and CLI tables live in src/geometor/fibonacci/ and demos/ rather than inside the…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -61,6 +64,7 @@
       "type": "project",
       "title": "Leonardo Pisano (Fibonacci)",
       "url": "https://geometor.github.io/fibonacci/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Leonardo Pisano (c. 1170 – c. 1245), remembered as Fibonacci, reshaped European mathematics twice over: first by introducing Hindu-Arabic numerals and the golden rabbit recurrence in Liber Abbaci (1202/1228), and then by uniting Euclidean…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -73,10 +77,17 @@
       "type": "section",
       "title": "CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/cap_01/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Source Text: boncompagni:1857 (Il Liber Abbaci, Vol. I, pp. 1–7 · fol. 1r–4v) · Latin (1202/1228 / Boncompagni 1857) · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap-01-en",
         "liber-abbaci-cap1-en",
@@ -90,10 +101,17 @@
       "type": "la",
       "title": "CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/cap_01/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Fons Criticus: boncompagni:1857 (Il Liber Abbaci, Vol. I, pp. 1–7 · fol. 1r–4v) · English Translation · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap-01-la",
         "liber-abbaci-cap1-la",
@@ -107,10 +125,17 @@
       "type": "notes",
       "title": "CAPITULUM I NOTES — SCHOLARLY & HISTORICAL COMMENTARY",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/cap_01/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Scholarly analysis of Michael Scot, Bugia customs house, and the victory of Indo-Arabic numerals over the abacus.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "CAPITULUM I NOTES — SCHOLARLY & HISTORICAL COMMENTARY",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap-01-notes",
         "liber-abbaci-cap1-notes",
@@ -124,10 +149,17 @@
       "type": "summary",
       "title": "CAPITULUM I SUMMARY — THE NINE HINDU NUMERALS & PLACE VALUE",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/cap_01/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Summary of Hindu-Arabic positional place value, zero as a place holder, and finger reckoning.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "CAPITULUM I SUMMARY — THE NINE HINDU NUMERALS & PLACE VALUE",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap-01-summary",
         "liber-abbaci-cap1-summary"
@@ -139,10 +171,17 @@
       "type": "section",
       "title": "CAPITULUM XII.7 — QUOT PARIA CONICULORUM (THE RABBIT PROBLEM)",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/cap_12/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Source Text: boncompagni:1857 (Il Liber Abbaci, Vol. I, pp. 283–284 · fol. 124r) · Latin (1202/1228 / Boncompagni 1857) · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "CAPITULUM XII.7 — QUOT PARIA CONICULORUM (THE RABBIT PROBLEM)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap-12-en",
         "unit-5-rabbits-en",
@@ -156,10 +195,17 @@
       "type": "la",
       "title": "CAPITULUM XII.7 — QUOT PARIA CONICULORUM (TEXTUS LATINUS)",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/cap_12/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Fons Criticus: boncompagni:1857 (Il Liber Abbaci, Vol. I, pp. 283–284 · fol. 124r) · English Translation · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "CAPITULUM XII.7 — QUOT PARIA CONICULORUM (TEXTUS LATINUS)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap-12-la",
         "unit-5-rabbits-la",
@@ -173,10 +219,17 @@
       "type": "notes",
       "title": "CAPITULUM XII.7 NOTES — MATHEMATICAL & PHILOLOGICAL COMMENTARY",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/cap_12/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Mathematical commentary on the Fibonacci recurrence, Binet’s formula, Cassini’s identity, and SymPy verification in geometor.fibonacci.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "CAPITULUM XII.7 NOTES — MATHEMATICAL & PHILOLOGICAL COMMENTARY",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap-12-notes",
         "unit-5-s4-notes",
@@ -193,10 +246,17 @@
       "type": "summary",
       "title": "CAPITULUM XII.7 SUMMARY — THE RABBIT SEQUENCE & RECURRENCE",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/cap_12/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Summary of the rabbit recurrence relation, monthly population growth, Cassini’s identity, and convergence to the golden ratio.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "CAPITULUM XII.7 SUMMARY — THE RABBIT SEQUENCE & RECURRENCE",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "cap-12-summary",
         "liber-abbaci-cap12-summary"
@@ -209,7 +269,7 @@
       "title": "The Book of Calculation",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/",
       "subtitle": "Liber Abbaci (1202 / 1228 / ed. Boncompagni, 1857) — Leonardo Pisano",
-      "kicker": "Latin & English Edition · 1202 / 1228 (ed. Boncompagni, 1857) · Chapters I & XII · 4 Tracks",
+      "kicker": "GEOMETOR • fibonacci",
       "hero_kicker": "Latin & English Edition · 1202 / 1228 (ed. Boncompagni, 1857) · Chapters I & XII · 4 Tracks",
       "description": "The Book of Calculation (Liber Abbaci) — The historic opening chapter on the nine Indian figures.",
       "description_source": "meta",
@@ -219,7 +279,11 @@
         "author": "Leonardo Pisano (Fibonacci)",
         "year": "1202",
         "year_sort": 1202,
-        "year_display": "1202"
+        "year_display": "1202",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "liber-abbaci",
@@ -234,12 +298,17 @@
       "title": "Liber Abbaci",
       "url": "https://geometor.github.io/fibonacci/liber_abbaci/title-la.html",
       "subtitle": "Leonardi Pisani Liber Abbaci (1202 / 1228 / ed. Boncompagni, 1857)",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Latin · English · Summary · Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "Liber Abbaci",
       "facets": {
-        "author": "Leonardus Pisanus (Fibonacci)"
+        "author": "Leonardus Pisanus (Fibonacci)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "liber-abbaci-title-la"
@@ -251,6 +320,7 @@
       "type": "log",
       "title": "2026-11-12 — Initial Four-Track Codex & Exact Symbolic Suite",
       "url": "https://geometor.github.io/fibonacci/log/2026-11-12-initial-codex.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Established geometor-fibonacci (v0.1.0) directly from Baldassarre Boncompagni’s public-domain critical Latin editions (Scritti di Leonardo Pisano, Vol. I, 1857; Vol. II, 1862):",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -265,6 +335,7 @@
       "type": "article",
       "title": "Research & Engineering Log",
       "url": "https://geometor.github.io/fibonacci/log/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Chronological engineering notes on the archival transcription, exact SymPy / geometor.model formalization, and four-track Digital Scriptorium compilation of geometor-fibonacci.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -279,6 +350,7 @@
       "type": "article",
       "title": "src.geometor.fibonacci.__main__",
       "url": "https://geometor.github.io/fibonacci/modules/api/src/geometor/fibonacci/__main__/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Rich CLI overview for geometor-fibonacci.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -290,6 +362,7 @@
       "type": "article",
       "title": "src.geometor.fibonacci.divisions",
       "url": "https://geometor.github.io/fibonacci/modules/api/src/geometor/fibonacci/divisions/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Exact Euclidean constructions for Practica Geometriae, Distinctio IV (De divisione camporum).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -301,6 +374,7 @@
       "type": "article",
       "title": "src.geometor.fibonacci",
       "url": "https://geometor.github.io/fibonacci/modules/api/src/geometor/fibonacci/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "GEOMETOR Fibonacci: Digital Scriptorium Codex & exact symbolic constructions for Leonardo Pisano.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -312,6 +386,7 @@
       "type": "article",
       "title": "src.geometor.fibonacci.mensuration",
       "url": "https://geometor.github.io/fibonacci/modules/api/src/geometor/fibonacci/mensuration/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Exact symbolic Pisan metrology, Heron’s incenter proof, and 96-gon circle bounds (Practica Geometriae, Dist. I & III).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -323,6 +398,7 @@
       "type": "article",
       "title": "src.geometor.fibonacci.polyhedra_golden",
       "url": "https://geometor.github.io/fibonacci/modules/api/src/geometor/fibonacci/polyhedra_golden/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Exact regular polyhedra in a sphere (d=6), extreme & mean ratio (\\phi), Distinctio VIII, Flos, and Liber Abaci.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -334,6 +410,7 @@
       "type": "article",
       "title": "src.geometor.fibonacci.render",
       "url": "https://geometor.github.io/fibonacci/modules/api/src/geometor/fibonacci/render/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Publication-grade interactive .euclid-graphic SVG renderer for GEOMETOR Fibonacci.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -345,6 +422,7 @@
       "type": "article",
       "title": "src.geometor.fibonacci.sphinx_ext",
       "url": "https://geometor.github.io/fibonacci/modules/api/src/geometor/fibonacci/sphinx_ext/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Runtime Sphinx & photon-platform/publish integration for GEOMETOR Fibonacci.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -356,6 +434,7 @@
       "type": "article",
       "title": "Python API Reference",
       "url": "https://geometor.github.io/fibonacci/modules/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "geometor.fibonacci implements every construction and algebraic verification in 100% exact symbolic SymPy arithmetic and geometor.model.Model(..., auto_intersect=False) targeted Euclidean DAGs—with zero float or sp.Float coordinates.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -370,6 +449,7 @@
       "type": "article",
       "title": "Bibliography",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/bibliography.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Every inline :cite: tag across geometor-fibonacci resolves directly to its #cite-<slug> anchor below. All Latin source transcriptions in this Codex derive exclusively from Baldassarre Boncompagni’s public-domain 1857–1862 Rome editions…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -407,6 +487,7 @@
       "type": "article",
       "title": "Concordance",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/concordance.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "This concordance maps the principal propositions and algebraic constructions of Leonardo Pisano’s Practica Geometriae (1220), Flos (1225), and Liber Abaci (1202/1228) across ten sister repositories in the GEOMETOR Digital Scriptorium and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -421,11 +502,18 @@
       "type": "section",
       "title": "DISTINCTIO I — PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_01/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Source Text: fibonacci:pg-prol, fibonacci:pg-1 (Boncompagni Vol. II, pp. 1–18 · Cod. Urb. Lat. 292, fol. 1r–11v) · Latin (1220 / Boncompagni 1862) · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_01/0009.g1_300w_f91e09c5.webp",
       "image_alt": "Archival folio 0009 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-01-en",
         "unit-1-en",
@@ -445,11 +533,18 @@
       "type": "la",
       "title": "DISTINCTIO I — PROLOGUS, MENSURAE PISANAE & DISTINCTIO PRIMA",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_01/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Fons Criticus: boncompagni:1862 (Scritti di Leonardo Pisano, Vol. II, pp. 1–18 · Cod. Urb. Lat. 292, fol. 1r–11v) · English Translation · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_01/0009.g1_300w_f91e09c5.webp",
       "image_alt": "Archival folio 0009 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-01-la",
         "unit-1-la",
@@ -469,11 +564,18 @@
       "type": "notes",
       "title": "NOTES — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_01/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Philological and mathematical commentary on Fibonacci’s prologue, Dominicus, Pisan metrology, and SymPy verification.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_01/0009.g1_300w_f91e09c5.webp",
       "image_alt": "Archival folio 0009 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-01-notes",
         "unit-1-notes",
@@ -491,11 +593,18 @@
       "type": "summary",
       "title": "SUMMARY — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_01/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Structured mathematical decomposition of Pisan agrarian metrology, the 6x6 pertica lattice, and Euclidean geometric algebra.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_01/0009.g1_300w_f91e09c5.webp",
       "image_alt": "Archival folio 0009 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-01-summary",
         "unit-1-summary"
@@ -507,11 +616,18 @@
       "type": "section",
       "title": "DISTINCTIO II — ON THE FINDING OF ROOTS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_02/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Source Text: fibonacci:pg-2 (Boncompagni Vol. II, pp. 18–30 · fol. 11v–18v) · Latin (1220 / Boncompagni 1862) · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_02/0032.g1_300w_4eec4fe0.webp",
       "image_alt": "Archival folio 0032 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-02-en",
         "unit-1-dist2-en",
@@ -528,11 +644,18 @@
       "type": "la",
       "title": "DISTINCTIO II — DE INVENTIONE RADICUM",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_02/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Fons Criticus: boncompagni:1862 (Scritti di Leonardo Pisano, Vol. II, pp. 18–30 · Cod. Urb. Lat. 292, fol. 11v–18v) · English Translation · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_02/0032.g1_300w_4eec4fe0.webp",
       "image_alt": "Archival folio 0032 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-02-la",
         "unit-1-dist2-la",
@@ -549,11 +672,18 @@
       "type": "notes",
       "title": "NOTES — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_02/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Philological and mathematical commentary on square root algorithms, Heronian convergence, and SymPy exact rational evaluation.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_02/0032.g1_300w_4eec4fe0.webp",
       "image_alt": "Archival folio 0032 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-02-notes",
         "unit-1-s4-notes",
@@ -566,11 +696,18 @@
       "type": "summary",
       "title": "SUMMARY — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_02/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Mathematical decomposition of Hindu-Arabic square-root extraction, rational convergents, and agrarian root calculations.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_02/0032.g1_300w_4eec4fe0.webp",
       "image_alt": "Archival folio 0032 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-02-summary"
       ]
@@ -581,11 +718,18 @@
       "type": "section",
       "title": "DISTINCTIO III — MENSURATION OF FIELDS, HERON’S PROOF & CIRCLE BOUNDS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_03/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Scalene altitudes, the Euclidean incenter proof of Heron’s formula, quadrilaterals, and the small-number 96-gon circle measurement.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_03/0038.g1_300w_cebcabbd.webp",
       "image_alt": "Archival folio 0038 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-03-en",
         "unit-2-en",
@@ -605,11 +749,18 @@
       "type": "la",
       "title": "DISTINCTIO III — IN MENSURATIONE OMNIUM CAMPORUM",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_03/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Distinctio tertia: in mensuratione omnium camporum, demonstratio regulae Heronis per inscriptum circulum, et mensuratio circulorum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_03/0038.g1_300w_cebcabbd.webp",
       "image_alt": "Archival folio 0038 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-03-la",
         "unit-2-la",
@@ -629,11 +780,18 @@
       "type": "notes",
       "title": "NOTES — DISTINCTIO III: MENSURATION OF FIELDS, HERON’S PROOF & CIRCLE BOUNDS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_03/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Scholarly commentary on Heron’s formula, the Banu Musa Arabic transmission, Archimedes’ circle quadrature, and SymPy verification.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_03/0038.g1_300w_cebcabbd.webp",
       "image_alt": "Archival folio 0038 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-03-notes",
         "unit-2-notes",
@@ -653,11 +811,18 @@
       "type": "summary",
       "title": "SUMMARY — DISTINCTIO III: MENSURATION OF FIELDS, HERON’S PROOF & CIRCLE BOUNDS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_03/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Mathematical decomposition of Heron’s incenter proof, triangle cathetus calculations, quadrilateral formulas, and the 96-gon circle bounds.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_03/0038.g1_300w_cebcabbd.webp",
       "image_alt": "Archival folio 0038 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-03-summary",
         "unit-2-summary"
@@ -669,11 +834,18 @@
       "type": "section",
       "title": "DISTINCTIO IV — DIVISION OF PLANAR FIGURES AMONG CONSORTS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_04/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Division of triangles, quadrilaterals, polygons, and circles among partners and co-heirs, transmitting Euclid’s lost On Divisions of Figures.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/_static/figures/division_side_point.svg",
       "image_alt": "Bisecting a Triangle from an Arbitrary Point D on a Side",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-04-en",
         "unit-3-en",
@@ -693,11 +865,18 @@
       "type": "la",
       "title": "DISTINCTIO IV — DE DIVISIONE CAMPORUM INTER CONSORTES",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_04/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Liber Divisionum Euclidis Latinitate donatus et ampliatus: trigoni, quadrilatera, trapezia et circuli.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/_static/figures/division_side_point.svg",
       "image_alt": "Divisio Trigoni ABG in Duo Equalia a Puncto D in Latere",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-04-la",
         "unit-3-la",
@@ -717,11 +896,18 @@
       "type": "notes",
       "title": "NOTES — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_04/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Scholarly commentary on Euclid’s lost On Divisions, Savasorda’s Hebrew treatise, Archimedes’ statics, and SymPy verification.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/_static/figures/division_side_point.svg",
       "image_alt": "Bisecting a Triangle from an Arbitrary Point D on a Side",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-04-notes",
         "unit-3-notes",
@@ -739,11 +925,18 @@
       "type": "summary",
       "title": "SUMMARY — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_04/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Mathematical decomposition of Euclid’s On Divisions, side-point bisection, semicircle mean proportional, and centroid partition.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/_static/figures/division_side_point.svg",
       "image_alt": "Bisecting a Triangle from an Arbitrary Point D on a Side",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-04-summary",
         "unit-3-summary"
@@ -755,11 +948,18 @@
       "type": "section",
       "title": "DISTINCTIO V — EXTRACTION OF CUBE ROOTS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_05/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Source Text: fibonacci:pg-5 (Boncompagni Vol. II, pp. 148–158 · fol. 92v–100r) · Latin (1220 / Boncompagni 1862) · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_05/0160.g1_300w_98607673.webp",
       "image_alt": "Archival folio 0160 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-05-en",
         "unit-4-dist5-en",
@@ -772,11 +972,18 @@
       "type": "la",
       "title": "DISTINCTIO V — DE RADICIBUS CUBICIS INVENIENDIS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_05/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Fons Criticus: boncompagni:1862 (Scritti di Leonardo Pisano, Vol. II, pp. 148–158 · Cod. Urb. Lat. 292, fol. 92v–100r) · English Translation · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_05/0160.g1_300w_98607673.webp",
       "image_alt": "Archival folio 0160 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-05-la",
         "unit-4-dist5-la",
@@ -789,11 +996,18 @@
       "type": "notes",
       "title": "NOTES — DISTINCTIO V: EXTRACTION OF CUBE ROOTS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_05/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Philological and mathematical commentary on cube-root algorithms, the Liber Abaci connection, and SymPy evaluation.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_05/0160.g1_300w_98607673.webp",
       "image_alt": "Archival folio 0160 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-05-notes",
         "unit-4-s1-notes",
@@ -806,11 +1020,18 @@
       "type": "summary",
       "title": "SUMMARY — DISTINCTIO V: EXTRACTION OF CUBE ROOTS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_05/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Mathematical decomposition of cube root extraction, spatial partition of (a+b)^3, and rational bounds for surd cube roots.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_05/0160.g1_300w_98607673.webp",
       "image_alt": "Archival folio 0160 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-05-summary"
       ]
@@ -821,11 +1042,18 @@
       "type": "section",
       "title": "DISTINCTIO VI — SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_06/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Mensuration of prisms, pyramids, cones, and spheres, and the inscription of the five Platonic solids inside a sphere of diameter 6.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_06/0170.g1_300w_8237ebf2.webp",
       "image_alt": "Archival folio 0170 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-06-en",
         "unit-4-en",
@@ -843,11 +1071,18 @@
       "type": "la",
       "title": "DISTINCTIO VI — IN DIMENSIONE CORPORUM ET QUINQUE CORPORIBUS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_06/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Incipit distinctio sexta in dimensione corporum: pyramidum, columne, spere, et quinque corporum regularium in spera descriptorum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_06/0170.g1_300w_8237ebf2.webp",
       "image_alt": "Archival folio 0170 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-06-la",
         "unit-4-la",
@@ -865,11 +1100,18 @@
       "type": "notes",
       "title": "NOTES — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_06/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Philological commentary on Euclid Book XIII, Piero della Francesca, Luca Pacioli, and SymPy exact verification.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_06/0170.g1_300w_8237ebf2.webp",
       "image_alt": "Archival folio 0170 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-06-notes",
         "unit-4-notes",
@@ -885,11 +1127,18 @@
       "type": "summary",
       "title": "SUMMARY — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_06/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Mathematical table of the five Platonic solids in a sphere of diameter 6, edge quadrances, and volumes.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_06/0170.g1_300w_8237ebf2.webp",
       "image_alt": "Archival folio 0170 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-06-summary",
         "unit-4-summary"
@@ -901,11 +1150,18 @@
       "type": "section",
       "title": "DISTINCTIO VII — SURVEYING WITH THE QUADRANS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_07/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Source Text: fibonacci:pg-7 (Boncompagni Vol. II, pp. 202–206 · fol. 131r–133v) · Latin (1220 / Boncompagni 1862) · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_07/0209.g1_300w_95c4999e.webp",
       "image_alt": "Archival folio 0209 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-07-en",
         "unit-5-dist7-en",
@@ -918,11 +1174,18 @@
       "type": "la",
       "title": "DISTINCTIO VII — DE ALTITUDINIBUS ET QUADRANTE",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_07/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Fons Criticus: boncompagni:1862 (Scritti di Leonardo Pisano, Vol. II, pp. 202–206 · Cod. Urb. Lat. 292, fol. 131r–133v) · English Translation · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_07/0209.g1_300w_95c4999e.webp",
       "image_alt": "Archival folio 0209 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-07-la",
         "unit-5-dist7-la",
@@ -935,11 +1198,18 @@
       "type": "notes",
       "title": "NOTES — DISTINCTIO VII: SURVEYING WITH THE QUADRANS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_07/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Philological and mathematical commentary on the medieval quadrans, shadow scales, and optical triangle similarity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_07/0209.g1_300w_95c4999e.webp",
       "image_alt": "Archival folio 0209 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-07-notes",
         "unit-5-s1-notes",
@@ -952,11 +1222,18 @@
       "type": "summary",
       "title": "SUMMARY — DISTINCTIO VII: SURVEYING WITH THE QUADRANS",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_07/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Mathematical decomposition of the 12x12 shadow square, optical triangle similarity, and altimetric surveying.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_07/0209.g1_300w_95c4999e.webp",
       "image_alt": "Archival folio 0209 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-07-summary"
       ]
@@ -967,11 +1244,18 @@
       "type": "section",
       "title": "DISTINCTIO VIII — SUBTILITATES GEOMETRICAE & FLOS (1225)",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_08/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Source Text: fibonacci:pg-8, fibonacci:flos (Boncompagni Vol. II, pp. 207–234 · fol. 134r–148v & Flos) · Latin (1220 / Boncompagni 1862) · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_08/0214.g1_300w_73d2509a.webp",
       "image_alt": "Archival folio 0214 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-08-en",
         "unit-5-en",
@@ -987,11 +1271,18 @@
       "type": "la",
       "title": "DISTINCTIO VIII — DE SUBTILITATIBUS GEOMETRICIS & FLOS (1225)",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_08/la.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Fons Criticus: boncompagni:1862 (Scritti di Leonardo Pisano, Vol. II, pp. 207–234 · Cod. Urb. Lat. 292, fol. 134r–148v & Flos) · English Translation · Summary · GEOMETOR Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_08/0214.g1_300w_73d2509a.webp",
       "image_alt": "Archival folio 0214 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-08-la",
         "unit-5-la",
@@ -1007,11 +1298,18 @@
       "type": "notes",
       "title": "NOTES — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_08/notes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Philological commentary on Abu Kamil’s algebra, Ptolemy’s theorem, Euclid Book X irrationals, and the imperial court contest of 1225.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_08/0214.g1_300w_73d2509a.webp",
       "image_alt": "Archival folio 0214 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-08-notes",
         "unit-5-notes",
@@ -1027,11 +1325,18 @@
       "type": "summary",
       "title": "SUMMARY — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/dist_08/summary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Mathematical decomposition of the regular decagon and pentagon, Abu Kamil’s quartic, and the Flos cubic equation.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image": "https://geometor.github.io/fibonacci/practica_geometriae/dist_08/0214.g1_300w_73d2509a.webp",
       "image_alt": "Archival folio 0214 g1",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "dist-08-summary",
         "unit-5-summary"
@@ -1043,6 +1348,7 @@
       "type": "article",
       "title": "Glossary",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/glossary.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Every inline :term: tag across geometor-fibonacci links directly to its #term-<slug> anchor below.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1076,7 +1382,7 @@
       "title": "Practice of Geometry",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/",
       "subtitle": "Practica Geometriae (1220 / ed. Boncompagni, 1862) — Leonardo Pisano",
-      "kicker": "Latin & English Edition · 1220 (ed. Boncompagni, 1862) · 8 Distinctions · 4 Tracks",
+      "kicker": "GEOMETOR • fibonacci",
       "hero_kicker": "Latin & English Edition · 1220 (ed. Boncompagni, 1862) · 8 Distinctions · 4 Tracks",
       "description": "Practice of Geometry (Practica Geometriae) — Fibonacci’s complete eight-distinction treatise on Pisan metrology, Heron’s incenter proof, 96-gon circle bounds, field divisions (De divisione…",
       "description_source": "meta",
@@ -1087,7 +1393,11 @@
         "author": "Leonardo Pisano (Fibonacci)",
         "year": "1220",
         "year_sort": 1220,
-        "year_display": "1220"
+        "year_display": "1220",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "fibonacci-index",
@@ -1101,6 +1411,7 @@
       "type": "person",
       "title": "Abū Kāmil Shujāʿ ibn Aslam",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/abu-kamil.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Egyptian Algebraist (‘The Reckoner’)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1121,6 +1432,7 @@
       "type": "person",
       "title": "Muḥammad ibn Mūsā al-Khwārizmī",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/al-khwarizmi.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Founder of Ḥisāb al-jabr wa-l-muqābala",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1141,6 +1453,7 @@
       "type": "person",
       "title": "Archimedes of Syracuse",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/archimedes.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Geometer of Circle Bounds & Sphere-Cylinder Mensuration",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1163,6 +1476,7 @@
       "type": "person",
       "title": "Banū Mūsā",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/banu-musa.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Baghdad Geometers of Verba filiorum",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1180,6 +1494,7 @@
       "type": "person",
       "title": "Baldassarre Boncompagni-Ludovisi",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/boncompagni.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Historian of Mathematics & Editor of Scritti di Leonardo Pisano",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1200,6 +1515,7 @@
       "type": "person",
       "title": "Master Dominicus",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/dominicus.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Imperial Court Scholar & Dedicatee of Practica Geometriae",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1217,6 +1533,7 @@
       "type": "person",
       "title": "Euclid of Alexandria",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/euclid.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Author of the Elements & On Divisions of Figures",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1239,6 +1556,7 @@
       "type": "person",
       "title": "Leonardo Pisano",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/fibonacci.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Pisan Mathematician & Architect of Western Symbolic Arithmetic and Constructive Geometry",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1258,6 +1576,7 @@
       "type": "person",
       "title": "Frederick II of Hohenstaufen",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/frederick-ii.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Holy Roman Emperor & King of Sicily",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1275,6 +1594,7 @@
       "type": "person",
       "title": "Gerard of Cremona",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/gerard-of-cremona.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Master Translator of the Toledo School",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1295,6 +1615,7 @@
       "type": "person",
       "title": "Heron of Alexandria",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/heron.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Author of Metrica & Dioptra",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1314,6 +1635,7 @@
       "type": "person",
       "title": "Hypsicles of Alexandria",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/hypsicles.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Author of Elements Book XIV",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1334,6 +1656,7 @@
       "type": "article",
       "title": "People",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/",
+      "kicker": "GEOMETOR • fibonacci",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "People",
@@ -1348,6 +1671,7 @@
       "type": "person",
       "title": "John of Palermo",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/john-of-palermo.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Imperial Court Philosopher & Arabic-Latin Translator",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1365,6 +1689,7 @@
       "type": "person",
       "title": "Menelaus of Alexandria",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/menelaus.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Geometer of Chords & Sphaerica",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1384,6 +1709,7 @@
       "type": "person",
       "title": "Michael Scot",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/michael-scot.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Court Astrologer, Philosopher & Dedicatee of the 1228 Liber Abaci",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1401,6 +1727,7 @@
       "type": "person",
       "title": "Luca Pacioli, O.F.M.",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/pacioli.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Renaissance Mathematician & Author of De Divina Proportione",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1423,6 +1750,7 @@
       "type": "person",
       "title": "Piero della Francesca",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/piero-della-francesca.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Renaissance Painter & Geometer",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1443,6 +1771,7 @@
       "type": "person",
       "title": "Claudius Ptolemy",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/ptolemy.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Author of the Almagest",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1465,6 +1794,7 @@
       "type": "person",
       "title": "Raniero Capocci of Viterbo",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/raniero-capocci.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Cardinal Deacon of Santa Maria in Cosmedin & Dedicatee of Flos",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1485,6 +1815,7 @@
       "type": "person",
       "title": "Abraham bar Ḥiyya ha-Nasi",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/savasorda.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Author of Ḥibbur ha-Meshīḥah we-ha-Tishboret (Liber embadorum)",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1502,6 +1833,7 @@
       "type": "person",
       "title": "Master Theodorus of Antioch",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/people/theodorus.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Role: Imperial Court Philosopher & Mathematician",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1523,12 +1855,17 @@
       "title": "Practica Geometriae",
       "url": "https://geometor.github.io/fibonacci/practica_geometriae/title-la.html",
       "subtitle": "Leonardi Pisani Practica Geometriae (1220 / ed. Boncompagni, 1862)",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Distinctio I: Latin · English · Summary · Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "Practica Geometriae",
       "facets": {
-        "author": "Leonardus Pisanus (Fibonacci)"
+        "author": "Leonardus Pisanus (Fibonacci)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "practica-geometriae-title-la"
@@ -1540,6 +1877,7 @@
       "type": "source_record",
       "title": "Scritti di Leonardo Pisano — Vol. I: Liber Abbaci (1857)",
       "url": "https://geometor.github.io/fibonacci/sources/boncompagni-1857-vol1.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Boncompagni critical Latin edition of Liber Abbaci (Rome, 1857), 468 pp.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1565,6 +1903,7 @@
       "type": "source_record",
       "title": "Scritti di Leonardo Pisano — Vol. II: Practica Geometriae (1862)",
       "url": "https://geometor.github.io/fibonacci/sources/boncompagni-1862-vol2.html",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "Boncompagni critical Latin edition of Practica Geometriae (Rome, 1862), 294 pp.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
@@ -1590,6 +1929,7 @@
       "type": "article",
       "title": "Sources",
       "url": "https://geometor.github.io/fibonacci/sources/",
+      "kicker": "GEOMETOR • fibonacci",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
       "image_alt": "Sources",
@@ -1603,6 +1943,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/fibonacci/usage/",
+      "kicker": "GEOMETOR • fibonacci",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
