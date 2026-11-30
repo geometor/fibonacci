@@ -37,3 +37,4 @@ resources/pdfs/
 resources/*/pdfs/
 resources/*/scans/
 resources/scans/
+docsrc/_static/social/*.png.sha
