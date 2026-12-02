@@ -2370,12 +2370,27 @@
         "practica-geometriae-title-la"
       ]
     },
-    "sources/boncompagni-1857": {
-      "id": "sources/boncompagni-1857",
-      "docname": "sources/boncompagni-1857",
+    "sources/index": {
+      "id": "sources/index",
+      "docname": "sources/index",
+      "type": "article",
+      "title": "Sources",
+      "url": "https://geometor.github.io/fibonacci/sources/",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "Each work in this archive is compiled from Public Domain primary witnesses and critical editions into a synchronized Digital Scriptorium Book Codex via photon-platform/publish.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "Sources",
+      "labels": [
+        "sources"
+      ]
+    },
+    "sources/liber_abbaci/boncompagni-1857": {
+      "id": "sources/liber_abbaci/boncompagni-1857",
+      "docname": "sources/liber_abbaci/boncompagni-1857",
       "type": "source_record",
       "title": "Scritti di Leonardo Pisano — Vol. I: Il Liber Abbaci (boncompagni:1857)",
-      "url": "https://geometor.github.io/fibonacci/sources/boncompagni-1857.html",
+      "url": "https://geometor.github.io/fibonacci/sources/liber_abbaci/boncompagni-1857.html",
       "kicker": "GEOMETOR • fibonacci",
       "description": "Author / Editor: Leonardo Pisano (ed. Baldassarre Boncompagni, 1857) Edition / Locus: Roma: Tipografia delle Scienze Matematiche e Fisiche, 1857 (Biblioteca Nazionale Centrale di Roma, CC Public Domain Mark 1.0…",
       "description_source": "meta",
@@ -2394,12 +2409,12 @@
         "cite-boncompagni-1857"
       ]
     },
-    "sources/boncompagni-1857-vol1": {
-      "id": "sources/boncompagni-1857-vol1",
-      "docname": "sources/boncompagni-1857-vol1",
+    "sources/liber_abbaci/boncompagni-1857-vol1": {
+      "id": "sources/liber_abbaci/boncompagni-1857-vol1",
+      "docname": "sources/liber_abbaci/boncompagni-1857-vol1",
       "type": "source_record",
       "title": "Scritti di Leonardo Pisano — Vol. I: Liber Abbaci (1857)",
-      "url": "https://geometor.github.io/fibonacci/sources/boncompagni-1857-vol1.html",
+      "url": "https://geometor.github.io/fibonacci/sources/liber_abbaci/boncompagni-1857-vol1.html",
       "kicker": "GEOMETOR • fibonacci",
       "description": "Boncompagni critical Latin edition of Liber Abbaci (Rome, 1857), 468 pp.",
       "description_source": "meta",
@@ -2423,12 +2438,33 @@
         "source-boncompagni-1857-vol1"
       ]
     },
-    "sources/boncompagni-1862": {
-      "id": "sources/boncompagni-1862",
-      "docname": "sources/boncompagni-1862",
+    "sources/liber_abbaci/index": {
+      "id": "sources/liber_abbaci/index",
+      "docname": "sources/liber_abbaci/index",
+      "type": "source_record",
+      "title": "The Book of Calculation — Sources & Build",
+      "url": "https://geometor.github.io/fibonacci/sources/liber_abbaci/",
+      "kicker": "GEOMETOR • fibonacci",
+      "description": "The Book of Calculation (Liber Abbaci) — The historic opening chapter on the nine Indian figures.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
+      "image_alt": "The Book of Calculation — Sources & Build",
+      "facets": {
+        "author": "Leonardo Pisano (Fibonacci)",
+        "year": "1202",
+        "year_sort": 1202,
+        "year_display": "1202"
+      },
+      "labels": [
+        "sources-liber-abbaci"
+      ]
+    },
+    "sources/practica_geometriae/boncompagni-1862": {
+      "id": "sources/practica_geometriae/boncompagni-1862",
+      "docname": "sources/practica_geometriae/boncompagni-1862",
       "type": "source_record",
       "title": "Scritti di Leonardo Pisano — Vol. II: Practica Geometriae ed Opuscoli (boncompagni:1862)",
-      "url": "https://geometor.github.io/fibonacci/sources/boncompagni-1862.html",
+      "url": "https://geometor.github.io/fibonacci/sources/practica_geometriae/boncompagni-1862.html",
       "kicker": "GEOMETOR • fibonacci",
       "description": "Author / Editor: Leonardo Pisano (ed. Baldassarre Boncompagni, 1862) Edition / Locus: Roma: Tipografia delle Scienze Matematiche e Fisiche, 1862 (Biblioteca Nazionale Centrale di Roma, CC Public Domain Mark 1.0…",
       "description_source": "meta",
@@ -2447,12 +2483,12 @@
         "cite-boncompagni-1862"
       ]
     },
-    "sources/boncompagni-1862-vol2": {
-      "id": "sources/boncompagni-1862-vol2",
-      "docname": "sources/boncompagni-1862-vol2",
+    "sources/practica_geometriae/boncompagni-1862-vol2": {
+      "id": "sources/practica_geometriae/boncompagni-1862-vol2",
+      "docname": "sources/practica_geometriae/boncompagni-1862-vol2",
       "type": "source_record",
       "title": "Scritti di Leonardo Pisano — Vol. II: Practica Geometriae (1862)",
-      "url": "https://geometor.github.io/fibonacci/sources/boncompagni-1862-vol2.html",
+      "url": "https://geometor.github.io/fibonacci/sources/practica_geometriae/boncompagni-1862-vol2.html",
       "kicker": "GEOMETOR • fibonacci",
       "description": "Boncompagni critical Latin edition of Practica Geometriae (Rome, 1862), 294 pp.",
       "description_source": "meta",
@@ -2476,18 +2512,26 @@
         "source-boncompagni-1862-vol2"
       ]
     },
-    "sources/index": {
-      "id": "sources/index",
-      "docname": "sources/index",
-      "type": "article",
-      "title": "Sources",
-      "url": "https://geometor.github.io/fibonacci/sources/",
+    "sources/practica_geometriae/index": {
+      "id": "sources/practica_geometriae/index",
+      "docname": "sources/practica_geometriae/index",
+      "type": "source_record",
+      "title": "Practice of Geometry — Sources & Build",
+      "url": "https://geometor.github.io/fibonacci/sources/practica_geometriae/",
       "kicker": "GEOMETOR • fibonacci",
-      "description_source": "empty",
+      "description": "Practice of Geometry (Practica Geometriae) — Fibonacci’s complete eight-distinction treatise on Pisan metrology, Heron’s incenter proof, 96-gon circle bounds, field divisions (De divisione…",
+      "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
-      "image_alt": "Sources",
+      "image": "https://geometor.github.io/fibonacci/_static/figures/dodecahedron_golden_chord.svg",
+      "image_alt": "Practice of Geometry — Sources & Build",
+      "facets": {
+        "author": "Leonardo Pisano (Fibonacci)",
+        "year": "1220",
+        "year_sort": 1220,
+        "year_display": "1220"
+      },
       "labels": [
-        "sources"
+        "sources-practica-geometriae"
       ]
     },
     "usage/index": {
@@ -2793,11 +2837,13 @@
     "person-savasorda": "practica_geometriae/people/savasorda",
     "person-theodorus": "practica_geometriae/people/theodorus",
     "practica-geometriae-title-la": "practica_geometriae/title-la",
-    "cite-boncompagni-1857": "sources/boncompagni-1857",
-    "source-boncompagni-1857-vol1": "sources/boncompagni-1857-vol1",
-    "cite-boncompagni-1862": "sources/boncompagni-1862",
-    "source-boncompagni-1862-vol2": "sources/boncompagni-1862-vol2",
     "sources": "sources/index",
+    "cite-boncompagni-1857": "sources/liber_abbaci/boncompagni-1857",
+    "source-boncompagni-1857-vol1": "sources/liber_abbaci/boncompagni-1857-vol1",
+    "sources-liber-abbaci": "sources/liber_abbaci/index",
+    "cite-boncompagni-1862": "sources/practica_geometriae/boncompagni-1862",
+    "source-boncompagni-1862-vol2": "sources/practica_geometriae/boncompagni-1862-vol2",
+    "sources-practica-geometriae": "sources/practica_geometriae/index",
     "usage": "usage/index"
   }
 }
