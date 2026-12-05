@@ -1,0 +1,31 @@
+:folio: 0213
+:page: 206
+:unit: dist_07
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0213.g1.svg
+   :alt: Quadrant surveying with plumb line on hl (M)
+
+.. picture:: 0213.g2.svg
+   :alt: Large geometric quadrant measuring height oQ (nf=105, L=30)
+
+et .i. sunt recti; quare reliquus qui sub .aki. reliquo qui sub .o.e.q. equalis est. Vnde erit sicut .ki. ad .ia., hoc est ad .d.i., ita .eo. ad .oq. Que ergo pars est .ki. ex .ia.
+uel partes, eadem pars est .eo. ex .oq. uel partes. Si ergo .ik. ex .ai., hoc est ex .di. est medietas: et .e.o. ex .oq. est medietas: et si tertia, tertia: et si due tertie,
+due tertie: et de inceps. Et ut melius in numeris intelligantur: Sit planum .nf., hoc est linea .e.o., 50. ulnarum; et .ik. sit .37. note ex .60. notis equalibus, que sunt in .di., hoc est
+in .ai. Quare erit sicut .37. ad .60., ita .eo., scilicet .50. ad .oq. Quare multiplicanda sunt .50. per .60., et summa diuidenda est per .37., et uenient inde ulne 3/37 81. pro altitudine .oq.;
+cui si addatur equale stature tue, que est .o.f., erit altitudo .fq. nota, ut dictum est.
+
+Rursus cadat filum super latus .hd. super punctum .l., quod sit linea .a.l.m.; et producatur
+filum .ma. in puncto .r.; et erit angulus .m.r.e. equalis angulo .o.q.e.; nec non et angulus .m.a.i. erit equalis angulo .o.q.e.: et quia tetragonum est .ahdi., opposita latera .ai. et .dh. equidistantia
+sunt: et quia in equidistantibus .ai. et .hd. recta incidit .al., erit angulus .lai. angulo .alh. et angulo .oqe. equalis. Item enim permutatim, ut in primo libro Euclidis ostenditur, erit ergo
+et angulus .alh. angulo .oqe. equalis. Sunt enim et anguli .qoe. et .ahl. recti; reliquus qui sub .oeq. reliquo qui sub .hal. remanet equalis. Simile est ergo trigonum .qoe. trigono .ahl., quod est
+in quadrante. Similia uero trigona circa equales angulos latera habent proportionalia. Quare est sicut .ah. ad .hl., ita .e.o. ad .o.q.: quam multiplex ergo est .ah. ex .hl., tam multiplex est .e.o., hoc
+est planum .nf. ex .oq. Que ut melius uideantur, esto .hl. partes .39. ex partibus .hd., que sunt .60.; et .nf. sit cubitorum .105.: proportionaliter ergo erit sicut .60. ad .39.; que proportio in
+minimis numeris est sicut .20. ad .13., ita .105. ad altitudinem .oq. Quare multiplicanda sunt .13. per quintam de .105., scilicet per .21., et summa diuidenda est per quintam de .20., scilicet per .4.,
+uenient cubita 1/4 68. pro altitudine .oQ.
+
+.. qed::
+
+   Explicit distinctio septima de inuentione altitudinum et quadrante.

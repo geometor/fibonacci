@@ -1,0 +1,26 @@
+:folio: 0064
+:page: 57
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0064.g1.svg
+   :alt: Geometric diagram on folio 0064 (figure 1)
+
+quadrati est .4.; et quadratum est .16., hoc est latus superficiei quadrate et equilatere et equiangule est .4.; et eius embadum est .16. Nam quot unitates sunt in unoquoque laterum ipsius, tot radices
+in eius embado continentur, ut in hoc quadrilatero .abcd. ostenditur, quod habet in unoquoque laterum perticas .4. Quare embadum eius equatur quatuor radicibus, quarum una est quadrilaterum .ae.; secunda .zt.; tertia .ik.; quarta
+quadrilaterum .lk.cd.: et si latus quadrati fuerit .5., equabitur radicibus; et erit quadratum .25. Et cum dicitur: quatuor quadrati equantur .24. radicibus, tunc unum quadratum equatur sex radicibus; et unaqueque radix est .6.,
+et quadratus est .36.: et cum dicitur: medietas quadrati, siue census equatur quatuor radicibus, tunc census equabitur .8. radicibus; et erit census .64., et radix eius erit .8. Item quinta pars quadrati equatur
+tribus radicibus; ergo quadratum, scilicet embadum eius, equatur .15. radicibus. Quare embadum est .225., et latus quadrati est .15. Similiter quoque quod fuerit maius quadrato aut minus, ad unum reducendum est quadratum.
+Et eodem modo fit quando radices equantur censibus, inueniende sunt radices, que equantur uni censui. Item quando dicitur: quadratum equatur numero, ut dicamus perticis .36.; tunc embadum est .36., et eius latus est .6.:
+et cum quinque quadrata equentur .125., tunc quadratum est .25., et eius radix est .5.: uel cum quarta pars quadrati equetur secundum arthmetricam dragmis .16.; tunc census, scilicet quadratum, erit .64., et eius radix
+est .8.
+
+Similiter omnis census augmentatus et diminutus ad unum reducendus est censum. Et eodem modo fit quando numerus equatur censibus. Radices uero que numeris equantur, est sicut si dicas: radix equatur quatuor;
+ergo radix est .4.; et census qui est ex ea est .16.: et sicut si dicas: sex radices equantur .30.; una igitur radix equatur .5.: et similiter si dicas: medietas radicis equatur .9.;
+ergo radix est .18.; et census qui est ex ea est .324. Radices siquidem, que equantur quadratis et numero sunt ac si dicas: .36. radices equantur tribus censibus et .105. dragmis; hoc
+.12. radices equantur uni censui, et dragmis .35.: et si dicas: .5. radices equantur dimidio censui, et dragmis .12.; hoc radices .10. equantur uni censui et .24. dragmis. Quadrata autem que equantur radicibus
+et numero sunt ac si dicas: tria quadrata equantur .12. radicibus et dragmis .36.; hoc unus census equatur .4. radicibus et .12. dragmis: et si dicas: quarta census equatur duabus radicibus et .12.
+dragmis; hoc est quadratus equatur octo radicibus et dragmis .48. Numerus quoque qui equatur quadratis et radicibus est ac si dicas: .78. dragme equantur duobus quadratis et .10. radicibus; hoc est unum quadratum
+et .5. radices equantur 39. Et si dicas: .32 equantur dimidio quadrati et sex radicibus; hoc est unum

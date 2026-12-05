@@ -1,0 +1,37 @@
+:folio: 0046
+:page: 39
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0046.g1.svg
+   :alt: Geometric diagram on folio 0046 (figure 1)
+
+.. picture:: 0046.g2.svg
+   :alt: Geometric diagram on folio 0046 (figure 2)
+
+.. picture:: 0046.g3.svg
+   :alt: Geometric diagram on folio 0046 (figure 3)
+
+uidelicet per eos, quos demonstrationibus superius demonstrauimus. Et est iste primus modus: adde .13. cum .15., scilicet latus .ab. cum latere .ag., erunt .28.; quorum dimidium, 
+scilicet .14., multiplica per differentiam, que est ab ipsis .14. usque ad unum ex lateribus predictis, scilicet per .1., erunt .14.; que si diuiserimus per .2., scilicet per dimidium basis, 
+egredientur .7.; de quibus demptis .2., scilicet .bf., remanebunt .5. pro casu .bd.: super quibus namque .7., si addiderimus lineam .fg., habebimus .9. pro tota linea .dg. 
+Alius quidem modus est, ut potentiam linee .ab. ex potentia linee .ag. extrahas, scilicet .169. de .225.; residuumque, scilicet .56., per basem .bg. diuidas, scilicet per .4.; 
+et que de ipsa diuisione peruenit, .4., scilicet basem extrahas, remanebunt .10.; quorum dimidium, scilicet .5., est casus .bd. Que euidentissime monstrabuntur, si lineam .gd. protraxerimus in puncto .h.: 
+et sit linea .dh. equalis linee .db.; et copuletur .ah., ut in hac alia cernitur formula. Est enim in trigono .ahg., et infra ipsum trigonum cathetus ducta .ad.; 
+et quoniam recta .hd. equalis est recte .db., et in eis est cathetus .ad., equalis est recta .ah. recte .ab.: ergo recta .ah. est 13, et recta .ag. est .15., 
+et recta .bg. est .4., et recta .bh. est ignota; et est diuisa in duo equa supra punctum .d., cui iacet in directo linea .bg.; et est linea .dg. maior casus; 
+linea quoque .dh. minor in trigono .ahg. Quare potentia linee .dg. superhabundat potentiam linee .dh. in quantitate, in qua superhabundat potentia linee .ag. potentiam linee .ah., scilicet in .56. 
+Sed potentia linee .dg. superhabundat potentiam linee .dh. in multiplicatione .bg. in lineam .gh. Quare .bg. ducta in .gh. facit .56.: quare diuisis .56. per .bg. reddent .14. pro tota linea .hg.; 
+de quibus dempta linea .bg., scilicet .4., nimirum .10. remanebunt pro linea .bh.; quorum dimidium, scilicet .5., est casus .bd., ut superius inuentum est. Nam si super rectam .hg. protraherimus 
+ad rectos angulos lineas .gc. et .hi. Quarum .gc. sit equalis utrique linearum .ab. et .ah.; et linea .hi. equatur linee .ag.; et copuletur .ci.; et expleatur figura, 
+secundum quod fecimus in trigono oxigonio. Inuenies lineam .kl. esse dimidium laterum .ah. et .ag.; et .hl. esse dimidium basis .hg. Quare .dl. est .2., et .lg. remanet ignota; 
+et .mk. est .1., scilicet differentia, que est a linea .kl. ad quamlibet linearum .cg. uel .hi.; et est trigonum .dlk. simile trigono .kmc. Quare est sicut .dl. ad .lk., ita .km. ad .mc. 
+Quare multiplicationem .kl. in .km. diuides per .2., scilicet per .dl., egredientur .7. pro linea .mc., scilicet pro .lg.; quibus additis .2., scilicet .ld., habebis .9. pro linea .gd.; 
+de qua extracta .gb., scilicet .4., remanebunt .5. pro casu .bd., ut oportet. Aliter adiaceat rursus trigonum ampligonium .acb. obtusum habens angulum, qui sub .acb.; 
+et sit .ac. .13., et .ab. .20., et .bc. .11.; et protrahatur extra ipsum cathetus .ag. super lineam .bg.; et a punctis .c. et .b. ad rectos protrahatur .bd. et .cf., 
+quarum .bd. sit equa linee .ac. et .cf. linee .ab., erit .bd. 13, et .cf. 20; et copulentur .df. et .fg. et .dg.; et a puncto .e., scilicet a medio linee .df., 
+protrahatur cathetus .eh. super lineam .gb.; et copuletur recta .eg.; et per punctum .d. protrahatur .dk. equidistans linee .bh.: et quoniam orthogonia sunt trigona .agc., et .agb. equatur potentia linee .ac. 
+duobus potentijs linearum .ag. et .gc.; et potentia linee .ab. potentijs linearum .ag. et .gb. Quare potentia linearum .ac. et .gb. equatur potentie linearum .ab. et .gc., hoc est potentia linearum .fc. et .gc. 
+equatur quadratis linearum .db. et .bg.: quare recte .dg. et .gf. sibi inuicem sunt equales; et recta .ge. est cathetus super .df.; et per reliqua supradicta ostendetur, .hk. esse .13., scilicet

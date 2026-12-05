@@ -1,0 +1,35 @@
+:folio: 0190
+:page: 183
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0190.g1.svg
+   :alt: Geometric diagram on folio 0190 (figure 1)
+
+**CVM** fuerit circulus, cuius dyameter sit protracta, et protrahitur ex centro ipsius linea stans super dyametrum orthogonaliter: et perueniens ad lineam continentem ipsum;
+et secatur una duarum medietatum circulj in duo media; tunc cum diuiditur una harum quartarum in diuisiones equales quecumque sint; deinde protrahitur corda sectionis,
+cuius una extremitas est punctus, super quod secat se linea recta stans super dyametrum, et linea continens circulum: et producitur linea dyametri in parte, in quam concurrere, donec concurrant;
+et protrahuntur in circulo corde equidistantes linee dyametri ex omnibus punctis diuisionum, per quas diuisa est quarta circulj; tunc linea recta,
+que est inter punctum, super quod est concursus duarum linearum protractarum; et inter centrum circulj est equalis medietati dyametri, et cordis,
+que protracte sunt in circulo equidistantibus dyametro coniunctis. Verbi gratia: In circulo quidem .abcd. protracta sit dyameter .ab.;
+et centrum circulj sit .e., a quo protracta sit linea .ec. stans orthogonaliter super dyametrum .ab., que diuidit arcum .acb. in duo equa;
+et diuidatur arcus .cda. in quotlibet diuisiones equales, que sint arcus .cd. df. fg. ga.; et protrahatur corda .cd.,
+et emittatur extra circulum pariter cum dyametro .ba., donec concurrant in puncto .h.; et per puncta .d.f.g. protrahantur recte .di. fk. gl. equidistantes dyametro .ab.
+Dico, lineam .he. equalem esse dyametro .ea., et cordis .gl. fk. di. coniunctis. Probatio. Copulabo rectas .al. gk. fi.;
+et ducam rectas .if. kg. in partes .f.g., donec concurrant linee .ah. super puncta .m.n. Et quoniam in equidistantibus .ab. et .gl. recta incidit .al.,
+erunt anguli .bal. et .alg. equales: equales uero anguli super equas periferias consistunt, siue ad centrum: siue ad periferiam fuerint constituti.
+Quare arcus .bl. equalis est arcui .ag. Item quia in equidistantibus .gl. et .fk. recta incidit .gk., erunt anguli .lgk. et .gkf. equales; et ideo arcus .lk. arcui .gf. est equalis.
+Similiter ostendetur, arcum .ki. arcui .fd. equalem esse. Sunt enim arcus .ag. et .gf. et .fd. sibi inuicem equales. Quare et arcus .bl. et .lk. et .ki. sibi inuicem equales sunt;
+cum arcus .bl. equalis sit arcui .ag., et .lk. arcui .gf., et .ki. arcui .fd. Quare totus arcus .bi. toti arcui .ad. existit equalis.
+Reliquus .ic. reliquo .cd. equalis est: et est equalis unicuique arcui .ik. kl. lb. Quare anguli .cdi. et .ifk. et .kgl. et .gab. sibi inuicem sunt equales.
+Rursus quia in equidistantibus .hb. et .di. recta incidit .ch., erit exterior angulus .cdi. equalis opposito et interiori, qui sub .chb.
+Similiter ostendetur, angulus .imb. equalis esse exteriori .ifk., nec non et angulus .knb. equalis esse angulo .kgl. Est enim angulus .lab.
+equalis unicuique predictorum angulorum: ergo anguli .lab. et .knb. et .imb. et .chb. sibi inuicem sunt equales: recte ergo .la. kn. et .im. et .ck. sibi inuicem equidistantes sunt,
+cum in eis incidat recta .bh. faciens cum ipsis exteriores angulos equales oppositis et interioribus. Et quia recte .la. et .gn. copulant duas rectas equidistantes .na. et .gl.,
+erit .na. equalis recte .gl. Item quia equidistantes .kn. et .fm. copulant duas rectas equidistantes .mn. et .kf., erit propter hoc recta .nm. equalis recte .kf.
+Rursus quia recte .im. et .dh. copulant equidistantes .mk. et .id., erit .mh. equalis recte .id. Quare tota .ah. equatur rectis .gl. fk. di. coniunctis.
+Comuniter addatur semidyametrum .ea., erit semidyametrum .ea. cum rectis .lg. kf. id. equalis toti .eh.; et hoc est quod uolui demonstrare.
+
+**SI** in medietate spere componatur corpus ex quotcumque portionibus pyramidum

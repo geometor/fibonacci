@@ -8,7 +8,8 @@
 :persons_label: Index Nominum
 :bibliography_label: Bibliographia
 :glossary_label: Glossarium
-:tracks: English: index | Latin: title-la
+:folios: boncompagni_1862_vol2_practica_geometriae:0004, boncompagni_1862_vol2_practica_geometriae:0006
+:tracks: English: index | Latin: title-la | Summary: summary
 
 .. _practica-geometriae-title-la:
 

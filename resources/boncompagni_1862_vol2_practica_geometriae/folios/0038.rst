@@ -1,0 +1,37 @@
+:folio: 0038
+:page: 31
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0038.g1.svg
+   :alt: Geometric diagram on folio 0038 (figure 1)
+
+.. picture:: 0038.g2.svg
+   :alt: Geometric diagram on folio 0038 (figure 2)
+
+.. picture:: 0038.g3.svg
+   :alt: Geometric diagram on folio 0038 (figure 3)
+
+*ex multiplicatione dimidij cathetus in totam basem,* 
+*uel ex multiplicatione medietatis basis in totam perpendicularem;* que cum demonstrationibus ostendere procurabo. Si in trigono ab angulo, qui non sit minor alicui reliquorum angulorum, cathetus supra latus subtendens ipsum angulum 
+erigatur, infra trigonum cadet. SI in trigono .abg. sit angulus .bag. non minor angulo .abg. uel .bga.; dico, si a puncto .a. super rectam .bg. cathetus erigatur, infra trigonum .abg. cadet.
+
+Non enim; sed si possibile est, cadat extra trigonum a latere .b.; et ducatur itaque .gb. in directo in infinitum super punctum .e.; et protrahatur super .ge. recta cathetus .az.; 
+eritque trigonum .azb. orthogonium habens angulum, qui sub .azb. rectum: et quoniam in trigono .azb. unum latus eductum est extra trigonum, scilicet .zb. in .bg. Exterior quidem angulus, qui sub .abg. 
+maiorem opposito et interiori, qui sub .azb.: rectus quidem, qui sub .azb.; maior ergo recto, qui sub .abg. Sed qui sub .bag. non minor est eo, qui sub .abg.; 
+maior enim recto, qui sub .abg. Similiter et qui sub .bag. maior est recto. In trigono quidem .abg. sunt duo anguli duobus rectis maiores; quod est impossibile. 
+Cum omnes tres anguli cuiuslibet trigoni duobus rectis sint equales, ut ait euclides 32.a primi: non ergo cathetus ab .a. super latus .bg. ducta extra trigonum cadet ex parte .b. 
+Similiter ostendetur, neque extra ex parte .g. intus enim cadet; quod oportebat ostendere. Ex hoc enim comprehenditur, quod in oxigonio trigono ab angulo minore existente in ipso, et in ortogonio ab angulo recto, 
+et in ampligonio ab angulo obtuso; si cathetus supra latera subtendentia ipsos angulos erigatur, infra ipsa trigona cadet. Demonstremus itaque, qualiter in orthogonio trigono latera continentia angulum rectum sit cathetus in ipso. 
+Adiaceat quidem trigonum orthogonium .bgd. rectum habens angulum, qui sub .bgd. Dico, rectam .bg. perpendicularem esse super .gd. rectam, et .dg. super .bg.: protrahatur recta .gd. in directo ad punctum .a.; 
+et quoniam super rectam .ad. stat recta .bg., facit circa se duos angulos, aut rectos, aut duobus rectis equales. Rectus quidem, qui sub .bgd. rectus manet, qui sub .bga. 
+Quare .bg. cathetus est super .ad. Similiter si protrahatur recta .bg., ostendetur, rectam .dg. esse cathetum super .bg. Dico iterum: a puncto .b. alia cathetus cadere non posse super rectam .ad. 
+preter cathetum .bg. Sed si possibile est; esto .ba. cathetus super .ad., erit tunc in trigono .bag. duo angulj rectj; quod est inconueniens. Similiter si fecerimus eam cadere inter .g.d. super punctum .e., 
+erit in triangulo .abe. duo anguli recti, qui sub .bge., et qui sub .geb.; quod est impossibile: non enim super rectam .ad. cathetus cadit preter .bg. Similiter ostendetur, 
+nec a puncto .d. super .bg. cathetum cadere posse preter .dg.; quod oportebat ostendere. SI in oxogonio trigono ab angulo minore existente in ipso super latus subtendens ipsum angulum cathetus trahatur, 
+infra trigonum cadet. Exempli causa: sit oxogonium trigonum .abg. minorem habens angulum, qui sub .bag. Dico; si ab .a. erigatur cathetus super rectam .bg., infra trigonum cadet. 
+Non enim; sed si possibile est cadat exterius super .d. punctum. Et quoniam recta .ad. cathetus est super rectam .dbg., rectus est angulus, qui sub .adb. Sed angulus qui sub .abg., 
+qui est extra trigonum .adb., maior est interiori sibi opposito, qui sub .adb. Sed qui sub .adb. est rectus; quare angulus, qui sub .abg. maior est recto; quod est inconueniens, 
+cum acutiangulum sit trigonum .abg.: non enim cadit cathetus ab .a. extra trigonum .abg.: intus enim cadit; quod oportebat ostendere.

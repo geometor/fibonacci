@@ -1,0 +1,32 @@
+:folio: 0160
+:page: 153
+:unit: dist_05
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0160.g1.svg
+   :alt: Two given quantities f and c
+
+.. picture:: 0160.g2.svg
+   :alt: Archytas doubling-the-cube construction on circle abgd with tangent gz
+
+secundum multiplicat, tertium gradum facit, remanebunt .779. super quintum, et quartum, et tertium gradum. Deinde multiplicanda sunt .8., que restant de .48., gradatim per eadem .21.;
+ergo multiplicabis .8. per .2., erunt .16., que extrahes de numero terminante in tertio gradu; quia cum primus gradus multiplicat tertium, tertium gradum facit, remanebunt .763. super quintum, et quartum, et
+tertium gradum; et 8 per 1. faciunt 8, que extrahes de numero terminante in secundo, scilicet de .7634.; quia cum primus gradus multiplicat secundum, secundum gradum facit, remanebunt inde .7626.
+super quintum, et quartum, et tertium, et secundum gradum; que copula cum .3., que sunt in primo gradu, erunt .76263.; de quibus extrahe cubum de .4., scilicet 64., remanebunt .76199. super
+radicem inuenctam, que est .214. Eodem modo si radicem alicuius numeri octo, uel nouem figurarum reperire uis; relictis primis figuris: radicem reliquarum per demonstratum modum inuenire studeas; et de inde,
+copulato residuo earum cum tribus dimissis figuris, facies secundum quod modo fecimus, et inuenies quesitum. Si deus uoluerit: eadem uia et ordine poteris operari in reperiendis radicibus cubicis numerorum decem, uel plurium figurarum.
+
+**CVM** inter unitatem, et numerum aliquem duo numeri in proportione continua ceciderint, primus eorum radix cubica ultimi numeri esse in Geometria monstratur aperte. Vnde si geometrice radicem cubicam alicuius numeri inuenire
+uolumus, oportet nos uti modis antiquorum, per quos docetur ponere inter duas quantitates datas alias duas quantitates; ita ut omnes quatuor quantitates sint in proportione una: et quamuis hoc facili operari
+non possit; tamen, qualiter hoc fieri debeat, indicemus. Sint due date quantitates .c. et .f. Volumus inter .c. et .f. quantitates duas in continua proportione ponere; et sit .f. maior quam
+.c. Ponam siquidem circulum .abgd., cuius dyameter .ag. sit equalis quantitati .f.; et ponam in circulo .abgd. lineam .gd. equalem quantitati .c.; et intelligam super semicirculum .adg. semicolumnam esse orthogonaliter erectam,
+cuius semirotunditas cadat super arcus .adg.: quare dyameter basis columne cadet super dyametrum .ag.; et eius termini erunt super puncta .a. et .g.: et tunc erigetur super .ag. superficies plana semicolumne
+orthogonaliter; et in ipsa circinabo semicirculum .aeg., cuius superficies orthogonaliter erecta est super superficiem circuli .abgd.; et a puncto .a. protraham rectam .az. faciens angulum rectum super rectam .ga., et
+faciam eam concurrere cum linea .gd. in punctum .z.; et mouebo semicirculum .aeg. ex parte .a.; et reuoluam trigonum .zag. super rectam .ag., que sit immobilis in reuolutione sua; et commouebo
+semicirculum .aeg., stabit immobiliter punctus .g.; et hoc faciam donec arcus .aeg. concurrat cum linea .gz. in superficie columne in puncto .h.; et erit tunc dyameter semicirculi .aeg. recta .gta.:
+et copulabo rectam .ht. cadens orthogonaliter super superficiem columne super arcum .atd., et copulabo rectam .ah.: deinde intelligam, arcum .dkb. signatum esse a puncto .d., cum reuoluitur triangulus
+.zaig., et cadit punctus .d. super punctum .b. in reuolutione sua; et copulabo rectam .gh., et signabo punctum .l., ubi recta .gh. occurrit arcui .d.k.b.; et ducam .l.m. rectam, que cadit
+orthogonaliter super circulum .abgd.; et protraham rectam .lt.: et quoniam in semicirculo .bkd. protracta est recta .lm. orthogonaliter super dyametrum eius .bd., erit superficies .bm. in .md. equalis eius quod a
+recta .lm. Sed superficiei .bm. in .md. equatur superficies .g.m. in .mt., cum recte .db. et .gt. secent se in circulo

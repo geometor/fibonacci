@@ -1,0 +1,36 @@
+:folio: 0081
+:page: 74
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0081.g1.svg
+   :alt: Geometric diagram on folio 0081 (figure 1)
+
+.. picture:: 0081.g2.svg
+   :alt: Geometric diagram on folio 0081 (figure 2)
+
+demonstratum est. Quare si multiplicauerimus cathetum .ae. in totam .bd., ueniet duplum aree trigoni .abd., hoc est area rumbi .abcd.: cadit itaque cathetus .ae. in medio .bd., cum equicrurium
+sit trigonum .abd. Quare si notitiam eius habere uis, extrahe quadratum linee .eb. ex quadrato linee .ab., scilicet .25. de 169, remanebunt 144.; quorum radix, scilicet .12., est cathetus .ae.:
+propter eadem ergo et cathetus .ce. est similiter .12.; et est .c.e. recta in directo recte .ea. Cum anguli .aed. et .dec. sint recti. Quare dyameter est recta .ac., et est .24.
+Ergo area rumbi .abcd. colligitur ex multiplicatione dimidij dyametri .ac. in toto dyametro .bd.; que multiplicatio est .120.: similiter si data fuerit dyameter .ac. 24 perticarum,
+inuenimus siquidem per ipsum supradicto modo dyametrum .bd. Quia equicruria sunt trigona .bac. et .dac., et sunt sibi inuicem equalia.
+Quare si ex potentia lateris .ba. extraxerimus potentiam linee .ae., scilicet .144 de 169, remanebunt .25. pro potentia catheti .be.; ergo .be. est .5.
+Quare tota dyameter .bd. est .10. Et quoniam si multiplicauerimus cathetum .be. per dimidium basis .ac., egredietur nobis area trigoni .abc. Quare si multiplicauerimus cathetum .be., scilicet dimidium dyametri .bd.,
+in totum dyametrum .ac., reddetur nobis area totius rumbi .abcd. Nam multiplicatio .be. in .ac., scilicet .5. in .24., facit .120., quod est area rumbi .abcd.
+Ergo area omnium rumborum colligitur ex multiplicatione unius dyametrj in dimidio alterius; et hec est regula uniuersalis in ipsis.
+
+NAM si proponatur quod maior dyameter sit 24., minor quoque .10.;
+et uis scire latera rumbi. Quadrata medietatis dyametrorum, scilicet linearum .ae. et .eb. in unum coniunge; quorum radicem, scilicet .13., habeas pro uno quoque latere.
+Possumus quidem multas questiones ex dyametris et ex area, etiam et ex lateribus rumbi proponere; que omnes reduci possunt ad questiones illius parte altera longiores, cuius latus longius est medietas
+longioris dyametri rumbi: breuius quoque est medietas breuioris. Quod quadrilaterum dimidium rumbi aree continere probabimus: protrahatur itaque, ut in hac alia cernitur figura, .af. equalis et equidistans linee .eb.;
+et copuletur .fb. Dico quidem, quadrilaterum .ef. dimidium esse rumbi .abcd.; et sunt latera eius equalia medietatis dyametrorum .ac. et .bd. Nam .ae. dimidium continet ex .ac.,
+et .be. ex .bd.: est enim trigonum .abd. dimidium rumbi .abcd. Sed trigonum .abd. equale est quadrilatero .ef.; constat enim utrumque ex ductu .ae. in .eb.;
+ergo quadrilaterum .ef. dimidium est rumbi .abcd., ut predixi. Nam qualiter questiones rumbi ad quadrilaterum perducantur, quedam de multis uolumus proponere.
+SI Dictum tibi fuerit: aggregaui duos dyametros, et fuit .34.; et rumbi area est .120. Quantum est ergo queque dyameter. Cum itaque dyametri sint .34.;
+dimidium ipsarum, scilicet .ae. et .eb., sunt .17.; et area quadrilateri .ef. est .60.: ergo perduxisti hanc questionem ad unam ex questionibus parte altera longioris;
+ad eam uidelicet, in qua proponitur aream esse .60., et aggregationem laterum .17.: ex quadrato quidem medietatis .17, scilicet ex 1/4 72, tolle 60, remanet 1/4 12.;
+quorum radicem tolle ex medietate .17., remanebunt 5. pro linea .be.: reliquum quod est usque in .17., est linea .ae.; ergo duplum eorum, scilicet .24. et .10., sunt dyametri.
+Item aggregatio dyametrorum sunt .24.; et maius addit super minus .14. Quantum est ergo area: tolle .14 et 34., remanebunt .20.; quorum dimidium, scilicet .10., est dyamiter breuior.
+Reliquum, scilicet .24., est longior; multiplica quidem dimidium unius dyametrorum per alium, et habebis aream.

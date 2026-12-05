@@ -1,0 +1,34 @@
+:folio: 0066
+:page: 59
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0066.g1.svg
+   :alt: Geometric diagram on folio 0066 (figure 1)
+
+.. picture:: 0066.g2.svg
+   :alt: Geometric diagram on folio 0066 (figure 2)
+
+latere; hoc est duo quadrati equantur .200.: quare unum quadratum, scilicet embadum tetragonj, erit .100. Et si quadratum dyametri cum embado tetragonj fiant .300.; ergo tres
+quadrati equantur .300.; quare tertia pars eorum, scilicet .100., erit embadum. Relique quidem .cc. habebuntur pro quadrato dyametri; et radix embadi erit latus tetragoni. Et si embadum et quatuor eius latera faciunt .cxl.;
+et uis separare latera ab embado. Adiaceat tetragonum .ezit., et addatur ei superficies .ae. rectiangula; et sit .ai. in directu recte .it., et .be. in directu .ez.; et sit unaqueque rectarum .be.
+et .ai. .4. propter numerum laterum tetragonj; quare superficies .ae. equatur quatuor lateribus tetragonj .et., cum latus ipsius .ei. sit unum ex lateribus superficiei .ae.; et superficies quidem .et. continet embadum tetragonj .zi.,
+nec non et quatuor eius latera; ergo superficies .za. est .140.; et hoc est illud quod diximus, uidelicet census cum quatuor radicibus equantur .140.; et est census tetragonum .et., quatuor eius radices sunt
+superficies .ae. Diuidatur quidem recta .ai. in duo equa super punctum .g.; et quoniam linea .ti. addita est linee .ai., erit superficies rectiangula .it. in .at. cum quadrato linee .gi. equa tetragono
+linee .gt. Sed superficies .it. in .at. est sicut superficies .zt. in .at., cum .it. equa sit ex .tz. Ergo superficies .zt. in .at. cum quadrato linee .gi. equatur quadrato linee .gt.
+Sed .zt. in .at. est superficies .za., que est .140.; quibus addito quadrato linee .gi., scilicet .4., reddunt .144. pro quadrato linee .gt.; quare .gt. est .12., scilicet radix de .144. Quare
+si ex .gt. relinquatur .gi., scilicet .2., remanebit .it. .10., quod est latus tetragoni .et.; cui embado, scilicet .100., si addatur quatuor eius latera, que sunt .40., erunt .140., ut oportet. Et
+sic fiat in omnibus questionibus, in quibus numerus equatur quadrato et radicibus, uidelicet super ipsum numerum addatur quadratum medietatis radicum, et summe radix inueniatur; ex qua tollatur medietas positarum radicum, remanebit radix
+quesiti census; que in se multiplicata faciet censum. Verbi gratia: dragme .133. equantur uni censui et duodecim radicibus. Quare si quadratum medietatis radicum, scilicet .36., addiderimus super .133., facient .169.; de quorum
+radice, scilicet de .13., extractis .6., scilicet medietas radicum, remanebunt .7. pro radice quesiti census; et census erit .49.
+
+Item est tetragonum, ex cuius embado si tollantur quatuor eius latera, remanent .77.
+Adiaceat tetragonum .bd., et sumatur punctus .a. in .gd. rectam; et sit .ga. .4. perticarum; et per punctum .a. producatur recta .az. equidistans ubilibet rectarum .gb. et .de.: et quoniam .ga. est .4.
+superficies .ba.; quatuor latera, scilicet .4. radices ex tetragono .bd. continere necesse est. Quare si de tetraguno .bd. extrahatur quadrilaterum .ba., scilicet quatuor eius latera, remanebit superficies .zd. 77. Et quoniam due
+superficies .ba. et .zd. equantur tetragono .bd.; ergo census equatur radicibus et numero, hoc est quadratus .bd. equatur .4. suis radicibus et .77. Diuidaturque .ga. in duo equa. Et quoniam recta .ga.
+diuisa est in duo equa super punctum .i., et ei adiuncta est in directu recta .ad., erit multiplicatio .ad. in .gd. cum quadrato linee .ai. equalis quadrato linee .di. Sed multiplicatio .ad.
+in .dg. est sicut multiplicatio .da. in .de.; cum .de. equa sit linee .dg. Sed .da. in .de. est superficies .zd., que est .77.; ergo .da. in .de. facit .77.: quibus si
+addatur quadratum linee .ai., quod est .4., erunt .81. pro quadratu linee .di., cuius radix, scilicet .9., est linea .di.: cui si addatur linea .ig., habebitur .11. pro latere .dg.
+Quare embadum quadrati .bd. est undecies undecim,

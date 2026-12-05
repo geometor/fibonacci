@@ -1,0 +1,44 @@
+:folio: 0127
+:page: 120
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0127.g1.svg
+   :alt: Geometric diagram on folio 0127 (figure 1)
+
+.. picture:: 0127.g2.svg
+   :alt: Geometric diagram on folio 0127 (figure 2)
+
+.. picture:: 0127.g3.svg
+   :alt: Geometric diagram on folio 0127 (figure 3)
+
+.. picture:: 0127.g4.svg
+   :alt: Geometric diagram on folio 0127 (figure 4)
+
+ut dicamus super latus .bg., ipsum .bg. in tres partes equas diuide, que sunt .bd. de. eg.; et copulentur recte .ad. et .ae. 
+Dico quidem trigonum .abg. diuisum esse in tres partes equales, que sunt trigona .abd. et .ade. et .aeg.: sunt enim super equas bases, et sub altitudine una; 
+quare sibi inuicem equalia esse necesse est. Et si super datum punctum .z. ex trigono .bgd. tertiam partem uoluero, copulabo .bz.; 
+et si .gz. fuerit tertia pars ex .gd., utique trigonum .bgz. erit tertia pars trigonj .bgd.; si uero .gz. non fuerit tertia pars ex .gd., erit tunc plus uel minus. 
+Esto primum minus; quare accipiam ex .gd. tertiam partem, que sit .ga.; et copulabo rectam .ai. equidistans .zb.; et copulabo, rectam .iz., que aufert a trigono .bgd. quadrilaterum .ibgz.; 
+quod demonstrabo tertiam esse ex toto trigono .bgd.; uerbi gratia: quia recta .ga. est tertia pars totius .gd., erit trigonum .bga. tertia pars totius trigoni .bgd. 
+Et quia trigona .bza. et .bzi. sunt inter equidistantes .bz. et .ai.; et super eandem basim .bz. equalia sibi inuicem sunt, comuniter addatur trigonum .bgz., erit quadrilaterum .ibgz. equale trigono .bga., 
+tertia ergo pars est quadrilaterum .ibgz. trigoni .bgd.: residuum uero, scilicet trigonum .izb., diuidetur in duas partes equales per qualem uolueris ex modis supradictis.
+
+**RVRSVS** adiaceat trigonum .abg. in tres equas partes diuisum, que sint trigona .abd. et .ade. et .aeg.; quare sectiones .bd. de. eg. sibi inuicem sunt equales; 
+in superiori quidem figura posuimus punctum .z. inter .bd.; quod idem esset si posuissemus ipsum inter .eg., cum eodem modo esset operandum. 
+Nunc uero ponamus punctum .z. inter .de. super latus .bg.; a quo uolumus lineam producere abscidentem tertiam partem trianguli .abg.: 
+primum quidem copuletur .az.; et per punctum .d., uel per punctum .e. equidistans trahatur linee .az., que sit linea .ei.; et copuletur .zi. 
+Dico quidem, quod recta .zi. abscidit a trigono .abg. tertiam partem, que est trigonum .izg.; quod sic probatur: quia trigona .azi. et .aze. inter duas equidistantes sunt; 
+et super eandem basim sibi inuicem sunt equalia; comuniter si addatur trigonum .ade., erit trapezion .adzi. equale triangulo .ade. 
+Sed triangulus .ade. est tertia pars trigoni .abg.; quare et quadrilaterum .adzi. est similiter tertia pars trigonj .abg.; est et trigonum .abd. alia tertia pars trigonj .abg.; 
+remanet pro reliqua tertia parte trigonum .izg., quod abscisum est a trigono .abg. per rectam .iz.; quod oportebat facere.
+
+**ADIACEAT** iterum trigonum .abg., quod oporteat inter tres consortes diuidere; quorum unus quisque uelit in sua portione habere unum ex lateribus triangulj .abg. 
+Latus quidem .bg. diuidam in duo equa super punctum .d.; et copulabo rectam .ad., et componam .dc. tertiam partem linee .ad.; et copulabo rectas .bc. et .cg. 
+Dico quidem, trigonum .abg. diuisum esse in tres equas partes, quarum unaqueque est super unum ex lateribus trianguli .abg.; que partes sunt trigona .abc. et .acg. et .bcg.; 
+quod sic probatur: quia recta .dc. est tertia pars recte .da. Erit .ac. dupla ex .cd.; quare trigonum .abc. est duplum trigoni .bcd.; 
+propter eadem ergo et trigonum .acg. duplum est trigonj .gcd. Rursus quia equalis est recta .bd. recte .dg. equalia sunt trigona .cbd. et .cdg. sibi inuicem; 
+quare totum .cbg. trigonum duplum est uniuscuiusque trigonorum .cbd. et .cdg.; et que eidem sunt dupla, sibi inuicem sunt equalia; 
+quare trigona .acb. et .acg. et .bcg. sibi inuicem sunt equalia. Diuisum est ergo trigonum .abg. etc.

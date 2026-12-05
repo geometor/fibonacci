@@ -1,0 +1,24 @@
+:folio: 0168
+:page: 161
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+conuertitur. Si duarum cubi superficierum oppositarum cunctis lateribus per medium diuisis inter puncta diuisionum due describantur superficies, et cubum sese inuicem secantes, comunis eorum sectio dyametron cubi media mediam secat.
+Si cunei duorum, quorum alterius paralilograma, alterius basi triangule dupla, eque alti fuerint, equales necesse est. Omnium piramidum eiusdem altitudinis, quibus triangule ubi fuerint in piramidis binas equales totis similes ad
+cuneos binos equales erunt, proportio basis ad basem, que cuneorum unius ad cuneos alterius. Omnium piramidum, quibus bases triangule, si eque alte fuerint, proportio ad inuicem, que basis ad basem.
+Omnis cuneus diuidi potest in tres piramides equales basium triangularum. Omnium piramidum, quibus bases triangule, si equales fuerint, fiunt bases, et altitudines earum mutue proportionis. Quod si bases, et altitudines
+earum mutue sint proportionis, ipsas piramides equales esse conuertitur. Omnium piramidum similium basium triangularum adinuicem proportio tripla proportioni laterum adinuicem relatorum. Omnes columne, quibus una basis, uel que super
+equas bases sunt, est earum proportio sicut axis ad axem. Omnis columna teres equalium terminorum, et spissitudinis piramidi tereti super eandem basim eius altitudinis tripla. Omnis columne, ac piramidis teretis,
+quibus una basis, idem axis, proportio tripla proportioni, que inter dyametrum basium. Omnis piramis, columneque teretis, quibus una basis, idem axis, si eque alte fuerint piramidi, columneque tereti, quibus una
+basis, idem axis, erit et piramidum, et columnarum proportio, que basis ad basem. Omnis pirami, et columna teres, quibus una basis, idem axis, si equales fuerint piramidi, columneque tereti, quibus similiter una
+basis, idem axis, erunt bases, et altitudines earum mutue proportionis. Quod si bases, et altitudines earum mutue sint proportionis, ipsas etiam equales esse conuertitur. Omnium sperarum proportio tripla proportioni dyametrorum.
+Linea proportione medij et extremorum diuisa, si pars maior directe producatur ad equum dimidij linee diuise, producte linee tetragonus quincuplum est tetragono dimidij linee. Linea in duo diuisa, si totius tetragonus
+quincuplus fuerit tetragono partis minoris, tum pars maior producatur usque ad duplum partis minoris. Producta linea proportione medij et extremorum diuisa est, cuius pars maior, pars maior linee prioris.
+Linea proportione medij et extremorum diuisa, si parti minori continuetur dimidium partis maioris, eius linee tretragonus quincuplus est dimidie partis maioris. Linea proportione medij et extremorum diuisa, si producatur ad
+equum partis maioris, tota quoque linea proportione medij et extremorum diuisa est, cuius pars maior linea prior. Linea proportione medij et extremorum diuisa, linee tetragunus simul cum tetragono partis minoris
+triplus est tetragono partis maioris. Omni linea rationali proportione medij et extremorum diuisa, pars utraque residuum est. In penthagono equilatero si tres anguli fuerint equales, erunt omnes anguli equales. In circulo
+describitur triangulus equilaterus, lateris eius tetragonus triplus est tetragono dimidij dyametri. In circulo descripto lateri decagonico intrinsecus continuetur latus exigonicum tota linea proportione medij et extremorum diuisa est, cuius pars maior
+latus exigonicum. In circulo descripto penthagono equilatero latus penthagonicum potest super latus exigonicum, ac latus decanonicum. In circulo descripto penthagono equilatero duorum eius angulorum corde sese inuicem secent, utraque secari necesse est.
+Ad idem punctum proportione medij et extremorum maior utriusque pars equalis lateri penthagonico

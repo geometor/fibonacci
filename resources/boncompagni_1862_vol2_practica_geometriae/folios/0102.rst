@@ -1,0 +1,33 @@
+:folio: 0102
+:page: 95
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+equales, et consistunt super periferias .az. zd.; quare recta .ze. equalis est recte .zd.;
+equicrurium est ergo trigonum .zed.; quare punctus .i., qui sunt casus catheti .zi., cadit in medio .ed.: et quia orthogonium est trigonum .bzd., cum sit in semicirculo;
+et in eo super basem ab angulo recto protracta est cathetus, utique trigonum .bzd. in duo trigona diuisum sibi inuicem similiter;
+habent enim unumquodque ipsorum trigonorum unum angulum rectum, et unum comunem cum toto trigono .bzd., ut Euclides in octauo theoremate sexti libri ostendit.
+Quare erit sicut .bd. ad .dz., ita .zd ad .di. Quare multiplicatio .di. in .bd. equatur quadrato lineę .zd.; est enim .id. nota,
+cum sit dimidium ex .ed., que est nota propter .be., que est equalis cordę .ba. note. Quare si auferatur corda .ba., hoc est .be.,
+ex dyametro .bd., remanebit .ed. nota; quare dimidium eius .id. erit notum. Vnde si multiplicauerimus .di notam in .bd. notam, proueniet quadratum corde .zd. notum;
+quare recta .zd erit nota, ut prediximus: que etiam ostendantur cum numeris. Sit dyameter .bd. 10; et corda .da. sit .8.; quare corda .ab erit .6.;
+cui cum equalis sit recta .be., erit .be. similiter .6.; quibus extractis ex dyametro .bd., remanebunt .4. pro recta .ed.; quarum dimidium,
+scilicet 2, erit recta .id.: ex multiplicatione quidem .id. in .bd. ueniunt .20, que equantur quadrato corde .zd.; quare corda .zd. est radix de .20.;
+quod oportebat ostendere. Similiter si extraxerimus quadratum linee .zd. ex quadrato dyametro dyametri .bd., remanebunt .80 pro quadrato corde .bz.;
+quorum radix, que est 9 minus 1/18, si extraxerimus ex dyametro .bd., remanebit 1/18 1; cuius dimidium si multiplicauerimus in dyametrum .bd.;
+uel si multiplicauerimus 1/18 1 per dimidium dyametrj, scilicet per 5, uenient 5/18 5 pro quadrato corde semiarcus .dz.
+Et secundum hunc modum possumus inuenire cordas medietatum quorumlibet datorum arcuum.
+Sed hec talis inuestigatio non est operanda ab agrj mensoribus,
+qui secundum uulgarem modum procedere uolunt. Nam cum uulgariter longitudinem alicuius arcus habere desiderant, habeant aliquam mensuram lineam, que sit unius pedis,
+que possit curuari et extendi; et cum ipsa studeant metiri arcus, quos metirj desiderant; uel habeant funem unius perticę uel plurium;
+et cum ipsa studeant circiter mensurare arcus portionum circulorum figendo sepe arundines per girum circulj, ut ipsa funis non deuiet á circunferentia circulj;
+et sic poterit habere mensuram omnium arcuum circulorum.
+Sed ut ipsi, qui secundum geometricam scientiam operarj desiderant leuius quam dictum sit,
+per notas cordas arcus ipsarum reperiri ualeant, sequentes tabulas composui, in quibus ordinate arcus 66 notos proposui;
+et ante unum quemque suam cordam in perticis et pedibus et unceis et punctis describi feci. Est enim pertica sex peduum;
+et pes est decem et octo unciarum; et uncia uiginti punctorum; uel pertica est unciarum .108. et punctorum 2160.;
+et suprascripte corde .66. intelliguntur esse protracte in semicirculo uno, cuius dyameter est 42 perticarum;
+et quia quelibet corda, que in circulo protracta est, est corda duorum arcuum equalium; si ipsa corda fuerit dyameter, uel inequalium, si non fuerit dyameter;
+ideo duos arcus ante ipsas cordas ordinaui, ut in sequentibus tabulis ostenditur :

@@ -1,8 +1,12 @@
 :type: summary
 :title: CAPITULUM I SUMMARY — THE NINE HINDU NUMERALS & PLACE VALUE
 :layout: book
+:canonical_id: Capitulum I (Summary)
+:breadcrumb_title: Summary
 :order: 1
 :folio: boncompagni_1857_vol1_liber_abbaci:0008
+:folios: la:0008, la:0009, la:0010, la:0011, la:0012, la:0013, la:0014
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Summary of Hindu-Arabic positional place value, zero as a place holder, and finger reckoning.
 
 .. _cap-01-summary:

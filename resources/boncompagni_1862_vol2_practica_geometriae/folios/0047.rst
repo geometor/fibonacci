@@ -1,0 +1,48 @@
+:folio: 0047
+:page: 40
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0047.g1.svg
+   :alt: Geometric diagram on folio 0047 (figure 1)
+
+.. picture:: 0047.g2.svg
+   :alt: Geometric diagram on folio 0047 (figure 2)
+
+equalem linee .db. et .ke. esse superhabundantiam linee .he. ad .bd.; et trigonum .ghe. esse simile trigono .ekd. Quare est sicut .dk. ad .ek., ita .eh. est ad .hg. 
+Quare si multiplicatio .ek. in .eh. diuidatur per .dk., scilicet per .bh., que est dimidium linee .bc., exibit linea .hg. 10 1/2: ex quibus extracta linea .ch., scilicet 5 1/2, 
+remanebit casus .cg. .5., ut oportebat ostendere. Quare cathetus .ag. erit .12.; cuius dimidium, si per basem .cg., scilicet .6. per .11. multiplicauerimus, nimirum perticas .66. reddet pro area trigoni .acb.
+
+----
+
+.. _dist-03-heron-la:
+.. _unit-2-heron-la:
+
+Regula et Demonstratio Geometrica Campi Trigonij per Tria Latera
+----------------------------------------------------------------
+
+*Versio Anglica*: :ref:`Heron's Rule & Incenter Proof (pp. 40–41) <dist-03-heron-en>` · *Commentarius*: :ref:`Notae ad Heronis Demonstrationem <dist-03-s2-notes>`
+
+.. picture:: /_static/figures/heron_incenter_proof.svg
+   :alt: Demonstratio Geometrica Regule Heronis
+   :caption: Triangulus < A B G > cum bisectricibus concurrentibus in centro circuli inscripti T, cathetis perpendicularibus / T H /, / T E /, / T Z / ad latera, et basi extensa usque ad L ita ut BL sit medietas perimetri.
+
+Nam ut mensurandi doctrina perfecte in hoc libro contineatur; qualiter quodlibet trigonum sine inuestigatione catheti mensurari possit, indicabimus. Trigonj latera in unum coniunge, et dimidium sume accipe eorum; 
+de qua extrahe per ordinem latera trigonj; et multiplica residuum unius lateris per residuum alterius; et sumam multiplica per residuum alterius lateris; quod totum per medietatem trium laterum multiplica; 
+et summe radicem inuenias, que erit area totius trigonj. Verbi gratia: additis in unum lateribus suprascripti trigoni, scilicet .13. et .11. et .20., faciunt .44.; cuius dimidium est .22., 
+a quo maius latus distat perticis .2.; secundum perticis .9.; tertium perticis .11.: multiplicatio quidem residui primi lateris, scilicet .2., in residuo secundi lateris, scilicet in .9., faciunt .18.; 
+multiplicata per residuum tertij lateris, scilicet per .11., faciunt .198.; quo numero iterum multiplicato per dimidium laterum, scilicet per .22., faciunt .4356.; que sunt potentia aree trigonj, 
+quorum radix est .66., ut pro area ipsius superius inuenimus. **AD** cuius rei demonstrationem adiaceat trigonum .abg.; et diuidantur in duo equa anguli, qui sub .abg. et .agb. a rectis .bt. et .tg.; 
+et a puncto .t. cathetus protrahantur .th. te. et .tz.; et copuletur .at.: et quoniam rectus est qui sub .thg., et qui sub .tzg., equalis est angulus qui sub .thg. angulo qui sub .tzg., 
+nec non et angulus qui sub .tgh. angulo, qui sub .tgz. est equalis. Quare reliquus qui sub .gth. reliquo qui sub .gtz. equatur: equianguli enim sunt trianguli .thg. et .tgz.: 
+et quoniam latus .gt. est comune eorum; reliqua quidem latera, que equos angulos subtendent, equalia habebunt; latus quoque .th. lateri .tz., et .hg. lateri .gz. equantur. 
+Similiter ostendetur rectam .hb. recte .be., et rectam .th. recte .te. esse equales; et trigonum .thb. equari trigono .teb.: et quoniam utraque rectarum .te. et .tz. equales sunt recte .th., 
+et sibi inuicem equalia sunt; ergo equalis est recta .te. recte .tz.: comunis adiaceat recta .ta.; due ergo, que sunt .et. et .ta., duabus, que sunt .at. et .tz., equantur; 
+et angulus qui sub .aet. angulo qui sub .azt. est equalis; et latus .at. est comune. Quare equiangulum et equilaterum est trigonum .aet. trigono .azt. Quare latus .az. lateri .ae. equatur. 
+Et quoniam equalis est recta .az. recte .ae. Si comune adiaceat eis recta .eb., erit quidem recta .ab. equalis duabus rectis, que sunt .az. et .eb., hoc est .az. et .bh. 
+Rursus quoniam recta .zg. equalis est recte .gh.; erunt quidem due recte, que sunt .ag. et .hb., equales duobus rectis .ab. et .gh.; ergo .ag. et .hb., scilicet .eb., sunt medietas laterum trigonj .abg. 
+Quare ostendetur, rectam .ae. esse illud, in quo medietas laterum trigonj .abg. superhabundat latus .ag. Similiter ostendetur, rectam .eb. esse id in quo medietas laterum trigonj .abg. superhabundat latus .bg.; 
+et .hg., uel .gz. esse superhabundantiam a latere .ab. Quare recte .ab. et .hg. sunt medietas laterum trigoni .abg. Similiter et recte .ag. et .hb. sunt medietas laterum eiusdem trigoni: 
+protrahantur ergo recte .ab. et .ag. in directo in punctis .L.M.; et sit .bl. equalis recte .hg., et .gm. equalis recte .hb.; erit ergo utraque rectarum

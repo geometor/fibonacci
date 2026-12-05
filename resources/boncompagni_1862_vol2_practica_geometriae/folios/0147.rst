@@ -1,0 +1,42 @@
+:folio: 0147
+:page: 140
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0147.g1.svg
+   :alt: Geometric diagram on folio 0147 (figure 1)
+
+.. picture:: 0147.g2.svg
+   :alt: Geometric diagram on folio 0147 (figure 2)
+
+.. picture:: 0147.g3.svg
+   :alt: Geometric diagram on folio 0147 (figure 3)
+
+.. picture:: 0147.g4.svg
+   :alt: Geometric diagram on folio 0147 (figure 4)
+
+.. picture:: 0147.g5.svg
+   :alt: Geometric diagram on folio 0147 (figure 5)
+
+.ca.; propter eadem et trigona .bce. et .abc. sunt in proportione eadem; quare est sicut .ce. ad .ac., ita trigonum .bcd. ad quadrilaterum .ac.:
+est enim recta .ce. ex .ac. tertia pars; quare et trigonum .bcd. ex quadrilatero .ac. est tertia pars: abscisa est ergo pars data, scilicet tertia, á quadrilatero .ac. egredientem ab angulo .d. dato; quod oportebat facere.
+Sed non sit .ce. tertia pars ex .ac.; ponam quidem .cg. tertiam ex .ac.; et á puncto .g. dyametro .bd. equidistantem protraham rectam .gf.; et copulabo rectam .fd.,
+que abscidet á quadrilatero .ac. quadrilaterum .fbcd.; quod demonstrabo, tertiam esse ex toto quadrilatero .ac. Quoniam .cg. tertia est ex .ca., erunt trigona .bgc. et .cgd., hoc est quadrilaterum .bcdg., tertia pars trigonorum .abc. et .acd., scilicet quadrilateri .abcd.
+Cui per ea que dicta sunt demonstrabitur, equale esse quadrilaterum .fbcd. Et si uoluero á quadrilatero dato partem datam á puncto dato super unum ex lateribus abscidere, ut á quadrilatero .abcd., et á puncto .e. super latus .ad. dato; et ponamus, partem datam esse tertiam.
+Secabo primum á quadrilatero .ac. trigonum .dcz., quod sit tertia pars quadrilateri .abcd.; et copulabo .ez.: recta quidem .ez. aut equidistans erit recte .dc., aut non.
+Esto primum equidistans ei, tunc copulabo .ec.; et erit trigonum .ecd. equale trigono .zcd.: quare trigonum .ecd. est tertia pars quadrilateri .ac. Sed non sit equidistans recta .ez. recte .dc.;
+tunc ponam rectam .id. equidistantem recte .ez., et copulabo rectam .ei.; et erit quadrilaterum .eicd. equale trigono .zcd., quod est tertia pars quadrilateri .ac.; quod oportebat facere.
+Quod probabitur per trigona .zdi. et .edi., que sunt sibi inuicem equalia, cum sint super basim .di., et inter equidistantes .di. et .ez.: quibus cum additur in comune trigonum .dci., ueniet quadrilaterum .eicd. equale trigono .dcz., ut dictum est:
+remanebit ergo quadrilaterum .abie. due tertie totius quadrilateri .ac.: quod si in duo equa diuiserimus, erit quadrilaterum .ac. in tres equas partes diuisum.
+Rvrsvs adiaceat quadrilaterum .abcd., cuius latus .ab. sit in tria equa diuisum, que sint .ae. ef. fb.; et uolo per puncta .e.f. quadrilaterum .ac. in tres equas sectiones diuidere.
+Abscidam primum á quadrilatero .ac. tertiam eius partem per lineam egredientem á puncto .f.; quod etiam faciam per secundum modum, uidelicet ponam .gd. equidistantem recte .ab.; et ponam .gh. tertiam ex .gd.; et copulabo rectas .fh. ch. et .fc.;
+et protraham rectam .hi. equidistantem recte .fc., et copulabo rectam .fi.; et erit quadrilaterum .fbci. tertia pars quadrilateri .ac.
+Deinde diuidam quadrilaterum .afid. in duo equa á linea .ek.; et sic erit quadrilaterum .abcd. diuisum in tres equas portiones, que sunt quadrilatera .ak. ei. fc.:
+quibus omnibus notis poterimus permutare terminos diuisionum á quocumque puncto dato, si supradictarum demonstrationum immemor non extiteris.
+
+**ET** si quadratum aliquod in duas partes secundum datam portionem, et á dato puncto uel angulo diuidere uis, qualiter hoc fieri debeat, ostendamus.
+Esto rursus quadrilaterum .abcd.; et data proportio sit .ez. ad .zi.: uolo quidem quadrilaterum .abcd. ab angulo dato .d. secare in proportione quam habet .ez. ad .zi.:
+protraham primum dyametrum .ac.; et ponam .ct. ad .at. sicut .ez. ad .zi.; et protraham dyametrum .db., qui transeat primum per punctum .t.
+Dico quod recta .bd. diuidit quadrilaterum .ac. in ea proportione quam habet .ez. ad .zi. Verbi gratia: trigona quidem .dct. et .dta. ad se inuicem sunt sicut bases .ct. ad .ta.: in qua etiam proportione sunt trigona .cbt.

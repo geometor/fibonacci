@@ -1,0 +1,64 @@
+{
+  "folio": "0214",
+  "page": "207",
+  "source_image": "0214.png",
+  "width": 926,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        648,
+        310,
+        225,
+        215
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0214.g1.png",
+      "image": "0214.g1.png",
+      "svg_file": "0214.g1.svg",
+      "svg": "0214.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 8.01,
+      "caption": "Pentagon acefh inscribed in square abgd"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        648,
+        775,
+        180,
+        170
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0214.g2.png",
+      "image": "0214.g2.png",
+      "svg_file": "0214.g2.svg",
+      "svg": "0214.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 8.53,
+      "caption": "Regular pentagon abgde inscribed in circle with center c"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+:folio: 0037
+:page: 30
+:unit: dist_02, dist_03
+:kind: body
+:language: la
+:status: ok
+
+:math:`\frac{1}{98}`, diuide per 60, et habebis propositum. Nam si hoc in pedibus, et unceis habere desideras, accipe :math:`\frac{2}{3}` ex unceis unius pertice, scilicet de .108.,
+exibunt .72.; quibus multiplicatis per .108., ueniunt 7776; quibus accipias radicem, eritque :math:`\frac{2}{11}\ 88`; et tot uncie sunt in radice de :math:`\frac{2}{3}` unius pertice. Similiter si uis habere in minutis et secundis radicem
+de :math:`\frac{4}{5}` unius gradus, accipe :math:`\frac{4}{5}` ex secundis unius gradus, scilicet ex .3600, erunt 2880; que multiplica per .3600., erunt quarta 10368000.; quorum radix dabit tibi secunda, que sunt in radice de :math:`\frac{4}{5}`.
+
+Aliter uolumus inuenire radicem de :math:`\frac{2}{3}` unius pertice; quia ex multiplicatione pedix (sic) in pede egreditur denarius. Iccirco fac denarios de :math:`\frac{2}{3}` unius pertice, erunt denari .24.; quibus inuenias radicem,
+exibunt pedes .4., et remanent .8.; ex quibus fac octauadecimas unius denarij, erunt .144.; quas diuide per duplum radicis inuente, scilicet per .8., egredientur uncie .16., et remanent :math:`\frac{16}{18}`: quos multiplica per 18,
+erunt :math:`\frac{288}{324}`; ex quibus extrahe multiplicationem de unceis .16. in se, scilicet :math:`\frac{256}{324}`, remanebunt :math:`\frac{8}{81}` unius denarij; quibus diuisis per duplum radicis inuente, egredietur circa :math:`\frac{2}{11}` unius uncie. Vel aliter:
+accipe radicem de denarijs 24., erit pedum (sic) .5., et deest tibi denarius .1.; ex quo fac octauadecimas, erunt .18.; quas diuide per duplum radicis inuencte, scilicet per .10.,
+exibit uncia :math:`\frac{4}{5}\ 1`; quibus extractis de pedibus .5., remanent pedes .4., et uncie :math:`\frac{1}{5}\ 16`.
+
+.. unit-break:: dist_03
+
+.. _dist-03-cathetus-la:
+.. _unit-2-cathetus-la:
+
+De Mensuratione Trigonorum per Cathetum et Casum
+------------------------------------------------
+
+*Versio Anglica*: :ref:`Triangles by Cathetus & Casus (pp. 30–39) <dist-03-cathetus-en>` · *Commentarius*: :ref:`Notae ad Trigonometriam Rationalem <dist-03-s1-notes>`
+
+.. rubric:: *Incipit distinctio tertia in mensuratione omnium camporum.*
+
+**HANC** itaque distinctionem in quinque partes diuidere decreui. In prima quarum mensurabimus triangulos. In secunda quadrilateros. 
+In tertia multilateros, qui ex rectis lineis constant. In quarta circulos, et eorum portiones, et obliquas figuras insuper, et commixtas ex rectis et curuis lineis. 
+In quinta mensurabimus ipsos campos, qui in ascensione montium iacent.
+
+.. rubric:: *Incipit pars prima tertię distinctionis de mensuratione triangulorum.*
+
+**CAMPI** qui triangulj uel trilateri sunt, alij orthogonij, scilicet rectianguli; 
+alij oxigonij, scilicet acutianguli; alij quoque ampligonij appellantur: et hec nomina recipiunt ab angulis. Orthogonium quidem trigonum est, quod habet unum ex tribus angulis rectum. 
+Reliqui uero duo anguli uni recto sunt equales. Oxigonium quoque trigonum est, quod omnes tres angulos acutos habet. Ampligonium autem est, quod unum ex tribus angulis habet maiorem recto. 
+Recipiunt quidem trianguli nomina a lateribus, ex quibus quidam ysopleuri, idest equilateri; quidam uero ysocheli, idest equicrurij; et quidam diuersilateri, qui scaleni appellantur. Equilateri quidem sunt, quorum omnia tria latera sibi inuicem equantur. 
+Equicrurij autem sunt, qui duo latera sibi inuicem equalia habent. Diuersilateri quippe sunt, qui omnia tria latera habent inequalia. Et notandum, quia in omni triangulo tres catheti, scilicet perpendiculares, exigi possunt. 
+Ex quibus unaqueque cadit a quolibet angulorum super latus subtendens, uel recipiens ipsum angulum.
+
+In orthogonijs autem trigonis una perpendicularium cadit infra trigonum ; et est 
+illa que producitur ab angulo recto super latus subtendens ipsum angulum. Relique quidem perpendiculares sunt duo latera continentia angulum rectum. In oxigonijs autem trigonis omnes tres perpendiculares cadunt interius. 
+In ampligonijs namque due cadunt exterius, et alia interius. *Colligitur quippe embadum, scilicet area omnium triangulorum*

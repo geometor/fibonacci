@@ -1,0 +1,30 @@
+:folio: 0159
+:page: 152
+:unit: dist_05
+:kind: body
+:language: la
+:status: ok
+
+tiplicans .6. per .8., et extrahens de .242., remanent .194. super ipsis .242.; quibus
+copulatis cum .9. sequentibus, faciunt .1949.; ex quibus extrahe multiplicationem prime figure de .64. in .8., scilicet .32., remanebunt similiter .1917., que superhabundant triplum multiplicationis de .38. in .39.
+Ergo radix cubica de .56789. est .38., et remanebunt inde .1917.; quod residuum addit 3/7 super predicta .38., et parum amplius.
+
+Rvrsus si uis inuenire radicem de 456789., diuisis primis
+tribus figuris, radicem reliquarum trium, scilicet de 456., que est .7., pone sub secundo gradu; et residuum, quod est .113., pone super eis; et triplum quadrati de .7., scilicet .147.,
+pone ita ut sint terminantia sub tertio gradu; et studeas inuenire figuram, que ponenda est sub primo gradu ante posita .7. per modum demonstratum; eritque .7., quam pone sub primo gradu:
+et multiplica ea per .1. de 147., erunt .7.; que extrahe ex .11., que sunt super .45., remanent .4. super quartum gradum; que copula cum .3. sequentibus, faciunt .43.; de quibus
+tolle multiplicationem eorumdem .7. in .4. de .147., remanebunt .15. super .43.; quibus copulatis cum .7., erunt .157.; ex quibus tolle multiplicationem eorumdem .7. primi gradus in .7., que sunt in
+.47., remanebunt .108. super .157.: deinde tripla quadratum septenarij primi gradus, erunt .147. terminantia in primo gradu; que ordinate per suas differentias
+per .7., que sunt posita sub secundo gradu, secundum quod in diuisione numerorum docuimus, multiplica. Nam ex unu ducto in .7. ueniunt .7.; quibus extractis de .10. remanent .3. super .0.;
+et ex .4. ductis in .7. ueniunt .28.; quibus extractis de .38. remanent .10. super .38.; et ex ductis .7. in .7. ueniunt .49.; quibus extractis de .108. remanent .59. super
+tertium et secundum gradum; quibus copulatis cum .9. primi gradus faciunt .599.; ex quibus extrahe cubum septenarij, scilicet .343., remanent .256.; et sic radix inuencta est .77., et remanent .256.
+
+Adhuc si uis inuenire radicem de 9876543., diuisis siquidem tribus primis figuris, remanent .9876.; quibus positis in aliam partem, earum radicem inuenias ordine demonstrato, erit .21., et remanebunt inde 615.:
+pone ergo .21. sub tertio et secundo gradu: cum radix septem figurarum sit numerus figurarum trium; et remanentia quod est .615. pone super .876., ut hic ostenditur; et tripla quadratum de
+.21., erunt .1323., que ponenda sunt terminantia in tertio gradu, in quo terminatur multiplicatio unitatis in se, que posita est sub secundo gradu: quibus ita positis cadit ultima figura eorum sub
+sexto gradu: deinde pone .4. ante .21.; que figura inuenitur ex magisterio superius demonstrato; et multiplicabis ipsa 4 per unamquamque figuram ordinate de .1323.; et incipies extrahere .6., que sunt super
+sextum gradum; quia cum primus gradus sextum multiplicat, sextum gradum facit: ergo multiplicabis .4. per 1, et extrahes de .6., remanebunt .2. super .6.; et .4. per 3, et extrahes de
+.21., remanebunt .9. super .1.; et 4 per 2, et extrahes de 95., remanebunt .87. super quintum, et quartum gradum; et 4 per .3, et extrahes de .875., remanebunt 863.
+super quintum, et quartum, et tertium gradum: deinde accipe triplum quadrati de .4., scilicet .48., et pone sub secundo, et primo gradu; et multiplicabis .4. ex ipsis .48. per 2. de
+21 positis in radice, erunt .8., que extrahenda sunt de numero terminante in quarto gradu, scilicet de 86.; quia cum secundus gradus multiplicat tertium, quartum gradum facit, remanebunt .78. ex ipsis
+.86. super quintum, et quartum gradum: et eadem .4. multiplicabis per .1. de .21., erunt .4., que extrahenda sunt de numero terminante in tertio gradu, scilicet de .783.; quia cum secundus gradus

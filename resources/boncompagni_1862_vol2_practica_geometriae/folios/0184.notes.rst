@@ -1,0 +1,7 @@
+Folio 0184 (p. 177) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0184`` (printed page ``177``).
+- **Classification**: ``body`` · Unit: ``dist_06`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 177; Practica Geometriae (dist_06).
+- **Calibrated Diagrams (1)**: ``0184.g1.svg`` (bbox ``[644, 644, 182, 270]``, ``publish_png: false``).

@@ -1,0 +1,58 @@
+:folio: 0013
+:page: 6
+:unit: cap_01
+:kind: body
+:language: la
+:status: ok
+
+*Introductiones in ac ditione (sic) et multiprichatione numerorum*
+
+.. list-table:: Tabula Iunctionum (Additiones 2–9 et 10–90, p. 6)
+   :header-rows: 1
+
+   * - Ianua
+     - Iunctiones (*fiunt*)
+   * - *Binarii*
+     - 2 et 2 fiunt 4 · 2 et 3 fiunt 5 · 2 et 4 fiunt 6 · 2 et 5 fiunt 7 · 2 et 6 fiunt 8 · 2 et 7 fiunt 9 · 2 et 8 fiunt 10 · 2 et 9 fiunt 11 · 2 et 10 fiunt 12
+   * - *Ianua ternarii*
+     - 3 et 3 fiunt 6 · 3 et 4 fiunt 7 · 3 et 5 fiunt 8 · 3 et 6 fiunt 9 · 3 et 7 fiunt 10 · 3 et 8 fiunt 11 · 3 et 9 fiunt 12 · 3 et 10 fiunt 13
+   * - *Ianua quaternarii*
+     - 4 et 4 fiunt 8 · 4 et 5 fiunt 9 · 4 et 6 fiunt 10 · 4 et 7 fiunt 11 · 4 et 8 fiunt 12 · 4 et 9 fiunt 13 · 4 et 10 fiunt 14
+   * - *Ianua Quinarii*
+     - 5 et 5 fiunt 10 · 5 et 6 fiunt 11 · 5 et 7 fiunt 12 · 5 et 8 fiunt 13 · 5 et 9 fiunt 14 · 5 et 10 fiunt 15
+   * - *Ianua senarii*
+     - 6 et 6 fiunt 12 · 6 et 7 fiunt 13 · 6 et 8 fiunt 14 · 6 et 9 fiunt 15 · 6 et 10 fiunt 16
+   * - *Ianua septenarii*
+     - 7 et 7 fiunt 14 · 7 et 8 fiunt 15 · 7 et 9 fiunt 16 · 7 et 10 fiunt 17
+   * - *Octonarii & Nonarii*
+     - 8 et 8 fiunt 16 · 8 et 9 fiunt 17 · 8 et 10 fiunt 18 · 9 et 9 fiunt 18 · 9 et 10 fiunt 19
+   * - *Decenarii (10–90)*
+     - 10 et 10 fiunt 20 · 20 et 20 fiunt 40 (usque 20 et 90 fiunt 110) · 30 et 30 fiunt 60 (usque 30 et 90 fiunt 120) · 40 et 40 fiunt 80 (usque 40 et 90 fiunt 130) · 50 et 50 fiunt 100 (usque 50 et 90 fiunt 140) · 60 et 60 fiunt 120 (usque 60 et 90 fiunt 150) · 70 et 70 fiunt 140 (usque 70 et 90 fiunt 160) · 80 et 80 fiunt 160 · 80 et 90 fiunt 170 · 90 et 90 fiunt 180
+
+*Expliciunt iunctiones. Incipiunt multiplicationes.*
+
+.. list-table:: Tabula Multiplicationum (2–10, p. 6)
+   :header-rows: 1
+
+   * - Caput
+     - Multiplicationes (*uices ... fiunt*)
+   * - *De binaria*
+     - 2 uices 2 fiunt 4 · 2×3=6 · 2×4=8 · 2×5=10 · 2×6=12 · 2×7=14 · 2×8=16 · 2×9=18 · 2×10=20
+   * - *De ternario*
+     - 3 uices 3 fiunt 9 · 3×4=12 · 3×5=15 · 3×6=18 · 3×7=21 · 3×8=24 · 3×9=27 · 3×10=30
+   * - *De quaternario*
+     - 4 uices 4 fiunt 16 · 4×5=20 · 4×6=24 · 4×7=28 · 4×8=32 · 4×9=36 · 4×10=40
+   * - *De Quinaria*
+     - 5 uices 5 fiunt 25 · 5×6=30 · 5×7=35 · 5×8=40 · 5×9=45 · 5×10=50
+   * - *De senario*
+     - 6 uices 6 fiunt 36 · 6×7=42 · 6×8=48 · 6×9=54 · 6×10=60
+   * - *De sectenario*
+     - 7 uices 7 fiunt 49 · 7×8=56 · 7×9=63 · 7×10=70
+   * - *De octonario*
+     - 8 uices 8 fiunt 64 · 8×9=72 · 8×10=80
+   * - *De nouenario*
+     - 9 uices 9 fiunt 81 · 9×10=90
+   * - *De decenario*
+     - 10 uices 10 fiunt 100 · 10×20=200
+
+*Expliciunt multiplicationes.*

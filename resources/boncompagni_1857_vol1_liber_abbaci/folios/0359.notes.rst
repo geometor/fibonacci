@@ -1,0 +1,6 @@
+Folio 0359 (p. 353) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0359`` (printed page ``353``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 353; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope.

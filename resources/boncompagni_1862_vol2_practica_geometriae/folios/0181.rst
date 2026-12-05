@@ -1,0 +1,32 @@
+:folio: 0181
+:page: 174
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0181.g1.svg
+   :alt: Geometric diagram on folio 0181 (figure 1)
+
+in trigonis .dab. et .dag. et .dbg. protracte sunt recte .ez. ei. zi. equidistantes basibus .ab. ag. bg., erunt anguli exteriores equales oppositis et interioribus angulis, siquidem
+qui sub .dez. angulo qui sub .dab., nec non et anguli qui sub .dze. et .dzi. et .diz. et .die. et .dei. angulis qui sub .dba. et .dbg. et .dgb. et .dga. et .dag. sunt equales.
+Sunt enim et anguli .zei. et .eiz. et .ize. equales angulis .bag. et .agb. et .gba., cum superficies .ezi. equidistet superficiei .abg.
+Quare anguli solidi qui ad .e. et .z. et .i. pyramidis .dezi. equantur angulis solidis, qui sunt ad .a. et .b. et .g.
+Vnde patet, pyramidem .dezi. similem esse toti pyramidi .dabg. Similes ergo pyramides ad se inuicem sunt in triplici proportione similium laterum: quare proportio pyramidis .dabg. ad pyramidem .dezi.
+est proportio triplicata lateris .bg. ad latus .zi.; quare ponamus esse sicut .bg. ad .zi., ita quantitas .c. ad .f.; et sicut .c. ad .f., ita .f. ad .x. et .x. ad .y.;
+et erit .c. ad .y. proportio triplicata lateris .bg. ad latus .zi. Quare est sicut .c. ad .y., ita pyramis .dabg. ad pyramidem .dezi.: auferatur quidem ex quantitate .c. quantitas .y.,
+et remaneat quantitas .h.; erit deinceps sicut .c. ad .y., ita quantitas .h.y. ad quantitatem .y. Ergo est sicut quantitas .h.y. ad quantitatem .y., ita pyramis .dabg. ad pyramidem .dezi.:
+erit ergo disiunctim sicut .h. ad .y., ita curta pyramis .abgezi. ad pyramidem .dezi. Vnde si latera trigoni .abg. et .ezi.; et altitudo pyramidis .dabg. erunt nota,
+erit siquidem notum, per ea que dicta sunt, embadum curte pyramidis .abgezi. Que ostendautur cum numeris. Sit latus .ab. 13., et .ag. 15., et .bg. 14.; et altitudo pyramidis .dabg.,
+que sit recta .dk., sit .24.; et super dimidio laterum .da. db. dg. transeat superficies trigoni .ezi.; et erit latus .ez. 1/2 6; et latus .ei. 1/2 7;
+et latus .zi. erit .7.; et cathetum .dk. ponamus .24., que secta est a superficie .ezi. in duo media in puncto .t. Et ponamus quantitatem .c. esse .8.;
+et quia latus .bg. duplum est lateri .zi., erit quantitas .c. duplum quantitatis .f., et .f. quantitatis .x., nec non et .x. duplum est quantitatis .y.; quare .f. est .4., et .x. 2., et .y. est .1.;
+et tollatur ex quantitate .c. equalis quantitati .y., scilicet .1. de 8, remanebunt .7. pro quantitate .h.: et quia inuenimus esse sicut .h. ad .y., ita pyramis curta .abgezi. ad pyramidem .dezi.
+Est enim .h. septuplum ex .y.; quare decurtata pyramis .abgezi. est septuplum pyramidis .dezi. Sed pyramis .dezi. est .84., que proueniunt ex ductu tertie partis altitudinis .dt., que est .4., in triangulum .ezi.,
+qui est .21. Quare si multiplicauerimus .84. per .7., habebimus .588. pro embado curte pyramidis .abgezi.: uel si ex tota pyramide .dabg., que est 672.; que proueniunt ex ductu tertie partis altitudinis .dk.,
+que est .8., in triangulum .abg., qui est .84., extraxerimus .84., scilicet pyramidem .dezi., remanebunt similiter 588 pro pyramide .abgezi.
+
+**ADIACEAT** rursus pyramis .dabg., cuius summitas sit .d.; et auferatur a pyramide .dabg. pyramis .dezi. cum superficie .ezi. equidistante basi .abg.; et protrahatur in ea a puncto .d. cathetus .dtk.
+Dico quod embadum curte pyramidis .abgezi. prouenit ex ductu tertie partis altitudinis ipsius, que est .ek., in summam arearum basis, et capitis illius, et superficiei, que est in proportione media
+inter superficiem basis, et superficiem capitis. Quod sic probatur: super rectam quidem .bg. ordinabo superficiem rectiangulam .bm. equalem superficiei trianguli .abg.; et ponam lineam .ng.
+equalem linee .z.i.; et applicabo super rectam .ng. superficiem rectiangulam .nopg.

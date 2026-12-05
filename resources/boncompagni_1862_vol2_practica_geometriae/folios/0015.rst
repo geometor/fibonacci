@@ -1,0 +1,29 @@
+:folio: 0015
+:page: 8
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+primum perticas 12 per perticas 25, erunt panora 54, et soldi .9.: retineas panora in manu dextra, et soldos in manu sinistra: deinde multiplica pedem .1. per perticas 25., erunt soldi :math:`12\frac{1}{2}`;
+quos adde cum soldis 9., erunt in manu sinistra soldi .21; et cum pedibus retineas drios (sic) 6., qui super sunt super illis soldis .21. Signa uero pedum sunt hec:
+positio punctę pedis sinistri super punctam dextri signat .1.: positio punctę sinistri super floccam dextri .2.; tactus calcanei dextri cum puncta pedis sinistri .3.;
+ducere pedem sinistrum post dextrum, et tangere punctam pedis dextri ab exteriori parte cum puncta sinistri .4.; ab eadem parte tangere cum puncta pedis sinistri nodum siue floccam dextri .5.:
+alia quinque signa sunt per ordinem eodem modo cum pede dextro tangendo sinistrum; undecimum uero signum est, cum ponitur calcaneum pedis dextri super floccam pedis sinistri:
+pluribus signis non indigemus, cum denari .12 faciunt unum solidum, qui soldus retinetur in manu sinistra. De signis manuum nil dicendum est, cum ipsa
+sciant omnes, qui sciunt abbacum. Vnde reuertamur ad propositum: multiplicabis iterum pedes .2. per perticas .12, erunt soldi .12.; quibus additis cum soldis :math:`21\frac{1}{2}` seruatis, faciunt soldos :math:`33\frac{1}{2}`.
+Item multiplicabis pedem .1. in pedes .2., erunt denari .2.; quos adde cum denarijs .6., qui seruantur in pedibus, erunt denari .8.; quos serua iterum cum pedibus; et sic habebimus panora .54., et soldos .33, et denarios .8.,
+scilicet stariora .4., et panora .8., et denarios .8. pro quesita multiplicatione. Item si uis multiplicare perticas .17, et pedes .2. per perticas .36, et pedes .3., multiplica primum perticas .17. per perticas .36., erunt stariora .9., et panora .3.,
+et soldi :math:`4\frac{1}{2}`: retineas stariora in corde, panora retineas in manu dextra, soldos in sinistra, denarios in pedibus; super que omnia adde multiplicationem de pedibus .2. in perticas .36., scilicet soldos .36.;
+et multiplicationem de pedibus .3. in perticas .17., scilicet soldos :math:`25\frac{1}{2}`; et multiplicationem de pedibus .3. in pedes .2., scilicet denarios .6.; et quotiens excreuerint tibi soldi in manu sinistra, fac ex eis panora quotienscumque poteris;
+et sic habebis in summa stariora .9., et panora 7, et denarios .6. Item si uis multiplicare perticas .26, et pedes .4. per perticas .43., et pedes .5., multiplica
+primum perticas .26. per perticas .43., que sunt stariora .16., et panora .11., et soldi :math:`4\frac{1}{2}`. Item multiplica pedes .4., scilicet soldos .2., per perticas .43., erunt soldi .86.,
+scilicet panora .5, et soldi :math:`3\frac{1}{2}`.: item multiplica pedes .5, scilicet soldos :math:`2\frac{1}{2}` per perticas 26, erunt soldi .65: item multiplica pedes .4. per pedes .5, erunt denari 20.;
+quibus quatuor multiplicationibus in unum coniunctis, faciunt in summa stariora .17., et panora .8., et soldos 8., et denarios .8.
+
+Sj uis multiplicare perticas .28., et pedem .1., et uncias .7. per perticas .53., et pedes .5., et uncias .12.; multiplica primum perticas .28., et pedem .1. per perticas .53., et pedes .5.,
+erunt stariora .22, et panora .11., et soldi .11., et denari .5: deinde multiplica uncias .7., scilicet denarios :math:`2\frac{1}{3}`, per perticas .53.; tamen primum per 48., scilicet per soldos .4., et postea per denarios .5., erunt soldi .10., et denari :math:`3\frac{2}{3}`.:
+item multiplica uncias 12., scilicet denarios .4., per perticas .28.: primum quidem per .24., scilicet per soldos .2., et postea per .4., erunt soldi .9., et denari 4.:
+post hoc multiplica uncias .7. per pedes .5., et uncias .12. per pedem .1., erunt sexte unius uncie 47, scilicet denari :math:`2\frac{11}{18}`; et multiplica uncias .7. per uncias .12, erunt :math:`\frac{84}{324}` unius denarij,
+de quibus mentio facienda non est, cum non sint uncia .1.: adde ergo reliquas multiplicationes in unum, reddent pro tota summa stariora .23., et soldos .14., et denarios .9.
+Item si uis multiplicare perticas .37, et pedes .2., et uncias :math:`5\frac{1}{3}` per perticas .67, et pedes .4., et uncias :math:`10\frac{1}{4}`, multiplica primum perticas .37., et

@@ -1,0 +1,25 @@
+:folio: 0028
+:page: 21
+:unit: dist_02
+:kind: body
+:language: la
+:status: ok
+
+secundam extrahere de .2.; 
+et sic non habemus unde extraheremus tertiam multiplicationem. Vel aliter, quoniam primus gradus quemcumque gradum multiplicat, ipsum gradum surgit ex multiplicatione; quare ponenda figura, que cadit in primo gradu multiplicata in tertio gradu, scilicet in .1., facit tertium gradum; qui gradus minime est in .72.: 
+ergo radix de :math:`8^{m}`, et 172 est 90, et remanent .72. Et si uolueris radicem alicui numero quinque figurarum inuenire, inuenies per premissam doctrinam radicem tribus ultimis figuris: et si inde aliquid superfuerit, pones illum superfluum super ipsum gradum; 
+uel gradus de quo, uel de quibus superfuerit; et copulabis ipsum superfluum cum duabus reliquis figuris; et pones duplum inuente radicis sub ipsa radice; similem gradum sub similj gradu; 
+et per premissam notitiam studebis ponere aliam figuram sub primo gradu; quia prima figura in radice quinque figurarum cadit sub tertio gradu, cum tres figure sint radix numerorum quinque figurarum. 
+Verbi gratia : uolumus inuenire radicem de 12345. Inuenias quidem primum radicem de 123., que est .11, et remanent .2; et cum inueneris ipsa .11., pones primam .1. de .11. sub .3., et aliam sub .4.; 
+et duplicabis ipsum .11., erunt .22, que pone sub .11.; et .2. que remanserunt pone super .3.; et copulabis ipsum .2 cum sequentibus figuris, erunt .245., 
+in quo numero sunt tres figure; et multiplicationes quidem fiende erunt similiter tres. Quare de singula figura exit singula multiplicatio. Vnde oportet ponere talem figuram ante posita .11.; que cum multiplicata fuerit per primum binarium, postea per secundum, 
+postea per se ipsam, possit prima multiplicatio exire de .2., que remanserunt super .3.; et alia de .4.; et alia de .5., que sunt in primo gradu; eritque illa figura .1.: multiplicato quidem .1. per primum binarium extracta; et extracta ipsa multiplicatione de duobus, que sunt super .3., remanet nihil. 
+Item multiplicato ipso .1. per sequentem binarium, et extracto de .4., remanent .2. super .4.; quibus .2. copulatis cum .5. primi gradus, faciunt .25.; de quibus extracto .1., quod surgit ex multiplicatione de .1. in se ipso, remanent .24.; et sic habes .111. pro radice de 12345., et remanent .24. 
+Quod si rectum est, ita per qualem uis probam cognoscitur: probam de .111. in se ipsam multiplica, et ex ipsa multiplicatione probam accipe; et super acceptam probam adde probam de .24.; et si ex hoc habueris, scilicet probam de 12345., rectum est quod fecimus. 
+Verbi gratia: proba de 111. per .7 est .6; quia diuisis .111. per 7, remanent .6.; quibus in se multiplicatis, faciunt .36.; quibus per .7. diuisis, remanet .1.; quo addito cum proba de .24., que est .3, faciunt .4., scilicet probam de 12345.; 
+quia diuisis .12345 per .7., remanent .4.; et hoc uolumus: et secundum hunc modum probabis semper in inuentione radicum. Rursus si uis inuenire radicem de 98765., inuenies radicem de .987., que est .31., et remanent .26.: 
+pone .3. sub .7., et .1. sub .6., remanentem .26. pone super 87., scilicet 2. super .8, et 6 super .7.; et copulabis .26. cum alijs duabus figuris, erunt .2665.; et duplicabis 31, et habebis .6. sub .3., et 2 sub .1.: 
+et quia quatuor restant figure in numero, quas gradatim debemus delere per tres multiplicationes, que fieri debent cum figura ponenda ante .31.; quarum una erit per .6., et alia per 2, et alia per se ipsam; 
+oportet itaque, ut primam multiplicationem accipiamus de .26.: quare diuides .26. per 6., que sunt duplum de 3 inuentis in radice; et positis sub .3., exibunt .4.; et ideo ponenda sunt .4. ante .31.; ponemus ergo .4. ante .31., 
+cum fieri possit; et multiplicabis ipsa .4 per .6., et extrahes de .26., et remanentia .2. pone super .6; et copulabis ipsa cum .6., que sunt in secundo gradu, faciunt 26.: 
+de quo numero extrahes multiplicationem de .4. in .2.,

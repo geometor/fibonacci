@@ -1,0 +1,36 @@
+:folio: 0036
+:page: 29
+:unit: dist_02
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0036.g1.svg
+   :alt: Proportional segments a=40, g=15, b=600 and d, z, e
+
+de 600., que est fere 49., minus :math:`\frac{1}{98}`; et extrahe eam de 50., remanet :math:`\frac{1}{98}\ 1`; cui inuenias radicem, et habebis quesitum residuum, secundum propinquitatem.
+
+.. _dist-02-div-la:
+
+De diuisione radicum
+~~~~~~~~~~~~~~~~~~~~
+
+**Si** uis diuidere radicem de 600 per radicem de .40., diuide .600. per 40., exibunt .15.; quorum radix cadit ex diuisione predicta. Verbi gratia : sit .a. .40., et b. .600., et .g. .15.;
+et d. sit radix ex .a., et .e. ex .b.: diuidatur quidem .e. per .d., scilicet radix de .600., per radicem de .40., egrediatur .z. Dico .z. esse radicem ex .g., scilicet de .15.;
+quoniam diuiso .e. per d. facit .z. : si .d. multiplicat .z., facit .e. Sed .d. se ipsum multiplicans facit .a. Quam multiplex ergo est .a. ex .d., tam multiplex est .e. ex .z.
+Quare est sicut .d. ad .z., ita .a. ad .e. Rursus .z. multiplicans .d. facit .e.; et .z. se ipsum multiplicans facit .I. Est ergo sicut d. ad z., ita .e. ad .I.
+Sed sicut .d. ad .z., ita repertum est .a. ad .e. Quare est sicut .a. ad .e., ita .e. ad .I. Sunt ergo .a. .e. .i. continue proportionales. Quare multiplicatio .a. in .I.
+est sicut .e. in se. Sed multiplicatio .e. in se facit .b.; ergo .a. in .I. facit similiter .b., scilicet .600. Sed .b. diuiso per .a. uenit .g. Ergo multiplicatio .a. per .g.
+facit .b.; et .a. multiplicato per .I. facit .b. Quare numerus .I. equalis est numero .g. Sed .z. se ipsum multiplicans .I. facit. Quare ex multiplicatione .z. in se egredietur similiter .g.;
+ergo .z. radix est ex .g., quod oportebat ostendere. Aliter .d. multiplicans .z. facit .e.; et .e. se ipsum multiplicans facit .b.; ergo multiplicatio .d. in .z. multiplicata per .e. facit .b.
+Item .d. se ipsum multiplicans .a. facit; et .a. multiplicans .g. facit .b.; ergo multiplicatio .d. in se, multiplicata per .g., facit .b. Quare multiplicatio .d. in .z. producta in .e. equa est
+multiplicationi .d. in se producte in .g.: comuniter relinquatur multiplicatio .d., remanebit multiplicatio .z. in .e. equa multiplicationi .d. in .g. Quare est sicut .d. ad .z., ita .e. ad .g.,
+sed sicut .d. ad .z., ita est .e. ad .I.; ergo .e. ad .g. et ad .I. eandem proportionem habent: quare .g. equalis est .I. Sed .z. radix est ex .I.; quare .z.
+radix erit ex .g. Et si radicem de .40. per radicem de .600. diuidere uis, diuide .40. per .600., exibit :math:`\frac{1}{15}`; cui inuenias radicem, et habebis propositum.
+Sed qualiter radices fractionibus inueniantur, demonstrare procurabimus. Sed primum notandum est, cum inter se diuiduntur radices numerorum quadratorum, uel eorum proportionem habentium, tunc semper egreditur numerus rationalis. Verbi gratia:
+uolumus diuidere radicem de .64. per radicem de .16.: diuisis .64. per .16., egrediuntur .4.; quorum radix, scilicet .2., egreditur ex dicta diuisione. Nam .8., que sunt radix de .64., diuisis per
+radicem de .16., scilicet per .4., egrediuntur similiter .2. Et nota, quia illud idem egreditur ex diuisione radicum omnium numerorum habentium eandem proportionem, quam habet .16. ad .64.: ut si radicem de .80 per
+radicem de .20. diuidere uolumus, egredientur .2. similiter ex dicta diuisione. SI alicui fractioni uel fractionibus radicem inuenire desideras, dupliciter tibi hoc facere demonstrabimus. Primus modus est, ut ipsam partem, uel partes accipias
+ex aliquo magno numero; et quot habueris, multiplica per ipsum numerum; et sume multiplicationis radicem inuenias; ipsamque per supradictum numerum diuide; et sic habebis propositum. Verbi gratia: uolumus inuenire radicem de :math:`\frac{2}{3}`:
+accipe :math:`\frac{2}{3}` ex aliquo magno numero. Sitque numerus ille .60. Nam quanto maiorem numerum acceperis, tanto propius uere radici deueneris: :math:`\frac{2}{3}` quidem de .60. sunt .40.; quibus multiplicatis per .60., reddent .2400.;
+quorum radix, que est .49., minus

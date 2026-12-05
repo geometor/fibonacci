@@ -1,0 +1,31 @@
+:folio: 0230
+:page: 223
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0230.g1.svg
+   :alt: Geometric diagram on folio 0230 (top)
+
+.. picture:: 0230.g2.svg
+   :alt: Geometric diagram on folio 0230 (bottom)
+
+et quia est sicut .ab. ad .bh., ita .cb. ad .bi., erit .cb. duplum minutorum .38., et secundorum .27., et tertiorum .42.; quod duplum est .1., et minuta .16., et secunda .55., et tertia .24.;
+quibus extractis ex tota .ab., remanebit pro quantitate lineę .ac., hoc est pro .cf. 8., et minuta .43., et secunda .4., et tertia .36.: est enim triangulus .acf. equilaterus, cum sit similis triangulo .abg.:
+et si ex .bc., hoc est ex .10., auferantur minuta .38., et secunda .27., remanebunt pro linea .be. 9., et minuta .21., et secunda .32., et tertia .18. Rursus in triangulo .abg. equilatero,
+cuius unumquodque latus est .10., et eius perpendicularis est .ad., protractum est quadrilaterum .adcf., cuius mensura est .10.; et queratur quanta sit longitudo lineę .cf.; primum quidem manifestum est, quod mensura trianguli .adg. est radix de 3/4 478.,
+que prouenit ex ductu .ad. in dimidium .dg.; de qua radice si auferantur .10., scilicet quadrilaterum .adcf., residuum erit triangulus .gcf., qui est similis triangulo .gda. Vnde quadratum lineę .cf. triplum est quadrati lineę .gc.:
+ponas ideo pro quadrato lateris .cf. rem. Quare quadratum lateris .cg. erit 1/3 rei; et multiplicabo .cf. in dimidium .cg., hoc est radicem rei in radicem 1/12 rei, ueniet radix 1/12 census,
+qua radice addita cum quadrilatero .adcf., ueniet .10., et radix 1/12 census, que equantur radici 3/4 478.: multiplica ergo .10., et radicem 1/12 census in se, uenient 100., et 1/12 census, et radix censuum 1/3 33.,
+que equantur dragmis 3/4 476.: abice ergo ab utraque parte .100., et multiplica omnia que remanent per .12., ut reintegretur census, exibit census, et radix .4800. censuum, que equantur dragmis .4425.:
+dimidia ergo radices, que sunt cum censu, et multiplica medietatem in se, erunt .1200.; cum quibus adde .4425., uenient .5625.; de quarum radice, que est .75., abice radicem de .1200., remanebunt pro quantitate rei,
+scilicet lineę .qf. 75. minus radice .1200.; quorum tertia pars, que est .25., minus radice 1/3 133., est quadratum lineę .cg.; quorum radix si extrahatur ex .dg., que est .5., remanebit pro linea .dc. circa 1/3 1.;
+et .cf. secundum propinquitatem est 1/3 6.; et linea .ad. est 2/3 8.; quibus et medietas laterum .cf. et .da. est 1/2 7.; quibus ductis in .de., scilicet in 1/3 1., uenient .10. pro mensura quadrati lateris .adcf.; et hoc uolui demonstrare.
+Item in triangulo equilatero .abc., cuius unumquodque latus est .10., protractum est quadratum .defg. equilaterum et equiangulum; et uolo habere notitiam laterum ipsius quadrati. Quia latera ipsius quadrati sibi inuicem sunt equalia,
+erit latus .dg. equidistans lateri .bc.; quare triangulus .adg. equilaterus est: quibus intellectis, ponam latus .dg., hoc est latus .ad. radicem rei; et auferam .ad. ex .ab., remanebunt pro linea .db. 10. minus radice rei;
+que ducam in se, uenient .100., et res minus radice 400 rerum pro quadrato lineę .db.: deinde ducam .de. in se, ueniet res; et ducam .eb. in se, ueniet 1/3 rei; et sic res 1/3 equatur .100. dragmis,
+et rei minus radice .400. rerum: tolle ab utraque parte rem, et 1/3 rei, et adde utrique parti radicem .400. rerum, et erunt 100 minus 1/3 rei equales radici .400. rerum: multiplica unumquodque latus in se,
+erunt .10000, et 1/9 census minus rebus 2/3 66. equales .400. rebus: adde utrique parti res 2/3 66., et multiplica per .9. omnia que habes, ueniet census, et 90000. dragme equales rebus .4200.:
+dimidia ergo res, erunt .2100.; que multiplica in se, erunt .4410000.; de quibus abice .90000., remanebunt .4320000.; quorum radicem, que est .2078., et minuta .27., et secunda .40. parum minus extrahe de .2100., remanebunt
+parum plus de .21., et minutis .32., et secundis .20. pro quantitate rei, hoc est pro quadratu

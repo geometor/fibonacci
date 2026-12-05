@@ -1,0 +1,6 @@
+Folio 0002 (p. Endpaper) — Philological & Structural Notes
+==========================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0002`` (printed page ``Endpaper``).
+- **Classification**: ``archive_boilerplate`` · Unit: ``frontmatter`` · Language: ``it``.
+- **Summary**: Inside front endpaper with Biblioteca Nazionale Vittorio Emanuele Roma shelfmark 201 36 I 4.

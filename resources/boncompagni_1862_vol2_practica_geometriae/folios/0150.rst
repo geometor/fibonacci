@@ -1,0 +1,39 @@
+:folio: 0150
+:page: 143
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0150.g1.svg
+   :alt: Geometric diagram on folio 0150 (figure 1)
+
+.. picture:: 0150.g2.svg
+   :alt: Geometric diagram on folio 0150 (figure 2)
+
+.. picture:: 0150.g3.svg
+   :alt: Geometric diagram on folio 0150 (figure 3)
+
+.. picture:: 0150.g4.svg
+   :alt: Geometric diagram on folio 0150 (figure 4)
+
+erunt equalia; ergo extracto trigono .aed. ex trigono .aeb., et trigonum .ced. ex trigono .ceb.,
+remanebunt trigona .abd. et .cdb. sibi inuicem equalia, ut predixi. Sed non transeat recta .eb. per punctum .d.; secabit ergo unum ex lateribus .ad. uel .cd.: secet quidem latus .cd. super punctum .z.;
+et copuletur recta .ed.; et iaceat .dz. ad .zi. sicut .bz. ad .ze.; et copuletur recta .bi. Dico si quidem, quadrilaterum .abcd. diuisum esse in duo equa á linea .bi.;
+quod sic probatur. Quoniam trigonum .ezd. et .biz. circa equales angulos, qui ad .z., contraria patiuntur latera, hoc est quod sunt mutue proportionis, ipsa trigona sibi inuicem sunt equalia.
+Est enim sicut .bz. ad .ze., ita .dz. ad .zi. Comune adiungatur trigonum .cez., erunt duo trigona .cez. et .biz. equalia trigono .ecd.; sed trigono .ecd. equale est trigonum .aed.; ergo trigona .cez. et .izb. equalia sunt trigono .ead.:
+sunt enim et trigona .eab. et .ebc. sibi inuicem equalia: quare si ab equalibus auferantur equalia, que remanebunt erunt equalia; auferatur quidem á trigono .eab. trigonum .ead., et á trigono .ebc. auferantur trigona .cez. et .izb.,
+remanebunt quadrilaterum .abzd. et trigonum .edz. equalia trigono .cib.: sed trigono .edz. equale est trigonum .biz.; quare quadrilaterum .abid. equale est trigono .cbi., ut predixi.
+
+.. rubric:: *Incipit de diuisione figurarum plurium laterum.*
+
+**SI** Penthagonum equilaterum et equiangulum ab aliquo angulorum dato in duo equa secare desideras, lineam ab ipso angulo super dimidium lateris sibi oppositi protrahe. Verbi gratia: sit datum penthagonum equilaterum et equiangulum .abcde.;
+et datus angulus sit .a.; super dimidium quidem lateris .cd. lineam .af. protrahe. Dico, penthagonum .abcde. diuisum esse in duo equa á linea .af.; quod sic probatur: copulabo rectas .ac. et .ad., et erunt trigona .abc. et .aed. sibi inuicem equalia et equiangula.
+Sunt enim et trigona .afc. et .afd. equalia; quare quadrilaterum .abcf. equale est quadrilatero .aedf.: diuisum est ergo penthagonum .abcde. ab angulo .a. dato á linea .af.; quod oportebat facere.
+Ex hoc ergo manifestum est, quod cum in penthagono equilatero et equiangulo super dimidium cuiuslibet lateris dirigatur linea ad angulum respicientem ipsum latus, quod ipsa linea diuidet penthagonum in duo equa.
+Et si á puncto .g. dato super latus .ab. eundem penthagonum in duo equa diuidere uis, considera si punctus .g. erit in medio lateris .ab.; quia tunc protrahenda erit recta á puncto dato .g. ad angulum .d.;
+et erit recta .gd. diuidens penthagonum .abcde. in duo equa. Et si punctus datus fuerit inter .a.g. puncta, qui sit .h., ut in secunda cernitur figura;
+tunc diuidam penthagonum á linea .af. in duo equa, et copulabo rectam .hf., cui protraham equidistantem lineam .ai.; et copulabo rectam .hi., que diuidit penthagonum .abcde. in duo equa; quod sic probatur.
+Quoniam trigona .hfa. et .hfi. sunt inter duas equidistantes, et super eandem basim .hf.; ideo sibi inuicem sunt equalia: si comuniter addatur quadrilaterum .hbcf., erit quadrilaterum .hbci. equale quadrilatero .abcf.:
+sed quadrilaterum .abcf. est dimidium penthagoni .abcde.; quare et quadrilaterum .hbci. erit dimidium penthagoni .abcde. Sed non sit penthagonum datum equilaterum et equiangulum, ut penthagonum .abgde.; et uolo ipsum diuidere in duo equa;
+producam rectam .eg.; et super dimidium ipsius ponam punctum .z., á quo diuidam quadrilaterum .abge. in duo equa á linea .zi.; et copulabo rectam .zd., que etiam diuidit trigonum .egd. in duo equa: recta quidem .zd. aut est

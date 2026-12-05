@@ -1,0 +1,32 @@
+:folio: 0199
+:page: 192
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0199.g1.svg
+   :alt: Geometric diagram on folio 0199 (figure 1)
+
+.. picture:: 0199.g2.svg
+   :alt: Geometric diagram on folio 0199 (figure 2)
+
+hoc uolui demonstrare.
+Est enim .42. parum plus radicis de .1728.; et .14., que sunt tertia pars de .42., sunt parum plus radicis de .192.; per que ostenditur, cubum esse triplum pyramidis.
+
+**SI** circa circulum describatur tetragonum, cuius latera omnia contingant circulum; et in contactis copulentur recte, quadrilaterum quod inde prouenerit, tetragonum erit; et exterius tetragonum duplum erit interioris tetragoni. Circa circulum
+.abcd. adiaceat tetragonum .efgh. contingens circulum in punctis .a. b. c. d., in quibus copulentur recte .ab. bc. cd. ad. Dico quadrilaterum .abcd. tetragonum esse; et exterius
+tetragonum .eg. duplum esse tetragono .abcd.: summatur centrum circuli .abcd., sitque .i.; et copulentur recte .ia. ib. ic. id.: et quoniam
+recta .eh. contingit circulum .abcd. in puncto .a.; et in ipso contactu a centro copulata est recta .ia.; recta ergo .ia. cathetus est super rectam .eh., ut in Geometria habetur: rectus est ergo uterque angulorum .iae. et .iah.. Similiter ostendetur,
+rectos esse angulos .ibe. et .ibf. et .icf. et .icg. et .idg. et .idh.: et quoniam in rectas .be. et .ia. recta incidit .ea.; et sunt anguli qui ad .e., et qui sub .eai. recti; erunt quidem recte .eb. et .ia. equidistantes.
+Similiter ostendetur, rectas .ib. et .ae. equidistantes esse, cum anguli qui ad .e., et qui sub .ibe. sint recti: ostense sunt etiam et recte .ia. et .ba. equidistantes esse; quare recta .ia. equalis est recte .be., et .ib. recte .ae..
+Equilaterum ergo est quadrilaterum .ebia.; dico quidem et orthogonum; est enim unus quisque angulorum, qui sub .ibe. bea. eai. rectus; quare reliquus, qui sub .bia. rectus est. Tetragonum ergo est .ei.. Similiter ostendetur, quadrilatera .fi. gi. hi. tetragona esse.
+Quare omnes anguli, qui sunt ad .i. centrum, recti sunt: unde patet, rectam .ai. continuari cum recta .ic., et rectam .bi. cum recta .id.; ergo recte .ac. et .bd. dyametri sunt circuli .abcd., et secant se ad rectos angulos.
+Quare unaqueque rectarum .ab. bc. cd. ad. corda est quarte circuli: equales ergo sunt recte .ab. bc. cd. da. sibi inuicem: equilaterum ergo est quadrilaterum .abcd.; dico etiam et orthogonium: quoniam orthogonium est trigonum .aib.,
+cuius duo latera .ib. et .ia. sunt equalia, cum sint a centro ad periferiam deducta, anguli .iba. et .bai. sibi inuicem sunt equales; et est rectus angulus .bia.: quare semirectus unusquisque angulorum, qui sub .iba. et .iab..
+Demonstrabitur etiam per trigona .bic. ida. et .icd. unumquemque angulorum qui sub .ibc. icb. icd. idc. et .ida. et .iad. semirectum esse; quare anguli .abc. et .bcd. et .cda. et .dab. recti sunt:
+orthogonium ergo est quadrilaterum .abcd.: ostensum est etiam et equilaterum; ergo equilaterum .abcd. tetragonum est. Dico rursus, tetragonum .eg. continens circulum duplum esse tetragono .abcd.
+continenti a circulo: est enim paralilogramum unumquodque tetragonorum .ie. if. ig. ih.; et dyametri ipsorum, que sunt .ab. bc. cd. da., ea per equalia secant: quare trigonum .aib. equale est trigono .eab.: eodemque modo et trigonum .bic.
+equale est trigono .fbc., et trigonum .icd. trigono .gcd., nec non et trigonum .aid. trigono .adh.. Quare trigona .aeb. et .bfc. et .cgd. et .ahd. reliquis quatuor trigonis .aib. et .bic. et .cid. et .dia.
+continentibus totum tetragonum .abcd. equalia sunt. Vnde patet, tetragonum .eg. duplum esse tetragono .abcd.. Aliter quoniam semicirculus est sectio .dab., et in ipso angulus est qui sub .dab.; angulus ergo qui sub .dab. est rectus:
+et quia latera .ad. et .ab. equalia sunt, erit unusquisque angulorum qui sub .abd. et .adb.

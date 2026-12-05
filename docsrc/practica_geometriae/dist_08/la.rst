@@ -1,8 +1,13 @@
 :type: la
 :title: DISTINCTIO VIII — DE SUBTILITATIBUS GEOMETRICIS & FLOS (1225)
 :layout: book
+:canonical_id: Distinctio VIII
+:breadcrumb_title: Distinctio VIII
 :order: 8
+:language: la
 :folio: boncompagni_1862_vol2_practica_geometriae:0214
+:folios: pg:0214, pg:0215, pg:0216, pg:0217, pg:0218, pg:0219, pg:0220, pg:0221, pg:0222, pg:0223, pg:0224, pg:0225, pg:0226, pg:0227, pg:0228, pg:0229, pg:0230, pg:0231, pg:0234, pg:0235, pg:0236, pg:0237, pg:0238, pg:0239, pg:0240, pg:0241
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Incipit distinctio octaua de quibusdam subtilitatibus geometricis, et Flos super solutionibus quarumdam questionum.
 
 .. _dist-08-la:
@@ -20,17 +25,8 @@ DISTINCTIO VIII — DE SUBTILITATIBUS GEOMETRICIS & FLOS (1225)
 .. _dist-08-subtilitates-la:
 .. _unit-5-dist8-la:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0214
-   :page: 207
-
-.. picture:: 0214.g1.png
-   :alt: Archival folio 0214 g1
-
 .. picture:: 0214.g1.svg
    :alt: Pentagon acefh inscribed in square abgd
-
-.. picture:: 0214.g2.png
-   :alt: Archival folio 0214 g2
 
 .. picture:: 0214.g2.svg
    :alt: Regular pentagon abgde inscribed in circle with center c
@@ -47,7 +43,6 @@ Incipit Distinctio Octaua de Quibusdam Subtilitatibus Geometricis
 **CIRCULI**, cuius dyameter sit .10., uolo latus penthagonicum inuenire. Adiaceat circulus .abgde., et in ipso sit penthagonum equilaterum et equiangulum .abgde.; et protrahatur in ipso corda anguli penthagonici .ag., nec non et dyameter .bf.
 
 secans cordam .ag. in duo equa ad punctum .c. Quare angulus .bca. est rectus: et proponam dyametrum .fb. 10., et latus penthagonicum .ab. rem; et protraham lineam .af.;
-
 
 .. picture:: /_static/figures/pentagon_decagon_circle.svg
    :alt: Descriptio Pentagoni et Decagoni in Circulo Dyametri X
@@ -68,26 +63,14 @@ multiplica ergo medietatem censuum, que est 1/2 62., in se, uenient 1/4 3906.; d
 1/4 781. pro quantitate census, radix quorum est res, scilicet latus penthagonicum. Aliter a dyametro .bf. accipiamus centrum .h., et addamus super semidyametrum .bh. quartam eius, que sit .hi., et erit tota .bi.
 1/4 6.; et sicut in tertio decimo Euclidis demonstratum est, erit sicut .bi. ad .ic., ita .ic. ad .ih. Quare est sicut prima .bi. ad tertiam .ih., ita quadratum linee .bi. ad quadratum linee
 .ci.: est enim .bi. quincuplum ex .ih. Quare quadratum ex .bi., quod est 1/16 39., est quincuplum quadrati .ci. Ergo .ci. est radix de 13/16 7.; qua ablata ex .bi. remanent
-1/4 6. minus radice de 13/16 7. pro quantitate linee .bc.: et quia est sicut .fb. ad .ba., ita .ba. ad .bc.; erit multiplicatio .ba. in se sicut multiplicatio .fb. in .bc.: est enim .bf. 10.; que si duxerimus in .bc., scilicet in 1/4 6. minus radice de 13/16 7.,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0215
-   :page: 208
-
-
-.. picture:: 0215.g1.png
-   :alt: Archival folio 0215 g1
+1/4 6. minus radice de 13/16 7. pro quantitate linee .bc.: et quia est sicut .fb. ad .ba., ita .ba. ad .bc.; erit multiplicatio .ba. in se sicut multiplicatio .fb. in .bc.: est enim .bf. 10.; que si duxerimus in .bc., scilicet in 1/4 6. minus radice de 13/16 7., uenient pro quadrato linee .ba. 1/2 62. minus radice de 1/4 781., quorum radix est latus penthagonicum .ab., et est radix residui, quod est a radice 1/4 781. usque in 1/2 62.;
+quorum residuum est parum plus de 1/2 34., cuius residui, secundum propinquitatem, radix est .6. minus 1/8; et hec est quantitas .ab. secundum propinquitatem.
 
 .. picture:: 0215.g1.svg
    :alt: Regular decagon inscribed in circle with center a
 
-.. picture:: 0215.g2.png
-   :alt: Archival folio 0215 g2
-
 .. picture:: 0215.g2.svg
    :alt: Pentagon abgde inscribed in circle with diagonals ag, gd, zi
-
-uenient pro quadrato linee .ba. 1/2 62. minus radice de 1/4 781., quorum radix est latus penthagonicum .ab., et est radix residui, quod est a radice 1/4 781. usque in 1/2 62.;
-quorum residuum est parum plus de 1/2 34., cuius residui, secundum propinquitatem, radix est .6. minus 1/8; et hec est quantitas .ab. secundum propinquitatem.
 
 Et si uis habere notitiam
 lateris decagoni cadentis in circulo, cuius dyameter sit .10. Et diuidatur arcus semicirculj .abcf. in quinque portiones equales, que sint .ab. bc. cd. de. ef.; et protrahantur in eis recte .ab. bc.
@@ -107,26 +90,15 @@ in se sicut .hl. in se. Sed recte .hl. equalis est recta .gh.; ergo .li. in .fl.
 in se et .ih. in se; ergo .il. in .fl. cum quadrato linee .hi. est sicut quadrata linearum .gi. et .ih.: comuniter auferatur quadratum linee .ih., remanebit .il. in .fl. sicut quadratum linee .gi.
 Sed recte .gi. equalis est recta .fi.; ergo superficies .il. in .fl. est sicut .fi. in se. Quare proportionaliter est ut .lf. ad .fi., ita .fi. ad .il.: linea ergo .fl.
 diuisa est media et extrema proportione; et est maior pars, scilicet .fi. latus scilicet exagonicum. Quare minor pars .il. erit latus decagonicum, ut in Evclide habetur: et quia latus penthagonicum potest
-super latus exagoni et decagoni; et est .g.i. latus exagonicum., et .il. latus decagonicum, erit quippe recta .gl. latus penthagonicum. Et ut hec operentur in numeris, sit dyameter .af. 10.; quare .gi. erit .5. et .ih. erit 1/2 2.; et ducamus .gi. in se, et .ih. in se,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0216
-   :page: 209
-
-.. picture:: 0216.g1.png
-   :alt: Archival folio 0216 g1
+super latus exagoni et decagoni; et est .g.i. latus exagonicum., et .il. latus decagonicum, erit quippe recta .gl. latus penthagonicum. Et ut hec operentur in numeris, sit dyameter .af. 10.; quare .gi. erit .5. et .ih. erit 1/2 2.; et ducamus .gi. in se, et .ih. in se, uenient .25. et 1/4 6.; quibus insimul iunctis, erunt 1/4 31. pro quadrato linee .gh., hoc est pro quadrato linee .hl. Quare recta .hl. est radix de 1/4 31.: de qua si auferatur linea .hi.,
+que est 1/2 2., remanebit pro linea .il., scilicet pro latere decagoni, radix 1/4 31. minus 1/2 2., ut superius inuenimus. Et si multiplicauerimus .il. in se, et .gi. in se, uenient 1/2 62. minus radice 1/4 781.
+pro linea .gl., scilicet pro latere penthagoni, ut supra diximus.
 
 .. picture:: 0216.g1.svg
    :alt: Decagon inscribed in circle with center a and radial triangles
 
-.. picture:: 0216.g2.png
-   :alt: Archival folio 0216 g2
-
 .. picture:: 0216.g2.svg
    :alt: Auxiliary triangle for decagon chord
-
-uenient .25. et 1/4 6.; quibus insimul iunctis, erunt 1/4 31. pro quadrato linee .gh., hoc est pro quadrato linee .hl. Quare recta .hl. est radix de 1/4 31.: de qua si auferatur linea .hi.,
-que est 1/2 2., remanebit pro linea .il., scilicet pro latere decagoni, radix 1/4 31. minus 1/2 2., ut superius inuenimus. Et si multiplicauerimus .il. in se, et .gi. in se, uenient 1/2 62. minus radice 1/4 781.
-pro linea .gl., scilicet pro latere penthagoni, ut supra diximus.
 
 Et quando uolueris scire latus penthagoni circundantis circulum scitum, fac circulum scitum .thm., et pone dyametrum eius .10.; circundet ipsum circulum penthagonus .abcdf.;
 et a centro .e. copulentur recte .ea. et .eb. eh.; et protrahatur corda .th., que est corda penthagoni cadentis in ipso circulo; et est secta in duo equa a linea .e.b.; et anguli
@@ -143,30 +115,19 @@ Aliter prontius: quia in orthogonio trigono .etb. ab angulo recto producta est c
 est sicut multiplicatio quadrati .et. in se, quod est .625. Quare ponam .be. rem, et ducam eam in se, exibit census; quem ducam in quadratum .el., quod est 3/8 9., et radix 5/8 6/8 48.,
 uenient census 3/8 9., et radix 5/8 6/8 48. censuum census, que equantur 625. dragme. Reduc hec ad censum, hoc est 625 per 6/25 dragme, diminuta radice 4/125, uenient .150. minus radice .12500., que equantur censui,
 hoc est quadrato .be.: de quo si auferatur quadratum .et., quod est .25., remanebunt pro quadrato .tb. 125. minus radice 12500.; quorum quadruplum, quod est .500., minus radice 200000., est quadratum totius ab.,
-ut superius inuentum est. Et si uis inuenire mensuram lateris decagoni circundantis circulum, cuius dyameter sit .10., super circulum .def., cuius dyameter sit .10., describantur duo latera decagoni circundantis ipsum .ab. et .bg., et contingentia circulum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0217
-   :page: 210
-
-.. picture:: 0217.g1.png
-   :alt: Archival folio 0217 g1
-
-.. picture:: 0217.g1.svg
-   :alt: Pentagon chord construction
-
-.. picture:: 0217.g2.png
-   :alt: Archival folio 0217 g2
-
-.. picture:: 0217.g2.svg
-   :alt: Pentagon abgde with diagonal be and center z
-
-.def. in punctis .d.e.; et copulentur recte .dc. et .ha. et .hb. et .et. hd. et .ha.; et sit .h. centrum circulj; et erit per ea que dicta sunt in superiori figura, sicut .ab. ad .dh., ita .de. ad .hl.
+ut superius inuentum est. Et si uis inuenire mensuram lateris decagoni circundantis circulum, cuius dyameter sit .10., super circulum .def., cuius dyameter sit .10., describantur duo latera decagoni circundantis ipsum .ab. et .bg., et contingentia circulum .def. in punctis .d.e.; et copulentur recte .dc. et .ha. et .hb. et .et. hd. et .ha.; et sit .h. centrum circulj; et erit per ea que dicta sunt in superiori figura, sicut .ab. ad .dh., ita .de. ad .hl.
 Vnde multiplicatio quadrati, et quadratum .ab. in .hl. est sicut multiplicatio quadrati; et quadratum .de. in .dh. etiam est corda .de. latus decagoni cadentis in circulo .def., cuius mensuram inuenimus esse radicem 1/4 31. minus 1/2 2.
 : quare medietas eius est radix 13/16 7. minus 1/2 1., cuius quadratum est 3/8 9 minus radice 5/8 6/8 48.: que si auferantur ex quadrato .dh., quod est 25., remanebunt pro quadrato .hl. 5/8 15., et radix 5/8 6/8 48.:
 quod quadratum si multiplicaueris in quadratum .ab., quod sit census, uenient census 5/8 15., et radix censuum census 5/8 6/8 48., que equantur multiplicationi quadrati .dh., quod est .25., in quadratum .dl., quod est 3/8 9 minus radice 5/8 6/8 48.;
 que multiplicatio est 1/2 937. minus radice 1/4 48828.: reduc igitur hec omnia ad censum, quod est ut multiplices ea per 2/25 minus radice 4/3125: ex ductu quidem 2/25 minus radice 4/3125 in census 5/8 15.,
 et in radicem censuum census 5/8 6/8 48., ueniet census: et duc 1/2 937 minus radice 1/4 48828. in 2/25 minus radice 4/3125, et erit census equalis .75., et radici .625. dragmarum minus radice .3125. dragme,
 et minus radice .1125. dragme; quod totum est .100. minus radice .8000., quorum radix est latus .ab., quod est unum ex lateribus decagoni circundantis circulum, cuius dyameter est .10.
+
+.. picture:: 0217.g1.svg
+   :alt: Pentagon chord construction
+
+.. picture:: 0217.g2.svg
+   :alt: Pentagon abgde with diagonal be and center z
 
 Aliter fac .hb. rem,
 et duc eam in se, et ueniet census; quem multiplica per quadratum .hl., quod est 5/8 15, et radix 5/8 6/8 48., uenient census 5/8 15., et radix censuum census 5/8 6/8 48., que equantur quadrato .dh. ducto in se, scilicet .625. dragmis:
@@ -180,28 +141,16 @@ in .dg. cum .gb. in .de. est sicut multiplicatio .eg. in .db., hoc est sicut .eg
 que est .100., erunt .100. et 10. res equales multiplicationi .eg. in se; et est .eg. res, cum sit equalis .eb.; ergo .100. et 10. res equantur censui; quare res est radix 125. et 5. dragme;
 et hec est longitudo linee .ge., quorum medietas erit .gl.; et hec est radix de 1/4 31., et dragme 1/2 2.: multiplica ea in se, erunt 1/2 37., et radix de 1/4 781.; que extrahe ex ducto .gd. in se,
 scilicet ex .100., remanebunt 1/2 62. minus radice de 1/4 781. pro quadrato linee .dl. Vnde si multiplicauerimus .cd. in .dl., erit sicut multiplicatio .de. in se, cum in triangulo .ced. ab angulo recto in basim cathetus ducta sit .el.
-Vnde si posuerimus dyametrum .cd. rem, et multiplicauerimus quadratum eius, quod est census, in quadratum linee .dl., uenient census 1/2 62. minus radice censuum census 1/4 781., que equantur quadrato multiplicationis .de. in se, scilicet .10000. dragmis: ad quam etiam equationem possumus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0218
-   :page: 211
-
-.. picture:: 0218.g1.png
-   :alt: Archival folio 0218 g1
-
-.. picture:: 0218.g1.svg
-   :alt: Decagon abgdeihc inscribed in circle with center m
-
-.. picture:: 0218.g2.png
-   :alt: Archival folio 0218 g2
-
-.. picture:: 0218.g2.svg
-   :alt: Decagon abgdeihtc with chord ch and center m
-
-aliter peruenire. Videlicet cum circulo, cuius dyameter est .10., latus penthagoni cadentis in ipso sit radix 1/2 62. minus radice 1/4 781.; et uolo latus penthagoni esse .10.; et ex hoc queratur notitia dyametri;
+Vnde si posuerimus dyametrum .cd. rem, et multiplicauerimus quadratum eius, quod est census, in quadratum linee .dl., uenient census 1/2 62. minus radice censuum census 1/4 781., que equantur quadrato multiplicationis .de. in se, scilicet .10000. dragmis: ad quam etiam equationem possumus aliter peruenire. Videlicet cum circulo, cuius dyameter est .10., latus penthagoni cadentis in ipso sit radix 1/2 62. minus radice 1/4 781.; et uolo latus penthagoni esse .10.; et ex hoc queratur notitia dyametri;
 erit proportio 1/2 62. minus radice 1/4 781. ad quadratum sui dyametri, scilicet ad .100., sicut proportio quadrati lateris dati penthagoni, quod est .100., ad quadratum sui dyametri ingnoti. Quare si posuerimus ipsum dyametrum ingnotum rem,
 et multiplicauerimus quadratum eius, quod est census, per 1/2 62. minus radice 1/4 781., uenient similiter census 1/2 62. minus radice censuum census 1/4 781., que equantur multiplicationi de .100. in .100., hoc est .10000. dragmis, ut superius inuenimus.
 Vnde si hec ad unum censum reduxeris, quod est ut multiplices omnia que habes per 1/50, et per radicem 1/12500 unius dragme, uenient .200., et radix .8000. pro quadrato dyametri .cd. Quare radix eorum, que est circa .17., erit dyameter .dc. quesitus.
 
+.. picture:: 0218.g1.svg
+   :alt: Decagon abgdeihc inscribed in circle with center m
+
+.. picture:: 0218.g2.svg
+   :alt: Decagon abgdeihtc with chord ch and center m
 
 Aliter quia corda anguli penthagonici, et corda quinte circulj possunt quincuplum lateris exagoni, scilicet medietatis dyametri, ut in quarto decimo EVCLIDIS habetur; multiplica .eg. in se, que est radix 125. et 5. dragme, uenient .150. et radix .12500.;
 quibus adde quadratum lateris .gd., quod est .100., erunt .250. et radix .12500., que sunt quincuplum quadrati semidyametri; quare accipe quintam partem eorum, uenient .50. et radix .500. pro quadrato medietatis dyametri; quadruplum uero eorum, scilicet .200. et radix .8000. erit quadratum dyametri,
@@ -215,17 +164,8 @@ quarum unaqueque est latus penthagoni cadentis in ipso circulo, cum unaqueque ip
 et multiplicabo eas in corda .cd., que est .10., et uenient .20. res; et multiplicabo lineam .ac. in lineam .fd., hoc est latus penthagonicum in se, uenient census, et 100 dragme: et hoc dico quia latus penthagonicum potest super latus exagonicum
 et decagonicum: et hic est latus exagonicum res: et eius potentia census: et latus decagonicum est .10., et eius potentia .100.: et adde censum et .100. cum .20. rebus, erunt census et 100. et 20. res, que proueniunt ex .af. in .cd., et ex .ac. in .fd.; et hec equantur multiplicationi .ad.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0219
-   :page: 212
-
-.. picture:: 0219.g1.png
-   :alt: Archival folio 0219 g1
-
 .. picture:: 0219.g1.svg
    :alt: Equilateral triangle abc with parallel de and quadrilateral dbce
-
-.. picture:: 0219.g2.png
-   :alt: Archival folio 0219 g2
 
 .. picture:: 0219.g2.svg
    :alt: Equilateral triangle abc with inscribed quadrilateral and altitude af
@@ -247,30 +187,7 @@ et per radicem 1/20 dragmę, uenient .50., et radix .500. dragmarum equales cens
 Et nota quia cum in quolibet circulo latus penthagonicum fuerit notum, si quadratum ipsius lateris multiplicabitur per 2/5, et per radicem 1/20 unius dragmę: et illud quod prouenerit est quadratum medietatis dyametri.
 
 Et si uis habere notitiam dyametri circulj circundati á penthagono equilatero et equiangulo .abgde., cuius quodlibet latus est .10. ex numero, et centrum circulj .m., et medietas dyametri circulj continentis penthagonum linea .am.,
-quod est 1/4 dyametri eius .50., et radix .500., prohice ex eo quadratum .ac., quod est .25., remanebunt
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0220
-   :page: 213
-
-.. picture:: 0220.g1.png
-   :alt: Archival folio 0220 g1
-
-.. picture:: 0220.g1.svg
-   :alt: Completing-the-square rectangle io (ik + mo)
-
-.. picture:: 0220.g2.png
-   :alt: Archival folio 0220 g2
-
-.. picture:: 0220.g2.svg
-   :alt: Equilateral triangle abg with inscribed rectangle cdef and hikl
-
-.. picture:: 0220.g3.png
-   :alt: Archival folio 0220 g3
-
-.. picture:: 0220.g3.svg
-   :alt: Equilateral triangle abg with inscribed rectangle and altitude
-
-pro quadrato .cm. .25., et radix .500.; quorum quadruplum, quod est .100., et radix .8000. est quadratum dyametri circulj contencti á penthagono .abcde. Et si uolueris ex quadrato dyametri continentis penthagonum,
+quod est 1/4 dyametri eius .50., et radix .500., prohice ex eo quadratum .ac., quod est .25., remanebunt pro quadrato .cm. .25., et radix .500.; quorum quadruplum, quod est .100., et radix .8000. est quadratum dyametri circulj contencti á penthagono .abcde. Et si uolueris ex quadrato dyametri continentis penthagonum,
 quod est .20., et radix .8000. penthagoni, remanebunt similiter .100., et radix .8000. pro quadrato quesiti dyametri. Quia quadratum omnis dyametri circulj continentis figuram equilateram et equiangulam equatur quadrato lateris ipsius figurę:
 et quadrato dyametri circulj contencti ab ipsa figura. Et ad hoc demonstrandum adiaceat circulus .abc.; et in ipso scribatur triangulus .abc. equilaterus et equiangulus; et á centro .d. protrahantur recte .da. db. dc.;
 et diuidantur latera trianguli in duo equa in punctis .e.f.g.; et producantur á centro recte .de.df.dg.; et erit unaqueque ipsarum cathetus super latera trianguli .abc., et equabuntur sibi inuicem;
@@ -287,30 +204,28 @@ quod est ut multiplices illud in radicem .3.: ergo multiplica totum quod habes i
 dimidia igitur radicem .3. censuum, et exibit radix 3/4; quam duc in se, et proueniunt 3/4; quos adde ad radicem .300., erunt 3/4, et radix .300.; quorum accipe radicem, et prohice 3/4,
 et residuum est linea .ad., que est perpendicularis trianguli .abg.; et hoc est quod uoluimus exponere.
 
-In quadrato quidem equilatero et equiangulo .abgd., cuius unumquodque latus est .10., protractum est penthagonum .acefh. equilaterum. Volo scire longitudinem uniuscuiusque lateris penthagoni. Ponam pro uno quoque ipsorum rem, remanebit unaqueque
+.. picture:: 0220.g1.svg
+   :alt: Completing-the-square rectangle io (ik + mo)
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0221
-   :page: 214
+.. picture:: 0220.g2.svg
+   :alt: Equilateral triangle abg with inscribed rectangle cdef and hikl
 
-.. picture:: 0221.g1.png
-   :alt: Archival folio 0221 g1
+.. picture:: 0220.g3.svg
+   :alt: Equilateral triangle abg with inscribed rectangle and altitude
 
-.. picture:: 0221.g1.svg
-   :alt: Equilateral triangle abg with inscribed rectangle
-
-.. picture:: 0221.g2.png
-   :alt: Archival folio 0221 g2
-
-.. picture:: 0221.g2.svg
-   :alt: Equilateral triangle abg with inscribed rectangles cdef and hikl
-
-rectarum .hd. et .cb. 10., minus re: et quia latera .ce. et .hf. sunt equalia, erunt quadrata linearum .cb. et .be. equalia quadratis linearum .hd. et .df. Sed .cb. equalis est .hd.,
+In quadrato quidem equilatero et equiangulo .abgd., cuius unumquodque latus est .10., protractum est penthagonum .acefh. equilaterum. Volo scire longitudinem uniuscuiusque lateris penthagoni. Ponam pro uno quoque ipsorum rem, remanebit unaqueque rectarum .hd. et .cb. 10., minus re: et quia latera .ce. et .hf. sunt equalia, erunt quadrata linearum .cb. et .be. equalia quadratis linearum .hd. et .df. Sed .cb. equalis est .hd.,
 remanebit .be. equalis .fd.; relique .eg. et .gf. sibi inuicem equales erunt, cum latera .bg. et .gd. sunt equalia; et quia .ef. est res; si ducatur in se, producit censum. Vnde unaqueque rectarum .eg. et .gf. est radix 1/2 census;
 remanet ergo pro .df. 10. minus radice medietatis census; ducamus eam in se, uenient .100. et 1/2 census minus radice .200. censuum: et duc etiam .dh. in se, que est .10. minus re,
 uenient .100. et census minus .20. rebus; aggrega hec omnia, et erunt 200 et census 1/2 1., minus 20. rebus, et minus radice .200. censuum, que equantur censui, scilicet quadrato lineę .hf.:
 adde utrique parti .20. res, et radicem .200. censuum; et abice ab utraque parte censuum, remanebunt .200. et 1/2 census equales 20. rebus, et radici .200. censuum: reduc hec omnia ad censum,
 quod est ut duplices omnia que habes, et erunt census et 400. equales 40 rebus, et radici .800. censuum: dimidia ergo radices, que sunt .20., et radix .200.; et duc eas in se,
 uenient .600., et radix .320000.; de quibus abice .400., remanebunt .200., et radix 320000; quorum radicem extrahe de .20., et de radice .200., residuum erit res, scilicet latus penthagoni.
+
+.. picture:: 0221.g1.svg
+   :alt: Equilateral triangle abg with inscribed rectangle
+
+.. picture:: 0221.g2.svg
+   :alt: Equilateral triangle abg with inscribed rectangles cdef and hikl
 
 Penthagoni equilateri et equianguli mensura est .50. dragme, quantum est quodlibet latus eius: pro ipso quidem penthagono ponam penthagonum .abgde., et .c. centrum circulj circundantis penthagonum; et protraham ab ipso centro lineas .ca. cb. cg. cd. ce.,
 et erit totus penthagonus .abgde. diuisus in quinque triangulis equalibus: ex quibus unus est triangulus .ace., cuius mensura est .10. Et iam scis quod quando latus penthagoni est .10., quod quadratum dyametri circulj circundantis ipsum penthagonum est .200., et radix .8000.
@@ -324,23 +239,11 @@ Reduc totum quod habes ad censum census; et est ut ducas totum quod habes in .5.
 Et si dicemus tibi: mensura decagoni equilateri et equianguli est .100., quanta est longitudo cuiuslibet lateris. Intelligamus, lineam .bg. esse unum ex lateribus ipsius decagoni, et .a. centrum circulj circundantis ipsum.
 Quare unaqueque linearum .ab. et .ag. est semidyameter ipsius circulj; et est triangulus .abg. 10.; quia est 1/10 totius decagoni.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0222
-   :page: 215
-
-.. picture:: 0222.g1.png
-   :alt: Archival folio 0222 g1
-
 .. picture:: 0222.g1.svg
    :alt: Equilateral triangle abg with inscribed rectangle cbef
 
-.. picture:: 0222.g2.png
-   :alt: Archival folio 0222 g2
-
 .. picture:: 0222.g2.svg
    :alt: Equilateral triangle abg with inscribed rectangle cbef and altitudes
-
-.. picture:: 0222.g3.png
-   :alt: Archival folio 0222 g3
 
 .. picture:: 0222.g3.svg
    :alt: Equilateral triangle abg with inscribed quadrilateral adcf
@@ -356,7 +259,6 @@ Potes etiam lineam .ab., cum sit latus exagoni, aliter inuenire, uidelicet cum d
 et latus decagonicum est linea .bg.: unde si ab .ab. abscidamus equalem lineę .bd., que sit linea .eb., erit quadratum lineę .ae. quincuplum quadrati lineę .eb., ut in eodem Evclide habetur.
 Sed quadratum lineę .eb. est 1/4 census, cum sit 1/2 rei; quia ponimus lineam .bg. rem; ergo quadratum lineę .ae. erit census 1/4 1.: et sic tota linea .ab. erit 1/2 rei, et radix census 1/4 1, ut superius inuenctum est.
 
-
 Et si dicemus tibi: penthagoni .abgde. mensura trianguli .agd. est .10.; et uis scire quanta est longitudo lineę .gd., que est unum ex lateribus penthagoni; quam pone rem;
 et quia linea .ag. est corda anguli penthagonici, scilicet lineę .gd., est corda anguli decagonici. Vnde si á linea .ag. abscidamus lineam .gz. equalem lineę .gd., erit proportio .ag. ad .gz. sicut .gz. ad .za.;
 et si diuiserimus .gz. in duo equa in puncto .i., erit quadratum lineę .ai. quincuplum quadrati lineę .gi.; et est .gi. medietas rei, et quadratum eius 1/4 census: quare linea .ai. erit radix .5. quarturum census,
@@ -366,24 +268,7 @@ Quare radix radicis huius census est latus .gd., quod posuimus esse rem.
 
 Et si dicemus: mensuram trianguli .abe., qui est ex penthagono .abgde. est .10., quanta est longitudo lineę .be.
 Pone rem lineam .be., que est subtendens angulum penthagoni; et protrahe cathetum .az., que diuidit lineam .be. in duo equa; et quando linea .be. diuiditur media et extrema proportione,
-maior eius pars est equalis lateri penthagonico, ut in Evclide habetur: in quo etiam inuenitur quod quando linea aliqua media et extrema proportione diuiditur, et additur maiori parti medietatem lineę
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0223
-   :page: 216
-
-.. picture:: 0223.g1.png
-   :alt: Archival folio 0223 g1
-
-.. picture:: 0223.g1.svg
-   :alt: Equilateral triangle abc with inscribed square defg
-
-.. picture:: 0223.g2.png
-   :alt: Archival folio 0223 g2
-
-.. picture:: 0223.g2.svg
-   :alt: Equilateral triangle abc with inscribed pentagon adefg
-
-diuise, quadratum additę lineę erit quincuplum quadrati medietatis ipsius diuisę lineę:
+maior eius pars est equalis lateri penthagonico, ut in Evclide habetur: in quo etiam inuenitur quod quando linea aliqua media et extrema proportione diuiditur, et additur maiori parti medietatem lineę diuise, quadratum additę lineę erit quincuplum quadrati medietatis ipsius diuisę lineę:
 et quia quando linea .be. diuisa est media et extrema proportione, maior eius pars est linea .ab., que est latus penthagonicum; si ei adiungatur linea .bz., que est medietas lineę .be.;
 itaque ex utraque fiat una linea; erit quadratum ipsius lineę coniunctę ex .ab. et .bz. quincuplum quadrati lineę .ze.; et .ze. est 1/2 rei, et quadratum eius 1/4 census lineę coniunctę ex .ab. et .bz.
 Vnde si ex radice ipsius auferatur linea .bz., remanebit pro linea .ab. radix census 1/4 1. minus 1/2 rei: quam duc in se, uenient census 1/2 1. minus radice census census 1/4 1.:
@@ -392,6 +277,11 @@ quod multiplica per quadratum lineę .bz., quod est 1/4 census, uenient 5/16 cen
 multiplica quidem hec omnia per 1/5 3., ueniet census census minus radice 4/5 census census census census, qui equantur .320. dragmis: redige hec omnia ad censum census;
 quod est ut multiplices totum quod habes per .5., et per radicem de .20., ueniet census census equalis dragmis .1600., et radici .2048000., quorum radix erit quadratum lineę .be.
 
+.. picture:: 0223.g1.svg
+   :alt: Equilateral triangle abc with inscribed square defg
+
+.. picture:: 0223.g2.svg
+   :alt: Equilateral triangle abc with inscribed pentagon adefg
 
 Et si dicemus tibi decagoni .abgdeihtc. equilateri et equianguli mensuram trianguli .cth. est .10. ex numero, quanta est linea .ch., que est corda 2/5 circundantis ipsum decagonum.
 Esto centrum ipsius circulj .m.; et ducatur linea .tm., que diuidit lineam .ch. in duo equa in puncto .l.; et ponam .ch. rem; et quando .ch. est res; ergo eius quadratum est census,
@@ -403,17 +293,10 @@ scilicet in 1/4 census, ueniet 1/16 census census, et radix 1/320 census census 
 quod est ut multiplices illud per .16.; et propter hoc multiplica omnia que habes per .16., et erit census census minus radice 4/5 census census census census equalis .1600. dragmis.
 Reduc ergo hec omnia ad censum census; quod est ut multiplices omnia que habes per .5., et per radicem de .20., deueniet census census equalis 8000, et radici 51200000, quorum radix radicis est linea .ch.; et hoc uolui inuenire.
 
-
 .. rubric:: *Expliciunt questiones geometricales: et incipiunt questiones, quorum solutiones non sunt terminate, hoc est quod non cadunt ad unum terminum tantum, sed ad plures.*
 
-
 Vt est ista in qua proponitur inuenire aliquis quadratus numerus, cui si addatur .5., proueniat inde quadratus numerus; et hoc potest fieri multipliciter.
-Pones pro radice maioris numeri rem, et aliquot dragmas; que cum in se multiplicate fuerint, faciant minorem numerum quam .5.; et sit dragma: et multiplicentur res et dragme
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0224
-   :page: 217
-
-in se, ueniet census, et 2 res, et dragma una, que equantur censui, et 5. dragmis:
+Pones pro radice maioris numeri rem, et aliquot dragmas; que cum in se multiplicate fuerint, faciant minorem numerum quam .5.; et sit dragma: et multiplicentur res et dragme in se, ueniet census, et 2 res, et dragma una, que equantur censui, et 5. dragmis:
 abice ab utraque parte censum, et dragmam, remanebunt .2. res equales .4. dragmis; ergo res est .2. dragmarum; et quadratum eius est .4. quesitus numerus: cui si addatur .5., ueniet .9.;
 qui numerus quadratus est; et radix eius est .3. Et si ponamus cum re dragmas duas, multiplicemus ea in se, exibit census, et .4. res, et .4. dragme equales censui, et .5. dragmis:
 proiciamus ab utraque parte censum, et .4., remanebunt .4. res equales uni dragme; quare res est 1/4 dragmę; qua in se multiplicata facit 1/16 unius dragmę pro quesito numero: cui si addantur .5., uenient 1/16 5.;
@@ -432,17 +315,8 @@ nimirum in quadratum numerum .529. ueniemus: et quia ita est, si diuiserimus utr
 et erit unus ipsorum quadratorum 7/9 53., et alter 7/9 58.: et si uis habere radices eorum, diuide radicem de .9., uenient 1/3 7. Similiter si multiplicauerimus .5. per aliquem
 quadratum parem in duas, uel in quatuor, uel in plures partes, ita quod unaqueque pars sit impar; et iaceant ipse partes impares in ordine imparium numerorum, poterimus ad solutionem suprascriptę questionis deuenire. Verbi gratia: multiplicemus .5.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0225
-   :page: 218
-
-.. picture:: 0225.g1.png
-   :alt: Archival folio 0225 g1
-
 .. picture:: 0225.g1.svg
    :alt: Equilateral triangle abc with inscribed square and altitude
-
-.. picture:: 0225.g2.png
-   :alt: Archival folio 0225 g2
 
 .. picture:: 0225.g2.svg
    :alt: Equilateral triangle abc with inscribed pentagon
@@ -463,18 +337,7 @@ ergo .10., et radix 3/16 census census equatur radici .1875. Unde si ab utraque 
 quod est ut multiplices omnia que habes per radicem de 1/3 5., quia cum multiplicetur radix 3/16 census census per radicem de 1/3 5., prouenit radix 16/16 census census, hoc est radix census census;
 et radix census census est census: et si multiplicabis radicem de 1875. per radicem de 1/3 5., ueniet radix .10000, que est .100.; et cum multiplicetur radix de 1/3 5 per 10., prouenit radix de 1/3 533.;
 ergo census hoc quadratum linee .de. est .100. minus radice de 1/3 533., quorum radix est linea .de.; et hoc uolui inuenire. Et quia triangulus .ade. est equalium laterum, erit et quadratum lateris .ad. similiter .100. minus radice 1/3 533.
-Unde si si (sic) radix eorum auferatur de .10., remanebunt pro linea .db. 10. minus radice differentię,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0226
-   :page: 219
-
-.. picture:: 0226.g1.png
-   :alt: Archival folio 0226 g1
-
-.. picture:: 0226.g1.svg
-   :alt: Tall rectangle for Flos cubic x^3 + 2x^2 + 10x = 20
-
-que est inter radicem de 1/3 533., et 100. dragmas:
+Unde si si (sic) radix eorum auferatur de .10., remanebunt pro linea .db. 10. minus radice differentię, que est inter radicem de 1/3 533., et 100. dragmas:
 et si á puncto .d. protrahatur cathetus .dh.; et uis inuenire longitudinem eius, pone ipsum rem, et accipe medietatem laterum .de. et .bc., et multiplica eam in rem; et que prouenerint, equabantur .10.,
 hoc est quadrilatero .dbce. Verbi gratia: quadratum lateris .de. est .100. minus radice 1/3 533.; quare quadratum medietatis lineę .de. est 25 minus radice 1/3 33.;
 ergo medietas lineę .de. est radix accepta sui quadrati; et medietas lateris .bc. est .5.; et sic pro medietate laterum .de. et .bc. habentur .25. minus radice 1/3 33., accepta eorum radice, et 5. dragmis;
@@ -494,18 +357,7 @@ diuidamus itaque eam in duo equa ad punctum .p., et erit .tp. 150., minus radice
 Vnde si ex quadrato lineę .tp. auferatur superficies, que fit ex .tk. in .km., hoc est ex .lk. in .km., remanebit quadratum lineę .kp. Quare multiplicemus .tp., hoc est .150. minus radice .300. in se,
 uenient 22800. minus radice 6750000.; de quibus auferamus id quod prouenit ex .lk. in .km., quod est .300., remanebunt .22500. minus radice de 6750000. pro quadrato lineę .pk.;
 quorum radix si auferatur ex .tp., remanebit pro quantitate census .tk. 150. minus radice .300., et minus radice differentię, que est inter radicem .6750000., et dragmas .22500.;
-et hoc quod remanet, quod est census
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0227
-   :page: 220
-
-.. picture:: 0227.g1.png
-   :alt: Archival folio 0227 g1
-
-.. picture:: 0227.g1.svg
-   :alt: Geometric diagram on folio 0227
-
-.tk., est secundum propinquitatem circa 1/5 1; cuius radix, que est circa 1/12 1., est cathetus quesita .dh.; et hoc uolui demonstrare.
+et hoc quod remanet, quod est census .tk., est secundum propinquitatem circa 1/5 1; cuius radix, que est circa 1/12 1., est cathetus quesita .dh.; et hoc uolui demonstrare.
 Et si dicetur: in triangulo .abg., cuius unumquodque latus est .10., protractum est quadrilaterum oblongum et rectorum angulorum .cdef., et quadrilaterum .h.i.k.l., quod est similiter oblongum et rectiangulum;
 et est .10. mensura uniuscuiusque quadrilateri; et queritur quanta est longitudo laterum .cf. et .hl., que sunt sibi inuicem equidistantia, nec non et lateris .bg.; protraham primum perpendicularem .am. no.,
 et pro utroque laterum .cf. et .hl. ponam radicem rei; et erit unaqueque perpendicularium .am. et .an. radix 3/4 rei;
@@ -524,24 +376,7 @@ ita quadratum lineę .bo. ad quadratum lineę .oa. Sed quadratum lineę .bo. est
 ergo unaqueque rectarum .bi. et .kg. est radix 1/3 rei; quibus extractis ex tota .bg., que est .10., remanebit linea .ik. 10. minus duabus radicibus 1/3 dragmę, que sunt radix de 1/3 1.:
 multiplicemus ergo lineam .hi. in lineam .ik., scilicet radicem rei in .10. minus radice 1/3 1., ueniet radix .100. rerum minus radice census 1/3 1., que equantur .10.
 Similiter quia est sicut .bo. ad .oa., ita .hd. ad .dc., et .el. ad .ef. Quare unaqueque rectarum .bd. et .eg. est radix 1/3;
-quibus extractis ex .bg., remanebit .de. 10. minus radice 1/3 1.: unde cum multiplicauerimus .cd., que est radix rei, in .de., ueniet
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0228
-   :page: 221
-
-.. picture:: 0228.g1.png
-   :alt: Archival folio 0228 g1
-
-.. picture:: 0228.g1.svg
-   :alt: Geometric diagram on folio 0228 (top)
-
-.. picture:: 0228.g2.png
-   :alt: Archival folio 0228 g2
-
-.. picture:: 0228.g2.svg
-   :alt: Geometric diagram on folio 0228 (bottom)
-
-similiter radix .100. rerum minus radice census 1/3 1., quod erat .10. similiter: vnde si utrique parti addatur radix census 1/3 1., erit .10., et radix census 1/3 1. equales radici .100. rerum: multiplica itaque .10.,
+quibus extractis ex .bg., remanebit .de. 10. minus radice 1/3 1.: unde cum multiplicauerimus .cd., que est radix rei, in .de., ueniet similiter radix .100. rerum minus radice census 1/3 1., quod erat .10. similiter: vnde si utrique parti addatur radix census 1/3 1., erit .10., et radix census 1/3 1. equales radici .100. rerum: multiplica itaque .10.,
 et radicem census 1/3 1. in se, erunt .100., et census 1/3 1., et radix censuum 1/3 533., que equantur .100. rebus, scilicet multiplicationi radicis .100. rerum in se. Reduc modo omnia que habes ad censum, quod est ut ducas
 omnia que habes in 3/4 dragme, uenient census, et 75, et radix .300. censuum equales .75. rebus: abice itaque ab utraque parte radicem .300. censuum, remanebunt census, et .75. dragme, que equantur .75. rebus, diminuta ex eis radice .300. censuum:
 multiplica medietatem radicum in se, que sunt 1/2 37. minus radice .75., uenient 1/4 1481., diminutis inde .75. radicibus de 75.; de quibus tolle .75., que sunt cum censu, remanebunt 1/4 1406. minus radice 481875; quarum radicem abice
@@ -557,18 +392,7 @@ erit quadratum catheti .an.; quorum radix si auferatur ex .ac., remanebit pro li
 .cfe. rectos; et sit mensura ipsius quadrilateri .10.; et uolo scire quantitatem lateris .fe. protraham primum in triangulo .abg. cathetos .ah.: et .ci., et erunt trianguli .bic. et .gef. similes triangulo .ahb. Quare erit sicut quadratum
 lateris .bh. ad quadratum lateris .ha., ita quadratum lateris .bi. ad quadratum lateris .ic., et quadratum lateris .ge. ad quadratum lateris .ef. Est enim quadratum lateris .bh. tertia pars ex quadrato lateris .ha.; erit ergo quadratum
 lateris .bi. 1/3 ex quadrato .ic.; et quadratum lateris .ge. ex quadrato lateris .ef. erit similiter 1/3: et quia mensura quadranguli .cbef. colligitur ex multiplicatione .ef. in medietatem laterum .cf. et .be.,
-ponam latus .ef. radicem rei; quare .eg. erit una radix 1/3 rei; qua subtracta ex tota linea .bg., remanebit
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0229
-   :page: 222
-
-.. picture:: 0229.g1.png
-   :alt: Archival folio 0229 g1
-
-.. picture:: 0229.g1.svg
-   :alt: Geometric diagram on folio 0229
-
-pro linea .be. 10. minus radice 1/3 rei: et quia anguli .cfe. et .feb. sunt recti, erit linea .cf. equidistans lineę .be.: sunt enim .ci. et .fe. sibi inuicem equidistantes; quare .cf. et .ie.
+ponam latus .ef. radicem rei; quare .eg. erit una radix 1/3 rei; qua subtracta ex tota linea .bg., remanebit pro linea .be. 10. minus radice 1/3 rei: et quia anguli .cfe. et .feb. sunt recti, erit linea .cf. equidistans lineę .be.: sunt enim .ci. et .fe. sibi inuicem equidistantes; quare .cf. et .ie.
 sibi inuicem sunt equales, nec non et recta .ei. recte .fe. equalis est: vnde si tollatur .cf., scilicet .ie., ex tota .bg., que est .10., remanebunt pro linea .cf. 10. minus duabus radicibus 1/3 rei;
 quibus additis cum mensura lateris .be., que est .10. minus radice 1/3 rei, egredientur .20., diminutis tribus radicibus 1/3 rei, pro quantitate laterum .cf. et .be.; quorum medietatem, que est .10. minus radice 3/4 rei,
 si multiplicauerimus in lineam .fe., que est radix rei, ueniet radix .100. rerum minus radice 3/4 census, que equantur .10.: adde utrique parti radicem census 3/4, et erunt .10. dragme, et radix 3/4 census,
@@ -588,17 +412,23 @@ Aliter quia quadratum lineę .eg. est 1/3 quadrati lineę .ef.; et quadratum lin
 et de radicibus suprascriptis, et habebis pro quadrato lineę .eg. 2/9 22. minus radice 22/27 14., et miuus radice differentię, que est inter 1/9 radicis de 10/27 2370370 et 1/9 de 4/9 4444.,
 hoc est inter radicem 13472 9263 et 67/81 493.: et cum ex his acceperis radicem, habebis .3990. pro linea .eg. circa minuta .38., et secunda .27., et tertia .42.:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0230
-   :page: 223
+.. picture:: 0226.g1.svg
+   :alt: Tall rectangle for Flos cubic x^3 + 2x^2 + 10x = 20
 
-.. picture:: 0230.g1.png
-   :alt: Archival folio 0230 g1
+.. picture:: 0227.g1.svg
+   :alt: Geometric diagram on folio 0227
+
+.. picture:: 0228.g1.svg
+   :alt: Geometric diagram on folio 0228 (top)
+
+.. picture:: 0228.g2.svg
+   :alt: Geometric diagram on folio 0228 (bottom)
+
+.. picture:: 0229.g1.svg
+   :alt: Geometric diagram on folio 0229
 
 .. picture:: 0230.g1.svg
    :alt: Geometric diagram on folio 0230 (top)
-
-.. picture:: 0230.g2.png
-   :alt: Archival folio 0230 g2
 
 .. picture:: 0230.g2.svg
    :alt: Geometric diagram on folio 0230 (bottom)
@@ -620,18 +450,7 @@ que ducam in se, uenient .100., et res minus radice 400 rerum pro quadrato line�
 et rei minus radice .400. rerum: tolle ab utraque parte rem, et 1/3 rei, et adde utrique parti radicem .400. rerum, et erunt 100 minus 1/3 rei equales radici .400. rerum: multiplica unumquodque latus in se,
 erunt .10000, et 1/9 census minus rebus 2/3 66. equales .400. rebus: adde utrique parti res 2/3 66., et multiplica per .9. omnia que habes, ueniet census, et 90000. dragme equales rebus .4200.:
 dimidia ergo res, erunt .2100.; que multiplica in se, erunt .4410000.; de quibus abice .90000., remanebunt .4320000.; quorum radicem, que est .2078., et minuta .27., et secunda .40. parum minus extrahe de .2100., remanebunt
-parum plus de .21., et minutis .32., et secundis .20. pro quantitate rei, hoc est pro quadratu
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0231
-   :page: 224
-
-.. picture:: 0231.g1.png
-   :alt: Archival folio 0231 g1
-
-.. picture:: 0231.g1.svg
-   :alt: Geometric diagram on folio 0231
-
-.de.; quorum radix, que est circa .4., et minuta .38., et secunda et tertia est unumquodque laterum ipsius quadrati. Et est etiam secundum hoc in triangulo .abc. equilatero, cuius unum constitutum penthagonum equilaterum .adefg., cuius unumquodque latus, per ea que diximus,
+parum plus de .21., et minutis .32., et secundis .20. pro quantitate rei, hoc est pro quadratu .de.; quorum radix, que est circa .4., et minuta .38., et secunda et tertia est unumquodque laterum ipsius quadrati. Et est etiam secundum hoc in triangulo .abc. equilatero, cuius unum constitutum penthagonum equilaterum .adefg., cuius unumquodque latus, per ea que diximus,
 erit notum. Aliter protraham cathetum .ai., et ducam .ai. in .bi., hoc est radicem de .75. in .5., ueniet radix .1875. dragmarum pro area totius trianguli .abc. Deinde ducam .de., scilicet radicem rei, in .be.,
 hoc est in radicem 1/3 rei, exibit radix 1/3 census pro area triangulorum .deb. et .gfc.: et ducam etiam .de. in se, et ueniet res pro area quadrati .defg. Et ducam rursus .ad. in se, et ueniet res;
 de qua tollam quadratum lineę .dh., quod 1/4 rei est, remanebunt 3/4 rei pro quadrato catheti .ah.: et ducam .ah. in .dh., et ueniet radix 3/16 census pro area trianguli .adg.: deinde addam radicem 3/16 census cum radice 1/3 census;
@@ -649,18 +468,17 @@ et uenient census, et radix .17280000. equales 90000. dragmis: dimidia ergo radi
 de quarum radice, que est .2100., abice radicem de 4320000., que est .2078., et minuta .27., et secunda .40., et tertia, secundum propinquitatem, remanebunt .21., et minuta .32., et secunda .20.,
 et tertia pro quantitate rei; quorum radix, ut supra diximus, est unumquodque ex lateribus penthaguni .adefg., siue quadrati .defg.; et hoc uolui demonstrare.
 
+.. picture:: 0231.g1.svg
+   :alt: Geometric diagram on folio 0231
+
 .. qed::
 
    Explicit etc.
-
 
 ----
 
 .. _dist-08-flos-la:
 .. _unit-5-flos-la:
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0234
-   :page: 227
 
 Flos super Solutionibus Quarundam Questionum (1225)
 ---------------------------------------------------
@@ -686,12 +504,6 @@ qui numerus est quadratus. Cuius radix est quatuor et una duodemima. Item si auf
 Cuius radix est duo et tertia et quarta unius. Et cum diutius cogitassem unde oriebatur predictę questionis solutio, inueni ipsam habere originem ex multis accidentibus, que accidunt quadratis numeris, et inter quadratos numeros: 
 quare hinc sumens materiam, libellum incepi componere ad uestrę maiestatis celsitudinis gloriam; quem libellum quadratorum intitulaui, in quo continebuntur rationes et probationes, geometrice solutiones questionis predictę, et multarum aliarum questionum solutiones, quem habere poterit uestra immensitas, si celsitudini uestre placuerit.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0235
-   :page: 228
-
-.. picture:: 0235.g1.png
-   :alt: Archival folio 0235 g1
-
 .. picture:: 0235.g1.svg
    :alt: Flos cubic proof rectangle at=20 (a, e, b, d)
 
@@ -713,22 +525,14 @@ Rursus recte .ez. aplicetur palilogramum (sic) orthogonium .iz. equale duobus qu
 Quare indirecto est linea .be. linee .ba. Similiter demonstrabitur indirecto esse linea .ei. linee .eb. Quare tota .ai. linea recta est et continua. Similiter et linea .dt. est recta; paralilogramum ergo est superficies .at., 
 et est orthogonium, cum omnes anguli ipsius sint recti. Et est .x. una queque linearum .ad. bg. ez. it. Verum quoniam linea .ab. est una ex suprascriptis .x. radicibus, erit superficies .ag. equalis .x. radicibus predictis, cum linea .bg. sit .x. 
 Siquidem et superficies .bz. est equalis cubo, qui fit á radice .ab.; et superficies itaque .et. est equalis duobus quadratis, quorum unusquisque fit ab eadem radice .ab. Ergo tota superficies .at. continetur ex uno cubo 
-et ex duobus quadratis et x radicibus; qui omnes coniuncti esse .xx. proponuntur. Quare superficies .at. est .xx. Et quoniam
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0236
-   :page: 229
-
-.. picture:: 0236.g1.png
-   :alt: Archival folio 0236 g1
-
-.. picture:: 0236.g1.svg
-   :alt: Flos cubic proof rectangle with irrationality segments
-
-unumquodque laterum .ad. et .it. est .x., erit unumquodque laterum .ai. et .dt. duo. Cum superficies .at. sit .xx. Dico primum itaque radicem .ab. esse non posse ex numeris ratiocinatis, neque ex radicibus ratiocinatorum, 
+et ex duobus quadratis et x radicibus; qui omnes coniuncti esse .xx. proponuntur. Quare superficies .at. est .xx. Et quoniam unumquodque laterum .ad. et .it. est .x., erit unumquodque laterum .ai. et .dt. duo. Cum superficies .at. sit .xx. Dico primum itaque radicem .ab. esse non posse ex numeris ratiocinatis, neque ex radicibus ratiocinatorum, 
 uel ex radicibus radicum ratiocinatorum, seu ex sex numeris coniunctorum uel recisorum, aut ex sex numeris residuis suprascriptis, neque ex radicibus coniunctorum uel recisorum. Et si possibile est, esto primum radix .ab. ex numeris, 
 qui sunt ratiocinati longitudine et potentia. Et quoniam tota .ai. est duo, et .ab. minor est quam .ai.; ergo radix .ab. minus est binario. Et quia positum est, ipsam .ab. esse ex numeris ratiocinatis; 
 aut enim est integer numerus .ab. aut fractus: esto prius integer, si est possibile. Et quoniam nullus numerus integer est minor binario nisi unitas, erit ergo radix .ab. unum. Quare superficies .bd. erit .x.; 
 et cubus, qui fit ab unitate .ab., scilicet superficies .dz. erit unum. Item et duo quadrati, qui sunt ab unitate .ab., scilicet superficies .iz. erit duo: quare tota superficies .at. erit .xiii. tantum; sed superficies .at. est .xx. Non ergo radix .ab. est numerus integer.
+
+.. picture:: 0236.g1.svg
+   :alt: Flos cubic proof rectangle with irrationality segments
 
 Similiter ostendetur quod numerus .ab. non est fractus. Si fractus enim est numerus .ab., cum cubicatur, egrediuntur ex illa cubicatione fractiones et fractiones fractionis et fractiones fractionis fractionis: et cum multiplicatur in se numerus .ab., 
 si est fractus, egreditur ex duplo multiplicationis eius fractio fractionis uel fractiones fractionis. Et cum multiplicatur idem numerus ruptus, scilicet .ab. in .bg., scilicet in .x., egredietur quandoque fractio uel fractiones tantum, 
@@ -741,21 +545,13 @@ et in numero .bz. sint fractiones et fractiones fractionis et fractiones fractio
 Ostendam rursus impossibile esse quod numerus .ab. sit radix alicuius numeri ratiocinati. 
 Ducatur quidem .ab. in se, et proueniat numerus .bk.; et ex .bk. in .ba. prouenit superficies rectiangula .ak.; que superficies est equalis cubo, qui fit à numero .ab. Quare superficies .ka. equalis est superficiei .bz. 
 Equalium uero et unum uni equalem habentium angulum parallilogramorum contrarie potiuntur latera, que circa equales angulos subtenduntur, ut in .vi.ᵗᵒ Euclidis reperitur. Ergo est sicut .gb. ad .bk., ita .ab. ad .bc. Et cum quatuor quidem quantitates proportionales sunt, 
-fueritque sicut prima ad secundam, ita tertia ad quartam; et prima fuerit secunde commensurabilis, et tertia quarte commensurabilis erit, ut in .x.° Euclidis reperitur. Est enim recta .ab. radix numeri. Quare quadratus, qui fit ab ea, scilicet numerus .bk., est ratiocinatus; et .gb. est decem, qui est ratiocinatus; ergo primus numerus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0237
-   :page: 230
-
-.. picture:: 0237.g1.png
-   :alt: Archival folio 0237 g1
-
-.. picture:: 0237.g1.svg
-   :alt: Flos cubic proof rectangle (fol. 3 verso)
-
-.gb. commensurabilis est secundo .bk. Quare et ab numerus numero be commensurabilis est. Est enim ab radix numeri ratiocinati. Quare et .be. est radix numeri ratiocinati. Et quia .ab. commensurabilis est .be.; 
+fueritque sicut prima ad secundam, ita tertia ad quartam; et prima fuerit secunde commensurabilis, et tertia quarte commensurabilis erit, ut in .x.° Euclidis reperitur. Est enim recta .ab. radix numeri. Quare quadratus, qui fit ab ea, scilicet numerus .bk., est ratiocinatus; et .gb. est decem, qui est ratiocinatus; ergo primus numerus .gb. commensurabilis est secundo .bk. Quare et ab numerus numero be commensurabilis est. Est enim ab radix numeri ratiocinati. Quare et .be. est radix numeri ratiocinati. Et quia .ab. commensurabilis est .be.; 
 erit ergo .ab. toti .ae. commensurabilis. Quare .ae. est radix numeri ratiocinati, et est commensurabilis potentia solum toti .ai. numero, scilicet binario. Quare si a binario .ai. auferatur radix .ae., qui sunt potentia solum ratiocinati, 
 remanebit .ei. abscisio, siue recisum; quod inratiocinatum esse ab Euclide in .x.° demonstratur. Sed quia ex ductu .ab. in se prouenit numerus ratiocinatus, scilicet dimidium superficiei .et.; erit ergo tota superficies .et. ratiocinata, cuius unum latus .ez. 
 est ratiocinatum, quod est decem. Quare latus .ei. est ratiocinatum; quod superius ostensum est esse inratiocinatum. Vnde impossibile est quod radix .ab. sit radix numeri ratiocinati, ut predixi.
+
+.. picture:: 0237.g1.svg
+   :alt: Flos cubic proof rectangle (fol. 3 verso)
 
 Aliter quia linea .ae. est radix numeri ratiocinati, ut ostensum est; et linea .ez. est numerus ratiocinatus, erit superficies .de. radix numeri; et superficies .et. est numerus ratiocinatus. Quare tota superficies .di. constat ex numero in ratiocinato et ratiocinato; 
 quod est inconueniens, cum superficies .di. sit .xx. Amplius dico quod radix .ab. non est radix radicis alicuius numeri; sed si possibile est. Esto .ab. radix radicis alicuius numeri ratiocinati; et ex ductu item .ab. in se proueniat .bk.; 
@@ -767,12 +563,7 @@ ei cui adiacet longitudine. Riti ergo est recta .ei., et incommensurabilis recte
 Quare reliquum .ae. recisum est, hoc est abscisio. Nulla enim abscisio est binomia, ut in eodem .x.° reperitur. Quare cum superius ostensa sit linea .ae. esse bimedialis, que modo inuencta est abscisio; et quia nullum recisum bimediale constat, 
 lineam .ab. non posse esse radicem radicis numeri ratiocinati; quod oportebat ostendere. Ostendam rursus, unam ex predictis radicibus, scilicet lineam .ab., esse non posse aliquam ex lineis compositis uel depositis, nec ex earum radicibus. 
 Sed antequam ad huius rei probationem perueniam, uolo proprietates ipsarum linearum denotare. Per primam quidem ex sex lineis compositis intelligitur compositum ex numero et radice, cuius numeri potentia superhabundat potentiam radicis 
-secundum quantitatem alicuius numeri quadrati: ut si componatur quaternarius cum radice septenarij, potentia quaternarij est .xvi., et potentia radicis de .vij. est .vij.; et sic potentia quaternarij addit .viiii. super potentia radicis de .vij.; qui nouenarius quadratus est, et eius radix
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0238
-   :page: 231
-
-est .IIII. Per secundam uero intelligitur compositio radicis et numeri, cuius radicis quadratus potest super quadratum ipsius numeri secundum quantitatem alicuius numeri habentis proportionem ad quadratum ipsius radicis,
+secundum quantitatem alicuius numeri quadrati: ut si componatur quaternarius cum radice septenarij, potentia quaternarij est .xvi., et potentia radicis de .vij. est .vij.; et sic potentia quaternarij addit .viiii. super potentia radicis de .vij.; qui nouenarius quadratus est, et eius radix est .IIII. Per secundam uero intelligitur compositio radicis et numeri, cuius radicis quadratus potest super quadratum ipsius numeri secundum quantitatem alicuius numeri habentis proportionem ad quadratum ipsius radicis,
 eam quam habet quadratus numerus ad quadratum numerum: ut si maius nomen sit radix de .CXII., minus sit .VII., tunc residuum quod est á quadrato septenarij, scilicet á XLVIIII. in .CXII.,
 idest LXIII., habet proportionem ad .CXII., sicut quadratus numerus .VIIII. ad quadratum numerum .XVI. Per tertiam quoque intelligitur compositio duarum radicum diuersorum numerorum non habentium proportionem adinuicem sicut quadratus numerus ad quadratum numerum;
 et maius nomen potest plus minore, quod a commensurabili sibi longitudine, hoc est quod differentia, que est inter utrumque quadratum ipsarum radicum, habeat proportionem ad quadratum maioris radicis, sicuti quadratus numerus ad quadratum numerum:
@@ -788,22 +579,14 @@ numerum continentibus: hoc est cum multiplicatur una earum in aliam, prouenit in
 radix radicis de .XVI., scilicet II. Tertij autem binomij radix est linea, que dicitur bimedialis secunda, que componitur ex duabus radicibus radicis potentia solum commensurabilibus medium, scilicet radicem numeri continentibus:
 hoc est cum multiplicatur una earum in aliam, id quod prouenit, est radix numeri non quadrati: ut si prima fuerit radix radicis .XII. Secunda radix radicis trium, ex quarum multiplicatione surgit
 in radicem sexnarij, scilicet in radicem radicis de .XXXVI. Quarti quoque binomij radix est linea, que dicitur maior, que componitur ex duabus lineis potentia incommensurabilibus, quarum quadrati insimul coniuncti
-faciunt numerum ratiocinatum; et ex multiplicatione unius in aliam prouenit numerus inratiocinatus, scilicet radix numeri. Vt si prima fuerit radix de .IIII. et ex radice de .XIII., et alia fuerit radix de .IIII. minus radice de XIII. Quinti siquidem binomij radix
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0239
-   :page: 232
-
-.. picture:: 0239.g1.png
-   :alt: Archival folio 0239 g1
-
-.. picture:: 0239.g1.svg
-   :alt: Flos cubic proof rectangle for sixth apotome (fol. 5 recto)
-
-est linea, que dicitur riton et medium potens, hoc est super ratiocinatum et inratiocinatum numerum, que componitur ex duabus lineis potentia incommensurabilibus, quarum quadrati insimul iuncti faciunt radicem numeri;
+faciunt numerum ratiocinatum; et ex multiplicatione unius in aliam prouenit numerus inratiocinatus, scilicet radix numeri. Vt si prima fuerit radix de .IIII. et ex radice de .XIII., et alia fuerit radix de .IIII. minus radice de XIII. Quinti siquidem binomij radix est linea, que dicitur riton et medium potens, hoc est super ratiocinatum et inratiocinatum numerum, que componitur ex duabus lineis potentia incommensurabilibus, quarum quadrati insimul iuncti faciunt radicem numeri;
 et ex multiplicatione unius in aliam prouenit numerus ratiocinatus. Vt si prima fuerit radix radicis de .XX. et ex duobus, et alia fuerit radix de .XX. minus .II. Sexti autem binomij radix est linea,
 que dicitur poteus super duos inratiocinatos numeros, que componitur ex duabus lineis potentia incommensurabilibus, quarum quadrati insimul iuncti faciunt numerum inratiocinatum; et ex multiplicatione unius in aliam surgit similiter numerus inratiocinatus:
 ut si prima fuerit radix radicis de XXIIII. et de radice de .VII., et alia fiat radix radicis de XXIIII. minus radice de .VII., hoc est cum multiplicatur prima ipsarum duarum linearum inse,
 prouenit radix de XXIIII. et radix de .VII.; et cum multiplicatur secunda inse, prouenit radix de XXIIII. minus radice de .VII.
+
+.. picture:: 0239.g1.svg
+   :alt: Flos cubic proof rectangle for sixth apotome (fol. 5 recto)
 
 Similiter .VI. numeri, qui dicuntur recisi seu apothami, immitantur seriem sex binomiorum suprascriptorum ordinate.
 Nam primum recisum constat ex numero minus radice. Secundum ex radice minus numero. Tertium ex radice minus radice. Quartum constat ex nominibus primi. Quintum ex nominibus secundi. Sextum ex nominibus tertij.
@@ -821,18 +604,7 @@ nullam ex predictis numeris posse congrui uni ex .X. radicibus suprascriptis. Ad
 qui componuntur ex numero ratiocinato et radice numeri non quadrati; et diuidatur numerus .ab. in nomina, et sit .bc. numerus, et .ca. sit radix numeri. Et multiplicetur .ba. inse, et proueniat .bk.;
 et ex .ab. in .bk. prouenit superficies .ak., que est equalis superficiei .bz., scilicet cubo, qui fit á linea .ab. Comuniter addatur superficies .db., erit tota superficies .de. equalis superficiei .dk.;
 que superficies continetur ex numero et radice tantum, ut insequentibus demonstratur. Quoniam linea .ba. diuisa in duo in puncto .c., erunt duo quadrati linearum .bc. et .ca. cum duplo .bc. in .ca. equales quadrato totius .ba.
-Quadrati enim .bc. et .ca. sunt ratiocinati, cum .bc. sit numerus, et .ca. sit radix numeri ratiocinati. Quare ipsi duo quadrati sunt numerus qui fit .bf. Ergo ex duplo .bc. in .ca. prouenit .fk., cum .bk. proueniat ex .ba. inse: et quia ex duplo .bc. in .ca. prouenit .fk.; et .bc. est numerus. Est proportio
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0240
-   :page: 233
-
-.. picture:: 0240.g1.png
-   :alt: Archival folio 0240 g1
-
-.. picture:: 0240.g1.svg
-   :alt: Flos cubic proof rectangle (fol. 5 verso)
-
-.fk. ad .ca., sicut numerus ad numerum. Quare commensurabilis est .fk. linee .ca. Diuidatur itaque superficies .dk. in quatuor superficies rectiangulas .go. et .ol. et .do. et .ok.
+Quadrati enim .bc. et .ca. sunt ratiocinati, cum .bc. sit numerus, et .ca. sit radix numeri ratiocinati. Quare ipsi duo quadrati sunt numerus qui fit .bf. Ergo ex duplo .bc. in .ca. prouenit .fk., cum .bk. proueniat ex .ba. inse: et quia ex duplo .bc. in .ca. prouenit .fk.; et .bc. est numerus. Est proportio .fk. ad .ca., sicut numerus ad numerum. Quare commensurabilis est .fk. linee .ca. Diuidatur itaque superficies .dk. in quatuor superficies rectiangulas .go. et .ol. et .do. et .ok.
 Et quia .gb. et .bf. sunt numeri; numerus est ergo tota .gf. Est enim et linea .fo. numerus, cum sit equalis linee .bc. Quare superficies .go. est ratiocinata: et quia .fk.
 est commensurabilis linee .ca.; et linea .op. commensurabilis est linee .ca., cum sit equalis linee .fk. Quare superficies .ol. est ratiocinata. Numerus ergo sunt superficies .go. et .ol.
 Rursus quia numeri sunt .no. et .of.; et .fk. est commensurabilis .ca. Commensurabiles sunt superficies .do. et .ok. Quare superficies .do. et .ok. constant ex radicibus sibi inuicem commensurabilibus,
@@ -847,15 +619,13 @@ cum superficies .di. sit .XX. Non ergo linea .ab. est binomia. Similiter demonst
 ostendetur, tota superficies .di. constare aut ex numero minus radicibus, aut ex radicibus minus numero, ex quibus nunquam poterit .XX. procreari. Dico rursus, lineam .ba. esse non posse ex radicibus binomiorum uel recisorum:
 ostensum est enim, lineam .ab. esse non posse binomium uel recisum. Quare .ab. non erit radix primi binomij uel primi recisi, cum radix primi binomij sit binomium, et radix primi recisi sit recisum.
 
+.. picture:: 0240.g1.svg
+   :alt: Flos cubic proof rectangle (fol. 5 verso)
+
 Sed si possibile est, linea .ba. esto radix secundi binomij. Ergo erit bimedialis prima; cuius nomina sint iterum .bc. et .ca., et proueniat iterum ex ductu .ab. inse numerus .bk., qui est binomium secundum,
 cuius minus nomen sit .bh., quod est numerus. Quare tota .gk. constat ex numero et radice. Ergo cum multiplicatur .gk. in .kl., hoc est in .ba., unde prouenit superficies .de., que est equalis superficiei .dk.,
 tunc multiplicatur numerus et radix in radice numeri et radicis; ex qua multiplicatione prouenit radix numeri et radicis; et fit ipsa multiplicatio sic: multiplicatur tetragonum numeri .gk. in numerum .bk., cuius multiplicationis radix est quesitum.
-Ergo superficies .de. est radix numeri et radicis; et superficies .et. constat constat (*sic*) ex
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0241
-   :page: 234
-
-numero et radice, cum sit duplum numeri .bk. Ergo tota superficies .di. constat ex numero et radice, et ex radice numeri et radices (*sic*); ex quorum coniunctione nunquam poterit numerus ratiocinatus procreari.
+Ergo superficies .de. est radix numeri et radicis; et superficies .et. constat constat (*sic*) ex numero et radice, cum sit duplum numeri .bk. Ergo tota superficies .di. constat ex numero et radice, et ex radice numeri et radices (*sic*); ex quorum coniunctione nunquam poterit numerus ratiocinatus procreari.
 
 Quare impossibile est, .ab. linea esse radix secundi binomij; nec etiam erit quarti uel quinti binomij; quod eisdem demonstrationibus demonstratur, cum ipsa binomia constent similiter ex numero et radice.
 

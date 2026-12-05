@@ -1,0 +1,49 @@
+:folio: 0119
+:page: 112
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+----
+
+.. _dist-04-centroid-la:
+.. _unit-3-centroid-la:
+
+Preparatoria de Concursu Mediarum et Divisio Inter Tres Consortes
+-----------------------------------------------------------------
+
+*Versio Anglica*: :ref:`Concurrency of Medians & Centroid Division (pp. 112–120) <dist-04-centroid-en>` · *Commentarius*: :ref:`Notae ad Centrum Gravitatis D <dist-04-s2-notes>`
+
+.. picture:: /_static/figures/division_medians_centroid.svg
+   :alt: Concursus Trium Linearum Mediarum in Puncto D et Divisio Inter Tres Consortes
+   :caption: Trigonus < A B G > divisus per lineas / A D /, / B D /, / G D / concurrentes in puncto D in tres trigonos equales < D A B >, < D B G > et < D G A >.
+
+.. picture:: 0119.g1.svg
+   :alt: Geometric diagram on folio 0119 (figure 1)
+
+punctus .a. super dimidium .gd.; copulabo siquidem .a. cum .b., et erit trigonum .bgd. in duo trigona equalia diuisum a linea .ba., que sunt .bga. et .bad. super equas bases, et sub altitudine una; 
+uel quia factum ex .bd. in .dg. duplum est facti ex .bd. in .da., duplus est triangulus .bgd. triangulo .bad., cum habeant unum angulum comune. 
+Sed non sit datus punctus super dimidium alicuius laterum, ut in hoc alio trigono .abg., in quo datus sit punctus .d., qui sit propius puncto .b. 
+Diuidam latus .bg. in duo equa super .e., et copulabo rectas .ad. et .ae.; et per punctum .e. protraham lineam .ez. equidistantem linee .ad., et copulabo rectam .dz. 
+Dico quidem, trigonum .abg. in duo equa diuisum esse a linea .dz.; quod sic probatur: in equidistantes quidem .ad. et .ez.; et super basem .ad. sunt trigona .ade. et .adz. sibi inuicem equalia: 
+comuniter addatur ei trigonum .abd., erunt duo trigona .abd. et .adz., hoc est quadrilaterum .abdz. equalia duobus trigonis .abd. et .ade., hoc est trigono .abe. 
+Sed trigonum .abe. dimidium est trigoni .abg.; quare et quadrilaterum .abdz. dimidium est trigonj .abg.; reliquum uero, scilicet trigonum .zdg., est alia medietas trigonj .abg.: 
+diuisum est ergo trigonum .abg. a puncto .d. per lineam .dz. in duas partes equales, ut oportebat facere. Et si secundum numerum punctum .z. inuenire desideras; 
+scias quia que pars est .ed. ex .dg., eadem est .az. ex .ag., cum in trigono .adg. protracta sit .ez. equidistans lateri .ad.: quare multiplicabis .ed. per .ga.; 
+et quod prouenerit diuides per .gd.; et quod exierit, erit .az. Verbi gratia: sit latus .ab. 13, et .bg. .14., et .ga. .15.; quare .ge., uel .eb. est .7.: 
+et sit .de. duarum perticarum; quare .gd. erunt .9.; si multiplicauerimus ergo .ed. in .ga., scilicet .2. per 15., uenient .30; 
+quibus diuisis per .gd., uenient 1/3 3 pro linea .az.; quibus extractis ex .ag., remanent 2/3 11 pro linea .gz.: 
+quare si multiplicauerimus eam per .gd., qui est .9., uenient 105, scilicet dimidium multiplicationis .bg. in .ga.: quare probatur, trigonum .zgd. dimidium esse trigoni .abg., 
+cum utrique eorum comunis sit angulus qui ad .g.: est enim proportio trigoni .abg. ad trigonum .zdg. composita ex duabus proportionibus laterum continentium angulum comunem: 
+hoc est ex ea quam habet .bg. ad .gd., et ex ea quam habet .ag. ad .gz.: quare est sicut factum ex antecedentibus .bg. in .ga. ad factum ex consequentibus .dg. in .gz. 
+ita trigonum .abg. ad trigonum .zdg. Sed factum ex .bg. in .ga. duplum est facti ex .dg. in .gz. Duplum est ergo trigonum .abg. trigono .zdg. 
+Vnde si multiplicauerimus .ag. per dimidium .gb., scilicet .15. per .7., et summam diuiserimus per .gd., scilicet per .9., uenient utique 2/3 11 pro linea .gz., ut superius inuenimus.
+
+.. rubric:: *Preparatoria in diuidendis trigonis per datum punctum infra triangulum.*
+
+**SI** a duobus angulis trigoni super dimidium laterum subtendentium ipsos due recte protrahantur, se se proportionabiliter secabunt, 
+ita quod quelibet portio, que est inter angulum et sectionem sui residui est dupla: et si a reliquo angulo super reliquum latus per punctum sectionis recta trahatur: 
+diuidet utique ipsum latus in duo equa. In trigono quidem .abg. ab angulis .abg. et .bag. super dimidium laterum .ag. et .bg. recte protrahantur .ae. et .bz. se inuicem secantes super punctum .d. 
+Dico quod proportio .ad. ad .de. est sicut proportio .bd. ad .dz.; et quelibet ipsarum sui residui est dupla; quod sic probatur: 
+a puncto quidem .a. equidistantem recte .bg. ducam rectam .ai.; et protraham rectam .bz. donec concurrat cum .ai. in puncto .i.,

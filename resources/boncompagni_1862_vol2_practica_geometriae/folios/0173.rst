@@ -1,0 +1,35 @@
+:folio: 0173
+:page: 166
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0173.g1.svg
+   :alt: Geometric diagram on folio 0173 (figure 1)
+
+.. picture:: 0173.g2.svg
+   :alt: Geometric diagram on folio 0173 (figure 2)
+
+secundum artem operari uolumus, oportebit nos uti arundinum instrumento: sic erigam arundinem orthogonaliter a puncto .b. supra basem .ac., que sit .bm., cuius longitudo sit nota; et aptabo super eam
+arundinem .mn. faciens angulum rectum, qui ad .m.; et ponamus rectam .of. cathetum esse solidi .dhf.; et erit proportio .bm. ad .of., sicut .bn. ad .bf.: ergo si nota erit longitudo recte .bf.,
+et habebitur similiter et cathetum .fo. notum; que etiam omnia ostendamus cum numeris: esto latus .ab. 18; latus quoque .bc. 12; unum quodque laterum .ae. bf. cg. dh. sit 20;
+et uolumus inuenire cathetum .fo.: sit quidem arundo .bm. .4., et arundo .mn. .3.; quare .bn. erit .5.; et copulabo rectam .bo., et erit triangulus .fob. similis triangulo .bmn.;
+quare erit sicut .fb. ad .bn., ita .fo. ad .mb., quadrupla est .fb. ex .bn.; quadrupla ergo erit .fo. ex .mn.; quare .fo. erit .16.; ex ductu .ab. in .bc. proueniunt 216;
+quibus ductis in .fo., scilicet in .16., ueniunt 3456 pro embado solidi .dhf.
+
+**ET** si **SERATILE** aliquod, quod secundum quosdam cunus appellatur, metiri uolumus, basem, que trigona est,
+in eius altitudinem ducemus, secundum quod fit in solidis sex basium: ad cuius rei euidentiam esto cunus .abgdez., cuius basis esto trigonum .abg.; et sint linee .ad. bc. gz. equales sibi inuicem,
+et orthogonaliter erecte supra trigonum .abg.; quare trigonum .dez. trigono .abg. equale, et equidistans est; recta quidem .de. recte .ab. et .dz. ei que est .ag. et .ez. equalis
+est recte .bg.: paralilogramina ergo sunt quadrilatera .ae., et .eg., et .gd. Inueniam quidem aream trigoni .abg., et ipsam multiplicabo per lineam .ad., que est altitudo cuni, et habebo embadum ipsius;
+quod sic probatur: per punctum quidem .a. protraham rectam .ai. equalem, et equidistantem recte (sic) .bg.; et copulabo rectam .ig., et eleuabo orthogonaliter rectam .ik. equalem rectis .da. eb. zg.;
+et copulabo rectas .dk. kz.: sex ergo basium equidistantium, qui erit solidum .ike., et diuisum in duo equa a quadrilatero .dagz.: est enim paralilogramum basis .ib.; quare dyameter .ag. diuidit
+ipsam basem in duo equa; ergo trigonum .abg. trigono .agi. est equale: similiter et trigonum .dez. trigono .dzk. est equale. Quare seratile .abgdez. seratilj .a.g.i.d.z.k. equale est.
+Dimidium ergo solidi .ike. est seratile .abgdez.: ex ducto quidem embado quadrilateri .ib. in altitudinem .ad. prouenit duplum multiplicationis basis trigoni .abg. in altitudinem .ad.
+Sed ex ducta base .bi. in .ad. prouenit embadum solidi .ike.; quare ex ducto embado trigoni .abg. in altitudinem .ad. prouenient embada cuni, ut predixi. Et sit notandum, quod trigona .abg.
+et .dez. ambo sunt aut equilatera, aut equicuria, siue diuersilatera; unde cuiuscumque forme fuerit, embadum trigoni .abg. inueniendum est per modum demonstratum superius in tractatu triangulorum.
+Et ut aliqua inde cum numeris dicamus; ponamus latus .ab. esse .13., et .ag. .15., et basem .bg. .14.; quare et .de. erit similiter .13., et .ez. .14., et .dz. .15.:
+et protraham in trigono .abg. cathetum .al., qui erit .12.; quem multiplicabo per dimidium .bg., et uenient .84. pro embado trianguli .abg.; quibus ductis in altitudinem .ad., que sit .20., uenient 1680
+pro embado seratilis .abgdez. Et si recte .da., et .eb., et .zg. non sint orthogonaliter erecte supra trigonum .abg., sed declinauerint ad aliquam partem, studeas altitudinem ipsius cuni inuenire per modos demonstratos
+in solido antecedente. Et si ex cuno .abgdez. iaceat in plano basis .ebgz., multiplicabo embadum ipsius per dimidium catheti .al., et habebo propositum. Verbi gratia: quia orthogonium est quadrilaterum .eg.,
+multiplicabo .bg. per .be., scilicet .14.

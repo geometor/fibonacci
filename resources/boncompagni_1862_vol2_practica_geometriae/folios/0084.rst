@@ -1,0 +1,30 @@
+:folio: 0084
+:page: 77
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0084.g1.svg
+   :alt: Geometric diagram on folio 0084 (figure 1)
+
+duo census et due quinte census, que equantur aree date. Sit ergo area data .100.; que diuide per 2/5 2., proueniet 2/3 41; quorum radix est .d., scilicet latus minus.
+Et quoniam est sicut .a. ad .b., ita d. ad .e.; erit itaque sicut quadratus numeri .a. ad quadratum numeri .b., ita quadratus quantitatis .d. ad quadratum quantitatis .e.
+Quare multiplica quadratum numeri .b. per quadratum quantitatis .d., scilicet .144 per 2/3 41.; et multiplicationis summam diuide per quadratum numeri .a., scilicet per 25,
+egredientur .250., quorum radix est latus maius.
+
+.. rubric:: *Incipit de rumboide differentia secunda.*
+
+**RVMBOIDES** quidem est figura paralilograma habens tantum latera opposita, et angulos ut diximus equales.
+Cumque hanc metiri uolumus, protrahemus in ea dyametrum, per quam figura diuisa erit in duo trigona equalia. Quare si cathetum unius per totam basem, scilicet per dyametrum ipsius multiplicauerimus,
+reddet aream totius rumboidis. Ad cuius rei euidentiam sit rumboides .abcd. habens in singulis lateribus .ab et cd. perticas .30., que sibi inuicem opposita et equidistantia sunt.
+Reliqua uero duo latera .ac. et .bd. similiter sunt equalia et equidistantia, continentia in uno quoque latere perticas .13.: et sit dyameter .bc. perticarum .37., a qua rumboides .abcd.
+in duo equalia trigona diuisus est, que sunt .abc. et .dbc.; utrumque ipsorum est ampligonium propter potentiam dyametri .bc., que est maior duabus potentijs laterum .ba. et .ac., uel .bd. et .dc.
+Supra basem quidem .bc. protrahatur cathetus a puncto .a. in trigono .abc.; sitque .ae.; et multiplicabis cathetum .ae. per basem .cb., et habebis aream totius rumboidis .abcd.;
+uel inuenies cathetum .df. in trigono .bcd. super basem .bc.; et multiplicabis ipsum cathetum .df. per basem .bc., et habebis similiter embadum rumboidis .abcd.
+Verbi gratia: Rumboides .abcd. est duplum trigono .bcd., cuius trigoni area colligitur ex multiplicatione catheti .df. in dimidium basis .bc.: quare multiplicatio catheti .df. per totam basem .bc.
+facit duplum aree trigoni .bdc.; ergo facit aream totius rumboidis, qui est duplus trigoni .bcd. Nam utramque cathetum .ae. et .df. inuenies esse perticas 27/37 9.
+Quibus 27/37 9. multiplicabis per dyametrum .bc., scilicet per 37, addunt perticas 360 pro area totius rumboidis .abcd. Similiter si extra trigonum .bcd. cathetum .bg. protraxeris supra basem .cg.;
+et multiplicauerimus ipsum cathetum .bg. per basem trigoni, scilicet per lineam .cd., habebis embadum totius rumboidis .abcd. Item multiplicato catheto .ch. per basem .ab., reddet eiusdem rumboidis embadum.
+Reperitur autem utraque cathetus per regulam, quam superius in trigono ampligonio demonstrauimus. Verbi gratia: extractis potentijs laterum ca et ab, uel bd et dc., scilicet 169 et 900.
+de potentia lateris .bc., scilicet ex 1369., remanent 300;

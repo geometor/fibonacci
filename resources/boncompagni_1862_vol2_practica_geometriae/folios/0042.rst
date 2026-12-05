@@ -1,0 +1,35 @@
+:folio: 0042
+:page: 35
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0042.g1.svg
+   :alt: Geometric diagram on folio 0042 (figure 1)
+
+.. picture:: 0042.g2.svg
+   :alt: Geometric diagram on folio 0042 (figure 2)
+
+constat ex multiplicatione catheti .dg. in .gf., scilicet indimidio .ef. Item sit trigonum diuersilaterum 
+et acutiangulum .abc.; cuius latus .ab. sit pertice .13.; latus .ac. sit pertice .15.; basis .bc. sit pertice .14. In hoc enim triangulo cathetus inueniri non potest, 
+donec primum inueniatur casus supra basem, in quo perpendicularis, scilicet cathetus, cadat; qui casus tribus modis inueniri potest. Primus quidem modus est, ut potentia unius lateris cum potentia basis iungas; 
+et ex eorum summa extrahes potentiam alterius lateris; residuique dimidium per longitudinem basis diuide; et quod ex diuisione prouenerit, erit casus ab illa parte, a qua coniungitur potentia lateris 
+cum potentia basis. Vt in trigono suprascripto, cuius potentia basis, scilicet de .14. in se ipso, est .196.; que addita cum potentia lateris .ab., scilicet cum multiplicatione de .13. 
+in se, que est .169., faciunt .365.: de quibus extracta potentia lateris .ac., scilicet .225., remanent .140.; quorum dimidium, scilicet .70., per basem, scilicet per .14., diuide, 
+exibunt .5., que sunt casus a latere .ab., scilicet quantitas .bd.: reliquum uero .dc. erit pertice .9., scilicet differentia, que est a .5. usque in .14.
+
+ITem potentia lateris .ac., scilicet .225., addita cum potentia basis .cb., scilicet cum .196., facient .421.; de quibus extracta potentia lateris .ab., scilicet .169., remanent .252.; 
+quorum dimidium, scilicet .126., diuisum per basem, reddunt .9. pro casu .cd. Modus alius est, ut addas perticas utriusque ypotenuse, ut in hoc trigono .13. cum .15. erunt .28.; 
+quas diuide per .2., erunt .14.; quas multiplica per differentiam, que est ab una ypotenusarum usque in ipsis .14., scilicet per .1., erunt .14.; quas diuide per dimidium basis, 
+scilicet per .7., exibunt .2.; quas adde super dimidium basis, erunt .9.; que sunt maior casus a latere maioris ypotenuse .ac. Similiter extractis ipsis .2. ex ipsis .7., 
+relinquetur minor casus .bd. perticarum .5., ut per primum modum inuentum est. Tertius modus est, ut potentiam minoris ypotenuse de potentia maioris extrahe, scilicet .169. de .225.; 
+residuum uero, scilicet .56. per basem, scilicet per .14. diuide, exibunt .4. que adde cum base, erunt .18. quorum dimidium, scilicet .9., est maior casus: uel .4. extrahe de base, 
+remanent .10.; quorum dimidium, scilicet .5., est minor casus. Et hic uidetur mihi actior reliquis. Inuento itaque casu, si perpendicularem .ad. inuenire uolueris, extrahe potentiam minoris casus, 
+scilicet .25., de potentia lateris .ab., scilicet de .169., remanebunt .144.; quorum radix, scilicet .12., est longitudo catheti .ad.: uel potentiam maioris casus, scilicet multiplicationem de .9. in se ipso, 
+scilicet .81., extrahe de potentia .ac., scilicet de .225., remanebunt similiter .144. pro potentia catheti .ad.: quare cathetus .ad. est .12., ut prediximus. Multiplicatio quidem catheti in dimidium basis, 
+uel e conuerso, reddit perticas .84. pro area totius trigoni .abc. In suprascripto quidem trigono equicrurio ostendimus, ipsum equalem esse ei quadrilatero rectiangulo, qui habet in longitudine quantitatem catheti eiusdem trigoni, 
+et in latitudine quantitatem dimidij sue basis. *In hoc uero uolumus demonstrare, qualiter trigona equiparantur ipsis quadrilateribus rectiangulis, qui habent in longitudine quantitatem totius basis trigonorum,* 
+*et in latitudine quantitatem dimidij catheti*: diuidatur cathetus .ad. in duo equalia supra punctum .e., ut in hac alia cernitur formula; et per punctum .e. linea trahatur .fg., que sit equalis, 
+et equidistans linee .bc.; et copulentur recte .fb. et .gc., que erunt equales et equidistantes sibi inuicem; propter quod recta .fg. est equidistans et equalis linee .bc.: et quoniam cathetus .ad. 
+in duo equalia diuisus est secundum punctum .e.; et per punctum

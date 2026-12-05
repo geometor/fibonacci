@@ -1,0 +1,35 @@
+:folio: 0142
+:page: 135
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0142.g1.svg
+   :alt: Geometric diagram on folio 0142 (figure 1)
+
+.. picture:: 0142.g2.svg
+   :alt: Geometric diagram on folio 0142 (figure 2)
+
+et quia est sicut quadratum linee .ea. ad quadratum linee .ad., hoc est sicut .16 ad .9., ita quadratum linee .em. ad quadratum linee .mo.:
+si multiplicauerimus .176 per 9, et diuiserimus per .16.; aut si 1/16 de .176., que est .11., multiplicauerimus per .9., uenient utique .99. pro quadrato linee .mo.
+Rursus si 1/16 de .288., scilicet ex quadrato linee .en., que est .18, multiplicauerimus per .9., uenient .162. pro quadrato linee .np.:
+quibus inuentis, si embadum quadrilaterorum .ao. et .mp. et .ng., secundum ea que docuimus, inuestigauerimus; ipsa quadrilatera sibi inuicem equalia esse reperies.
+Aliter cum quadrato linee .eb. adde duplum quadrati linee .ea., et inuenies, tertiam partem ipsorum esse quadratum linee .em. Similiter si duplum quadrati linee .be.
+addiderimus cum quadrato linee .ea., tertia eius quod prouenerit erit quadratum linee .em.: uel extractis .64. de .400., scilicet quadratum linee .ea. ex quadrato linee .eb.,
+remanebunt .336.; quorum tertia, scilicet .112., addita super .64., ueniunt .176. pro quadrato linee .em.: quibus etiam additis .112., reddunt similiter .288. pro quadrato linee .en.;
+quorum probatio prouenit ex his que dixi superius, cum docuimus diuidere proportionaliter quadrilatera caput abscisa. Et si latus .ab. fuerit secus uiam;
+et uoluerit unusquisque trium consortium, ut mos est, tertiam ipsius lateris habere. Diuidam latus .ab. in tres equas partes super puncta .il.; et copulabo rectas .iolp.;
+et per punctum .m. protraham rectam .mh. equidistantem linee .io.; et per punctum .n. equidistantem recte .lp. protraham rectam .nq.; et copulabo rectas .ih. lq.;
+et sic diuidetur quadrilaterum .abgd. in tres equas partes a lineis .ih. et .nq., que sunt quadrilatera .aihd. et .ilqh. et .lbgq.; quod sic probatur.
+Quoniam quadrilaterum .amod. est tertia pars quadrilateri .abgd., si ex eo auferatur trigonum .oim., et restauretur ei trigonum .oih., erit quadrilaterum .aihd. equale quadrilatero .amod.:
+eodemque modo probabuntur cetere diuisiones. Et Si latera .ad. et .bg. equidistantia secauerimus in tres equas sectiones: et in eis copulauerimus rectas; diuidetur utique quadrilaterum in tres equas sectiones.
+Verbi gratia: adiaceat caput abscisum .abgd.; et diuidantur latera .ad. et .bg. in tria equa super puncta .ez. it.; et copulentur recte .ei. zt.
+Dico, quadrilaterum .abgd. sectum esse in tres equas sectiones, que sunt quadrilatera .al. et .zg.: habent enim bases et capita sibi inuicem equalia; et sunt sub altitudine una:
+uel quia est sicut .ae. ad .ed., ita .bi. ad .ig.; erunt ergo in eadem proportione quadrilaterum .ai. ad quadrilaterum .eg.:
+et si coniunxerimus, erit sicut .bi. ad .bg., ita quadrilaterum .ai. ad quadrilaterum .ag.: tertia enim pars est .bi. ex .bg., tertia quoque erit et quadrilaterum .ai. ex quadrilatero .ag.
+Rursus quia est sicut .ae. ad .ez., ita .bi. ad .it.; et est equalis .ae. ex .ez., et .bi. ex .it.; quare et quadrilaterum .ai. ex quadrilatero .et. est equale;
+tertia ergo pars est .ai. ex .ag. quadrilatero; tertia quoque erit et .et. quadrilaterum ex quadrilatero .ag.: residuum uero .zg. erit reliqua tertia pars.
+Et si tertiam partem quadrilateri .ag. ab aliquo angulorum .a. et .d. secare uolumus, diuidemus rectas .ei. et .zt. in duo equa super puncta .km.;
+et copulabimus rectas .ak. et dm.; et perducemus eas in puncta .l.n.; et erit unumquodque trigonorum .abl. et .dgn. tertia pars quadrilateri .abgd.
+Quod sic probatur. Quia recta .ek. equalis est recte .ki., erunt et trigona .ake. et .ikl. sibi inuicem equalia et similia, cum equidistantes sint bases .ae. et .il.: quare si in co-

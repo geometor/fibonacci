@@ -1,0 +1,31 @@
+:folio: 0289
+:page: 283
+:unit: cap_12
+:kind: body
+:language: la
+:status: ok
+
+.. _cap-12-rabbits-la:
+
+Quot Paria Coniculorum in Uno Anno Ex Uno Pario Germinentur
+-----------------------------------------------------------
+
+*Versio Anglica*: :ref:`The Rabbit Problem (Vol. I, pp. 283–284) <cap-12-en>` · *Commentarius*: :ref:`Notae ad Seriem Leonardi <cap-12-notes>`
+
+.. enunciation::
+
+   Quot paria coniculorum in uno anno ex uno pario germinentur (:cite:`boncompagni:1857`, *p. 283*).
+
+Quidam posuit unum par cuniculorum in quodam loco, qui erat undique pariete circundatus, ut sciret, quot ex eo paria germinarentur in uno anno: cum natura eorum sit per singulum mensem aliud par germinare; et in secundo mense ab eorum nativitate germinant.
+
+Quia suprascriptum par in primo mense germinat, duplicabis ipsum, erunt paria duo in uno mense.
+
+Ex quibus unum, scilicet primum, in secundo mense geminat; et sic sunt in secundo mense **paria 3**;
+
+ex quibus in uno mense duo pregnantur; et geminantur in tercio mense paria 2 coniculorum; et sic sunt **paria 5** in ipso mense;
+
+ex quibus in ipso pregnantur paria 3; et sunt in quarto mense **paria 8**;
+
+ex quibus paria 5 geminant alia paria 5: quibus additis cum parijs 8, faciunt **paria 13** in quinto mense;
+
+ex quibus paria 5, que geminata fuerunt in ipso mense, non concipiunt in ipso mense, sed alia 8 paria pregnantur; et sic sunt in sexto mense **paria 21**;

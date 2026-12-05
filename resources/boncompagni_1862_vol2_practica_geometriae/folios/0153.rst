@@ -1,0 +1,39 @@
+:folio: 0153
+:page: 146
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0153.g1.svg
+   :alt: Geometric diagram on folio 0153 (figure 1)
+
+.. picture:: 0153.g2.svg
+   :alt: Geometric diagram on folio 0153 (figure 2)
+
+.. picture:: 0153.g3.svg
+   :alt: Geometric diagram on folio 0153 (figure 3)
+
+.. picture:: 0153.g4.svg
+   :alt: Geometric diagram on folio 0153 (figure 4)
+
+.abg.; et ponam á centro .d. rectam .db. equidistantem recte .ag., et copulabo rectas .da. dg. ab. et .bg., et erunt trigona .dag. et .bag. sibi inuicem equalia:
+quibus si addatur augmentum comune portionem circuli contempta sub recta .ag., et arcu .ag.; erit figura contempta sub rectis .ba. et .bg., et arcu .ag. equalis sectori .dag.,
+qui est tertia pars circuli; quare figura contenta sub rectis .ba. et .bg., et arcu .ag. tertia pars est circuli .abg.:
+cui addatur portio circuli contenta sub recta .bg., et arcu .bg., erit portio circuli contenta sub recta .ab., et periferia .agb. plus tertia partis circuli .abg. secundum quantitatem portionis .bg.:
+quare inueniam embadum portionis contente sub recta .bg., et periferia .bg.; et diuidam duplum super rectam .ab.,
+et parum plus ex hoc quod prouenerit minuam ex periferia .bg.; et sit illud arcus .be.; et copulabo rectam .ae., et erit secundum propinquitatem portio .age. tertia pars circuli .abg.
+De inde super rectam .ae. protraham á centro .d. cathetum .dz., et perducam eam in .i., et sit recta .di. equalis recte .dz.; et per punctum .i. protraham rectam .tk. equidistantem recte .ae.;
+et erit portio .tkl. equalis portioni .abe. Reliquum uero, quod continetur sub rectis .ae. et .tk., et arcubus .ke. et .at., erit alia tertia pars;
+quod sic probatur. Ducam á puncto .e. super lineam .ab. cathetum .ec.; et sit illud quod prouenit ex diuisione dupli embadi portionis .bg. in rectam .ab.;
+et copulabitur recta .eb., et erit trigonum .abe. equalis portionis circuli .bg.: quare cum auferatur trigonum .abe. ex circuli portione .agb., remanebit portio .aeg. tertia pars circuli .abg.:
+et quia recte .tk. et .ae. equidistantes sunt, et equaliter distant á centro, sibi inuicem equales sunt. Et quoniam equalis est recta .tk. recte .ae.,
+ipse due recte ab eodem circulo equales sectiones auferunt, ut in tertio libro Evclidis panditur: equalis est ergo portio .tkl. portioni .aeg.; quare tertia pars est sectio .tkl.;
+et residuum uero quod continetur inter equidistantes .tk. et .ae. rectas, et arcus .ek. et .at. erit reliqua tertia pars, ut oportet. Et ut hec prontius haberentur, quam subtilius potui,
+inuestigaui proportionem recte .dz. ad semidyametrum circuli; et inueni, eam esse secundum propinquitatem sicut .9. ad .34.: unde cum aliquem circulum in tres equas partes cum equidistantibus rectis diuidere uoluerimus, dyametrum circuli inuenire studebimus;
+et eius medietas in proportione dicta, cum ab utraque parte circuli centri diuisa fuerit, et per sectiones proportionum rectas ad rectos angulos duxerimus, diuidemus utique circulum in tres equas partes.
+Similiter si circulum .abgde. in quatuor equas partes diuidere uolumus, dyametros .az. et .ge. super centrum circuli .c. ad rectos angulos secare faciam;
+deinde semidyametrum .cz. super punctum .k. diuidam; et sit proportio .ck. ad .cz. sicut .611. ad .1512.: et ponam rectam .cl. equalem recte .ck.; et per puncta .l.k. producam rectas .bh. et .df.
+secantes dyametrum .az. ad angulos rectos, erit unusquisque semicirculorum secundum propinquitatem diuisus in duo equa. Et si inter duas equidistantes á dato circulo .abg., cuius centrum sit .d., datam partem, que sit tertia, auferre uolumus,
+ponam rectam .ab. latus trianguli equilateri cadentis in circulo .abg.; et per centrum .d. ponam ei equidistantem rectam .dg., et copulabo rectam .bg.; et diuidam periferiam .ab. in duo equa super punctum .e., et protraham rectam .ez. equidistantem recte .bg.
+Dico quod figura contenta sub rectis .bg. et .ez., et arcubus .eb. et .gz. tertia pars est circuli .abg. Probatio: protraham rectas .da. et .db. et .ag.; et erunt trigona

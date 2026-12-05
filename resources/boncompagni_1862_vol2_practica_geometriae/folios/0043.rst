@@ -1,0 +1,35 @@
+:folio: 0043
+:page: 36
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0043.g1.svg
+   :alt: Geometric diagram on folio 0043 (figure 1)
+
+.e. protracta est basis .bc. equidistans recte .fg., que secat rectas .ab. et .ac. in duo equalia in punctis .h. et .I., 
+secundum quod in geometria declaratur; et anguli, ad .e. recti erunt, sicut sunt anguli, qui ad .d.: quare anguli .f. et .g. rectj sunt: ideo si scindatur recta .ae. ab .a. in .e., 
+et recta .eh. ab .e. in .h.; et ponatur trigonum .aeh. super trigonum .bfh., recta .ae. super rectam .fb. cadet: ideo quia recta .fb. equalis est recte .ed., que est equalis recte .ea.; 
+et recta .eh. super rectam .hf.; et recta .ah. super rectam .hb.; et angulus .f. equalis erit angulo .aef. Quare angulus .f. rectus est: propter eadem ergo rectus angulus qui ad .g., 
+et trigonum .cig. equale est trigono .aei.: totum ergo .abc. trigonum quadrilatero .fbcg. equale est, quod habet in uno latere quantitatem basis; in alio quantitatem dimidij catheti, ut oportebat ostendere. 
+Nec pretermictendum est, quod in quadrilatero .fbcg. angulus, qui sub .bcg. equalis est angulo, qui ad .f.; ideo quia oppositi sunt: quare et angulus .fbc. equalis est angulo qui ad .g.; 
+que omnia in libro euclidis aperte declarantur, ubi ostenditur, quod omnes figure que habent latera opposita, equalia habebunt similiter et angulos equales: quare anguli .fbc. et .bcg. recti sunt: 
+orthogonium ergo est quadrilaterum .fbcg., ut oportet. In secundo quidem euclidis libro demonstratur, unde procedit prima inuentio casus perpendicularis in oxigonio trigono.
+
+Et nos unde procedit inuentio eiusdem casus, 
+per secundum et tertium modum uolumus figuris geometricis demonstrare. Describatur rursus trigonum suprascriptum .abc.; et protrahatur in eo cathetus .ad.; et per puncta .bc. ad rectos angulos protrahantur 
+recte .eb. et .fc.; et sit recta .eb. equalis recte .ac., scilicet 15; et recta .fc. equalis recte .ab., scilicet 13; et copulentur .fe. et .fd. et .de.; 
+et diuidatur recta .ef. in duo equa super punctum .g.; et a puncto .g. utrisque rectis .fc. et .eb. equidistans protrahatur recta .gh.; et per punctum .f. recte, 
+et equidistans .bc. protrahatur recta .fik.
+
+Rursus per punctum .g. rectis .cb. et .fik. equidistans protrahatur recta .gl.; et quoniam orthogonia sunt trigona .adc. et .adb. rectos habentia angulos, 
+qui sub .adc. et .adb.; potentia quidem lateris .ac. equatur duobus potentijs linearum .ad. et .dc.; et potentia linee .ab. equatur duobus potentijs linearum .ad. et .db. 
+Quare si comuniter aufferatur potentia linee .ad., poterit potentia maioris casus .dc. plus potentia minoris .db., quantum potest potentia linee .ac. plus potentia linee .ab.
+
+Quare potentie linearum .ab. et .dc. equantur potentijs linearum .ac. et .db. Sed recta .fc. equalis est recte .ab., et recta .eb. recte .ac. Quare potentia linearum .fc. et .cd. 
+equatur potentie linearum .eb. et .bd. Sed potentie linearum .fc. et .cd. equa est potentia linee .fd. cum angulus .fcd. sit rectus. Simili quoque modo potentia linee .de. equatur potentie 
+linearum .eb. et .bd.: quare linee .fd. et .de. sibi inuicem sunt equales. Equicrurium ergo est trigonum .fde. Et quoniam basis .ef. in duo equa diuisa est super punctum .g.; 
+linea quidem .dg. cathetus est super lineam .ef.: quare rectus est uterque angulus, qui sub .dge. et .dgf. Rursus quoniam recta .gh. equidistans est recte .fc.; et in eis incidit recta .cb.; 
+anguli quoque qui sub .fch. et .ghc. duobus rectis sunt equales. Sed qui sub .fch. rectus est; quare qui sub .ghc. rectus erit; exterior angulus qui sub .ghd. est rectus; 
+quia equalis est interiori et opposito, qui sub .fch.: cathetus ergo est linea .gh. super rectam .bc. Item quoniam per punctum .f. protracta est linea .fik. equidistans linee .cb.; et linea .be.

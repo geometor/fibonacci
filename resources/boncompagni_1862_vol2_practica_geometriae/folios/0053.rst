@@ -1,0 +1,30 @@
+:folio: 0053
+:page: 46
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0053.g1.svg
+   :alt: Geometric diagram on folio 0053 (figure 1)
+
+.bdg. et .zti. : est ergo sicut .gi. ad .gb., ita .gc. ad .gd., et .ic. ad .bd. Est enim .gi. tertia pars ex .gb.;
+et .gc. est tertia ex .gd.; et .ic. est tertia similiter ex .bd.: ergo .gi. est 5, et .gc. 3, et .ic. 4. Et quoniam trigonum .zti. simile est trigono .icg.,
+est sicut .zi. ad .ig., ita .ti. ad .cg.: est enim .gi. medietas ex .ig.; quare .it. est medietas ex .gc. et .zt. est medietas ex .ic.; que oportebat ostendere.
+
+Verum si lineas .ze. et .ga. extra trigonum in puncto .h. protraherimus; et uoluerimus scire quantitatem linearum .ah. et .eh.; ducemus lineam .te. in .ef.; et diuidemus summam in .zt.,
+et habebimus lineam .fh.; et hoc faciemus, quia trigonum .zte. simile est trigono .efh.: est enim .te. equidistans recte .gh.; et in eis incidit recta .zh.
+exterior angulus, qui sub .zet. equalis est interiori et opposito, qui sub .ehf.; et angulus .zte. equalis angulo, qui sub .efh.; cum ambo sint recti. Reliquus autem qui sub .tze.
+reliquo, qui sub .feh. est equalis. Quare est sicut .zt. ad .te., ita .ef. ad .fh. Quare multiplicatio .te. in .ef. diuisa per .zt., reddit lineam .fh.
+Vel quia permutatim est sicut .zt. ad .ef., ita .te. ad .fh. Est enim .zt. medietas ex .ef.; quare .te. est medietas ex .fh., hoc est .fh. est duplum ex .te.
+Sed .te. est 5/6 7; quare .fh. est 2/3 15; de quibus extractis .fa., remanet .ah. 14. Item enim est sicut .zt. ad .ef., ita .ze. est ad .eh.
+Quare est duplum ex .ez. Sed quia .ez. est surda, accipiemus proportionem in quadratis earum, uidelicet est sicut quadratus linee .zt. ad quadratum linee .ef., hoc est sicut 4 est ad 16,
+ita quadratum linee .ze. est ad quadratum linee .eh. Quare quadratum linee .eh. est quadruplum quadrati linee .ez. Vel adde in unum quadrata linearum .ef. et .fh.;
+et ueniet quadratum linee .eh. Aliter protrahatur linea .hz. extra trigonum, donec concurrat linee .bl. in puncto .l.; et sit .bl. equidistans linee .hg.
+Et quoniam equidistantes inter .bl. et .hg. incidit linea .hl., angulus qui sub .elb. equalis est ei., qui sub .zhg.; et angulus qui sub .lbz. ei qui sub .zgh. est equalis;
+reliqui qui ad .z. equales sibi inuicem, qui sunt a uertice. Ergo trigonum .lbz. simile est trigono .hgz. Quare est sicut .gz. ad .zb., ita .hg. ad .bl.:
+est enim .gz. equalis .zb.; et .hg. equatur .bl. Rursus quia similia sunt trigona .leb. et .eha., erit quidem sicut .ae. ad .eb., ita .ah. ad .bl., hoc est ad .hg.:
+est enim .ae. ex .ab. tertia pars. Quare .ae. est medietas ex .eb.; et .ha. erit medietas ex .bl., hoc est ex .hg.; remanet .ag. medietas ex .hg.
+Quare .ha. equatur .ag. Sed .ag. est .14.; quare .ah. erit similiter .14.; et quelibet rectarum .hg. et .bl. erit .28. Nam si coniunctionem linearum .ze. et .eh. habere uolumus;
+quia est sicut .zt. ad .ef., ita .ze. ad .eh. Sed .zt. est ad .ef. sicut medietas .zt. ad medietatem ex .ef., hoc est sicut .1. est ad .2.
+Adiaceat quidem quidam recta .mno.;

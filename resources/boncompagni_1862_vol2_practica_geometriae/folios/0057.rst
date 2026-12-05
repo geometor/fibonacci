@@ -1,0 +1,39 @@
+:folio: 0057
+:page: 50
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0057.g1.svg
+   :alt: Geometric diagram on folio 0057 (figure 1)
+
+.. picture:: 0057.g2.svg
+   :alt: Geometric diagram on folio 0057 (figure 2)
+
+scire sectiones linearum .gb. et .ad., nec non et .ab. Emictatur quidem linea .ef. in puncto .c., et linea .ti. in puncto .l.; et copuletur .cal.;
+et sit equidistans linee .bg.; eritque ut .eg. ad .ti., ita .gz. ad .zt. Quare erit sicut .eg. et .ti. ad .ti., hoc est sicut .5. ad .3., ita .gt. ad .zt.:
+ergo .zt. erit 2/5 2., cum .gt. sit .4. Item est sicut .ti. ad .il., ita .zt. ad .tc. Quare .lc. est 1/5 7; de qua dempta .la., remanet .ac. 1/5 2.
+Item est sicut .td. ad se et ad .ac., ita .dh. ad .da. Quare .dh. est 1/4 9, remanet .ha. 3/4 2. Rursus quia est sicut .zb. ad se et ad .ac.,
+ita .bf. ad .ba.; erit ergo .bf. 3/73 11; reliqua .fa. 70/73 1.
+
+**In** trigono orthogonio notorum laterum protrahatur extra trigonum latus subtendens angulum rectum per longitudinem notam;
+et a termino ipsius linee ad angulum rectum recta producatur, erit etiam ipsa linea nota. Exempli causa: sit trigonum orthogonium .abc. notorum laterum, habens angulum .abc. rectum;
+et emittatur latus .ac. extra trigonum in puncto .d.; et sit tota .ad. nota; et a puncto .d. ad punctum .b. protrahatur recta .bd. Dico, lineam .db. notam esse; quod sic probatur.
+Protraham rectam .ab. secundum rectitudinem in infinitum per punctum .e.; et per punctum .d. protraham rectam .de. equidistantem linee .bc.; et erit angulus .aed. rectus;
+cum sit equalis angulo .abc.: quia cum in duabus rectis equidistantibus recta incidit, erit interior angulus equalis exteriori et opposito. Nam in equidistantibus .bc. et .ed. recta incidit .ae.;
+quare angulus .aed. equalis est angulo .abc.. propter eadem ergo et angulus .ade. equalis angulo .acb.; et angulus qui ad .a. est comunis.
+Quare trigona .abc. et .aed. equiangula sunt, et sibi inuicem similia.
+
+Similia uero trigona circa equales angulos latera habent proportionalia. Quare est sicut .ac. ad .cb., ita .ad. ad .de.:
+permutatim ergo erit sicut .ad. nota ad .ac. notam, ita .ed. ad .bc. notam. Quare recta .ed. erit nota. Similiter est sicut .ad. ad .ac., ita .ae. ad .ab. notam.
+Quare recta .ae. erit nota: de qua si auferatur recta .ab. nota, remanebit recta .be. nota; cuius quadratum si addatur cum quadrato linee .de., egredietur quadratum linee .bd. notum:
+et sic ostenditur, lineam .bd. esse notam, ut predixi. Ex hac quidem figura egreditur solutio subscripte questionis mihi proposite a quodam ueronense. qui proposuit, arborem quamdam erectam esse prope ripam cuiusdam fluminis;
+et fuit longitudo arboris peduum .40.: quam longitudinem pono lineam .bg.; et spatium, quod erat a pede arboris usque ad flumen, posuit esse pedum .5.;
+quod spatium posui lineam .bc.; et fuit in arbore .bg. acceptus punctus quidam .a.; et fuit .ba. 10. pedum; et in puncto .a. secta fuit arbor, et cecidit superior pars .ag.,
+que erat .30. pedum super lineam .ad. tangens punctum .c.; et fuit linea .ad. 30.: petijt quanta esset quantitas linee .db. egredientis a puncto summitatis arboris usque ad
+punctum pedis ipsius. Vnde cum uellem hanc questionem soluere, intellexi figuram suprascriptam; et aggregaui quadrata linearum .ba. et .bc., hoc est .100. et .25., et habui .125. pro quadrato linee .ac.:
+et quia erat sicut .ad. ad .ac., ita .ed. ad .bc., fuit sicut quadratum linee .ad. ad quadratum linee .ac., hoc est sicut .900. ad .125., ita quadratum
+linee .ed. ad quadratum linee .bc., quod est .25. Sed proportio de .900. ad .125. est in minimis numeris sicut .36. ad .5.; ergo est sicut .36. ad .5.,
+ita quadratum linee .ed. ad .25.: permutatim ergo fuit .36. ad quadratum linee .ed., sicut .5. ad .25. Sed .5. de .25. est quinta pars; quare .36. fuit 1/5. quadrati linee .ed.
+Quare multiplicaui .36. per .5., et habui .180. pro quadrato linee .ed.: quod quadratum extraxi ex quadrato linee .ad., scilicet de

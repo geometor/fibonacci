@@ -1,0 +1,37 @@
+:folio: 0194
+:page: 187
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0194.g1.svg
+   :alt: Geometric diagram on folio 0194 (figure 1)
+
+multiplicabimus aream superficiei ipsius in sextam sui dyametri, uel medietatem dyametri eius ducemus in tertiam partem sue superficiei: verbi gratia:
+sit dyameter date spere .10.; quam si multiplicamus per medietatem eius, uenient .50.; quibus ductis per 1/7 3., uenient 1/7 157.,
+que sunt area superficiei semispere: quam si duxerimus per sextam dyametri, scilicet per 2/3 1.; uel si tertiam de 1/7 157. ducemus in .5., scilicet in medietatem dyametri,
+habebimus 1/3 6/7 261 pro embado semispere.
+
+**ET** si oportuerit nos metiri portionem aliquam spere, que sit minor uel maior medietate spere,
+ut sunt fontes rotundi, et alia quelibet uasa similia; altitudinem ipsius corporis, que est linea, que extenditur a centro circulj oris ipsius ad punctum poli eiusdem circuli,
+cum semidyametro proportionare curabimus; ipsamque proportionem de superficie semispere, nec non et ex embado ipsius accipere curabimus, et habebimus optatum.
+Verbi gratia: sit linea .ab. dyameter fontis; et .g. sit centrum eius: et punctus .d. sit polus ipsius circulj. Quare linea .dg. stat orthogonaliter super superficiem circulj,
+cuius dyameter est .ab.; cumque quadratum medietatis dyametri .ab. diuiserimus per .gd., habebimus illud quod restat de toto dyametro spere super lineam .gd.
+Verbi gratia: sit dyameter .ab. radix de .160.; quare .gb., que est medietas dyametri .ab., erit radix de .40., cuius quadratum erit .40.:
+que si diuiserimus per .gd., quam ponamus .4., uenient .10. pro residuo dyametri super lineam .dg.; quod sit linea .ge., et erit tota .de. 14.,
+que est dyameter spere; quam diuidamus in duo equa super .z., et erit .z. centrum circulj magni cadentis in spera; qui circulus sit circulus .aebd.:
+proportionabo ergo lineam .gd. cum semidyametro .zd., scilicet .4. cum .7., et erit .dg. ex .dz. 4/7: quare accipiam 4/7 ex area superficiei semispere,
+scilicet de .308., que prouenit ex superficie .dz. in .de. ducta in 1/7 3., uenient .176. pro area superficiei portionis spere,
+cuius basis est circulus dyametri .ab., et eius polus est .d.; et arcus cadens in ipsa portione ex circulis magnis cadentibus in spera est arcus .adb.;
+cuius portionis embadum habebitur, si tertia pars aree superficiei ipsius ducatur in .7., scilicet in semidyametrum .zd., et inde auferatur pyramis columne,
+cuius summitas est punctus .z.; et eius basis erit circulus, cuius dyameter est linea .ab., et eius altitudo est linea .zg., que est .3.,
+et embadum ipsius pyramidis est 5/7 125.; remanent pro embado portionis dicte 285. minus 1/21. Et si aream maioris relique portionis spere,
+cuius basis est idem circulus: dyameter .ab., et eius altitudo est linea .eg., que sagitta nuncupatur; quam ponamus esse .10., habere uolumus,
+eodem modo, secundum quod in minori portione operati sumus, erit procedendum. Videlicet quadratum linee .gb., quod est .40., diuidimus per sagittam .ge.,
+et habebimus .4. pro linea .gd., que est sagitta relique portionis spere. Quare tota dyameter spere .ed. erit 14.;
+in quam si multiplicauerimus sagittam .eg.; et illud totum duxerimus per 1/7 3.; uel si de area superficiei semispere, que est .308., accipiamus 10/7,
+scilicet proportionem, quam habet sagitta .eg. ad semidyametrum .ez., habebimus 440. pro area huius maioris portionis spere:
+quam aream, si in sextam dyametri spere: uel si tertiam eius in medietatem dyametri duxerimus, habebimus 2/3 1026;
+quibus si addiderimus pyramidem columne supradicte, que est 5/7 125, habebimus 2/3 2/7 1152 pro magnitudine ipsius maioris portionis.
+Et ut hec que dicta sunt geometrice demonstrentur. Adiaceat semisfera .bzd., cuius basis sit circulus .abgd., et eius polus sit punctus

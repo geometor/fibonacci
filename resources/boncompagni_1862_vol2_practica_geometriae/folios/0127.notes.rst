@@ -1,0 +1,7 @@
+Folio 0127 (p. 120) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0127`` (printed page ``120``).
+- **Classification**: ``body`` · Unit: ``dist_04`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 120; Practica Geometriae (dist_04).
+- **Calibrated Diagrams (4)**: ``0127.g1.svg`` (bbox ``[96, 178, 190, 174]``, ``publish_png: false``), ``0127.g2.svg`` (bbox ``[62, 370, 224, 222]``, ``publish_png: false``), ``0127.g3.svg`` (bbox ``[106, 626, 172, 168]``, ``publish_png: false``), ``0127.g4.svg`` (bbox ``[96, 842, 190, 158]``, ``publish_png: false``).

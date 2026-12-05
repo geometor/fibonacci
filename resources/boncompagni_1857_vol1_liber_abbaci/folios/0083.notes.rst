@@ -1,0 +1,6 @@
+Folio 0083 (p. 77) — Philological & Structural Notes
+====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0083`` (printed page ``77``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 77; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope.

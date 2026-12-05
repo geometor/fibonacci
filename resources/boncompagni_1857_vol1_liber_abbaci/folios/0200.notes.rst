@@ -1,0 +1,6 @@
+Folio 0200 (p. 194) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0200`` (printed page ``194``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 194; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope.

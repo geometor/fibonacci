@@ -1,0 +1,39 @@
+{
+  "folio": "0236",
+  "page": "229",
+  "source_image": "0236.png",
+  "width": 1250,
+  "height": 1701,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        930,
+        794,
+        186,
+        692
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0236.g1.png",
+      "image": "0236.g1.png",
+      "svg_file": "0236.g1.svg",
+      "svg": "0236.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.06,
+      "caption": "Flos cubic proof rectangle with irrationality segments"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+:folio: 0216
+:page: 209
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0216.g1.svg
+   :alt: Decagon inscribed in circle with center a and radial triangles
+
+.. picture:: 0216.g2.svg
+   :alt: Auxiliary triangle for decagon chord
+
+uenient .25. et 1/4 6.; quibus insimul iunctis, erunt 1/4 31. pro quadrato linee .gh., hoc est pro quadrato linee .hl. Quare recta .hl. est radix de 1/4 31.: de qua si auferatur linea .hi.,
+que est 1/2 2., remanebit pro linea .il., scilicet pro latere decagoni, radix 1/4 31. minus 1/2 2., ut superius inuenimus. Et si multiplicauerimus .il. in se, et .gi. in se, uenient 1/2 62. minus radice 1/4 781.
+pro linea .gl., scilicet pro latere penthagoni, ut supra diximus.
+
+Et quando uolueris scire latus penthagoni circundantis circulum scitum, fac circulum scitum .thm., et pone dyametrum eius .10.; circundet ipsum circulum penthagonus .abcdf.;
+et a centro .e. copulentur recte .ea. et .eb. eh.; et protrahatur corda .th., que est corda penthagoni cadentis in ipso circulo; et est secta in duo equa a linea .e.b.; et anguli
+qui ad .l. sunt recti; et est quadratum totius corde .th. 1/2 62. minus radice 1/4 781. Quare quadratum medietatis corde .th., scilicet ex .tl., est quarta pars, que est 5/8 15 minus radice 5/8 6/8 48.;
+quod quadratum si auferatur ex quadrato semidyametri .et., quod est 25., remanebunt 3/8 9., et radix 5/8 6/8 48. pro quadrato linee .el.: et quia triangulus .eta. similis est triangulo .etl., cum ambo sint
+recti anguli; et cum anguli .aet. et .tel. sint equales, erit proportio .at. ad .te. sicut proportio .tl. ad .le. Est enim .ab. duplum ex .at., et .th. ex .tl. Quare est sicut .ab. prima
+ad .te. secundam, ita .th. tertia ad .le. quartam. Quare multiplicatio .ab. in .el. est sicut multiplicatio .te. in .th. Pone igitur latus .ab. rem, et duc quadratum eius, quod est census,
+in quadratum ex .el., scilicet in 3/8 9., et in radicem 5/8 6/8 48., uenient census 3/8 9., et radix census census 5/8 6/8 48., que equantur ei quod prouenit ex quadrato semidyametri .te.,
+quod est 25., in quadratum corde .th., quod est 1/2 62. minus radice 1/4 781; ex qua multiplicatione proueniunt 1/2 1562 minus radice 1/4 488281.: reduc totum quod habes ad censum, quod est
+ac ducas totum quod habes in 6/25 dragme, diminuta radice 4/125 dragme: et ex ductis 6/25 et minus radice 4/125 in census 3/8 9., et in radicem censuum census 5/8 6/8 48., uenient census:
+de inde duc 1/2 1562., diminuta radice 1/4 488281. in 6/25, et in radicem 4/125 dragme proueniunt 375 dragme, et radix .15625. dragmarum, et minus radice 78125 dragme, et diminuta radice 28125 dragme;
+et hec omnia facio 500. minus radice .200000.; ergo census equatur .500. minus radice 200000., quorum radix est linea .ab., que est unum ex lateribus penthagoni circundantis circulum, cuius dyameter est .10.
+Aliter prontius: quia in orthogonio trigono .etb. ab angulo recto producta est cathetus .tl., erit proportio quadrati .be. ad quadratum .et. sicut quadratum .et. ad quadratum .el. Quare multiplicatio quadrati .be. in quadratum .el.
+est sicut multiplicatio quadrati .et. in se, quod est .625. Quare ponam .be. rem, et ducam eam in se, exibit census; quem ducam in quadratum .el., quod est 3/8 9., et radix 5/8 6/8 48.,
+uenient census 3/8 9., et radix 5/8 6/8 48. censuum census, que equantur 625. dragme. Reduc hec ad censum, hoc est 625 per 6/25 dragme, diminuta radice 4/125, uenient .150. minus radice .12500., que equantur censui,
+hoc est quadrato .be.: de quo si auferatur quadratum .et., quod est .25., remanebunt pro quadrato .tb. 125. minus radice 12500.; quorum quadruplum, quod est .500., minus radice 200000., est quadratum totius ab.,
+ut superius inuentum est. Et si uis inuenire mensuram lateris decagoni circundantis circulum, cuius dyameter sit .10., super circulum .def., cuius dyameter sit .10., describantur duo latera decagoni circundantis ipsum .ab. et .bg., et contingentia circulum

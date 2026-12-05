@@ -1,0 +1,40 @@
+:folio: 0118
+:page: 111
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0118.g1.svg
+   :alt: Geometric diagram on folio 0118 (figure 1)
+
+.. picture:: 0118.g2.svg
+   :alt: Geometric diagram on folio 0118 (figure 2)
+
+.. picture:: 0118.g3.svg
+   :alt: Geometric diagram on folio 0118 (figure 3)
+
+Nam ex multiplicatione dimidij catheti ipsius in bases .bd. et .dg., proueniunt embada trigonorum .abd. et .adg. Quare probatur, trigonum .abd. equalem esse trigono .adg.
+
+**TRIGONA** unum angulum uni angulo equalem habentia proportionem habent compositam ex lateribus angulos continentibus equales. Ad cuius rei euidentiam sint trigona .abg. et .gez. equales habentia angulos, qui ad .g. 
+Dico quidem, trigona .abg. et .gez. proportionem habere compositam ex his proportionibus, que sunt laterum continentium angulos equales, ex ea uidelicet quam habet latus .bg. ad latus .ge., 
+et ex ea quam habet latus .ag. ad latus .gz.; quod sic probatur: recta .ae. copuletur; et eiciatur inter trigona .abg. et .gez. trigonus .age.; erit ergo proportio trigoni .abg. ad trigonum .gez. 
+composita ex duabus proportionibus, scilicet ex ea quam habet trigonum .abg. ad trigonum .age., et ex proportione .age. trigoni ad trigonum .gez. 
+Sed proportio trigoni .abg. ad trigonum .age. est sicut basis .bg. ad basem .ge., cum sint sub altitudine una; nec non et proportio trigoni .eag. ad trigonum .egz. 
+est sicut latus .ag. ad latus .gz.; ergo proportio trigoni .abg. ad trigonum .gez. componitur ex proportionibus laterum .bg. ad .ge., et .ag. ad .gz., quod oportebat ostendere. 
+Componitur etiam proportio trigoni .abg. ad trigonum .gez. ex proportionibus .bg. ad .gz., et .ag. ad .ge., cum latera .ag. et .bg. sint antecedentia, et latera .ge. et .gz. sint consequentia: 
+et quia ut diximus in tractatu angulorum, proportionem compositam cadere ex facto antecedentium ad factum ex consequentibus, erit utique proportio trigoni .abg. ad trigonum .gez., 
+sicut factum ex .bg. in .ag. ad factum ex .eg. in .gz.: quare si equalis fuerit multiplicatio lateris .eg. in latus .gz. multiplicationi laterum .bg. in .ga., 
+equale erit trigonum .egz. trigono .abg.; et si minor minor, et si maior maior; et hoc uoluj demonstrare.
+
+**ET** si a trigono recta protracta fuerit secans duo latera trigonj, que cum ipsis duobus lateribus faciant trigonum 
+habentem angulum unum communem cum ipso trigono, erit proportio unius trigoni ad alium, sicut facta ex lateribus continentibus ipsum angulum. Ad cuius rei euidentiam. Esto trigonum .abc.; 
+et in ipso protracta fuerit linea .de. secans latera .ca. et .cb. super puncta .ed. Dico, trigonum .abc. proportionem habere ad trigonum .dec., sicut factum ex .ac. in .cb. 
+ad factum ex .dc. in .ce.; quod sic probatur: super latus .ac. applicabo trigonum .acf. equale trigono .dec.; et quia trigona .abc. et .afc. sub una sunt altitudine, 
+est sicut .bc. ad .fc., ita trigonum .abc. ad trigonum .afc. Sed proportio .ac. ad .fc. est sicut factum ex .ac. in .cb. ad factum ex .ac. in .cf.; 
+ergo proportio trigoni .abc. ad trigonum .afc. est sicut factum ex .ac. in .bc. ad factum ex .ac. in .cf. Et quia trigonum .dec. equale est trigono .acf., 
+est proportio trigoni .acb. ad trigonum .dce. sicut factum ex .acb. in .acf.: et quia trigona .acf. et .dce. sibi inuicem sunt equalia, et habent unum angulum comunem; 
+quare circa ipsum angulum comunia patiuntur latera; hoc est quod sunt mutue proportionis, ut in quinto decimo theoremate sexti libri EVCLIDIS habetur: 
+ergo est sicut .ac. ad .dc., ita .ce. ad .cf.; quare factum ex .dc. in .ce. equatur facto ex .ac. in .cf.; ergo proportio trigoni .abc. ad trigonum .dec. 
+est sicut factum ex .ac. in .cb. ad factum ex .dc. in .ce.; quod oportebat ostendere. ET si in aliquo laterum sit punctus datus, a quo lineam rectam protrahere uis 
+diuidentem triangulum in duo equa, ut in trigono .bgd., in quo datus sit punctus .a. super latus .gd.; et sit primus

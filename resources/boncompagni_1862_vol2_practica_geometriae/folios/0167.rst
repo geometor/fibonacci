@@ -1,0 +1,23 @@
+:folio: 0167
+:page: 160
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+duabus alium angulum continentibus; nec ipse in una superficie anguli tantum equales ab uno cuiuscumque superficiei puncto duas eidem superficiei perpendiculares in eandem partem erigi impossibile.
+Si linee due superficiem continentes duabus lineis aliam superficiem continentibus equidistent; nec ipse linee in una superficie, hee superficies equidistantes sunt. Cum superficies duas superficies equidistantes secat, comunes sectiones
+earum equidistantes sunt. Lineas duas, si superficies equidistantes secant, proportionaliter secari necesse est. Ex perpendiculari supra quamlibet superficiem stante quecumque superficies educte fuerint, super eandem superficiem orthogonaliter stabunt.
+Quecumque superficies supra quamlibet superficiem orthogonaliter stantes sese inuicem secant, comunis earum sectio subiecte superficiei perpendicularis est. Angulus solidus, si tres planos contineat, eorumque duo simul accepti maius sunt reliquo.
+Omnes anguli plani, quos angulos solidus continet, quattuor rectis sunt minores. Si equales linee tres angulos planos continent, quorum quisque duo accepti reliquo sunt maiores, eorum cordis triangulum fieri possibile est.
+Omnes solidi superficierum equidistantium omnes superficie opposite equales sunt, et equidistantium laterum solidum equidistantium laterum si superficies secet, equidistans duabus eius superficiebus oppositis proportione basium secari necesse est.
+Solidum equidistantium laterum, si superficies secet per dyametrum duarum eius superficierum oppositarum, per medium secari necesse est. Solida laterum equidistantium supra basem eandem super lineam unam eiusdem altitudinis equalia:
+solida laterum equidistantium supra basem eandem, nec super lineam unam, dum eiusdem altitudinis sint equalia: solida laterum equidistantium supra bases equales lineis a basibus in altum orthogonaliter, eademque altitudine eductis
+equalia. Solida laterum equidistantium supra bases equales, nec lineis a basibus orthogonaliter, dumtaxat eadem altitudine erectis equalia. Omnium solidorum laterum equidistantium eiusdem altitudinis, que basis ad basem proportio. Solida laterum equidistantium,
+si lineis a basibus orthogonaliter erectis pariter et equalia fuerint, erunt bases, et altitudines eorum mutue proportionis. Solida laterum equidistantium quecumque, si equalia fuerint, bases et altitudines eorum mutue proportionis sunt:
+quod si bases, et altitudines eorum mutue sint proportionis, erunt et ipsa equalia. Inter solida superficierum equidistantium similia proportio solidi ad solidum tripla proportioni laterum eorum adinuicem relatorum.
+Solida similia dicuntur que angulos habent equales, et circa equales angulos latera proportionalia. A planis duobus angulis equalibus, si linee due in altum erigantur, quarum utraque duas altrinsecus angulorum cum lineis angularibus
+contineant, equales duobus angulis, quos altera similiter hinc inde cum lineis angularibus continet. Cum a punctis in lineis in altum erectis quacumque designatis descendant perpendiculares due inter superficies linearum angularium,
+tum et puncta in que perpendiculares incidunt recte linee cum ipsis angulis continent: hee quoque linee cum lineis erectis equales angulos continebunt. Inter solida duorum laterum equidistantium, quorum alterum continent tres
+linee proportionales: alterum latera equalia, singula medie trium proportionalium, tum et anguli eorum equales fiunt, et ipsa equalia. Si super lineas proportio solida laterum equidistantium similia, eademque informatione construantur,
+fiunt et ipsa proportionalia: quod si solida laterum equidistantium similia proportionalia fuerint, linee quoque, super quas constructa sunt, proportionaliter esse

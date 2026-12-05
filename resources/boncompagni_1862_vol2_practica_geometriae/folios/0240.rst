@@ -1,0 +1,29 @@
+:folio: 0240
+:page: 233
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0240.g1.svg
+   :alt: Flos cubic proof rectangle (fol. 5 verso)
+
+.fk. ad .ca., sicut numerus ad numerum. Quare commensurabilis est .fk. linee .ca. Diuidatur itaque superficies .dk. in quatuor superficies rectiangulas .go. et .ol. et .do. et .ok.
+Et quia .gb. et .bf. sunt numeri; numerus est ergo tota .gf. Est enim et linea .fo. numerus, cum sit equalis linee .bc. Quare superficies .go. est ratiocinata: et quia .fk.
+est commensurabilis linee .ca.; et linea .op. commensurabilis est linee .ca., cum sit equalis linee .fk. Quare superficies .ol. est ratiocinata. Numerus ergo sunt superficies .go. et .ol.
+Rursus quia numeri sunt .no. et .of.; et .fk. est commensurabilis .ca. Commensurabiles sunt superficies .do. et .ok. Quare superficies .do. et .ok. constant ex radicibus sibi inuicem commensurabilibus,
+cum numeri sint .no. et .of., et possunt congregari et reduci ad radicem unam; quia cum congregantur radices sibi inuicem commensurabiles, progreditur ex eorum congregatione (*sic*) radix numerj tantum:
+ergo tota superficies .dk. constat ex numero et radice; cui superficiei equalis est superficies .de., cum equalis sit superficies .zb. superficiei .bl. Ergo et superficies .de. constat ex numero et radice:
+similiter et superficies .et. constat ex numero et radice, cum sit duplum numeri .bk. Quare tota superficies .di. constat ex numero et radicibus; ergo non est numerus spatium .di., cum sit duarum (*sic*) uel plurium nominum.
+Non ergo linea .ab. est ex .IIII.or binomialibus compositis ex numero et radice. Sed si possibile est, esto rursus linea .ab. binomialis tertia uel sexta, scilicet composita ex duabus radicibus diuersis,
+cuius nomina sint item .bc. et .ca. Quare et ex .ba. inse prouenit binomium primum, quod est .bk.; quo ducto in .ba. prouenit spatium .bl., quod est equale cubo .bz. Quare tota superficies .dk., scilicet superficies .da.eg.,
+constat ex ducto .gk. in .kl., hoc est ex ducto numero et radice in duabus radicibus diuersis. Nam .kl. equalis est linee .bca. Sed cum multiplicatur numerus et radix in radicibus diuersis, nimirum diuerse radices proueniunt.
+Quare tota superficies .de. constat ex radicibus diuersis. Sed superficies .et. constat ex numero et radice, scilicet ex duplo .bk. Quare tota superficies .di. constat ex numero et radicibus; quod est inconueniens,
+cum superficies .di. sit .XX. Non ergo linea .ab. est binomia. Similiter demonstrabitur, non esse aliquod ex sex recisis supradictis. Quia si recisum esset linea .ab., eisdem demonstrationibus que demonstrata sunt in binomijs,
+ostendetur, tota superficies .di. constare aut ex numero minus radicibus, aut ex radicibus minus numero, ex quibus nunquam poterit .XX. procreari. Dico rursus, lineam .ba. esse non posse ex radicibus binomiorum uel recisorum:
+ostensum est enim, lineam .ab. esse non posse binomium uel recisum. Quare .ab. non erit radix primi binomij uel primi recisi, cum radix primi binomij sit binomium, et radix primi recisi sit recisum.
+
+Sed si possibile est, linea .ba. esto radix secundi binomij. Ergo erit bimedialis prima; cuius nomina sint iterum .bc. et .ca., et proueniat iterum ex ductu .ab. inse numerus .bk., qui est binomium secundum,
+cuius minus nomen sit .bh., quod est numerus. Quare tota .gk. constat ex numero et radice. Ergo cum multiplicatur .gk. in .kl., hoc est in .ba., unde prouenit superficies .de., que est equalis superficiei .dk.,
+tunc multiplicatur numerus et radix in radice numeri et radicis; ex qua multiplicatione prouenit radix numeri et radicis; et fit ipsa multiplicatio sic: multiplicatur tetragonum numeri .gk. in numerum .bk., cuius multiplicationis radix est quesitum.
+Ergo superficies .de. est radix numeri et radicis; et superficies .et. constat constat (*sic*) ex

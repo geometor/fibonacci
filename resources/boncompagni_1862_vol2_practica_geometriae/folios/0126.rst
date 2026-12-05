@@ -1,0 +1,40 @@
+:folio: 0126
+:page: 119
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0126.g1.svg
+   :alt: Geometric diagram on folio 0126 (figure 1)
+
+.. picture:: 0126.g2.svg
+   :alt: Geometric diagram on folio 0126 (figure 2)
+
+.ba.; et quia maior est .za. medietate lateris .ag., erit maior superficies .ab. in .az. medietate superficiei .ba. in .ag. Vnde adiaceat .lt. in .ak. equalis medietati superficiei .ba. in .ag.; 
+et accipiatur superficies .al. in .kl. equalis superficiei .ta. in .ak., et copuletur recta .li.; et ostendetur per ea, que supra dicta sunt, trigonum .abg. diuisum esse in duo equa a linea .il.; 
+et una sectio earum trigonum est .lac., et alia est quadrilaterum .lcbg.
+
+Et si per equidistantem uni laterum trigoni trigonum aliquod diuidere uis, qualiter hoc fieri debeat in sequenti trigono .abg. demonstrabitur, 
+quod in duas equales partes per equidistantem basi .bg. diuidi oporteat. Latus quidem .ba. emictatur extra trigonum in puncto .d.; et sit .ad. equalis medietati lateris .ba.; 
+et linearum quidem .ba. et .ad. summatur media proportionalis .ae., hoc est quod sit sicut .ba. ad .ea., ita .ea. ad .ad.; et per punctum .e. basi .bg. equidistans ducatur recta .ez. 
+Dico siquidem, trigonum .abg. diuisum esse in duas equas partes a linea .ez., quarum una est trigonum .aez., alterum est quadrilaterum .ebgz.; quod sic probatur: 
+trigona .aez. et .abg. sibi inuicem sunt similia, cum anguli .aez. et .aze. duobus angulis .abg. et .agb. sint equales, exteriores uidelicet interioribus; et angulus .bag. est comunis utrique. 
+Similia uero trigona ad se inuicem in dupla proportione sunt homologorum laterum, idest similium; quare est sicut .ba. ad .ad., ita trigonum .abg. ad trigonum .aez.: 
+est enim .ba. ex .ad. dupla; quare trigonum .abg. trigoni .aez. est duplum: ergo medietas trigoni .abg. est trigonum .aez., uel aliter; quoniam quando tres recte sunt proportionales in proportione continua, 
+est sicut prima ad tertiam, ita spatium, quod a prima ei, quod est a secunda simile, et similiter descriptum. 
+Vnde, ut dictum est, sicut .ba. prima est ad .ad. tertiam, ita quod ab .ab. ei quod ab .ae. duplum, 
+id est quod ab .ab. ei quod ab .ae.; duplum ergo est trigonum .abg. trigono .aez., ut predixi. Aliter quia est sicut .ba. ad .ae., ita .ae. ad .ad., 
+erit factum ex .ba. in .ad. equale ei quod a recta .ae. tetragonum: quare tetragonum recte .ab. duplum est tetragono, quod a recta .ae.; 
+et quia equidistans est .bg. ex .ez., proportionaliter est sicut .ba. ad .ae., ita .ga. ad .az.; quare est sicut tetragonum, quod a recta .ba. ad tetragonum, quod a recta .ae., 
+ita tetragonum, quod a recta .ga. ei quod a recta .az.; duplum est tetragonum recte .ba. tetragono recte .ae. 
+Quare duplum erit tetragonum recte .ga. eius quod est a recta .az.; quare factum ex .ba. in .ag. duplum est facto ex .ea. in .az.; quare trigonum .abg. duplum est trigono .aez. 
+Quod si secundum numerum facere uis, sit latus .ab. 10.; latus quoque .ag. 12.; latus uero .bg. 14.: multiplicabo quidem .ab. in dimidium sui, scilicet .10., per .5., erunt .50., 
+quorum radix est .ae.: et ducam rursus .ga. in dimidium sui, et habebuntur 72; quorum radix est linea .az.: et protraham lineam .ez., et erit trigonum .aez. medietas trigoni .abg., 
+cum sint circa unum angulum; et fiat multiplicatio .ea. in .az. medietas ex .ba. in .ag.: multiplicatio quidem ex .ea. in .az., scilicet ex radice de .50., in radicem de .72., 
+facit radicem de .3600., scilicet .60.,, que sunt dimidium ex .ba. in .ag., scilicet de .120.: et si uis habere notitiam recte .ez., multiplicabis .bg. in dimidium sui, 
+et uenient .98. pro quadrato linee .ez.; et sic studeas facere in similibus.
+
+.. rubric:: *Incipit de diuisione trigonorum in tres partes.*
+
+**SI TRIGONVM** .abg. in tres equas partes diuidere uis super unum ex lateribus suis,

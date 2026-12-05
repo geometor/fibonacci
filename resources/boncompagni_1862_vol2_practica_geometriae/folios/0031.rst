@@ -1,0 +1,29 @@
+:folio: 0031
+:page: 24
+:unit: dist_02
+:kind: body
+:language: la
+:status: ok
+
+in radice quorumlibet graduum. 
+Et si primum perticas, deinde pedes, post hoc uncias, ad extremum partes uncie, que sunt in radice quarumlibet perticarum, gradatim inuenire desideras. Inuenias primum radicem perticarum, ut dictum est: 
+deinde de perticis que remanserint, fac dimidios soldos, scilicet pedes; et diuide eos per duplum perticarum inuentarum in radice, et habebis pedes; et ex hoc quod remanserit, fac denarios; 
+ex quibus extrahe multiplicationem peduum inuentorum in se ipsos; residuumque triplicabis, scilicet facies inde uncias; quas diuides iterum per duplum perticarum, et pedum inuentorum in radice, 
+et habebis perticas, et pedes, et uncias, et partes uncie, que sunt in radice quarumlibet perticarum. Verbi gratia. Volumus iterum radicem de perticis 67. inuenire; primum quidem radix de perticis .67. sunt pertice .8. in integrum, et remanent pertice .3., que sunt medij soldi, uel pedes .18.: 
+quibus diuisis per duplum de .8., scilicet per 16, egreditur pes .1., et remanent pedes .2., qui sunt denarij .12.: ex quibus extrahe multiplicationem unius pedis in se ipso, scilicet denarium unum; quia cum pes multiplicatur in pedem, facit denarium, ut dictum est, 
+remanent denarj .11.: quibus multiplicatis per .3. faciunt uncias .33.; quibus diuisis per duplum de perticis .8., et pedem .1., scilicet scilicet (sic) per :math:`\frac{1}{3}\ 16`, ueniunt uncie 2, et remanet :math:`\frac{1}{3}` unius uncie:
+de qua :math:`\frac{1}{3}` si extraxerimus multiplicationem inuentarum duarum unciarum in se ipsis, remanebit ex ipsa tertia uncie, quasi :math:`\frac{1}{55}` unius uncie; cum diuiserimus ipsum superfluum per duplum radicis inuente. 
+Rursus si uolueris inuenire per hunc modum radicem de perticis .111., accipe radicem integram ipsarum, scilicet .10.; et dupla, erunt .20.; per quem diuide pedes perticarum .11. superfluarum, scilicet 66., exibunt pedes .3., 
+et remanent pedes .6., scilicet denari .36.: ex quibus extractis denarijs .9., qui procreantur ex multiplicatione peduum .3. in se, remanent denari .27.; quibus triplicatis faciunt uncias 81.; 
+quibus diuisis per duplum radicis inuente, scilicet per .21., exibunt uncie :math:`\frac{6}{7}\ 3`, et non remanet inde aliquid, unde possis extrahere multiplicationem unciarum inuentarum in se ipsis: 
+quare pone aliquantulum minus de :math:`\frac{6}{7}` unius uncie; et sic habebis perticas .10., et pedes .3., et uncias :math:`\frac{5}{6}\ 3`. pro radice de perticis .111. Et nota ea que superius diximus de multiplicatione perticarum, et pedum, et unciarum in perticas, et pedes, et uncias; 
+et cognosces unde procedunt ea que facimus in inuentione peduum, et unciarum in radicibus.
+
+Item si uis inuenire radicem de perticis 1234. 
+Integra quidem radix ipsarum est pertice 35., et remanent pertice .9; que pertice 9. sunt pedes .54. : per quos pedes .54., cum sit minus duplo radicis inuente, scilicet de .70., cognoscimus in hac radice nequaquam cadere pedes: 
+quare de pedibus 54 facies uncias, erunt uncie .972.; quas diuide per .70., exibunt uncie .13, et :math:`\frac{7}{8}`; et non remanet inde unde extrahas multiplicationem de unceis :math:`\frac{7}{8}\ 13`. in se ipsis: 
+quare per :math:`\frac{7}{8}` pone minus, scilicet :math:`\frac{6}{7}`, uel :math:`\frac{5}{6}`, uel :math:`\frac{4}{5}`, uel :math:`\frac{3}{4}` ad libitum; quia ita facendo, parum poteris deuiare; 
+et sic, secundum hunc modum, potes cuilibet numero perticarum, uel perticarum et peduum; etiam et perticarum, et peduum, et unciarum radicem subtiliter inuenire.
+
+De fractionibus quidem graduum in minuta et secunda inueniendis in libro nostro abaci 
+satis aperte monstrauimus; uere quidem radices numerorum, qui non sunt quadrati, in lineis haberi possunt, in numeris uero minime. Est enim modus reperiendi radices in lineis, ut protrahas lineam illius quantitatis, uel numeri, cuius radicem

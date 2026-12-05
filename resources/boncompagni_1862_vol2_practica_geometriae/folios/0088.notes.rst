@@ -1,0 +1,7 @@
+Folio 0088 (p. 81) — Philological & Structural Notes
+====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0088`` (printed page ``81``).
+- **Classification**: ``body`` · Unit: ``dist_03`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 81; Practica Geometriae (dist_03).
+- **Calibrated Diagrams (1)**: ``0088.g1.svg`` (bbox ``[888, 938, 258, 302]``, ``publish_png: false``).

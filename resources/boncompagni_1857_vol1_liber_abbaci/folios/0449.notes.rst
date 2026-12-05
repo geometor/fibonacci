@@ -1,0 +1,6 @@
+Folio 0449 (p. 443) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0449`` (printed page ``443``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 443; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope.

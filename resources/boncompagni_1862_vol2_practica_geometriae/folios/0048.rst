@@ -1,0 +1,36 @@
+:folio: 0048
+:page: 41
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0048.g1.svg
+   :alt: Geometric diagram on folio 0048 (figure 1)
+
+.. picture:: 0048.g2.svg
+   :alt: Geometric diagram on folio 0048 (figure 2)
+
+.al. et .am., 
+sicut medietas laterum trigoni .abg. Deinde producatur .at. in puncto .k.; et copulentur recte .lk. et .km.; et sit rectus qui sub .alk. Quare rectus erit qui sub .amk.; 
+quia due recte .al. et .ak. equales sunt rectis .ak. et .am.; et angulus qui sub .lak. angulo, qui sub .kam. est equalis: quare et latus .lk. lateri .mk. equatur; 
+et reliqui anguli reliquis angulis, qui ab equalibus rectis subtenduntur, equabuntur: angulus quidem qui sub .akl. ei qui sub .akm., et qui sub .alk. ei qui sub .amk.; sed rectus qui sub .alk.; 
+ergo rectus qui sub .amk., ut prediximus. Et secetur a linea .bg. equalis linee .bl.; et sit .bn.; et copulentur .nk. et .kg. et .kb.: et quoniam .gh. est superhabundantia dimidij laterum trigoni .abg. 
+a latere .ab., equalis est linee .bl., hoc est .bn. Quare .ng. equatur .gm.; cum sit superhabundantia medietatis laterum a latere .ag. Et quoniam trigona .gmk. et .klb. orthogonia sunt, 
+potentia linee .gk. equatur duabus potentijs linearum .gm. et .mk., hoc est .gn. et .mk.; et potentia linee .bk. equatur duabus potentijs linearum .kl. et .bl., hoc est .kl. et .bn. 
+Sed potentie linee .lk. equa est potentia linee .km. Quare quantum potentia linee .kg. superhabundat potentiam linee .kb., tantum potentia .ng. superhabundat potentiam .nb. Quare linea .kn. 
+cathetus est super lineam .bg., et est equalis linee .kl. Et quia anguli .knb. et .blk. recti sunt, remanent anguli .nbl. et .lkn. duobus rectis equales. Sed angulj .ebn. et .nbl. 
+similiter duobus rectis sunt equales. Quare angulus .ebn. equalis est angulo .lkn.; et angulus .lkb. dimidium est anguli .lkn.; erit ergo equalis angulo .ebt., qui est medietas anguli .ebh.; 
+et angulus qui ad .l. est equalis ei qui ad .e.; cum ambo sint recti; et remanet angulus .etb. equalis angulo .kbl.: trigonum ergo .kbl. simile est triangulo .ebt.: 
+proportio ergo .kl. ad .lb. sicut proportio .be. ad .et.: ductus ergo .kl. ad .et. sicut ductus .lb. ad .be. Sed proportio tetragoni .et. ad ductum .et. ad .lk., 
+sicut proportio .et. ad .lk.; et proportio .et. ad .lk. sicut .ae. ad .al.; cum .et. sit equidistans linee .lk.: proportio ergo .ae. ad .al. sicut proportio tetragoni .et. 
+a ductu .et. ad .lk. sicut ductus .eb. ad .bl.: proportio ergo .ae. ad .al. sicut proportio tetragoni .et. ad ductum .eb. ad .bl.: ductus ergo tetragoni .et. ad .al. 
+sicut ductus .ae. ad ductum .eb. ad .bl. Et ductus tetragoni .et. ad tetragonum .al. est sicut ductus .ae. ad ductum .eb. ad .bl., et producti .al. 
+Sed ductus tetragoni .et. ad tetragonum .al. est sicut tetragonum superficiei trigoni .abg.; quod in sequenti demonstrabimus. Quare multiplicatio .ae., que est superhabundantia medietatis laterum trigoni .abg. 
+a latere .ag. in .eb., que est superhabundantia a latere .bg. ducta in .bl., que est superhabundantia a latere .ab., et producti in .al., scilicet in medietate laterum trigonj .abg., 
+reddit tetragonum aree trigoni .abg., ut oportebat ostendere. **SED** ostendendum est, qualiter ductus tetragoni .et. ad tetragonum .al. est sicut tetragonum aree trigonj .abg. 
+Quoniam trigonum .abg. in tribus trigonis resolutum est a puncto .t., que sunt .atb. et .btg. et .gta.; et catheti uniuscuiusque sunt equales sibi inuicem; et sunt .te. et .th. et .tz.; 
+ergo ductus .et. in dimidio basis .ab. reddit aream trigoni .atb.: similiter ductus .th., scilicet .te., in dimidio .bg. reddit aream trigoni .btg.: propter eandem ergo et ductus .tz., hoc est .te., 
+in dimidio .ag., reddit aream trigoni .atg.
+
+Quare ductus .et. in .al., scilicet in dimidio laterum trigoni .abg., reddit aream trigoni .abg.: quare ductus tetragonj .et. ad tetragonum .al. est sicut tetragonum aree

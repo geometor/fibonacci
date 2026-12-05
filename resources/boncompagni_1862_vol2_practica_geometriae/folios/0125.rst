@@ -1,0 +1,50 @@
+:folio: 0125
+:page: 118
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+----
+
+.. _dist-04-parallel-la:
+.. _unit-3-parallel-la:
+
+Divisio Trigoni per Lineam Equidistantem Basi
+---------------------------------------------
+
+*Versio Anglica*: :ref:`Dividing a Triangle Parallel to Its Base (p. 119) <dist-04-parallel-en>` · *Commentarius*: :ref:`Notae ad Semicirculum Mediae Proportionalis <dist-04-s3-notes>`
+
+.. picture:: /_static/figures/division_parallel_base.svg
+   :alt: Divisio Trigoni ABG per Lineam EZ Equidistantem Basi BG
+   :caption: Trigonus < A B G > (10, 14, 12) divisus per lineam / E Z / equidistantem basi [ B G ] mediante semicirculo ( O1 B ) et catheto mediae proportionalis / A K /.
+
+.. picture:: 0125.g1.svg
+   :alt: Geometric diagram on folio 0125 (figure 1)
+
+.ze. in .ig. Sed superficies .ze. in .ig. est medietas superficiei .ag. in .bg.; quare et superficies .lg. in .gt. est medietas superficiei .ag. in .bg.; 
+duplum ergo est superficies .ag. in .gb. superficiei .tg. in .gl. Duplum ergo est trigonum .abg. trigono .tgl.; quare trigonum .tgl. est medietas trigonj .abg., ut oportet. Que etiam demonstrentur in numeris.
+
+Sit rursus latus .ab. 13., et latus .ag. 15.; basis quoque .bg. 14.; et sit .bz. quarta pars ex .ab.; quare et .eg. erit 1/4 3., scilicet quarta ex .ag.; 
+quare .ze. addit quartam partem super .bg.; et sic erit .ze. perticarum 1/2 17.: in quibus si diuiserimus dimidium facti ex .ab. in .bg., scilicet .105., uenient .6. pro linea .gi.; 
+cui si applicauerimus superficiem .gt. in .ti. equalem eius que sit ex .eg. in .gi., erit utique superficies .gt. in .ti. 1/2 22: 
+et ut habeamus notitiam quantitatis linee .ti., diuidam .ig. super punctum .h. in duo equa, et erit .ih. 3.: et quia linea .ig. diuisa est in duo equa super punctum .h.; 
+et ei indirecto adiuncta est linea .it., erit multiplicatio .it. in .gt. cum quadrato linee .ih., quod est .9., equalis quadrato linee .th.; 
+quare .th. est radix de 1/2 31; cui si addatur .hg., que est .3., erit tota .tg. radix de 1/2 31 et 3.; quare binomium est .tg.: 
+et quia, ut demonstratum est, equale est factum ex .lg. in .gt. ei quod est ex .ze. in .ig., quod est .105., diuidenda sunt .105. per lineam .gt., 
+scilicet per binomium, cuius nomina sunt radix de 1/2 31 et 3. Quam diuisionem, qualiter fiat, indicabo; quia binomium est linea .tg., 
+erit utique recisum ipsius binomij linea .ti., que est radix de 1/2 31, minus .3.; cum .hi., que est .3.; auferatur ex .th., que est radix de 1/2 31.; 
+et quia ex .tg. binomio in .ti. reciso prouenit ratiocinatum, scilicet 1/2 22; si diuiserimus 1/2 22 per binomium .gt., ueniet utique recisum .ti.; 
+ergo quotiens 1/2 22 sunt in .105., totiens equale .ti. recisi ueniet ex diuisione de .105. in .tg. binomio; unde diuidenda sunt .105. per 1/2 22., hoc est 210 per 45., 
+uenient 2/3 4.; in quibus si multiplicauerimus recisum .ti., habebimus quantitatem linee .gl.; que multiplicatio sic fit; ex multiplicatione quidem de 2/3 4 in lineam .ti., 
+scilicet in radicem de 1/2 31., uenient quatuor radices, et due tertie de 1/2 31, que sunt una radix de 686., que prouenit ex multiplicatione quadrati de 2/3 4. in 1/2 31.; 
+de qua radice tollenda est multiplicatio de 2/3 4. in lineam .ih., que est .14.; et sic habebitur pro linea .gl. radix de 686., minus .14., 
+que secundum propinquitatem sunt parum minus de 1/5 12, nec non et binomium .gt. secundum propinquitatem est 11/18 8: 
+quibus multiplicatis per 1/5 12, scilicet .tg. in .gl., uenient circa .105., ut oportet. Et sic est procedendum, cum uolumus diuidere aliquem numerum inratiocinatum per aliquod binomium. 
+Et notandum, quod si .105. oporteret diuidere per recisum .it., eadem uia esset tenenda; et egrederetur ex ipsa diuisione binomium, 
+cuius nomina essent radix de 686, et 14; et sic studeas operari in similibus. Sed protrahantur duo latera trigoni extra trigonum continentia unum ex angulis trigoni; 
+et punctus datus cadat infra lineas continentes angulum exteriorem, qui est equalis angulo interiori; et uolumus ab ipso puncto rectam protrahere diuidentem triangulum in duo equa. 
+Vt si trigoni .abg. duo latera .ab. et .bg. producantur in punctis .de.; et infra angulum .ebd. datus sit punctus .i. 
+a quo egrediatur recta diuidens triangulum .abg. in duo equa, copulabo primum .ib., et ducam lineam .ib. in puncto .z. cadens super lineam .ag. 
+Si ergo .az. equalis est .zg., diuisum est trigonum .abg. in duo equa, a linea .iz. Sed si inequales sunt, erit maior una earum, que sit .az.; 
+educam siquidem .za. extra trigonum .abg. super punctum .t.; et a puncto .i. ducam lineam .it. equidistantem linee

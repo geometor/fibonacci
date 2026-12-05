@@ -1,0 +1,32 @@
+:folio: 0182
+:page: 175
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0182.g1.svg
+   :alt: Geometric diagram on folio 0182 (figure 1)
+
+.. picture:: 0182.g2.svg
+   :alt: Geometric diagram on folio 0182 (figure 2)
+
+equalem superficiei trianguli .ezi.; et ducam rectam .po. in .q. Dico primum, superficiem .np. similem esse superficiei .bm. Quod sic probatur: quoniam, ut in antecedente figura,
+trigona .abg. et .ezi. demonstrata sunt equiangula esse, erunt etiam propter hoc sibi inuicem similia. Similia uero trigona in duplici proportione sunt similium laterum. Latera quidem .bg. et .zi. sibi inuicem sunt similia;
+quare proportio trigoni .abg. ad trigonum .ezi. est duplicata lateris .bg. ad latus .z.i.: sit itaque sicut .bg. ad .zi., ita .zi. ad .u.; quare est sicut .bg. ad .v.,
+ita trigonum .abg. ad trigonum .ezi. Sed trigono .abg. equalis est superficies rectiangula .bm., et trigono .ezi. equalis superficies .np. Quare erit sicut .bg. ad .v., ita superficies .bm. ad superficiem .np.:
+et est .ng. equalis recte .zi. Vnde est sicut .bg. ad .ng., ita .ng. ad .v. Et quando tres recte continue proportionales sunt, erit sicut prima ad tertiam,
+ita figura, que est a prima, ad figuram que est ad secundam similem, et similiter descriptam. Vnde est sicut .bg. ad .v., ita quadrilaterum .bm. ad quadrilaterum descriptum a linea .gn.
+simile quadrilaterum .bm. Vnde si quadrilaterum .np. non est simile quadrilatero .bm., describentur super lineam .ng., et in angulo .ngm. aliud quadrilaterum, quod erit maius, uel minus quadrilatero .np.:
+ad quod quadrilaterum .bm. descriptum a linea .bg. haberet proportionem eam quam habet .bg. ad .v. Sed sicut .bg. ad .v., ita demonstratum est quadrilaterum .bm. ad quadrilaterum .np.:
+ergo quadrilaterum .bm. ad duo diuersa haberet eandem proportionem; quod est inconueniens. Simile est ergo quadrilaterum .np. quadrilatero .bm., ut predixi. Similes quidem superficies circaequales angulos latera habent proportionalia.
+Vnde est sicut .bg. ad .gm., ita .ng. ad .gp.: permutatim ergo est sicut .bg. ad .ng., ita .mg. ad .pg. Sed sicut .mg. ad .pg., ita superficies .bm. ad superficiem .bp.;
+et etiam sicut .bg. ad .ng., hoc est sicut .mg. ad .pm., ita superficies .bp. ad superficiem .pn.; ergo est sicut superficies .bm. ad superficiem .bp., ad superficiem .pn.
+Quare superficies .bp. est media in proportione inter superficiem .bm., et superficiem .pn., hoc est inter superficiem .abg., et trigonum .ezi. Quare ostensum est quod multiplicatio tertie partis .tk.
+in coniunctum ex superficiebus trigonorum .abg. et .ezi., et superficiei .bp., hoc est in coniunctum ex superficiebus .bm. et .bp. et .pn. faciat embadum abscisionis .eziabg.: primum quidem manifestum est quod embadum totius pyramidis .dabg.
+habetur ex multiplicatione tertie partis altitudinis .dk. in superficiem trianguli .abg., hoc est in superficiem .bm.; ergo ex ductu .dk. in superficiem .bm. prouenit triplum aree pyramidis .dabg.
+Sed multiplicationi .dk. in superficiem .bm. equales sunt multiplicationes ex .dt. et .tk. in superficiem .bm.; ergo ex multiplicationibus .dt. in .bm., et ex .tk. in .bm. prouenit triplum aree pyramidis .dabg.:
+de quo triplo si auferatur triplum aree pyramidis .dezi.; quod triplum habetur ex ductu .dt. in superficiem trianguli .ezi., hoc est in superficiem .np., remanebit multiplicatio ex .tk. in superficiem .bm.,
+et ex .dt. in superficiem .R. et S. pro area tripli curte pyramidis .eg.: his itaque demonstratis, copulabo rectas .bk. et .zt., que erunt in superficie trianguli .dkb.; et erunt recte .bk. et .tz. equidistantes.
+Quare est sicut .bd. ad .zd., ita .kd. ad .dt. Sed sicut .bd. ad .zd., ita .bg. ad .ng., et .mg. ad .pg.: quare diuisim erit sicut .bn. ad .ng., uel sicut .mp. ad .pg., ita .kt. ad .dt.
+Sed sicut .mp. ad .pg., ita superficies .qm. ad superficiem .bp.; quare multiplicatio .tk. in superficiem .bp.

@@ -1,0 +1,29 @@
+:folio: 0166
+:page: 159
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+**PIRAMIS** quidem est figura a base, cuiusque sit forme, ad unum punctum deducta. **COLVMNA** uero est figura orthogonaliter eleuata super basem circularem terminata in circulo, qui equalis est sue basi;
+uel est illud quod ambit paralilogramum rectiangulum circa latus unum immobiliter fixum ad idem punctum reductum; que etiam uocatur figura teres: piramis columne est, quam triangulus rectiangulus ambit circa unum
+ex lateribus, rectum continens angulum immobiliter fixum ad idem punctum reductum. Si ergo latus fixum alteri equum fuerit, piramis rectiangula est: si longius, exigonium est;
+si breuius, ampligonium nuncupatur, cuius axis est latus fixum: basis uero circulus.
+
+**SPERA** uero quidem est corpus undique rotundum, quam uulgo pallam dicimus; et est illud quod ambit semicirculus circa dyametrum immobiliter fixum,
+ad idem punctum reductus, cuius centrum est centrum semicirculi, a quo omnes recte, que egrediuntur ad superficiem spere, sibi inuicem sunt equales. **SEMISPERA** quidem est,
+que medietatem spere amplectitur, cuius basis est circulus maior, qui in spera potest circinari, cuius dyameter est dyameter spere, cuius termini poli spere dicuntur.
+
+**PORTIO** uero spere est,
+que plus uel minus est semispere, cuius basis est circulus minor circulo semispere. **SOLIDA** multarum basium sunt multimoda, ex quibus sunt solida .viii. basium, et .xii. basium, et .xx. basium equalium,
+que **EVCLIDES** in .xiii.° libro infra speram construere docet. Sunt etiam alie infinite corporum species, quorum mensure habebuntur per ea que super prescripta corpora dicere procurabimus: et ut modus
+mensurandi corpora perfecte habeatur. Hanc distinctionem in tres partes diuidimus. In prima quarum mensurabimus solida equidistantium laterum, nec non et ea que supra bases suas, cuiusque sint forme,
+in altum eleuantur, et deficiunt in superficies similes, et equales suis basibus. In secunda quoque mensurabimus piramides, et eorum partes. In tertia quoque uero mensurabimus speras, et eorum partes,
+nec non et solida multarum basium cadentium infra speras. Et notandum cum dicimus aliquod corpus continere tot ulnas, uel palmos, uel digitos, seu uncias, uel aliquas alias mensuras, tunc intelligimus,
+illas mensuras esse corporales, seu cubicas; que tribus equalibus dimensionibus, latitudine scilicet, et longitudine, atque altitudine constant. Nam palmus corporalis, siue cubicus est, qui unum palmum in latum,
+et longum, et altum, et omnes angulos rectos habet: quod idem intellige de ulnis, et alijs mensuris. Et ut ea que dicere uolumus certis probationibus demonstrentur. Quedam que sunt undecimo,
+et reliquis sequentibus libris **EVCLIDIS** probata apertissime proponantur, ex quibus sunt hec. Linea recta nequaquam potest esse in plano, et alto. Et cum due linee sese inuicem secant, in una
+sunt superficie. Et omne trigonum in una superficie est. Et cum due plane superficies sese inuicem secant, comunis eorum sectio est linea recta. Et cum super sectionem duarum rectarum
+recta aliqua perpendiculariter steterit, toti superficiei orthogonaliter stabit. Et cum steterit linea recta supra comunem sectionem trium linearum cum unaquaque rectum continens angulum, hee tres linee in una
+superficie sunt linee recte; si eidem superficiei perpendiculares fuerint, equidistantes sunt. Inter duas lineas equidistantes utcumque recta linea continuetur, in earum superficie est. Linearum equidistantium cuicumque superficiei altera
+perpendiculares fuerit, eidem perpendicularis est. Linee cuiuslibet uni equidistantes, licet non omnes in eadem superficie sunt, et sibi inuicem equidistantes. Linee due continentes angulum, si equidistent lineis

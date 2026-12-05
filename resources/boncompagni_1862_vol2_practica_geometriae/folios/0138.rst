@@ -1,0 +1,39 @@
+:folio: 0138
+:page: 131
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0138.g1.svg
+   :alt: Geometric diagram on folio 0138 (figure 1)
+
+.. picture:: 0138.g2.svg
+   :alt: Geometric diagram on folio 0138 (figure 2)
+
+Extendam primum filum ex .c. in .f., et sit fixum super .f.; et aliud filum extendatur super latus .gb., et sit fixum super punctum .g.:
+deinde moueantur fila equidistanter secantia rectas .bf. et .cg., donec sectiones respiciant punctum .z. datum. Verbi gratia: cadat filum, quod fixum fuit super .g., super lineam .gq.,
+reliquum uero super lineam .fx.; et sint puncta .x.q.z. in rectitudine una; et recte .gq. et .fx. sint equidistantes: et copuletur recta .zqx.
+Dico quidem, quadrilaterum .abgd. in duo equa diuisum esse a linea .qx., que protracta est a puncto .z. dato; quod sic probatur. Quoniam equidistantes sunt recte .gq. et .xf.,
+erunt trigona .qgx. et .qgf. sibi inuicem equalia: quibus si addatur in comune trigonum .qbg., erit quadrilaterum .qbgx. equale trigono .fbg., scilicet dimidio quadrilateri .abgd.
+Eodemque modo operabimus si punctus datus fuerit extra lineam .cg., et inter rectas .ci. et .gt. Demonstratum ergo est quomodo diuidatur quadrilaterum duorum laterum
+equidistantium a linea egrediente ab omni puncto extra figuram.
+
+.. rubric:: *De diuisione eiusdem generis, qua quadrilaterorum per rectam transeuntem per punctum datum infra ipsum.*
+
+**SIT** quadrilaterum caput abscisum .abgd., cuius latera .ad. et .bg. sint equidistantia; et minus eorum sit .ad. Et iaceat diuisum in duo equa a qualibet rectarum .al. dn. gf. bc., ut supra:
+sit primus punctus datus .e. cadens infra triangulum .amd.: copulabo siquidem rectam .em., et protraham eam in utramque partem in puncta .ih. Dico, quadrilaterum .abgd. diuisum esse in duo equa
+a linea .hi.; quod sic probatur: trigona .hma. et .mil. sibi inuicem sunt equalia; quibus si addatur in comune quadrilaterum .abim., erit quadrilaterum .abih. equale triangulo .abl.,
+quod continet dimidium quadrilateri .abgd. Simili quoque modo, si punctus datus ceciderit infra triangulum .nml., erit operandum, uidelicet copulabimus ipsum punctum cum puncto .m., et producemus ipsam lineam
+in utramque partem, et habebimus optatum. Et si datus punctus fuerit super aliquam ex predictis rectis .al. dn. gf. bc.;
+ipsa namque erit recta transiens per ipsum punctum diuidens quadrilaterum .abgd. in duo equa. Sed si punctus datus fuerit infra quadrilaterum .abnm. et .dmlg., oportebit nos operari cum filis,
+uidelicet ponam primum unum filum super puncta .d.b., et figam eum super punctum .d., et adhuc extendam aliud filum ex .n. in .c. figens ipsum super .n.,
+et ducam ipsa fila equidistanter secando rectas .bn. et .cd., donec sectiones sese respiciant per punctum datum, si possibile fuerit: et si hoc impossibile inuenietur,
+extendam rursus fila ex .a. in .g., et ex .f. in .l., et figam ea super puncta .a.l.,
+et ducam ipsa equidistanter secando lineas .fa. et .gl., donec sectiones respiciant se per punctum datum: quod etiam si fuerit impossibile, extendam rursus fila ab .c. in .g. et ab .f. in .c.,
+et figam ea super puncta .g.f., et ducam ea equidistanter secando rectas .bf. et .cg., donec sectiones respiciant se per punctum datum; quod sine dubio erit possibile:
+et tunc protrahatur recta per sectiones illas, et habebitur propositum: quod probabitur per ea que supra disimus (sic). Nunc satis dictum est de diuisione caput abscisarum in duas partes equales:
+modo qualiter diuidi debeant per inequalia in data proportione ostendere procuramus.
+
+**ADIACEAT** rursus quadrilaterum .abgd., quod diuidi oporteat per rectam equidistantem basi sue in data proportione .ez. ad .zi.
+Latera quidem .ba. et .gd. a punctis .a. et .d. protrahantur: donec concurrant in .t.;

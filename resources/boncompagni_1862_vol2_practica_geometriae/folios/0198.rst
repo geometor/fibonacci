@@ -1,0 +1,31 @@
+:folio: 0198
+:page: 191
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0198.g1.svg
+   :alt: Geometric diagram on folio 0198 (figure 1)
+
+.. picture:: 0198.g2.svg
+   :alt: Geometric diagram on folio 0198 (figure 2)
+
+aree pyramidis .topq.; ergo cubus .eil. constructus in spera, cuius dyameter est .ab., triplum est pyramidis .topq.
+in eadem spera constructe: et hoc est quod uolui demonstrare. Aliter in cubo .eil. protraham rectas .if. ih. fh. fl. lh. et .il.; et erit in cubo .hmk. constructa pyramis .lhif. quatuor superficierum triangularium et equalium laterum,
+quorum unumquodque est dyameter unius sex quadratorum continentium cubum. Quare quadratum unius cuiusque ipsorum laterum est duplum quadrilateris cubi; est enim quadratum unius cuiusque lateris pyramidis .topq. duplum quadrati lateris cubi,
+ut superius ostensum est. Quare latera pyramidis .lhif. equalia sunt lateribus pyramidis .topq.. Vnde patet, pyramidem .lhif. equalem esse pyramidi .topq.: ablata siquidem pyramide .lhif. ex cubo .hmk., remanebunt ex ipso cubo quatuor pyramides sibi inuicem similes
+et equales; que sunt pyramides .ihef. et .lhgf. et .fikl. et .himl.: est enim basis unius cuiusque duarum primarum pyramidum medietas tetragoni .eg.; et sunt sub equali altitudine, scilicet sub .ei. et .gl.:
+reliquarum uero duarum pyramidum bases continent tetragonum .km., quod est equale tetragono .eg.; et altitudo ipsarum et una, scilicet altitudo cubi; cum altitudines ipsarum sint .mh. et .kf.: protraham siquidem in cubo lineam .gi.;
+et quoniam pyramides .ihef. et .lhgf. sibi inuicem equales sunt, erit agregatum ex eis duplum pyramidis .ihef.. Et quoniam tetragonum .eg. duplum est trigoni .hif., erit pyramis .ihefg., cuius basis est tetragonum .eg., duplum pyramidis
+.ihef., cuius basis est trigonum .hef.: sunt enim ambe sub una altitudine, que est linea .ei.. Quare pyramis .ihefg. equalis est duabus pyramidibus .ihef. et .lhgf.: pyramides uero .ihefg. et .topq. habent bases et altitudines
+mutue proportionis: est enim sicut tetragonum .eg. ad trigonum .opq., ita altitudo .tn. ad altitudinem .ie.; que uero pyramides habent bases et altitudines mutue proportionis sibi inuicem equales sunt; equalis est ergo pyramis .ihefg. pyramidis .topq.:
+sunt enim et pyramides .ihef. et .lhgf. equales pyramidi .ihefg.; et que eidem equalia sunt et alterius sunt equalia; pyramides ergo .ihef. et .lhgf. pyramidi .topq. sunt equales.
+Similiter demonstrabitur, relique due pyramides, que sunt .fikl. et .himl. equales esse pyramidi .topq.: demonstratum est ergo, cubum .kmh. continere quantitatem trium pyramidarum equalium pyramidi .topq..
+Vnde patet, cubum .kmh. triplum esse pyramidis .topq.; et hoc uolui demonstrare. Et ut hec liquidius declarescant, ponam dyametrum spere .6.,
+et erit latus cubi, scilicet .ef., radix de .12.; et latus pyramidis, scilicet .op., radix de .24.; et erit quadratum lateris .ef., scilicet tetragonum .eg., 12.: quibus ductis in latitudinem
+.ei., scilicet in radicem de 12., uenient .12. radices de .12., que sunt una radix de .1728. pro quadrato cubi .hmk.:
+de quo quadrato si accipiatur nona pars, uenient .192. pro quadrato pyramidis .topq.. Verbi gratia: de quadrato lateris .op. accipiamus quartam,
+et habebimus .6. pro quadrato linee .ps.: quod si extraxerimus ex quadrato lateris .op., scilicet de .24., remanebunt .18. pro quadrato catheti .os.: quod si multiplicauerimus in quadratum linee .ps., quod est .6.,
+uenient .108. pro quadrato trigoni .opq.: quod si duxerimus in quadratum tertie altitudinis, scilicet in nonum quadrati perpendicularis .tn.; quod quadratum est .16.: uel si nonum de .108., quod est .12., duxerimus per .16.,
+habebimus similiter .192. pro quadrato pyramidis .topq.: quod si duxerimus per .9., habebimus .1728., ut supra, pro quadrato cubi .hmk.; et

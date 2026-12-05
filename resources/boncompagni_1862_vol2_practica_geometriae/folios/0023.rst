@@ -1,0 +1,38 @@
+:folio: 0023
+:page: 16
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0023.g1.svg
+   :alt: Line segment agbd (5, 5, 3)
+
+.. picture:: 0023.g2.svg
+   :alt: Line segment gbad
+
+ei in directo alia quedam linea .bd. cuiusuis longitudinis. Dico quod multiplicatio linee .ad. in .bd., hoc est .bd. in .ad. cum quadrato linee .gb.,
+uel .ga. equatur quadrato linee .gd. Quoniam linea .ad. diuisa est ubilibet super puncta .g. et .b., erit multiplicatio .bd. in tota .ad. equalis summę trium multiplicationum,
+que sunt .bd. in .ag. in .gb. et in .bd. Sed quia linea .ag. est equalis linee .bg.; equa est ergo multiplicatio linee bd. in ag. multiplicationi .bd. in .gb.
+Quare due multiplicationes .bd. in .ag., et bd. in .gb. summam constituunt, que est dupla multiplicationis .bd. in .gb. Quare quadratus linee bd.
+cum duplo multiplicationis .bd. in .gb. equatur multiplicationi linee .bd. in totam .ad.: comuniter accipiatur quadratum linee .gb., erunt duo quadrati linearum .bd. et bg.
+cum duplo multiplicationis bd in .bg. equales summe, que fit ex multiplicatione linee .bd. in .ad.., et ex quadrato linee .bg. Sed duo quadrati linearum .bd.
+et bg. cum duplo .bd. in .bg. equatur quadrato linee .gd. Quare et multiplicatio linee .bd. in .ad. cum quadrato linee bg. equalis erit quadrato linee .gd.,
+quod oportebat ostendere. Quod etiam ostendatur cum numeris: sit linea .ab. 10. diuisa in duo equalia, scilicet in .5 et 5. super punctum .g.,
+cui addatur in directo linea .bd. trium ulnarum, erit tota linea .ad. 13., et .gd. 8.: multiplicatio quidem .bd. in .ad., scilicet de .3 in 13. cum quadrato linee .gb.,
+scilicet cum .25., surgit in .64., scilicet in quadrato linee .gd. Si recta linea diuidatur in equalia, et in inequalia; qui ab inequalibus totius portionis quadrati dupli sunt
+eius qui á dimidia, et eius qui ab ea, que est inter sectiones quadrati. Vt si linea .gd. diuisa fuerit in equalia super punctum .a.,
+et in inequalia super punctum .b. Dico quod quadrati portionum .gb. et .bd. dupli sunt duorum quadratorum linearum .da. et ab. Quoniam linea .ag. diuisa est in duo super punctum .b.,
+erunt duo quadrati linearum .gb. et .ba. cum duplo multiplicationis .ab. in .bg. equalis quadrato linee .ga., hoc est quadrato linee .ad. Verum quadratus linee .ba.,
+cum semel .ba. in .bg. est sicut .ba. in .ag. Quare quadratus .bg. cum ba. in .ag., et cum .ba. in .bg. equatur quadrato linee .ad.:
+comuniter adiaceat quadratus linee .ba., erunt duo quadrati .gb. et .ba. cum .ba in .ga, et cum ba. in .bg. equales quadratis linee .ad., et linee ab.
+Sed quadratus linee .ba. cum .ab. in .bg. est sicut .ba. in .ag.; ergo quadratus .gb. cum duplo .ba. in ga. equatur duobus quadratis linearum da. et .ab.
+Quare quadratus linee da. cum quadrato linee .ab. superhabundat quadratum linee .gb. in duplo multiplicationis linee .ba. in .ga., hoc est .ba. in .ad.
+Item quoniam linea .bd. diuisa est in duo super punctum .a., quadrati linearum .da. et .ab. cum duplo .ba. in .ad. equantur tetragono, scilicet quadrato linee .bd.:
+ergo tetragonum .bd. superhabundat tetragona da et .ab. in duplo multiplicationis .ba. in .ad.; ergo quantum tetragona da et .ab. superhabundant tetragonum .bg.,
+tantum superhabundatur a tetragono .bd. Quare tetragona .gb et bd. dupla sunt quadratis .da. et ab., quod oportebat ostendere. Que etiam ostendamus in numeris.
+Sit linea .gd. 10. in 5, et in .5. diuisa super .a., et in 3 et 7 super .b., erit tetragonum .gb. 9, et bd. 49.; que insimul iuncta surgunt in .58.,
+hoc est in duplum quadratorum da. et .ab.; quia quadratus .da. est .25., et .ab. 4.
+
+Item Si recta linea diuidatur in duo equalia, cui addatur in directo quedam alia linea, erit tetragonum totius linee effectę cum tetragono
+linee adiunctę duplum eius, quod fit á media linea diuisa, et eius quod fit á media et ab adiuncta. Vt

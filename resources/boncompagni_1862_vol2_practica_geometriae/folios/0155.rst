@@ -1,0 +1,57 @@
+:folio: 0155
+:page: 148
+:unit: dist_04, dist_05
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0155.g1.svg
+   :alt: Geometric diagram on folio 0155 (figure 1)
+
+.. picture:: 0155.g2.svg
+   :alt: Geometric diagram on folio 0155 (figure 2)
+
+.. picture:: 0155.g3.svg
+   :alt: Geometric diagram on folio 0155 (figure 3)
+
+.. picture:: 0155.g4.svg
+   :alt: Geometric diagram on folio 0155 (figure 4)
+
+protrahe: et erit portio circuli .abd. equalis portioni .adg.; quod probabitur per ea que dicta sunt in semicirculo:
+et si á puncto .d. ad rectos angulos protraxerimus rectam .dc. super cordam .bg., diuidetur utique in duo equa portio circuli .bcg., que est minor semicirculo.
+Rvrsvs si semicirculum .abc. in tria equa diuidere uis, rectam .bc. in duo equa partire super punctum .d.; deinde arcum .bac. in tria equa diuide super puncta .a.g.; et copulabis rectas .da. dg., que diuident semicirculum .abc. in tres equas sectiones.
+Probatio. Quoniam semicirculus est portio .abc., erit utique punctus .d. centrum circuli, cuius medietas est semicirculus .abc.; quare recte .db. da. dg. dc. sibi inuicem sunt equales: et quia arcus .ba. et .ag. et .gc. sibi inuicem equales sunt,
+erit sector unaqueque figurarum contentarum sub duabus rectis, et arcu predictis; quare cum sub equalibus rectis, et sub equalibus arcubus sint,
+ipsos sectores sibi inuicem equales esse necesse est: diuisus est ergo semicirculus in tres sectores equales, que sunt .dab., et .dag., et .dgc.; quod oportebat facere.
+Et si figuram aliquam contentam sub duabus rectis, et arcu periferie in duo equa diuidere uis, ut trigonum .abdg.,
+cuius duo latera .ab. et .ag. sunt recta; reliquum uero latus .bdg. sit arcus circuli. Copulabo primum rectam .bg., et diuidam ipsam in duo equa super punctum .e.,
+á quo protraham rectam .ae.; deinde super rectam .bg., et á dato puncto in ipsam .e. protraham ad rectos angulos rectam .ed.
+Recte .ae. et .ed. aut sunt in directo sibi inuicem, aut non: si fuerint in directo, diuisa erit figura .abdg. in duo equa á linea .ad.,
+cum recta .ae. diuidat rectilineum trigonum .abg. in duo equa; et recta .ed. diuidat portionem circuli .bdg. in duo equa. Sed non sit in directo recta .ed. recte .ea., ut in hac alia cernitur figura.
+Copulabo tunc rectam .ad.; et per punctum .e. protraham rectam .ei. equidistantem recte .ad.; et copulabo rectam .ai., que diuidet totam figuram .abdg. in duo equa.
+Probatio. Quoniam recte .ad. et .ei. equidistantes sunt, et in eis sunt trigona .dai. et .dea., super basim .da. ipsa trigona sibi inuicem equalia sunt:
+quibus addita in comuni figura contenta sub rectis .ab. et .ad., et arcu .db., erit figura contenta sub rectis .di. et .ia. et .ab., et arcu .db.,
+equalis figure contente sub rectis .de. et .ea. et .ab., et arcu .bd.; que figura continet dimidium trianguli .abdg., ut oportebat facere.
+
+.. rubric:: *Explicit distinctio quarta de diuisione camporum inter consortes.*
+
+.. unit-break:: dist_05
+
+.. _dist-05-roots-la:
+
+Incipit Quinta de Radicibus Cubicis Inueniendis
+-----------------------------------------------
+
+*Versio Anglica*: :ref:`Distinctio V — Cube Roots (pp. 148–158) <dist-05-en>` · *Commentarius*: :ref:`Notae ad Radices Cubicas <dist-05-s1-notes>`
+
+.. enunciation::
+
+   Explicit distinctio quarta de diuisione camporum inter consortes. Incipit quinta de radicibus cubicis inueniendis.
+
+**CVM** Secundum promissa in huius operis principio de radicibus cubicis oporteat me tractare, de quibus in libro abbaci tractatum inserui spetialem : duxi eundem presentialiter rescribendum, ut continuatis distinctionibus suprascriptis ad finem eiusdem operis
+possim facilius peruenire.
+
+Cubus quidem numerus est, qui surgit ex multiplicatione trium equalium numerorum, uel ex aliquo quadrato numero in suam radicem ducto. Vt .8. et .27., nam .8. surgunt ex multiplicatione de .2.
+in .2. ducta in .2., uel ex multiplicatione quaternarij in suam radicem, scilicet in .2., et .27. surgunt ex tribus ternarijs, uel ex nouenario ducto in suam radicem, que est .3. Nam radix cubica
+octonarij est .2.; et radix cubica de .27. est .3.; et sic intelligas de reliquis cubis numeris, et eorum radicibus: reliqui autem numeri, qui cubi non sunt, radices cubicas in numeris habere non
+possunt: unde radices ipsorum cubice dicuntur surde. Nam qualiter secundum propinquitatem radix cubica cuiusuis nu-

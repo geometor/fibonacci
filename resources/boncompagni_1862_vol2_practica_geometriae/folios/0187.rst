@@ -1,0 +1,36 @@
+:folio: 0187
+:page: 180
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0187.g1.svg
+   :alt: Geometric diagram on folio 0187 (figure 1)
+
+.. picture:: 0187.g2.svg
+   :alt: Geometric diagram on folio 0187 (figure 2)
+
+perpendicularis .ae., erunt quadrata linearum .ae. et .et., hoc est quadratum .at. equalia quadratis linearum .ae. eb. bt.,
+hoc est quadratis linearum .ab. et .bt. Quare angulus .abt. rectus est; perpendicularis ergo est .ab. super lineam .tk.::
+similiter ostendetur, lineam .ag. perpendicularem esse super .k. akl., et .ad. super lineam .ti.: et quia recte .ab. ag. ad. sibi inuicem equales sunt,
+ueniet ex multiplicatione unius earum, ut dicatur ex .ab., in medietatem laterum trigoni .tkl. embadum superficiei pyramidis .atkl.
+maior superficie pyramidis .abgl., cum contineat ipsam, scilicet eius, que est inter circulum .bgd., et punctum .a., cum contineat ipsam:
+et medietas laterum trigoni .tkl. est minus quantitate .iz.; ergo etiam fuit multiplicatio linee .ab. id quod est minus linea .iz. est maior superficie pyramidis columne;
+quod est impossibile: ergo non est possibile ut multiplicatio linee .ab. in lineam, que sit longior medietate circulj .bgd., sit embadum superficiei pyramidis .abgd.
+Rursus ponam lineam .iz. minorem medietate circunferentie circulj .bgd.; et si possibile est, ex ductu .ab. in .iz. proueniat area superficiei pyramidis .abgd.:
+quod si ita est, sequitur quod ex multiplicatione .ab. in medietatem circunferentie circulj .bgd. proueniet superficies maioris pyramidis pyramide .abgd., que sit pyramis .acfh.,
+cuius summitas sit .a.; et basis eius sit circulus .fch.: et describam in circulo .fch. figuram rectilineam .cfh. minime contingentem circulum .bgd.;
+et protraham a centro puncto .e. super lineam .cf. cathetum .el., que diuidet lineam .cf. in duo equa; et copulabo rectas .ac. al. af. ah.;
+et per ea que dicta sunt ostendetur, linea .al. perpendicularis esse super lineam .fc.; et equales debet perpendicularibus cadentibus super rectas .cf. et .fh. a puncto .a.;
+et erit recta .al. maior quam .ab., cum longior sit .el. quam .eb.; et medietas laterum figure .cfh. est maior medietate linee circunferentis circulj .bgd.;
+et medietas circulj .bgd. est maior .iz.; et ex ductu .al. in medietatem laterum figure rectilinee .cfh. prouenit area pyramidis .acfh., cuius basis est trigonum .cfh.;
+et ex ductu .ab. in .iz., que est breuior, ex .al. in .iz., que est breuior medietate laterum trigoni .cfh., prouenit area maioris pyramidis .acfh., cuius basis est circulus .cfh.;
+quod est inconueniens: suprascripta pyramis .acfh., cuius basis est circulus continens pyramidem .acfh., cuius basis est triangula. Non enim multiplicabitur linea .ab.
+per longiorem, aut breuiorem lineam circunferentie circulj .bgd., ut proueniat inde area pyramidis .abg. Quare concluditur, quod ex ductu .ab. in medietatem circunferentie circulj .bgd.
+prouenit area superficiei pyramidis .abgd., que est inter summitatem capitis eius, et circulum .bgd.; et hoc est quod uolui demonstrare. Vnde si ponamus perpendicularem .ae. 24.,
+et semidyametrum .eb. 7., erit utique linea .ab. 25.; quam si duxerimus in medietatem circunferentie circulj .bgd., que est .22., uenient 550 pro area superficiei pyramidis .abgd.
+
+**SI** superficies secat pyramidem columne ad equidistantem basis ipsius, comunis sectio superficiei et pyramidis erit linea continens circulum, per cuius centrum transibit axis pyramidis,
+que est linea recta ducta a sumitate pyramidis ad centrum circuli sue basis. Ad quod demonstrandum: Esto pyramis .abcd., cuius summitas est .a., et cuius basis est circulus .bcde.,
+cuius centrum est .f.; et secet ipsam pyramidem superficies .hikl., que sit equidistans circulo .bcde. Dico, comunem sectionem pyramidis .abcd., et superficiei .hikl. circulum esse. Probatio. Signabo super circulum .bcd.

@@ -1,8 +1,12 @@
 :type: summary
 :title: SUMMARY — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS
 :layout: book
+:canonical_id: Distinctio I (Summary)
+:breadcrumb_title: Summary
 :order: 1
 :folio: boncompagni_1862_vol2_practica_geometriae:0008
+:folios: pg:0008, pg:0009, pg:0010, pg:0011, pg:0012, pg:0013, pg:0014, pg:0015, pg:0016, pg:0017, pg:0018, pg:0019, pg:0020, pg:0021, pg:0022, pg:0023, pg:0024, pg:0025
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Structured mathematical decomposition of Pisan agrarian metrology, the 6x6 pertica lattice, and Euclidean geometric algebra.
 
 .. _dist-01-summary:

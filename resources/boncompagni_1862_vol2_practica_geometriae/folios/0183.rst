@@ -1,0 +1,29 @@
+:folio: 0183
+:page: 176
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0183.g1.svg
+   :alt: Geometric diagram on folio 0183 (figure 1)
+
+equalis est multiplicationi ex .dt. in superficiem .R., hoc est in superficiem .qm. Rursus quia est sicut .bn. ad .ng., ita .tk. ad .dt.; et est sicut .bn. ad .ng., ita superficies .S.,
+hoc est superficies .bo., ad superficiem .np.: quare multiplicatio ex .tk. in superficiem .np. equatur multiplicationi ex .dt. in superficiem .S.; ergo multiplicatio ex .tk. in coniunctum ex superficiebus .bp. et .pn.
+equalis est multiplicationi .dt. in superficiem .R. S.: comuniter adiaceat factum ex .tk. in superficiem .bm., erit multiplicatio .tk. in superficies .bm. bp. et .pk. equalis multiplicationi .tk. in .bm., et ex .de. in superficies .R.S.
+Sed ex multiplicatione .tk. in superficiem .bm., et ex .dt. in superficies .rs. prouenit triplum aree curte pyramidis .eg.; ergo ex ductu .tk. in superficies .bm. bp. pm., hoc est in superficies trigonorum .abg. ezi.,
+et in superficiem .bp., que est media inter ipsa trigona, prouenit triplum embadi abscise pyramidis .eg. Quare multiplicatione tertie partis ex .tk. in superficies trigonorum .abg. et .ezi., et in superficiem .bp.
+prouenit embadum preposite abscisionis pyramidis; et hoc est quod uolui demonstrare. Et si numeris utilibet. Esto latus .bg. palmorum .12.; cathetus cadens in triangulo .abg. a puncto .a. super latus .bg. sit .15.;
+latus quoque .zi. sit .4.; altitudo quidem .tk. esto 12. Quare erit sicut .3. ad .1., ita .bg. ad .z.i.: triplum est enim latus .bg. lateris .z.i.; et est sicut .bg. ad .zi., ita .z.i. ad .v.;
+quare .bg. nonuplum est ex .v.: et quia est sicut .bg. ad .v., ita superficies trigoni .abg. ad superficiem trigoni .ezi. Superficies ergo trianguli .abg. est nonupla trianguli .ezi. Nam superficies trianguli .abg.
+est palmorum .90. quadratorum, qui colliguntur ex ducto catheto predicto in dimidium basis .bg.: quare noua pars de palmis .90., scilicet .10., est area trianguli .ezi.;
+superficies uero cadens inter triangulum .abg., et triangulum .ezi., in proportione media est .30.; quia est sicut 90 ad 30., ita 30 ad .10. Collectis itaque his tribus superficiebus in unum,
+scilicet 90 et 30 et 10., faciunt .130.; quibus ductis per tertiam .tk., scilicet per 4., uenient palmi cubici .520. pro area curte pyramidis .eg. Ad quam etiam summam ueniemus,
+si ex toto pyramide .dabg. auferamus pyramidem .dezi.; quod sic fit. Quoniam est sicut .bg. ad .zi., hoc est sicut .bg. ad .ng., ita .dk. ad .dt.: disiunctim ergo erit sicut .bn. ad .ng., ita .kt. ad .td.:
+quare si multiplicauerimus .ng. per .kt., hoc est .4 per 12., et diuiserimus per .ba., hoc est per 8., uenient .6. pro catheto .dt.; quare tota .dk. erit .18.;
+ex quibus tertia ducta in trigonum .abg., scilicet in .90., uenient .540. pro embado totius pyramidis .dabg.; de quo embado si auferatur embadum pyramidis .dezi., scilicet .20.,
+que proueniunt ex ducta tertia catheti .dt. in triangulum .ezi., scilicet de .2. in .10., remanebunt .520., ut supra, pro embado curte pyramidis .eg. Similiter ostendetur eisdem demonstrationibus,
+si basis alicuius curte pyramidis fuerit quadrilatera, uel multilatera, uel circularis, ex eis omnia que dicta sunt euenire; tamen ut hoc opus magis perfectum sit, quandam curtam pyramidem habentem basem, et caput circulares proponamus.
+
+**ESTO** quidem pyramis curta .ec., cuius basis sit circulus .abcd., et eius caput sit circulus .efgh., et altitudo eius sit linea .ik., cuius termini sunt centra circulorum predictorum;
+et protrahantur dyametri ipsorum .bd. et .fh.; et sint ipsi circulj sibi inuicem equidistantes. Quare multiplicabitur tertia ex .ik. in summam superficierum circulorum .abcd. et .efgh.; et eius superficiei, que est media in proportione utriusque

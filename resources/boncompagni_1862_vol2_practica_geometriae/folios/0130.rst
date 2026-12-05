@@ -1,0 +1,42 @@
+:folio: 0130
+:page: 123
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0130.g1.svg
+   :alt: Geometric diagram on folio 0130 (figure 1)
+
+.. picture:: 0130.g2.svg
+   :alt: Geometric diagram on folio 0130 (figure 2)
+
+.. picture:: 0130.g3.svg
+   :alt: Geometric diagram on folio 0130 (figure 3)
+
+.. picture:: 0130.g4.svg
+   :alt: Geometric diagram on folio 0130 (figure 4)
+
+Verbi gratia: si protraxerimus dyametrum .ac., erit itaque trigonum .abc. equale trigono .acd.; quia latus .ad. equale est lateri .bc., et latus .ab. equale est lateri .dc.:
+basis quoque .ac. est utrique triangulo comunis. Et si super aliquod laterum diuisionem incipere uis, ipsum latus in duo equa secabis, et per punctum sectionis super latus sibi oppositum
+reliquis lateribus rectam equidistantem protrahe, ut in secunda patet figura, in qua super dimidium lateris .bc. signatus est punctus .e., et ab ipso protracta est recta .ef.
+equidistans rectis .ba. et .cd.; et sic totum quadrilaterum .ac. diuisum est in duo equa paralilogramina, que sunt .ae. et .fc.:
+sunt enim super equas bases .be. et .ec., et in eisdem equidistantibus .ad. et .bc. Similiter si protraxerimus lineam .gk. equidistantem rectis .ad. et .bc., et diuidentem latera super dimidium laterum
+.ab. cd., erit utique diuisum unumquoque suprascriptorum paralilograminorum in duo equa a linea .gk., ut in tertia figura ostenditur: sunt enim paralilogramina .gd. et .bk. sibi inuicem equalia,
+cum sint super equas bases .cg. gb. eisdem equidistantibus .cd. et .ab. Et si super aliquod laterum punctus datus fuerit, ut in quarta figura, in qua datus est punctus .h. cadens inter puncta .be.,
+signabis in oppositum eius punctum .i. cadens inter .fd.; et iaceat .fi. equalis recte .eh., et copuletur recta .hi. Dico quidem, diuisum esse unumquodque quatuor quadrilaterorum in duo equa a linea .ih.;
+quod sic probatur: quoniam in equidistantibus .ad. et .bc. recte incidunt .fe. et .ih., erit angulus .ifk. angulo .keh. equalis, nec non et angulus .fik. angulo .khe.,
+et anguli qui ad .k. sibi inuicem sunt equales, et basis .fi. basi .eh. est equalis: equale ergo est trigonum .fki. trigono .khe.: comuniter si adiungatur penthagonum .kfabh.,
+erit quadrilaterum .iabh. equale quadrilatero .abef., quod est medietas totius quadrilateri .ac. Vel aliter quia paralilogramina sunt .ae. et .fc. et .ic. in eisdem equidistantibus .ad. et .bc.
+habent latera sibi opposita equalia; quare equale est latus .af. lateri .be. et .fd. ex .ec. Sed .fd. est dimidium ex .ad.; quare .fd. equale est recte .af.;
+ergo et .af. equalis est recte .ec., et .fi. equalis est recte .he.: tota ergo .ai. toti .ch. est equalis, et recta .di. recte .bh. est equalis, et latus .hi. est comune:
+totum ergo quadrilaterum .iabh. quadrilatero .ihcd., ut diximus, est equale. Similiter si datus punctus caderet inter .ec.; quantum distaret ab .e. uersus .c., tantum acciperes ex recta .fa.;
+incipiendo ab .f.; et sic secundum hoc potes diuidere omnia paralilogramina a dato puncto super quodlibet laterum.
+
+**ET** si paralilogramum aliquod in duo equa per lineam protractam a puncto dato
+infra ipsum secare desideras, ut paralilogramum .ag., infra quod datus sit punctus .c., per quem uolumus lineam transire diuidentem paralilogramum .ag. in duo equa super dimidium dyametrj .bd.;
+ponas punctum .f., et copulabis .cf., et protrahes eam in utramque partem in puncta .ez. Dico, diuisum esse paralilogramum .ag. in duas equas sectiones,
+quarum una est quadrilaterum .eabz., et alia quadrilaterum .edgz.; quod sic probatur: quoniam in equidistantibus .ad. et .bg. due recte .ez. et .db. incidunt, erit angulus .fde. equalis angulo .fbz.,
+et angulus .fed. angulo .fzb., nec non et anguli qui ad .f. sibi inuicem sunt equales; equiangula ergo sunt trigona .fed. et .fbz.:
+et quoniam equalis est recta .fb. recte .fd., equalis erit et recta .de. recte .bz., et trigonum .dfe. trigono .bfz. erit equale; comune accipiatur quadrilaterum .dfzg.,
+erit quadrilaterum .ezgd. equale trigono .bgd.; sed trigonum .bgd. est medietas paralilogramj .ag.;

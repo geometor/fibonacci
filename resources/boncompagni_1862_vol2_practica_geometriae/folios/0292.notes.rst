@@ -1,0 +1,6 @@
+Folio 0292 (p. [285]) — Philological & Structural Notes
+=======================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0292`` (printed page ``[285]``).
+- **Classification**: ``blank`` · Unit: ``backmatter`` · Language: ``la``.
+- **Summary**: Blank verso of Imprimatur leaf.

@@ -1,8 +1,12 @@
 :type: summary
 :title: CAPITULUM XII.7 SUMMARY — THE RABBIT SEQUENCE & RECURRENCE
 :layout: book
+:canonical_id: Capitulum XII.7 (Summary)
+:breadcrumb_title: Summary
 :order: 12
 :folio: boncompagni_1857_vol1_liber_abbaci:0289
+:folios: la:0289, la:0290
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Summary of the rabbit recurrence relation, monthly population growth, Cassini's identity, and convergence to the golden ratio.
 
 .. _cap-12-summary:

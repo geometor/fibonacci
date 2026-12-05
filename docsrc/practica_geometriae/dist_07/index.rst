@@ -1,7 +1,11 @@
 :title: DISTINCTIO VII — SURVEYING WITH THE QUADRANS
 :layout: book
+:canonical_id: Distinctio VII
+:breadcrumb_title: Distinctio VII
 :order: 7
 :folio: boncompagni_1862_vol2_practica_geometriae:0209
+:folios: pg:0209, pg:0210, pg:0211, pg:0212, pg:0213
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Optical surveying of heights, depths, and planar distances with rods, strings, wooden triangles, and the quadrans.
 
 .. _dist-07-en:
@@ -17,12 +21,6 @@ DISTINCTIO VII — SURVEYING WITH THE QUADRANS
 ----
 
 .. _dist-07-survey-en:
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0209
-   :page: 202
-
-.. picture:: 0209.g1.png
-   :alt: Archival folio 0209 g1
 
 .. picture:: 0209.g1.svg
    :alt: Height measurement with rod de=5 at distance cd=5 and cb=30
@@ -42,29 +40,14 @@ of that height, move yourself backward or forward until the line proceeding from
 as the plane that is between your eye and the rod is to the rod itself. For example: let the height be *ab*, which stands erect upon the plane in which lies the line *bc*; wherefore angle *abc* will be right; and in that same plane, and orthogonally upon the straight line *bc*, let the rod *de* be erected;
 and let point *c* be your eye, from which passes line *ac* ascending through the top of the rod, which is point *e*; and triangle *abc* will be formed from height *ab*, line *bc* lying in the plane, and line *ac* which your eye makes; and triangle *edc* will be formed from rod *ed*, plane *dc*, and line *ce*:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0210
-   :page: 203
-
-.. picture:: 0210.g1.png
-   :alt: Archival folio 0210 g1
-
 .. picture:: 0210.g1.svg
    :alt: Height measurement with rod de=8 at cd=12 and cb=60 giving ab=40
-
-.. picture:: 0210.g2.png
-   :alt: Archival folio 0210 g2
 
 .. picture:: 0210.g2.svg
    :alt: Height measurement with rod de=12 at cd=9 and db=45 giving ab=60
 
-.. picture:: 0210.g3.png
-   :alt: Archival folio 0210 g3
-
 .. picture:: 0210.g3.svg
    :alt: Tree height measurement by sighting across staff cd
-
-.. picture:: 0210.g4.png
-   :alt: Archival folio 0210 g4
 
 .. picture:: 0210.g4.svg
    :alt: Tree height measurement by two arrows ac and bc
@@ -81,25 +64,14 @@ and they place themselves upon the ground facing the tree they wish to measure, 
 and they shift themselves sometimes approaching toward the tree, sometimes withdrawing from it; and they do this until their sight passes past the top of the reed to the top of the tree: and then as great as is the length between the eye and the foot of the tree, so great they say is the height of the tree.
 For example: let the height of the tree be *ab*, of the reed *cd*, and the stature of the man *de*; and let *e* be his eye, whose sight is line *ae* passing through point *c*; and then *eb* will be as *ed* to *dc*, as was shown above. But geometers, wishing to show some geometric subtlety,
 stand not very far from the tree, and with a bow they shoot two arrows at the tree, one to its root and the other to the point of its summit; and to each arrow they tie one thread, and stretch those threads leading them to one point on the plane, making out of those threads and the tree
-a right triangle, whose cathetus is the tree itself, and whose base is the thread of the arrow drawn to the foot of the tree, and whose hypotenuse is the thread of the other arrow, which subtends the right angle. For example: let the tree be line *ab*, and the thread of the lower
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0211
-   :page: 204
-
-.. picture:: 0211.g1.png
-   :alt: Archival folio 0211 g1
+a right triangle, whose cathetus is the tree itself, and whose base is the thread of the arrow drawn to the foot of the tree, and whose hypotenuse is the thread of the other arrow, which subtends the right angle. For example: let the tree be line *ab*, and the thread of the lower arrow be *bc*, and the thread of the other be *ac*. And when they have the measure of each thread, the square of thread *bc* shall be subtracted from the square of thread *ac*, and there remains for them the square of the tree *ab*: as if thread *ac* be 50 cubits, and thread *bc* be 30,
+let the square of 30, which is 900, be taken away from the square of 50, which is 2500; there will remain 1600 for the square of the tree *ab*, whose root, which is 40, is the height of the tree *ab*.
 
 .. picture:: 0211.g1.svg
    :alt: Wooden triangle ecf sighting summit a (cf=3, fb=30, ab=40)
 
-.. picture:: 0211.g2.png
-   :alt: Archival folio 0211 g2
-
 .. picture:: 0211.g2.svg
    :alt: Geometric quadrant (horoscopum) with shadow square ahdi and plumb line ad
-
-arrow be *bc*, and the thread of the other be *ac*. And when they have the measure of each thread, the square of thread *bc* shall be subtracted from the square of thread *ac*, and there remains for them the square of the tree *ab*: as if thread *ac* be 50 cubits, and thread *bc* be 30,
-let the square of 30, which is 900, be taken away from the square of 50, which is 2500; there will remain 1600 for the square of the tree *ab*, whose root, which is 40, is the height of the tree *ab*.
 
 We can also have the measure of any height by a certain wooden triangle,
 provided that in that triangle a cathetus has been drawn from one of the angles, and the base upon which the cathetus falls be placed upon the plane. For example: let the height to be measured be *ab*, and let the wooden triangle be *ecf*, whose cathetus is *ed*; and let triangle *ecf* stand upon the plane of the height,
@@ -120,24 +92,7 @@ moreover I extend line *ab* as far as *g*, and place line *eg* parallel to line 
 because three of its angles, which are at points *a*, *h*, *i*, are right; the remaining angle at *hdi* is right, since every quadrilateral has four angles equal to four right angles: and because angle *bac* is divided into two equal parts by line *ad*, each of angles *dab* and *dac* will be half a right angle,
 for angles *ahd* and *aid* are also right; wherefore each of angles *adh* and *adi* is half a right angle. Wherefore triangles *hda* and *ida* are isosceles, for they are also right-angled: wherefore line *ad*, subtending the right angles of triangles *ahd* and *aid*, is double [in square] of each of the sides *ah*, *dh*, *id*, *ai*;
 therefore those four sides are equal to one another: therefore quadrilateral *ahdi* is a square; and at point *a* I fasten a thread with a certain plumb bob, which hangs outside arc *bdc*; and I shall divide each side *dh* and *di* into 12 or 60 equal parts,
-and I shall mark all those parts as they are found marked on similar instruments: and thus the form of the quadrant is perfected; and line *eg* is not upon it, for *e* and *g* are pinholes: and if you wish to measure any height with this instrument, place your eye at pinhole *e* and stand facing the height
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0212
-   :page: 205
-
-.. picture:: 0212.g1.png
-   :alt: Archival folio 0212 g1
-
-.. picture:: 0212.g1.svg
-   :alt: Quadrant surveying Prima (plumb line on d)
-
-.. picture:: 0212.g2.png
-   :alt: Archival folio 0212 g2
-
-.. picture:: 0212.g2.svg
-   :alt: Quadrant surveying Secunda (plumb line on ik)
-
-to be measured; and raise the quadrant from the side *b*, or incline it until your sight goes forth through pinhole *e*, passes through pinhole *g*, and arrives at the summit of the height to be measured; and then line *eg*, which we noted above, will fall upon that very line:
+and I shall mark all those parts as they are found marked on similar instruments: and thus the form of the quadrant is perfected; and line *eg* is not upon it, for *e* and *g* are pinholes: and if you wish to measure any height with this instrument, place your eye at pinhole *e* and stand facing the height to be measured; and raise the quadrant from the side *b*, or incline it until your sight goes forth through pinhole *e*, passes through pinhole *g*, and arrives at the summit of the height to be measured; and then line *eg*, which we noted above, will fall upon that very line:
 and the point is observed where the aforesaid thread falls upon lines *hd*, *di*; because if the thread falls upon point *d*, then the height to be measured will be as great as the length between you and the foot of that height, and as much more as your own stature is.
 And if the thread falls between points *d* and *i* upon line *di*, say at point *k*, then the ratio of the plane between you and the height to the excess which that height has above your stature will be as *ki* to *ia*, that is as *ki* to *di*; and this is the ratio of a part or parts to its whole:
 and if the thread falls upon line *dh*, say at point *l*, then the ratio of the plane to the said remainder of the height to be measured will be as line *ah* to line *hl*, that is as line *hd* to *hl*; and this ratio is of the whole to some part or parts of itself.
@@ -151,17 +106,14 @@ for each is right, because line *eo* is parallel to line *nf*, and angle *qfn* i
 so *eo* to *oq*: for *di* is equal to *ia*; wherefore *qo* is also equal to *oe*, that is *fn*; and *fn* is the plane between you and the root of height *fq*: to which if height *fo* be added, that is *en*, namely your stature, height *fq* will be known; and this we wished to demonstrate.
 And if the thread falls upon line *di* at point *k*, it will also be shown that triangle *qoe* is similar to triangle *aik*: therefore angle *kai* will be equal to angle *oqe*, and the angles at *o*
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0213
-   :page: 206
+.. picture:: 0212.g1.svg
+   :alt: Quadrant surveying Prima (plumb line on d)
 
-.. picture:: 0213.g1.png
-   :alt: Archival folio 0213 g1
+.. picture:: 0212.g2.svg
+   :alt: Quadrant surveying Secunda (plumb line on ik)
 
 .. picture:: 0213.g1.svg
    :alt: Quadrant surveying with plumb line on hl (M)
-
-.. picture:: 0213.g2.png
-   :alt: Archival folio 0213 g2
 
 .. picture:: 0213.g2.svg
    :alt: Large geometric quadrant measuring height oQ (nf=105, L=30)
@@ -169,7 +121,6 @@ And if the thread falls upon line *di* at point *k*, it will also be shown that 
 and *i* are right; wherefore the remaining angle *aki* is equal to the remaining angle *oeq*. Hence it will be as *ki* to *ia*, that is to *di*, so *eo* to *oq*. What part or parts therefore *ki* is of *ia*, the same part or parts *eo* is of *oq*. If therefore *ik* of *ai*,
 that is of *di*, be half, *eo* of *oq* is also half; if a third, a third; if two thirds, two thirds; and so on. And that these may be better understood in numbers: let plane *nf*, that is line *eo*, be 50 *ulnae*; and let *ik* be 37 marks out of the 60 equal marks which are in *di*,
 that is in *ai*. Wherefore it will be as 37 to 60, so *eo*, namely 50, to *oq*. Wherefore 50 must be multiplied by 60, and the sum divided by 37, and there come thence :math:`81\frac{3}{37}` *ulnae* for height *oq*; to which if an equal to your stature be added, which is *of*, height *fq* will be known, as was said.
-
 
 Again, let the thread fall upon side *hd* at point *l*, which is line *alm*; and let thread *ma* be produced to point *r*; and angle *mre* will be equal to angle *oqe*; and angle *mai* will also be equal to angle *oqe*: and because *ahdi* is a square, opposite sides *ai* and *dh* are parallel:
 and because straight line *al* falls upon the parallels *ai* and *hd*, angle *lai* will be equal to angle *alh* and to angle *oqe*. Likewise indeed alternately, as is shown in the first book of Euclid, angle *alh* will therefore also be equal to angle *oqe*. For angles *qoe* and *ahl* are also right;

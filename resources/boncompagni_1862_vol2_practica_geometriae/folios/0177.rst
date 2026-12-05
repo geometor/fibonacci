@@ -1,0 +1,35 @@
+:folio: 0177
+:page: 170
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0177.g1.svg
+   :alt: Geometric diagram on folio 0177 (figure 1)
+
+.. picture:: 0177.g2.svg
+   :alt: Geometric diagram on folio 0177 (figure 2)
+
+.. picture:: 0177.g3.svg
+   :alt: Geometric diagram on folio 0177 (figure 3)
+
+inuestigare hoc modo. Est enim .bi. dimidium ex .bg.; quare quadratum ex .bi. est quarta quadrati ex .ab.; quare quadratum ex .ai. est 3/4 ex quadrato, quod fit a recta .ab.:
+est enim recta .ae. 2/3 ex .a.i.; quare quadratum ex .ae. est 4/9 ex quadrato recte .ai.; ergo quadratum ex .ae., hoc est ex .be., uel ex .ge., est 4/9 de 3/4 quadrati lateris .ab.
+Sed 4/9 de 3/4 alicuius rei est quantum 3/4 de 4/9 eiusdem rei, hoc est 1/3; ergo quadratum uniuscuiusque rectarum .ae. be. ge. est tertia quadrati lateris .ba.; hoc est ex latere .da.
+Vnde si ex quadrato lateris .da. auferatur quadratum linee .ae., remanebunt pro quadrato altitudinis .de. 2/3 ex quadrato lateris .da., ut predixi. Et notandum quod in omni pyramide, cuius basis triangula
+est habente latera ab angulis basis ipsius adscendentia ad punctum summitatis eius sibi inuicem equalia; casus ipsius altitudinis erit centrum circuli continentis basem ipsius pyramidis.
+**RVRSVS** esto pyramis .abcd. habens latera .da. db. dc. sibi inuicem equalia; basis uero eius, scilicet trigonum .abc., sit cuiuslibet triangule forme; et uolumus inuenire casum cadentem a puncto .d.
+super trigonum .abc. per numerum; qui casus erit centrum circuli continentis trianguli .abc.; protraham primum cathetum .ae. in triangulo .abc., in quo diuidam id quod fit ex .ba. in .ac.;
+et quod prouenerit, erit dyameter circuli continentis triangulum .abc., ut in tractatu circulorum superius demonstraui. Ad cuius rei similitudinem esto latus .ab. 13., latus .ac. 15., latus quoque .bc. sit .14.;
+quare cathetus .ae. erit 12.: in quo si diuiserimus superficiem ex .ba. in .ac., hoc est .195., uenient 1/4 16. pro dyametro circuli continentis triangulum .abc.; cuius dimidium, scilicet 1/8 8.,
+est differentia, que est a casu altitudinis pyramidis ad unumquemque angulorum basis. Ponamus etiam, unumquodque laterum .da. db. dc. esse .12.; quare si ex quadrato ipsius, que est 144,
+auferatur quadratum de 1/8 8, quod est 1/64 66, remanebunt 78, minus 1/64 pro quadrato catheti .dg.; in cuius nonam si multiplicauerimus quadratum trianguli .abc., quod est 7056., habebitur quadratum embadi
+totius pyramidis. Et notandum quod si basis similium pyramidum fuerit acutiangula, tunc casus altitudinis ipsius cadet infra trigonum .abc.: et si angulus .bac. fuerit rectus, tunc dyameter circuli continentis triangulum
+.abc. erit recta .bc.; et suprascriptus casus erit super dimidium linee .bc.: et si angulus .bac. fuerit obtusus, tunc ipse casus erit extra triangulum a parte .bc. Item ponam pyramidem, cuius basis .abg.
+sit trigonum equilaterum, uel equiclurium; ex lateribus uero .da. db. dg. sint duo tantum sibi inuicem equalia, que sunt .db. dg.; uolo ostendere modum quomodo habeatur altitudo ipsius pyramidis.
+Quoniam in trigono .dbg. duo latera .db. et .dg. alternis equalia sunt; si a puncto .d. super basem .bg. cathetus ducatur .de., diuidet basem .bg. in duo equa super .e.
+Similiter quia trianguli .abg. latera .ab. et .ag. equalia sunt; si a puncto .e. recta protrahatur .ea., erit utique .ae. recta cathetus super basem .bg.: producatur quidem .ae. in utramque partem
+in infinitum in punctis .f.c.; deinde super rectam .f.c. producam cathetum a puncto .d., qui erit altitudo pyramidis .dabg., cuius altitudinis casus quandoque cadet inter .ae., quando cadet extra triangulum
+inter puncta .a.f., uel .e.c., uel aliquando in puncto .a., uel in puncto .e.; que omnia ostendamus cum numeris. Esto unumquodque laterum .ab. et .ag. 10; latus quoque .bg. .12.;
+et unumquodque laterum .db. et .dg. .14.; latus quoque .da. sit .12.: inueniam primum cathetum .de., qui erit radix de .160., cum quadratum casus .be. ablatum sit ex quadrato lateris .db. Similiter

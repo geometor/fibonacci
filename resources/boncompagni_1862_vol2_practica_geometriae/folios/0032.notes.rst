@@ -1,0 +1,7 @@
+Folio 0032 (p. 25) — Philological & Structural Notes
+====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0032`` (printed page ``25``).
+- **Classification**: ``body`` · Unit: ``dist_02`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 25; Practica Geometriae (dist_02).
+- **Calibrated Diagrams (2)**: ``0032.g1.svg`` (bbox ``[655, 255, 200, 180]``, ``publish_png: false``), ``0032.g2.svg`` (bbox ``[660, 690, 155, 72]``, ``publish_png: false``).

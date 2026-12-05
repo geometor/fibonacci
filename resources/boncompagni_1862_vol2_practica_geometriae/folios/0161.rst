@@ -1,0 +1,37 @@
+:folio: 0161
+:page: 154
+:unit: dist_05
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0161.g1.svg
+   :alt: Philo / Heron cube-root construction on circle abg with ruler ebh
+
+.. picture:: 0161.g2.svg
+   :alt: Two given quantities b and a
+
+.abgd.; quare angulus .glt. est rectus.
+Est enim et angulus .gth. rectus, cum recta .ht. sit in superficie columne. Et quoniam semicirculus est arcus .geha., erit et angulus .gha. rectus: similiter et angulus .g.m.l. est rectus; orthogonia
+ergo sunt trigona .gha., et .gth., et .glt., et .gml., et habent unum angulum comunem, eum uidelicet qui sub .lgm.; ergo ipsa trigona sibi inuicem sunt similia: et habent circa comunem
+angulum latera proportionalia; quare est sicut .ag. ad .gh., ita recta .hg. ad .gt., et .tg. ad .gl., et .lg. ad .gm.: posite quidem sunt tres recte continue proportionales inter rectas
+.gm. et .ga., que sunt .gl. .gt. .gh. Inter rectas quoque .gl. et .ga. cadunt due recte .gt. et .gh. in proportione continua. Sed .gl. recte equalis est recta .gd.
+Sed .gd. equalis fuit recte .c.; et .ga. equalis est recte .f.; ergo inter .c. .f. quantitates posite sunt due quantitates in proportione continua, que sunt .gt. et .gh.; quare si
+quantitas .c. fuerit unum, erit quantitas .gt. radix cubica numeri .f.; quod oportebat facere.
+
+**OSTENDAM** aliter qualiter inueniam inter duas lineas. Duas lineas ita ut continuentur omnes secundum proportionem unam.
+Ponam ergo duas lineas .ab. .bg.; et angulus eorum sit rectus. Deinde continuabo .ag.; et faciam super lineam .ag. trianguli .abg. circulum .abg. Deinde protraham ex puncto .a. perpendicularem .ad.
+super lineam .ab.; et ex puncto .g. super .bg. perpendicularem .dg.; et protraham utramque secundum rectitudinem usque ad .z. et .e.: deinde faciam transire regulam, que moueatur super punctum .b.,
+et non separetur ab eo; et sic abscidens duas lineas .dz. et .de., et non cesset moueri, donec sit illud quod cadit ex eis inter .z.b. equale ei quod cadit inter
+.e.h.: ergo linea .zh. est equalis linee .eb.; ergo multiplicatio .zh. in .zb. est equalis multiplicationi .be. in .he.: uerum .eb. in .he. est equalis .de. in .ge.; et .hz. in
+.zb. est equalis .dz. in .za.; ergo multiplicatio .dz. in .za. est sicut multiplicatio .de. in .eg.: ergo proportio .de. ex .dz. est sicut proportio .az. ex .ge. Sed proportio
+.ed. ex .dz. est sicut proportio .ba. ex .az.; et proportio .ba. ex .az. est sicut proportio .az. ex .ge., et etiam sicut proportio .ge. ex .bg.; et illud est quod
+demonstrare uolumus. Probatur hec figura per penultimam tertij Evclidis, et per similitudinem triangulorum hoc modo: si .gb. ponatur aliquis numerus; et .ab. ponatur unum, erit .az. radix cubica de .gb.; quia
+sicut probatum est, ita se habet .ba. ad .az., sicut .az. ad .ge., et sicut .ge. ad .gb.; quare inter .gb. et .ba. iam ceciderunt due linee proportionaliter, scilicet linea .ge.,
+et linea .az. et .az. sequitur unum in proportione; ergo est radix cubica.
+
+**ALITER** sint rursus due quantitates .a.b., inter quas uolumus ponere duas quantitates, ita ut continuentur secundum proportionem unam.
+Ponam quantitatem .gd. equalem quantitati .a.; et erigam ei lineam .de. rectum angulum; et ponam lineam .de. equalem quantitati .b.; et protraham lineam .ge.; et extendam duas lineas .gd. .ed. secundum
+rectitudinem; et non ponam eis utrisque finem determinatum; et erigam super punctum .e. linee .ge. lineam orthogonaliter erectam; et protraham ipsam donec occurrat linee, que extenditur secundum rectitudinem cum linea .gd.
+super punctum .z.; et ponam ei equidistantem lineam .gm.; et extendam lineam .mg. in partem alteram secundum rectitudinem usque ad punctum .p., ut sit linea .mp. equalis linee .ez.; et extimabo
+quod possit .ez. moueri ex parte puncti .z. inseparabilis in motu suo in lineam .zd.; et linea in motu suo non cesset transire super punctum .e. linee .ge., ut quando mo-

@@ -1,0 +1,20 @@
+:folio: 0097
+:page: 90
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0097.g1.svg
+   :alt: Geometric diagram on folio 0097 (figure 1)
+
+.ai. Sed duplum .ai. est latus equilaterę figure descriptę circa circulum .abgd., habentis latera 96; quare est sicut 4/5 458 ad 15.,
+ita dyametrum .ga. ad unum ex lateribus figurę supradictę habentis latera .96. Quare si multiplicauerimus 15 per 96, prouenient .1440. pro summa laterum ipsius figurę:
+ergo proportio omnium laterum figurę supradicte ad dyametrum circulj cadentis in ipsa est sicut 1440 ad 4/5 458. Inueniam rursus proportionem circulj ad dyametrum ipsius
+per latus figurę cadentis in ipso habentis latera .96. in hunc modum: ponam in eodem circulo .abgd. latus exagonici .ad., quod est equale semidyametro .ca.;
+et copulabo .gd., et erit trigonum .gda. orthogonion, cum sit in semicirculo .gda.: omnis enim angulus, ut in tertio libro Euclidis habetur, qui est in semicirculo, est rectus;
+et quia linea .ad. est latus exagonicum, erit periferia .ad. tertia pars periferię .dag.; quare periferia .gd. dupla est periferie .da. Vnde angulus .gad. duplus est angulo .agd.;
+et sunt ambo simul equales uni angulo recto; quare angulus .agd. est tertia pars recti. Ponam ordine suprascripto, dyametrum .ag. esse 30;
+quare recta .ad. erit .15, et recta .gd. erit 26, minus unceis 1/13 2 per ea que superius demonstrauj : et diuidam angulum .agd. in duo equa á linea .gm.;
+et copulabo rectam .am., et erit proportio recte .al. ad .ld. sicut .ag. ad rectam .gd.:
+et cum coniunxerimus, erit proportio recte .ad. ad .ld. sicut coniuncti ex .ag. et .gd. rectis ad rectam .gd.; et cum permutauerimus, erit sicut

@@ -1,0 +1,33 @@
+:folio: 0239
+:page: 232
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0239.g1.svg
+   :alt: Flos cubic proof rectangle for sixth apotome (fol. 5 recto)
+
+est linea, que dicitur riton et medium potens, hoc est super ratiocinatum et inratiocinatum numerum, que componitur ex duabus lineis potentia incommensurabilibus, quarum quadrati insimul iuncti faciunt radicem numeri;
+et ex multiplicatione unius in aliam prouenit numerus ratiocinatus. Vt si prima fuerit radix radicis de .XX. et ex duobus, et alia fuerit radix de .XX. minus .II. Sexti autem binomij radix est linea,
+que dicitur poteus super duos inratiocinatos numeros, que componitur ex duabus lineis potentia incommensurabilibus, quarum quadrati insimul iuncti faciunt numerum inratiocinatum; et ex multiplicatione unius in aliam surgit similiter numerus inratiocinatus:
+ut si prima fuerit radix radicis de XXIIII. et de radice de .VII., et alia fiat radix radicis de XXIIII. minus radice de .VII., hoc est cum multiplicatur prima ipsarum duarum linearum inse,
+prouenit radix de XXIIII. et radix de .VII.; et cum multiplicatur secunda inse, prouenit radix de XXIIII. minus radice de .VII.
+
+Similiter .VI. numeri, qui dicuntur recisi seu apothami, immitantur seriem sex binomiorum suprascriptorum ordinate.
+Nam primum recisum constat ex numero minus radice. Secundum ex radice minus numero. Tertium ex radice minus radice. Quartum constat ex nominibus primi. Quintum ex nominibus secundi. Sextum ex nominibus tertij.
+Sed in tribus prioribus recisis maiora nomina possunt plus minoribus eo, quod a commensurabili ipsis longitudine in reliquis quod ab incommensurabilibus.
+
+Nam radix primi recisi est aliquod suprascriptorum recisorum.
+Radix uero secundi est recisum bimedialis prime, hoc est radix radicis minus radice radicis, ex quarum multiplicatione prouenit numerus ratiocinatus.
+
+Tertij autem radix est recisum bimedialis secundi,
+hoc est radix radicis minus radice radicis, ex quarum multiplicatione prouenit numerus inratiocinatus. Quarti quoque recisi radix est, que constat ex residuo, quod est inter duas lineas,
+que sunt potentia incommensurabiles, ex quibus componitur linea maior. Quinti itaque recisi radix est, que constat ex residuo, quod est inter duas lineas potentia incommensurabiles, ex quibus componitur linea potens super ratiocinatum et inratiocinatum.
+
+Sexti namque recisi radix est, que constat ex residuo, quod est inter duas lineas potentia incommensurabiles, ex quibus componitur linea potens super inratiocinatum et inratiocinatum: his omnibus terminatis dico,
+nullam ex predictis numeris posse congrui uni ex .X. radicibus suprascriptis. Ad que demonstranda reiterabo figuram. Et si possibile est, numerus .ab., qui est una ex .X. radicibus suprascriptis, sit unum ex .IIII.or binomijs,
+qui componuntur ex numero ratiocinato et radice numeri non quadrati; et diuidatur numerus .ab. in nomina, et sit .bc. numerus, et .ca. sit radix numeri. Et multiplicetur .ba. inse, et proueniat .bk.;
+et ex .ab. in .bk. prouenit superficies .ak., que est equalis superficiei .bz., scilicet cubo, qui fit á linea .ab. Comuniter addatur superficies .db., erit tota superficies .de. equalis superficiei .dk.;
+que superficies continetur ex numero et radice tantum, ut insequentibus demonstratur. Quoniam linea .ba. diuisa in duo in puncto .c., erunt duo quadrati linearum .bc. et .ca. cum duplo .bc. in .ca. equales quadrato totius .ba.
+Quadrati enim .bc. et .ca. sunt ratiocinati, cum .bc. sit numerus, et .ca. sit radix numeri ratiocinati. Quare ipsi duo quadrati sunt numerus qui fit .bf. Ergo ex duplo .bc. in .ca. prouenit .fk., cum .bk. proueniat ex .ba. inse: et quia ex duplo .bc. in .ca. prouenit .fk.; et .bc. est numerus. Est proportio

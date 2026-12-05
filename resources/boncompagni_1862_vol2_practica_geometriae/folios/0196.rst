@@ -1,0 +1,50 @@
+:folio: 0196
+:page: 189
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0196.g1.svg
+   :alt: Geometric diagram on folio 0196 (figure 1)
+
+.. picture:: 0196.g2.svg
+   :alt: Geometric diagram on folio 0196 (figure 2)
+
+.. picture:: 0196.g3.svg
+   :alt: Geometric diagram on folio 0196 (figure 3)
+
+poris altitudinis .zf. ad superficiem .y.: erit propter hoc sicut superficies corporis altitudinis .ze. ad superficiem semispere .dzb., ita superficies corporis altitudinis .zf.
+ad superficiem portionis spere .hzx.: et cum permutabitur, erit proportio portionis .hzx. ad superficiem semispere .bzd. sicut proportio superficiei corporis altitudinis .zf.
+ad superficiem corporis altitudinis .ze. Sed proportio horum duorum corporum est sicut linea .nf. ad lineam .me.; et proportio linee .nf. ad lineam .me.
+est sicut sagitta .zf. ad semidyametrum spere .ze.; ergo proportio superficiei portionis .hzx. ad superficiem semispere .dzb. est sicut .zf., que est altitudo ipsius portionis,
+ad semidyametrum .ze.; et hoc est quod uolui demonstrare.
+
+----
+
+.. _dist-06-polyhedra-la:
+.. _unit-4-polyhedra-la:
+
+De Quinque Corporibus Regularibus in Spera Cuius Dyameter Sit VI
+----------------------------------------------------------------
+
+*Versio Anglica*: :ref:`The Five Regular Polyhedra in Sphere d = 6 (pp. 189–196) <dist-06-polyhedra-en>` · *Commentarius*: :ref:`Notae ad Euclidis XIII et Paciolum <dist-06-s3-notes>`
+
+.. picture:: /_static/figures/euclid_xiii_sphere_polyhedra.svg
+   :alt: Descriptio Laterum Quinque Corporum Regularium in Spera Dyametri VI
+   :caption: Semicirculus ( O A ) super dyametrum spere AI = 6 (centrum O, AK = 2): latus pyramidis / B I / (Q = 24), octaedri / A C / (Q = 18), cubi / A B / (Q = 12), dodecaedri / A N / (Q = 18 - rad. 180) et icosaedri / M I / (Q = 18 - rad. 64 4/5).
+
+**SI** in spera aliqua construatur cubus et pyramis quatuor basium triangularium et equalium laterum, erit cubus triplus pyramidis. Ad quod demonstrandum adiaceat dyameter date spere .ab., et diuidatur in .c. punctum;
+et sit .bc. duplum ex .ca.; et circinetur semicirculus .adb.; et a puncto .c. super rectam .ab. ad rectos angulos trahatur recta .cd.; et copulentur recte .bd. et .ad.;
+et erit recta .ad. latus cubi, et recta .bd. latus trigonorum pyramidis cadentium in spera, cuius dyameter est recta .ab.; et erit propter similitudinem trigonorum .adb. et .dcb. et .dac. quadratum dyametri .ab. triplum
+quadrati linee .ad., et quadratum linee .bd. quadrati linee .dc., ut **EVCLIDES** ostendit; nec non et quadratum linee .db. erit duplum quadrati linee .ad.; nec non et proportio quadrati linee .bc. ad quadratum linee .ad.
+erit sicut .4. ad .3. Verbi gratia: quoniam trigona .dab. et .dac. sibi inuicem sunt similia; et similia trigona circa equales angulos, uel circa eundem angulum latera habent proportionalia; erit sicut .ba. ad .ad., ita .ad. ad .ac.;
+et quando tres recte continue proportionales sunt, erit sicut prima ad tertiam, ita quadratum linee .ab. ad quadratum linee .ad.. Sed .ba. ex .ac. est tripla; quare quadratum linee .ab. triplum
+est quadrati linee .ad.. Item quia trigona .adb. et .dcb. similia sunt; erit similiter sicut quadratum linee .ba. ad quadratum linee .ad., ita quadratum linee .bd. ad quadratum linee .dc., cum anguli .dab. et .cdb. sibi inuicem sunt equales.
+Quare quadratum linee .bd. triplum est quadrati linee .dc.. Item quia recta .dc. in proportione media est inter .bc. et .ca., erit sicut .bc. prima ad .ca. tertiam, ita quadratum linee .bc. ad quadratum linee .cd.: sed sicut .bc. ad .cd., ita .bd. ad .da..
+Quare est sicut .bc. ad .ca., ita quadratum linee .bd. ad quadratum linee .da.: est enim .bc. dupla ex .ca.; quare quadratum linee .bd. erit duplum quadrati linee .da., ut superius dictum est. Item proportio
+quadrati linee .bc. ad quadratum linee .ad. componitur ex proportione quadrati linee .cb. ad quadratum linee .ba., et ex proportione quadrati linee .ba. ad quadratum linee .ad.: est enim .bc. ad .ba. sicut .2. ad .3.:
+quare quadratum linee .bc. ad quadratum linee .ba. est sicut .4. ad .9.: proportio uero quadrati .ba. ad quadratum .ad. est sicut .9. ad .3., cum quadratum linee .ba. triplum sit quadrati linee .ad.:
+ergo proportio quadrati linee .bc. ad quadratum linee .ad. componitur ex ea quam habet .4. ad .9., et ex ea quam habet .9. ad .3.: quare patet quod proportio quadrati linee .bc. ad quadratum linee .ad. est sicut .4. ad .3.
+His itaque omnibus intellectis, ponam lineam .ef. equalem linee .ad.; et costituam super lineam .ef. cubum .efghiklmn.; et ponam lineam .no. equalem linee .cd.; et spatio .no. circinabo circulum .opq.,
+et inscribam in circulo .opq. trigonum

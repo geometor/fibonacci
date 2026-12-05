@@ -1,0 +1,35 @@
+:folio: 0033
+:page: 26
+:unit: dist_02
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0033.g1.svg
+   :alt: Similar triangles adb and aeg with parallel db and eg (3, 4, 27, 48)
+
+est ad .b.: fuit itaque sicut .g. ad .d., ita .a. ad .z.: per equale uero est sicut .a. ad .z., ita .z. ad .b. Quare multiplicatio .a. in b. est sicut multiplicatio z. in se. 
+Sed multiplicatio .a. in b. facit .e., scilicet 600. Et multiplicatio quidem de z. in se facit similiter .e. Ergo .z. radix est ex .e.; quod oportebat ostendere. 
+Et notandum, cum numeri, quorum radices insimul multiplicantur, habent inter se proportionem quadratorum numerorum eorum, multiplicatio surgit in quadratum numerum. Quare multiplicatio radicum ipsorum surgit in numerum rationabilem. 
+Verbi gratia: uolumus multiplicare radicem de .8. per radicem de .18.; quorum proportio est sicut .4. ad .9., scilicet sicut quadratus numerus ad quadratum numerum. 
+Dico quod multiplicatio de .8. in .18. surgit in quadratum numerum, scilicet in .144; quorum radix, que est .12., est summa multiplicationis radicis de .8. in radicem de .18. 
+Item si uis multiplicare 10 per radicem de .20, multiplica quadratum de .10., scilicet 100., per 20., erunt .2000.; quorum radix est summa dicte multiplicationis. 
+Et nota quod id quod prouenit ex multiplicatione de .10. in radicem de .20., est equale .10. radicibus de .20. Vnde cum .10. radices de .20. uolumus redigere in radicem unius numeri, tunc multiplicamus quadratum de .10. in 20, et habemus .2000.; quorum radix est id quod aggregatur ex ipsis 10. radicibus: 
+et hoc idem intelligendum est de similibus: unde si radicem alicuius numeri in plures radices alterius redigere uis, diuide ipsum numerum per aliquem quadratum numerum; 
+et quot unitates fuerint in radice ipsius quadrati numeri, tot radices uenient exeuntis numeri ex diuisione. 
+Verbi gratia: uis reducere radicem de .1200. in plures radices alterius numeri, diuides .1200. per aliquem quadratum numerum, ut dicamus per .16., et uenient 75; et accipe radicem de .16., que est .4.; et tot radices de 75. habebis pro una radice de .1200.: 
+et si diuiserimus .1200. per 25, quorum radix est .5., habebimus .5. radices de .48. pro una radice de .1200. Et sic possumus radicem de .1200. in plures radices diuersorum numerorum reducere.
+
+.. _dist-02-add-la:
+
+De addictione radicum
+~~~~~~~~~~~~~~~~~~~~~
+
+**Radices** quidem numerorum quandoque cum radicibus ita iunguntur, ut suma (sic) iunctionis earum surgit in aliquem numerum raciocinatum, aut in radicem alicuius numeri; et quandoque non possunt coniungi, ut ex eorum coniunctione numerus, aut radix numeri egrediatur.
+
+Cvm autem radices quadratorum in unum coniungere uolumus, tunc ex eorum coniunctione numerus procreatur: ut si radicem de 16 cum radice de 25 addere uolumus, coadunabimus 4 et 5, scilicet radices de 16 et de 25, egredientur .9. pro quesita coniunctione.
+
+Quando uero radices numerorum inter se proportionem quadratorum habentium coniungere uolumus, tunc egreditur radix alicuius numeri ratiocinati. Vnde qualiter addantur, dupliciter ostendamus. Volumus addere radicem de .27 cum radice de .48.; 
+inuenias quadratos, qui sunt in eorum proportione; eritque .9 et 16.; quorum radices addas in unum, erunt .7.; que multiplica in se, erunt .49.; que triplica propter 27 et 48., que sunt triplum de 9 et de .16., erunt .147.; 
+quorum radix est summa predicte iunctionis. Que regula probatur per proportiones similium triangulorum hoc modo: adiaceant in directo recte .ab. et .bg.; quarum .ab. sit radix de .27., et .bg. de 48.; 
+et a puncto .a. angulum faciens protrahatur recta .ad.de.; et ad sit .3., et .de. sit .4.; et copuletur .eg.

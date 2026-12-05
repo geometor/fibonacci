@@ -1,0 +1,6 @@
+Folio 0008 (p. 1) — Philological & Structural Notes
+===================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0008`` (printed page ``1``).
+- **Classification**: ``body`` · Unit: ``cap_01`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 1; Liber Abbaci (cap_01).

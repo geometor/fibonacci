@@ -1,7 +1,11 @@
 :title: CAPITULUM XII.7 — QUOT PARIA CONICULORUM (THE RABBIT PROBLEM)
 :layout: book
+:canonical_id: Capitulum XII.7
+:breadcrumb_title: Cap. XII.7
 :order: 12
 :folio: boncompagni_1857_vol1_liber_abbaci:0289
+:folios: la:0289, la:0290
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: The rabbit problem of Liber Abbaci Chapter XII, introducing the Fibonacci recurrence sequence and its convergence to the golden ratio phi.
 
 .. _cap-12-en:
@@ -18,9 +22,6 @@ CAPITULUM XII.7 — QUOT PARIA CONICULORUM (THE RABBIT PROBLEM)
 ----
 
 .. _cap-12-rabbits-en:
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0289
-   :page: 283–284
 
 How Many Pairs of Rabbits Are Bred in One Year from a Single Pair
 -----------------------------------------------------------------
@@ -44,9 +45,6 @@ Of these, in that month 3 pairs are pregnant; and there are in the fourth month 
 Of these, 5 pairs breed another 5 pairs; which added to the 8 pairs make **13 pairs** in the fifth month.
 
 Of these, the 5 pairs which were bred in that month do not conceive in that same month, but the other 8 pairs are pregnant; and thus there are in the sixth month **21 pairs**.
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0290
-   :page: 284
 
 Which added with the 13 pairs that are bred in the seventh month, there will be in it **34 pairs**;
 

@@ -1,0 +1,25 @@
+:folio: 0006
+:page: [iii]
+:unit: title-la
+:kind: frontmatter
+:language: it
+:status: ok
+
+IL LIBER ABBACI DI LEONARDO PISANO
+==================================
+
+| IL
+| **LIBER ABBACI**
+| DI
+| **LEONARDO PISANO**
+| PUBBLICATO
+| SECONDO LA LEZIONE DEL CODICE MAGLIABECHIANO
+| C. I, 2616, *Badia Fiorentina*, n.° 73.
+| DA
+| **BALDASSARRE BONCOMPAGNI**
+| *Socio ordinario dell'Accademia Pontificia de' Nuovi Lincei, e socio corrispondente dell'Accademia Reale delle Scienze di Torino, della Reale Accademia delle Scienze di Napoli, e della Pontificia Accademia delle Scienze dell'Istituto di Bologna.*
+|
+| **ROMA**
+| TIPOGRAFIA DELLE SCIENZE MATEMATICHE E FISICHE
+| VIA LATA NUM.° 211
+| **MDCCCLVII.**

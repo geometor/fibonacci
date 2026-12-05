@@ -1,0 +1,36 @@
+:folio: 0223
+:page: 216
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0223.g1.svg
+   :alt: Equilateral triangle abc with inscribed square defg
+
+.. picture:: 0223.g2.svg
+   :alt: Equilateral triangle abc with inscribed pentagon adefg
+
+diuise, quadratum additę lineę erit quincuplum quadrati medietatis ipsius diuisę lineę:
+et quia quando linea .be. diuisa est media et extrema proportione, maior eius pars est linea .ab., que est latus penthagonicum; si ei adiungatur linea .bz., que est medietas lineę .be.;
+itaque ex utraque fiat una linea; erit quadratum ipsius lineę coniunctę ex .ab. et .bz. quincuplum quadrati lineę .ze.; et .ze. est 1/2 rei, et quadratum eius 1/4 census lineę coniunctę ex .ab. et .bz.
+Vnde si ex radice ipsius auferatur linea .bz., remanebit pro linea .ab. radix census 1/4 1. minus 1/2 rei: quam duc in se, uenient census 1/2 1. minus radice census census 1/4 1.:
+abice inde quadratum lineę .bz., quod est 1/4 census, remanebit pro quadrato lineę .az. census 1/4 1 minus radice census census 1/4 1.;
+quod multiplica per quadratum lineę .bz., quod est 1/4 census, uenient 5/16 census census minus radice 5/64 census census census census, que equantur quadrato trianguli .abe., quod est .100.:
+multiplica quidem hec omnia per 1/5 3., ueniet census census minus radice 4/5 census census census census, qui equantur .320. dragmis: redige hec omnia ad censum census;
+quod est ut multiplices totum quod habes per .5., et per radicem de .20., ueniet census census equalis dragmis .1600., et radici .2048000., quorum radix erit quadratum lineę .be.
+
+Et si dicemus tibi decagoni .abgdeihtc. equilateri et equianguli mensuram trianguli .cth. est .10. ex numero, quanta est linea .ch., que est corda 2/5 circundantis ipsum decagonum.
+Esto centrum ipsius circulj .m.; et ducatur linea .tm., que diuidit lineam .ch. in duo equa in puncto .l.; et ponam .ch. rem; et quando .ch. est res; ergo eius quadratum est census,
+et quadratum dyametri ipsius circulj est .2. census, et radix 4/5 census census; et quadratum medietatis dyametri, scilicet lineę .mt., est 1/2 census minus radice 1/20 census census:
+et quia latus penthagoni .ch. potest super latera .ta. et .te., hoc est super latera exagonici et decagonici: et posuimus .ch. rem; et quadratum eius est census; ergo quadrata linearum .mt. et .tc. equantur censui:
+unde si ex censu auferatur quadratum lineę .tm., quod est 1/2 census, et radix 1/20 census census, remanebit pro quadrato lineę .tc. 1/2 census minus radice 1/20 census census:
+de quo si auferatur quadratum lineę .cl., quod est 1/4 census, remanebit pro quadrato lineę .tl. 1/4 census minus radice 1/20 census census: quod si ducatur in quadratum .cl.,
+scilicet in 1/4 census, ueniet 1/16 census census, et radix 1/320 census census census census, que equantur .100. dragmis. Restaura 1/16 census census, ubi sit census census;
+quod est ut multiplices illud per .16.; et propter hoc multiplica omnia que habes per .16., et erit census census minus radice 4/5 census census census census equalis .1600. dragmis.
+Reduc ergo hec omnia ad censum census; quod est ut multiplices omnia que habes per .5., et per radicem de .20., deueniet census census equalis 8000, et radici 51200000, quorum radix radicis est linea .ch.; et hoc uolui inuenire.
+
+.. rubric:: *Expliciunt questiones geometricales: et incipiunt questiones, quorum solutiones non sunt terminate, hoc est quod non cadunt ad unum terminum tantum, sed ad plures.*
+
+Vt est ista in qua proponitur inuenire aliquis quadratus numerus, cui si addatur .5., proueniat inde quadratus numerus; et hoc potest fieri multipliciter.
+Pones pro radice maioris numeri rem, et aliquot dragmas; que cum in se multiplicate fuerint, faciant minorem numerum quam .5.; et sit dragma: et multiplicentur res et dragme

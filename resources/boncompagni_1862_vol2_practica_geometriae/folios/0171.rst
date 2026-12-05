@@ -1,0 +1,29 @@
+:folio: 0171
+:page: 164
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0171.g1.svg
+   :alt: Geometric diagram on folio 0171 (figure 1)
+
+est radix: et quia recta .dt. diuisa est in duo super punctum .c., erunt duo quadrata sectionum .dc. et .ct. cum duplo .tc. in .cd. equalia quadrato linee .td. Nam ex dc in
+se prouenit census; et ex .ct. in se prouenient .4.; et ex duplo .tc. in .cd. prouenient .iiij.or radices: ergo pro quadrato linee .td. habetur census, et .iiij.or radices, et 4 dragme;
+quibus additis duobus censibus, scilicet cum quadrato linee .db., uenient tres census, et .iiij.or radices, et 4 dragme pro quadrato dyametri .tb., que equantur .344.: ex quibus si comuniter auferantur
+4 dragme, remanebunt tres census, et .iiij.or radices, que equantur .340.: quare si hec redigentur ad censum unum, ueniet census, et radix 1/3 1, que equantur 1/3 113:
+quare si dimidiauerimus 1/3 1, uenient 2/3; quibus in se multiplicatis, et cum 1/3 113 additis, erunt 7/9 113; de quorum radice, que est 2/3 10, si auferantur 2/3, remanebunt .10. pro latere .ab.;
+quare altitudo .dt. est .12.; in qua si multiplicabitur tetragonum .ag., quod est .100., uenient .1200. pro embado solidi .aei. Rursus esto basis .ag. tetragona; et altitudo .dt. excedat latus .ab.
+in duobus; et agregaui quadrata linearum .ba., et .ad., et .dt. cum quadrato dyametri .tb.; et fiunt totum illud quod aggregatum est .688.; quoniam quadratum dyametri .tb. habetur ex agregatione quadratorum
+linearum .ba., et .ad., et .dt.: si dimidiauerimus .688., uenient .344. pro quadrato dyametri .tb., cum quibus operaberis ut supra. Item agregaui latera .ab., et .bd., et .dt. cum quadrato dyametri
+.tb., et fuit illud quod aggregatum est .376.: ponam iterum latus .ab. radicem; quare ex aggregato .ab., et .bd., et .dt., uenient tres radices, et duo; quibus additis cum quadrato
+dyametri .tb., scilicet cum tribus censibus, et .iiij.or, erunt tres census, et septem radices et .6., que equantur .376.: comuniter si auferantur .6., remanebunt tres census, et septem radices equales de .370.:
+quibus reductis ad censum unum, ueniet census, et radices 1/3 2, que equantur 1/3 123 etc. Possumus quidem in simili solido diuersas huiusmodi ponere questiones, que omnes per hunc modum soluuntur.
+Item sit solidum equidistantium laterum .aeg. cum lineis a base orthogonaliter erectis, cuius latitudo .ba. sit .10.; et .ad. longitudo sit .11.; et .dh. altitudo sit .12.; et sit orthogonium
+quadrilaterum .ac.: quare si eius embadum, quod est ex .ba. in .ad., producetur in .dh., habebuntur 1320 pro embado ipsius solidi. Nam quadratum dyametri eius, qui est .hb., habebimus ex aggregatione quadratorum
+linearum .ba., et .ad., et .dh., quorum summa est 365. Et si in simili modo ponamus dyametrum radicem esse 365.; et longitudinem basis ipsius superhabundare latitudinem eius in uno; et altitudinem eius
+.dh. superhabundare eandem latitudinem .ab. in .2.; et uolumus inuenire basis, nec non et solidi altitudinem, ponamus .ab. radicem; quare latus .ad. erit radix, uno addito; et .dh. altitudo erit similiter radix,
+duobus additis; quare ex quadrato linee .ab., hoc ex .ab. in se, prouenit census; et ex .ad. in se prouenit census, et due radices, uno addito; et ex .dh. prouenit census, et .iiij.or radices,
+et quatuor; et sic habebimus tres census, et sex radices, quinque additis, pro quadrato dyametri .hb., quod est .365.: comuniter si auferantur .5., remanebunt .360., que equantur tribus quadratis, et sex radicibus:
+quare census, et due radices equantur .120.; quare dimidium radicum multiplicauerimus in se, ueniet unum; quo addito cum .120., erunt .121.; de quorum radice auferatur .1., remanebunt .10. pro .ba.;
+quare .ad. est .11., et .dh. est 12. Similiter dicatur: addidi quadrata linearum .ab., et .ad., et .dh. cum quadrato dyametri .hb.; et fuit totum illud quod

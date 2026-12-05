@@ -1,0 +1,33 @@
+:folio: 0071
+:page: 64
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0071.g1.svg
+   :alt: Geometric diagram on folio 0071 (figure 1)
+
+.. picture:: 0071.g2.svg
+   :alt: Geometric diagram on folio 0071 (figure 2)
+
+faciet .49.: ergo quadratus linee .gc. est .1.; cuius radix, scilicet .1., est linea .gc. quadrata super .ac., erit tota .ag., scilicet .gd. 8, quod est
+maius latus; remanet ergo .gb. 6., ut prediximus. Item sit area 48 et latus longius addat super breuius secundum quantitatem duorum. Accipe medietatem ipsorum duorum, erit .1.; cuius quadratum adde super .48.,
+erunt .49.; de quibus accipe radicem, que est .7., et adde super eam .1., quod fuit medietas duorum supradictorum, erunt .8., quod est latus longius; de quo tolle .2., in quo longius
+latus superhabundat breuius, remanent .6.; quod etiam possumus comprehendere in figura suprascripta. Sit longius latus ut prediximus .gd., cui iacet equalis recta .ga.; et auferatur a recta .ga. recta .gf., que sit
+.2.; erit ergo recta .af. equalis recte .gb. Diuidatur itaque recta .gf. in duo equalia super punctum .c., erit recta .ac. equalis recte .cb.; ergo recta .ab. diuisa est in duo equalia
+super punctum .c., et in duo inequalia super punctum .g.; et est recta .gc. .1., que inter iacet sectionibus. Est ergo multiplicatio .ag. in .gb. cum quadrato linee .gc. equalis quadrato linee
+.ac. Sed .bg. in .ga. est .48.; et quadratum ex .cg. est .1.; ergo .bg. in .ga. cum quadrato linee .gc. est .49.; quorum radix, scilicet .7., est linea .ac.: cui si
+addatur .cg., que est .1., erit tota .ag. 8., quod est maius latus. Item si ex .cb., que est .7., cum sit equalis .ca., auferatur .cg., remanet .gb. .6., ut prediximus.
+Vel aliter: pone latus ubilibet in duo breuius radicem; eritque tunc latus longius radix et .2. Et quoniam ex multiplicatione breuioris lateris in longius prouenit .48.; ergo ex multiplicatione radicis in radicem
+et in .2. proueniunt similiter 48. Nam ex multiplicatione radicis in radicem prouenit census; et ex multiplicatione radicis in .2. proueniunt due radices; ergo census et due radices equantur .48.: fac ergo
+ut supra diximus in his in quibus census et radices equantur numero, et habebis optatum. Item dyameter sit .10., et embadum sit .48.; quantum est ergo unumquodque latus: super quadratum dyametri adde
+duplum embadi, erunt .196.; cuius radix, scilicet .14., est longitudo utriusque lateris. Verbi gratia: adiaceat quadrilaterum .abgd., cuius dyameter .ag. sit .10.: protrahatur quidem recta .ab. in punctum .e.; et sit .be.
+equalis .bg. Et quoniam recta .ae. diuisa est in duo super punctum .b., erunt duo quadrata portionum .ab. et .be. cum duplo .ab. in .be. equales quadrato totius linee .ae. Sed portio
+.be. equa est lateri .bg.; ergo quadrata linearum .ab. et .bg. cum duplo .ab. in .bg. equantur quadrato linee .ae. Sed quadrata laterum .ab. et .bg. faciunt quadratum dyametri .ag.; et duplum
+.ab. in .bg. facit duplum aree, scilicet .96.; quibus iunctis cum .100. faciunt .196. pro quadrato linee .ae.; ergo .ae. est radix ipsorum, scilicet .14., ut prediximus: post hec, ut separes .ab.
+ex .bc., scilicet ex .bg., procedas, ut superius dictum est ubi diximus, embadum erunt .48., et duo latera coniuncta .14. Rursus dyameter sit .10., et duo latera coniuncta sint .14.; et
+uolo scire embadum, nec non et unumquodque latus: multiplica igitur .14. in se, erunt .196.; de quo tolle quadratum dyametri, scilicet .100., remanet .96.; quorum dimidium, scilicet .48., est embadum: post hec
+per supradicta studeas latera segregare. Que inueniuntur in supradicta figura hoc ordine: quadratum dyametri .ag. equatur duobus quadratis laterum .ab. et .bg., hoc est quadratis portionum .ab. et .be.
+Sed quadrata portionum .ab. et .be. cum duplo .ab. in .be. equantur quadrato linee .ae.; ergo quadratum dyametri .ag. cum duplo .ab. in .be. equatur quadrato linee .ae.
+Quare si auferatur quadratum dyametri, scilicet .100., ex quadrato linee .ae., scilicet de .196.,

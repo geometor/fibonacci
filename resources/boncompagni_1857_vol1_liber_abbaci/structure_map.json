@@ -1,0 +1,3428 @@
+{
+  "edition": "boncompagni_1857_vol1_liber_abbaci",
+  "book_docsrc": "liber_abbaci",
+  "title": "Liber Abbaci (1202 / 1228 / ed. Boncompagni, 1857)",
+  "author": "Leonardo Pisano (Fibonacci)",
+  "editor": "Baldassarre Boncompagni",
+  "publisher": "Tipografia delle Scienze Matematiche e Fisiche",
+  "location": "Roma",
+  "year": 1857,
+  "witness": "Scritti di Leonardo Pisano, Vol. I: Il Liber Abbaci (Roma, 1857; Codice Magliabechiano C. I, 2616; Internet Archive bub_gb_CrdUBgtAZFoC)",
+  "total_scans": 468,
+  "content_folios": 11,
+  "non_content_folios": 457,
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "page": "Cover",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Front marbled binding cover of Biblioteca Nazionale Vittorio Emanuele Roma copy."
+    },
+    "0002": {
+      "kind": "archive_boilerplate",
+      "page": "Endpaper",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Inside front endpaper with Biblioteca Nazionale Vittorio Emanuele Roma shelfmark 201 36 I 4."
+    },
+    "0003": {
+      "kind": "blank",
+      "page": "Flyleaf",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Blank front flyleaf."
+    },
+    "0004": {
+      "kind": "blank",
+      "page": "Flyleaf",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Blank front flyleaf."
+    },
+    "0005": {
+      "kind": "frontmatter",
+      "page": "[i]",
+      "unit": "title-la",
+      "language": "it",
+      "notes": "Boncompagni series title page (Scritti di Leonardo Pisano, Volume I: Liber Abbaci, Roma, 1857)."
+    },
+    "0006": {
+      "kind": "frontmatter",
+      "page": "[iii]",
+      "unit": "title-la",
+      "language": "it",
+      "notes": "Boncompagni Vol. I work title page (Il Liber Abbaci secondo il Codice Magliabechiano C. I, 2616, Roma, 1857)."
+    },
+    "0007": {
+      "kind": "blank",
+      "page": "[iv]",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Blank verso of title page preceding Liber Abbaci p. 1."
+    },
+    "0008": {
+      "kind": "body",
+      "page": "1",
+      "unit": "cap_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 1; Liber Abbaci (cap_01)."
+    },
+    "0009": {
+      "kind": "body",
+      "page": "2",
+      "unit": "cap_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 2; Liber Abbaci (cap_01)."
+    },
+    "0010": {
+      "kind": "body",
+      "page": "3",
+      "unit": "cap_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 3; Liber Abbaci (cap_01)."
+    },
+    "0011": {
+      "kind": "body",
+      "page": "4",
+      "unit": "cap_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 4; Liber Abbaci (cap_01)."
+    },
+    "0012": {
+      "kind": "body",
+      "page": "5",
+      "unit": "cap_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 5; Liber Abbaci (cap_01)."
+    },
+    "0013": {
+      "kind": "body",
+      "page": "6",
+      "unit": "cap_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 6; Liber Abbaci (cap_01)."
+    },
+    "0014": {
+      "kind": "body",
+      "page": "7",
+      "unit": "cap_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 7; Liber Abbaci (cap_01)."
+    },
+    "0015": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 9; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0016": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 10; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0017": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 11; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0018": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 12; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0019": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 13; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0020": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 14; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0021": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 15; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0022": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 16; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0023": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 17; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0024": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 18; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0025": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 19; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0026": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 20; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0027": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 21; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0028": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 22; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0029": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 23; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0030": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 24; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0031": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 25; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0032": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 26; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0033": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 27; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0034": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 28; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0035": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 29; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0036": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 30; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0037": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 31; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0038": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 32; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0039": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 33; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0040": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 34; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0041": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 35; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0042": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 36; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0043": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 37; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0044": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 38; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0045": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 39; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0046": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 40; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0047": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 41; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0048": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 42; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0049": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 43; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0050": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 44; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0051": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 45; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0052": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 46; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0053": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 47; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0054": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 48; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0055": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 49; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0056": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 50; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0057": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 51; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0058": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 52; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0059": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 53; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0060": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 54; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0061": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 55; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0062": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 56; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0063": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 57; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0064": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 58; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0065": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 59; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0066": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 60; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0067": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 61; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0068": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 62; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0069": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 63; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0070": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 64; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0071": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 65; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0072": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 66; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0073": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 67; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0074": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 68; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0075": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 69; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0076": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 70; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0077": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 71; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0078": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 72; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0079": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 73; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0080": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 74; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0081": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 75; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0082": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 76; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0083": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 77; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0084": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 78; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0085": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 79; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0086": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 80; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0087": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 81; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0088": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 82; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0089": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 83; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0090": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 84; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0091": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 85; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0092": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 86; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0093": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 87; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0094": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 88; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0095": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 89; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0096": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 90; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0097": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 91; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0098": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 92; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0099": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 93; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0100": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 94; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0101": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 95; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0102": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 96; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0103": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 97; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0104": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 98; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0105": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 99; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0106": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 100; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0107": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 101; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0108": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 102; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0109": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 103; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0110": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 104; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0111": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 105; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0112": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 106; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0113": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 107; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0114": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 108; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0115": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 109; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0116": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 110; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0117": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 111; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0118": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 112; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0119": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 113; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0120": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 114; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0121": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 115; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0122": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 116; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0123": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 117; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0124": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 118; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0125": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 119; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0126": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 120; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0127": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 121; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0128": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 122; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0129": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 123; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0130": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 124; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0131": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 125; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0132": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 126; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0133": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 127; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0134": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 128; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0135": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 129; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0136": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 130; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0137": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 131; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0138": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 132; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0139": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 133; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0140": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 134; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0141": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 135; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0142": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 136; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0143": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 137; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0144": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 138; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0145": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 139; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0146": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 140; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0147": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 141; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0148": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 142; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0149": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 143; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0150": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 144; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0151": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 145; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0152": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 146; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0153": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 147; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0154": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 148; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0155": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 149; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0156": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 150; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0157": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 151; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0158": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 152; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0159": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 153; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0160": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 154; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0161": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 155; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0162": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 156; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0163": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 157; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0164": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 158; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0165": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 159; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0166": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 160; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0167": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 161; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0168": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 162; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0169": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 163; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0170": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 164; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0171": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 165; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0172": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 166; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0173": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 167; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0174": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 168; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0175": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 169; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0176": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 170; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0177": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 171; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0178": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 172; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0179": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 173; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0180": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 174; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0181": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 175; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0182": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 176; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0183": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 177; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0184": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 178; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0185": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 179; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0186": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 180; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0187": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 181; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0188": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 182; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0189": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 183; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0190": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 184; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0191": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 185; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0192": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 186; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0193": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 187; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0194": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 188; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0195": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 189; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0196": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 190; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0197": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 191; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0198": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 192; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0199": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 193; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0200": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 194; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0201": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 195; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0202": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 196; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0203": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 197; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0204": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 198; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0205": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 199; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0206": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 200; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0207": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 201; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0208": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 202; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0209": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 203; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0210": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 204; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0211": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 205; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0212": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 206; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0213": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 207; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0214": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 208; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0215": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 209; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0216": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 210; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0217": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 211; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0218": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 212; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0219": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 213; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0220": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 214; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0221": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 215; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0222": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 216; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0223": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 217; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0224": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 218; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0225": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 219; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0226": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 220; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0227": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 221; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0228": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 222; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0229": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 223; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0230": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 224; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0231": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 225; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0232": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 226; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0233": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 227; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0234": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 228; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0235": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 229; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0236": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 230; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0237": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 231; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0238": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 232; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0239": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 233; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0240": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 234; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0241": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 235; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0242": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 236; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0243": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 237; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0244": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 238; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0245": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 239; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0246": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 240; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0247": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 241; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0248": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 242; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0249": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 243; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0250": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 244; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0251": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 245; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0252": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 246; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0253": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 247; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0254": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 248; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0255": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 249; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0256": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 250; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0257": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 251; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0258": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 252; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0259": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 253; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0260": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 254; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0261": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 255; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0262": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 256; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0263": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 257; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0264": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 258; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0265": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 259; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0266": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 260; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0267": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 261; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0268": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 262; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0269": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 263; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0270": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 264; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0271": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 265; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0272": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 266; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0273": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 267; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0274": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 268; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0275": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 269; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0276": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 270; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0277": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 271; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0278": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 272; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0279": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 273; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0280": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 274; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0281": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 275; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0282": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 276; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0283": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 277; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0284": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 278; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0285": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 279; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0286": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 280; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0287": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 281; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0288": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 282; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope."
+    },
+    "0289": {
+      "kind": "body",
+      "page": "283",
+      "unit": "cap_12",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 283; Liber Abbaci (cap_12)."
+    },
+    "0290": {
+      "kind": "body",
+      "page": "284",
+      "unit": "cap_12",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 284; Liber Abbaci (cap_12)."
+    },
+    "0291": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 285; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0292": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 286; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0293": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 287; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0294": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 288; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0295": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 289; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0296": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 290; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0297": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 291; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0298": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 292; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0299": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 293; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0300": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 294; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0301": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 295; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0302": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 296; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0303": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 297; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0304": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 298; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0305": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 299; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0306": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 300; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0307": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 301; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0308": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 302; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0309": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 303; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0310": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 304; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0311": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 305; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0312": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 306; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0313": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 307; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0314": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 308; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0315": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 309; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0316": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 310; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0317": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 311; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0318": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 312; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0319": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 313; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0320": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 314; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0321": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 315; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0322": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 316; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0323": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 317; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0324": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 318; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0325": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 319; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0326": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 320; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0327": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 321; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0328": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 322; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0329": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 323; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0330": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 324; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0331": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 325; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0332": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 326; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0333": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 327; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0334": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 328; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0335": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 329; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0336": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 330; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0337": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 331; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0338": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 332; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0339": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 333; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0340": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 334; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0341": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 335; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0342": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 336; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0343": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 337; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0344": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 338; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0345": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 339; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0346": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 340; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0347": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 341; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0348": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 342; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0349": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 343; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0350": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 344; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0351": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 345; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0352": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 346; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0353": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 347; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0354": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 348; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0355": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 349; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0356": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 350; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0357": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 351; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0358": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 352; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0359": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 353; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0360": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 354; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0361": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 355; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0362": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 356; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0363": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 357; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0364": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 358; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0365": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 359; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0366": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 360; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0367": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 361; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0368": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 362; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0369": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 363; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0370": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 364; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0371": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 365; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0372": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 366; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0373": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 367; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0374": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 368; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0375": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 369; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0376": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 370; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0377": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 371; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0378": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 372; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0379": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 373; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0380": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 374; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0381": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 375; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0382": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 376; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0383": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 377; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0384": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 378; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0385": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 379; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0386": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 380; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0387": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 381; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0388": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 382; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0389": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 383; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0390": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 384; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0391": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 385; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0392": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 386; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0393": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 387; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0394": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 388; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0395": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 389; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0396": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 390; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0397": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 391; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0398": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 392; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0399": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 393; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0400": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 394; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0401": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 395; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0402": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 396; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0403": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 397; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0404": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 398; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0405": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 399; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0406": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 400; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0407": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 401; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0408": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 402; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0409": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 403; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0410": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 404; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0411": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 405; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0412": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 406; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0413": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 407; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0414": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 408; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0415": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 409; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0416": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 410; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0417": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 411; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0418": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 412; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0419": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 413; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0420": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 414; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0421": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 415; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0422": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 416; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0423": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 417; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0424": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 418; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0425": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 419; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0426": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 420; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0427": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 421; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0428": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 422; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0429": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 423; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0430": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 424; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0431": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 425; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0432": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 426; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0433": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 427; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0434": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 428; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0435": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 429; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0436": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 430; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0437": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 431; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0438": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 432; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0439": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 433; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0440": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 434; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0441": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 435; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0442": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 436; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0443": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 437; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0444": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 438; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0445": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 439; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0446": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 440; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0447": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 441; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0448": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 442; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0449": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 443; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0450": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 444; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0451": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 445; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0452": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 446; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0453": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 447; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0454": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 448; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0455": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 449; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0456": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 450; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0457": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 451; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0458": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 452; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0459": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 453; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0460": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 454; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0461": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 455; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0462": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 456; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0463": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 457; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0464": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 458; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0465": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. I, p. 459; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope."
+    },
+    "0466": {
+      "kind": "blank",
+      "page": "Flyleaf",
+      "unit": "backmatter",
+      "language": "it",
+      "notes": "Blank back flyleaf."
+    },
+    "0467": {
+      "kind": "archive_boilerplate",
+      "page": "Endpaper",
+      "unit": "backmatter",
+      "language": "it",
+      "notes": "Back paste-down endpaper."
+    },
+    "0468": {
+      "kind": "archive_boilerplate",
+      "page": "Back Cover",
+      "unit": "backmatter",
+      "language": "it",
+      "notes": "Back marbled binding cover."
+    }
+  },
+  "collections": [
+    {
+      "path": "",
+      "layout": "book",
+      "type": "book",
+      "navigation": "header",
+      "order": 2,
+      "nav_title": "Book of Calculation",
+      "breadcrumb_title": "Book of Calculation",
+      "title": "The Book of Calculation",
+      "book_title": "The Book of Calculation",
+      "book_subtitle": "Liber Abbaci (1202 / 1228 / ed. Boncompagni, 1857) — Leonardo Pisano",
+      "author": "Leonardo Pisano (Fibonacci)",
+      "year": 1202,
+      "edition_year": 1857,
+      "tracks": "English: index | Latin: title-la | Summary: summary",
+      "folios": "boncompagni_1857_vol1_liber_abbaci:0005, boncompagni_1857_vol1_liber_abbaci:0006",
+      "excerpt": "Leonardo Pisano's revolutionary 1202/1228 treatise introducing Indo-Arabic numerals, commercial arithmetic, and the golden rabbit sequence to the Latin West.",
+      "kicker": "Latin & English Edition · 1202 / 1228 (ed. Boncompagni, 1857) · Chapters I & XII · 4 Tracks",
+      "description": "The Book of Calculation (Liber Abbaci) — The historic opening chapter on the nine Indian figures and Chapter XII.7 on the Fibonacci rabbit recurrence.",
+      "anchors": [
+        "liber-abbaci",
+        "liber-abbaci-index",
+        "liber-abbaci-toc"
+      ],
+      "rubric": "*Liber Abbaci* (1202 / 1228) — Leonardo Pisano (Fibonacci)",
+      "title_page_lines": [
+        ":person:`Leonardo Pisano (Fibonacci) <fibonacci>`",
+        "*(c. 1170 – c. 1245 · Citizen & Mathematician of Pisa)*",
+        "|",
+        "**First Composition:** Pisa (1202)",
+        "**Enlarged Revision:** Dedicated to Master Michael Scot (1228)",
+        "**Critical Edition:** Baldassarre Boncompagni (*Il Liber Abbaci*, Roma, 1857)"
+      ],
+      "separator_before_collection": true,
+      "collection_heading": "Table of Chapters",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title & Summary\n\n   title-la\n   summary"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "slug": "cap_01",
+      "order": 1,
+      "canonical_id": "Capitulum I",
+      "breadcrumb_title": "Cap. I",
+      "pages": "1–7",
+      "folios": [
+        "0008",
+        "0009",
+        "0010",
+        "0011",
+        "0012",
+        "0013",
+        "0014"
+      ],
+      "title_en": "CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM",
+      "rubric_en": "*Prologue to Master Michael Scot, the Nine Indian Figures, Positional Place Value, Finger Reckoning, and Elementary Tables*",
+      "source_text_en": "**Source Text**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 1–7 · fol. 1r–4v*) · :ref:`Latin (1202/1228 / Boncompagni 1857) <cap-01-la>` · :ref:`Summary <cap-01-summary>` · :ref:`GEOMETOR Notes <cap-01-notes>`",
+      "excerpt_en": "Prologue to Master Michael Scot, the fifteen chapters, the nine Indian figures with zephirum, place-value reading rules, finger reckoning, and elementary tables.",
+      "anchors_en": [
+        "cap-01-en",
+        "liber-abbaci-cap1-en"
+      ],
+      "title_la": "CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM",
+      "rubric_la": "*Prologus ad Michaelem Scotum et Expositio Novem Figurarum Yndorum cum Zephiro*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 1–7 · fol. 1r–4v*) · :ref:`English Translation <cap-01-en>` · :ref:`Summary <cap-01-summary>` · :ref:`GEOMETOR Notes <cap-01-notes>`",
+      "excerpt_la": "Prologus ad Michaelem Scotum, tabula quindecim capitulorum, et de cognitione novem figurarum Yndorum cum zephiro.",
+      "anchors_la": [
+        "cap-01-la",
+        "liber-abbaci-cap1-la"
+      ],
+      "title_summary": "CAPITULUM I SUMMARY — THE NINE HINDU NUMERALS & PLACE VALUE",
+      "rubric_summary": "*Structural Synopsis of Boncompagni Vol. I, pp. 1–7 (fol. 1r–4v)*",
+      "excerpt_summary": "Summary of Hindu-Arabic positional place value, zero as a place holder, and finger reckoning.",
+      "anchors_summary": [
+        "cap-01-summary",
+        "liber-abbaci-cap1-summary"
+      ],
+      "title_notes": "CAPITULUM I NOTES — SCHOLARLY & HISTORICAL COMMENTARY",
+      "rubric_notes": "*Michael Scot, the Pisan Factory at Bugia, and the Translatio Studii of Indo-Arabic Positional Arithmetic*",
+      "excerpt_notes": "Scholarly analysis of Michael Scot, Bugia customs house, and the victory of Indo-Arabic numerals over the abacus.",
+      "anchors_notes": [
+        "cap-01-notes",
+        "liber-abbaci-cap1-notes"
+      ]
+    },
+    {
+      "slug": "cap_12",
+      "order": 12,
+      "canonical_id": "Capitulum XII.7",
+      "breadcrumb_title": "Cap. XII.7",
+      "pages": "283–284",
+      "folios": [
+        "0289",
+        "0290"
+      ],
+      "title_en": "CAPITULUM XII.7 — QUOT PARIA CONICULORUM (THE RABBIT PROBLEM)",
+      "rubric_en": "*The Rabbit Problem, the Recurrence Sequence F(n+1) = F(n) + F(n-1), and the Asymptotic Limit to the Divine Proportion*",
+      "source_text_en": "**Source Text**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 283–284 · fol. 124r*) · :ref:`Latin (1202/1228 / Boncompagni 1857) <cap-12-la>` · :ref:`Summary <cap-12-summary>` · :ref:`GEOMETOR Notes <cap-12-notes>`",
+      "excerpt_en": "The rabbit problem of Liber Abbaci Chapter XII, introducing the Fibonacci recurrence sequence and its convergence to the golden ratio phi.",
+      "anchors_en": [
+        "cap-12-en",
+        "unit-5-rabbits-en",
+        "liber-abbaci-cap12-en"
+      ],
+      "title_la": "CAPITULUM XII.7 — QUOT PARIA CONICULORUM (TEXTUS LATINUS)",
+      "rubric_la": "*Quot Paria Coniculorum in Uno Anno Ex Uno Pario Germinentur et Descriptio Seriei Numerorum in Margine*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 283–284 · fol. 124r*) · :ref:`English Translation <cap-12-en>` · :ref:`Summary <cap-12-summary>` · :ref:`GEOMETOR Notes <cap-12-notes>`",
+      "excerpt_la": "Textus criticus Boncompagni de paribus coniculorum et serie numerorum Fibonacci in Liber Abbaci.",
+      "anchors_la": [
+        "cap-12-la",
+        "unit-5-rabbits-la",
+        "liber-abbaci-cap12-la"
+      ],
+      "title_summary": "CAPITULUM XII.7 SUMMARY — THE RABBIT SEQUENCE & RECURRENCE",
+      "rubric_summary": "*Structural Synopsis of Boncompagni Vol. I, pp. 283–284 (fol. 124r)*",
+      "excerpt_summary": "Summary of the rabbit recurrence relation, monthly population growth, Cassini's identity, and convergence to the golden ratio.",
+      "anchors_summary": [
+        "cap-12-summary",
+        "liber-abbaci-cap12-summary"
+      ],
+      "title_notes": "CAPITULUM XII.7 NOTES — MATHEMATICAL & PHILOLOGICAL COMMENTARY",
+      "rubric_notes": "*From the Medieval Rabbit Enclosure to Binet's Formula, Kepler's Golden Ratio Limit, and Modern GEOMETOR Modeling*",
+      "excerpt_notes": "Mathematical commentary on the Fibonacci recurrence, Binet's formula, Cassini's identity, and SymPy verification in geometor.fibonacci.",
+      "anchors_notes": [
+        "cap-12-notes",
+        "unit-5-s4-notes",
+        "liber-abbaci-cap12-notes"
+      ]
+    }
+  ]
+}

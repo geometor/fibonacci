@@ -1,0 +1,64 @@
+{
+  "folio": "0211",
+  "page": "204",
+  "source_image": "0211.png",
+  "width": 1250,
+  "height": 1692,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        130,
+        260,
+        225,
+        260
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0211.g1.png",
+      "image": "0211.g1.png",
+      "svg_file": "0211.g1.svg",
+      "svg": "0211.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.03,
+      "caption": "Wooden triangle ecf sighting summit a (cf=3, fb=30, ab=40)"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        95,
+        920,
+        275,
+        255
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0211.g2.png",
+      "image": "0211.g2.png",
+      "svg_file": "0211.g2.svg",
+      "svg": "0211.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 8.69,
+      "caption": "Geometric quadrant (horoscopum) with shadow square ahdi and plumb line ad"
+    }
+  ]
+}

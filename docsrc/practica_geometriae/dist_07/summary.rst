@@ -1,8 +1,12 @@
 :type: summary
 :title: SUMMARY — DISTINCTIO VII: SURVEYING WITH THE QUADRANS
 :layout: book
+:canonical_id: Distinctio VII (Summary)
+:breadcrumb_title: Summary
 :order: 7
 :folio: boncompagni_1862_vol2_practica_geometriae:0209
+:folios: pg:0209, pg:0210, pg:0211, pg:0212, pg:0213
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Mathematical decomposition of the 12x12 shadow square, optical triangle similarity, and altimetric surveying.
 
 .. _dist-07-summary:

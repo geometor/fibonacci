@@ -1,0 +1,32 @@
+:folio: 0067
+:page: 60
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0067.g1.svg
+   :alt: Geometric diagram on folio 0067 (figure 1)
+
+.. picture:: 0067.g2.svg
+   :alt: Geometric diagram on folio 0067 (figure 2)
+
+scilicet .121.; et quatuor eius latera, scilicet superficies .ba., est ba. est .44., remanet superficies .zd. 7., ut oportebat.
+Et sic faciendum est in omnibus questionibus, in quibus quadratum equabitur radicibus et numero; uidelicet super numerum addatur quadratum medietatis radicum; et de summa collecta accipiatur radix, eique addatur medietas radicum;
+et sic habebitur radix quadrati, que in se multiplicata faciet quesitum quadratum: ut si proponatur quod census equatur decem radicibus et .39. dragmis, addatur quadratum quinque radicum, scilicet .25. super .39., erunt .64.;
+super quorum radice, scilicet super .8., addatur medietas radicum, scilicet .5., et habebis .13. pro radice census; et census erit .169.; et eius decem radices sunt .130., que procreantur ex multiplicatione de .10.
+in 13. Item est tetragonum, cuius embadum si tollatur ex summa quatuor laterum ipsius, scilicet ex quatuor suis radicibus, remanebunt pertice .3. Adiaceat tetragonum .ge. habens in singulis lateribus minus de perticis
+.4.; et adiaceat .de. linea .da.; et sit tota .ae. 4; et diuidatur .ae. in duo equa super punctum .b.; et protrahatur recta .az. equidistans et equalis .dg.; et protrahatur .fg. in
+punctum .z.; et quoniam recta .ae. est 4, et .ef. est latus tetragoni .ge.: erit itaque .fe. in .ea., scilicet superficies .ze., equalis quatuor radicibus, scilicet lateribus tetragoni .ge.: ex quibus si
+tollatur tetragonum .ge., remanet superficies .ga. 3. perticarum. Sed tetragonum .ge., et superficies .ga. equantur superficiei .ze.; ergo quatuor radices equantur censui, et perticis tribus: oportet itaque ut inueniamus censum et eius radicem.
+Quoniam linea .ae., que est .4., diuisa est in duo equalia super punctum .b., et in duo inequalia super punctum .d., erit multiplicatio .ed. in .da. cum quadrato linee .bd. equalis quadrato
+linee .be., quod describitur a medietate linee .ae. Sed ex multiplicatione .ed. in .da. oritur superficies .ga., que est .3.; cum .dg. equalis sit .de.; ergo superficies .gd. in .da. cum quadrato
+linee .bd. equatur quadrato linee .be., qui est .4.; ergo quadratum .bd. est .1.; cuius radix, scilicet .1., si tollatur ex linea .be., remanebit de .1., que est latus tetragoni .ge.; cuius
+embadum, scilicet quesitus census, erit similiter .1. Et si medietas linee .ag. fuerit inter .de. super punctum .b., ut hac alia cernitur figura; adde super .eb., scilicet super .2., lineam .bd., et
+erit tota .de. 3., que est radix quadrati .ge. quesiti; et quadratum erit .9.; et superficies .ga. erit similiter .3., ut prediximus. Et sic fiat semper in omnibus questionibus, in quibus radices
+equentur quadrato et numero. Videlicet ex quadrato medietatis radicum tollatur numerus, et residuo inueniatur radix, que tollatur ex medietate dicta, uel addatur super eam, et habebis radicem quesiti quadrati. Vt in hac
+in qua proponitur, duodecim radices equari uni quadrato et .27. dragmis: medietas itaque radicum est .6., quorum quadratus est .36.; de quibus extractis .27., remanent .9.; quorum radix, scilicet .3., si extrahatur
+ex medietate radicum, remanebunt .3. pro radice quesita; et census erit .9.: uel si .3. addantur super .6., habebis pro radice quesita .9.; et quadratum erit 81: et sic semper, cum radices
+equantur censui et numero, soluuntur questiones dupliciter. Vnde in quibusdam questionibus quando cadet una solutio, quandoque alia. Item quadratus dyametri et embadum, nec non et quatuor dati tetragoni latera equantur perticis 279;
+et queritur quantitas lateris tetragoni. Quoniam quadratus dyametri est duplum tetragoni; ergo quadratus dyametri cum tetragono tripla erunt tetragoni; et tria quadrata et quatuor radices equantur 279.
+Quare ut reducas hec ad censum unum, accipe tertiam

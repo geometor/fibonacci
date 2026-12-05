@@ -1,0 +1,34 @@
+:folio: 0011
+:page: 4
+:unit: cap_01
+:kind: body
+:language: la
+:status: ok
+
+De prima itaque figura, hoc est de figura primi gradus, dicat unum.
+
+De secunda que est in secundo gradu, dicat decem.
+
+De tertia que erit in tertio gradu, dicat centum, et adcentet eam in superiori parte.
+
+De quarta namque figura eiusdem numeri, dicat mille, et adcentet eam in inferiori parte.
+
+De quinta uero dicat decem milia.
+
+De sexta itaque centum milia, et adcentet eam in superiori parte.
+
+De septima dicat mille milia, et adcentet eam rursum in inferiori parte.
+
+De octaua dicat decem milia milium.
+
+De nona dicat centum milia milium, et adcentet eam in superiori parte.
+
+De decima dicat mille milia milium, et adcentet eam in inferiori parte;
+et sic semper per hos tres numeros, scilicet per millenos, et decem millenos, et centum millenos et adcentando millenos in inferiori parte, et centum millenos in superiori, usque ad ultimum gradum numeri studeat adcentare. Et inde incipiat legere numerum ab ultimo gradu ipsius per acenta predicta, dicendo semper de inferioribus adcentis tot milia milium quot adcenta fuerint ante ipsa in inferiori parte uersus primum gradum,
+et de superioribus adcentis, dicens tot centum milia, quot adcenta fuerint ante ipsam in inferiori parte similiter uersus primum gradum numeri; et de figuris que non fuerint adcentate post quartum gradum numeri dicet tot decem millenas, quot adcenta fuerint ante ipsas in inferiori parte; et sic poterit cognoscere et legere qualem uoluerit numerum multarum figurarum.
+Et ut hoc melius intelligatur, quendam numerum octo figurarum proponamus 87654321. De uno namque qui est in primo gradu, dicet unum; de binario 2, que sunt in secundo, dicet decem; de ternario 3, qui sunt in tertio, dicet centum que adcententur in superiori parte. De quaternario est 4, qui sunt in quarto gradu, dicet mille,
+que adcententur in inferiori parte, ut in prescripto numero ostenditur. De quinario 5 qui est in quinto gradu, dicet decem milia; de senario 6 qui sunt in sexto gradu, dicet centum milia, que adcententur in superiori parte; de septenario 7 que est in septimo gradu, dicet mille milia que adcententur in inferiori parte;
+de octonario qui est in ultimo gradu, dicet decem milia: ergo habetur in supradicto numero octuaginta septem milia milium, propter duo inferiora adcenta, quorum unum est sub 7 et aliud sub 4, et insuper sexcenta quinquaginta quattuor miliaria, et insuper .cccxxi. Item proponamus alium numerum de nouem figuris 257604813,
+que pro ordine adcentato cognoscitur quod continetur in ipso ducenta quinquaginta septem milia miliaria, et sexcenta quattuor miliaria, et octingenta tredecim. Item alius numerus de tredecim figuris proponatur 1007543289081, pro cuius adcentis cognoscitur ipsum esse mille, septem milia milia miliaria, et quingenta quadraginta tria milia miliaria, et ducenta octuaginta nouem miliaria, et insuper octuaginta unum.
+Possumus enim aliam tradere regulam leuiam que (*sic*) poteris citissime legere numerum plurium figurarum. Verbi gratia: proponamus numerum 15 figurarum 678935784105296, dimissis tribus primis figuris, scilicet 296, super quibuslibet aliis tribus protrahe uirgulam in modum arcus ut in premisso exemplo; et pro qualibet uirgula dices;
+et illas tres figuras, quas in principio dimisistis, leges sicut stant; et sic dices sexcenta septuaginta octo milia milia milia milium, cum quattuor sint uirgule, et noningenta et triginta quinque milia milia milium, cum super sint tantum tres uirgule et septingenta octuaginta quattuor milia milium, cum

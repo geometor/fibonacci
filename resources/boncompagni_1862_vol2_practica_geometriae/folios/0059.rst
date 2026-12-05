@@ -1,0 +1,35 @@
+:folio: 0059
+:page: 52
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0059.g1.svg
+   :alt: Geometric diagram on folio 0059 (figure 1)
+
+habent .7. ad .10. Nam multiplicatio ex antecedentibus ad multiplicatum ex consequentibus
+fit sicut .3. ad .10.; quam si multiplicauerimus insimul antecedentes, scilicet .3. per .7., prouenient .21.: et si multiplicauerimus insimul consequentes, scilicet .7. per .10., prouenient .70.:
+proportio quidem de .21. ad .70. est proportio septime partis de .21. ad septimam partem de .70.; et est illa quam habent .3 ad .10., ut diximus.
+Similiter inter duas quantitates possunt eici due, uel plures quantitates; et erit proportio ipsarum duarum quantitatum composita ex ipsis proportionibus: ut si inter .3. et .10. eiciantur .5. et .6. et .7.,
+erit proportio de .3. ad .10. composita ex proportione, quam habent .3. ad .5., et ex eis quam habent .5. ad .6., et .6. ad .7., et .7. ad .10.
+
+His optime intellectis, oportet nos etiam demonstrare, quomodo et ex proportione data extrahatur proportio aliqua: ut si uolueris ex proportione quam habent .7. ad .8.,
+extrahere proportionem quam habent .6. ad .5.; multiplicabis antecedens proportionis, de qua extrahenda est proportio, per consequens proportionis extrahende, scilicet .7. per .5., prouenient .35. pro antecedente proportionis residue:
+et multiplicabis antecedens extrahende proportionis per consequens, de qua extrahitur proportio, scilicet .6. per .8., erunt pro consequente residue questionis: ergo si ex proportione quam habent .7. ad .8.
+auferatur proportio de .6. ad .5., remanebit utique proportio de .35. ad .48. Vnde si addiderimus proportiones quam habent 6 ad 5, et 35 ad 48, proueniet proportio quam
+habent .210. ad .240.; et est ipsa eadem quam habet trigesima pars unius ad trigesimam partem alterius, scilicet .7. ad .8. His itaque intellectis, oportet nos ostendere,
+antequam redeamus ad propositum, quomodo proportio quam habet in suprascripto trigono .abg. recta .ga. ad .ea. componatur ex proportione, quam habet tota reflexa .gd. ad partem suam .zd.,
+et ex proportione quam habet .bz. ad .be.; et est ista demonstratio, que uocatur cata coniunctum: a puncto quidem .e. protrahatur recta .ei. equidistans linee .gd.,
+ut in hac alia ostenditur figura; et erit trigonum .aie. simile trigono .adg. Quare erit sicut .ga. ad .ae., ita .gd. ad .ei.: eiciatur itaque recta .zd. inter .gd. et .ei.;
+et erit per ea, que supra diximus, proportio .gd. ad .ei. composita ex proportione .gd. ad .dz. et ex .dz. ad .ei. Sed proportio .zd. ad .ei. est sicut proportio .bz. ad .be.,
+cum simile sit trigonum .bzd. trigono .bei., cum .zd. equidistet recte .ei.: ergo proportio .gd. ad .ei. componitur ex proportione .gd. ad .dz. et .bz. ad .be.
+Sed proportio .gd. ad .ei. est sicut proportio .ga. ad .ae.; ergo proportio .ga. ad .ae. componitur, ut diximus, ex proportione .gd. ad .dz. et ex proportione .bz. ad .be.
+Dico iterum quod proportio .ga. ad .ae. componitur ex proportione .gd. reflexa ad reflexam .be., et ex ea quam habet .bz. ad .zd.;
+quoniam equalis est proportio .gd. ad .ei. proportioni .ga. ad .ae. Si inter proportionem quam habet .gd. ad .ei. eiciatur recta .be., erit proportio recte .ga. ad .ae. composita
+ex proportione quam habet .gd. ad .be., et .be. ad .ei. Sed proportio .be. ad .ei. est sicut proportio .bz. ad .zd.;
+ergo proportio .ga. ad .ae. componitur ex proportione .gd. ad .be., et ex .bz. ad .zd.; quod oportebat ostendere.
+
+Nam semper contingit, cum aliqua proportio composita fuerit ex duabus proportionibus,
+erit etiam ipsa eadem proportio composita ex proportione antecedentium ad permutatos consequentes. Verbi gratia: proportio de .8. ad .15. est composita ex proportione quam habet .2. ad .3., et .4. ad .5.;
+erit etiam proportio de .8. ad .15. composita ex permutatis proportionibus, sicut ex ea quam habet .2. ad .5., et ex ea quam habet

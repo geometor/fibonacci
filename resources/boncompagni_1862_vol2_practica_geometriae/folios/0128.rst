@@ -1,0 +1,40 @@
+:folio: 0128
+:page: 121
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0128.g1.svg
+   :alt: Geometric diagram on folio 0128 (figure 1)
+
+.. picture:: 0128.g2.svg
+   :alt: Geometric diagram on folio 0128 (figure 2)
+
+.. rubric:: *Demonstratio qualiter a trigono abscidatur pars data per lineam protractam per punctum datum infra triangulum.*
+
+**ADIACEAT** siquidem trigonum .abg., et in ipso datus sit punctus fortuitu .d., per quem transire uolo rectam abscindentem datam partem, ut dicamus tertiam a triangulo .abg.: 
+protraham quidem per punctum .d. lineam .ae., et considerabo utrum sectio .be. uel .eg. sit tertia pars lateris .bg.; quia si .be. est tertia pars ex recta .bg., 
+tunc trigonum .abe. erit tertia pars trigoni .abg. Si autem neutra eorum est tertia pars lateris .bg., considerabo que dixi super unam quamque linearum egredientium a reliquis angulis: 
+et uenientium super reliqua latera per punctum .d.: quod si non inuenero aliquam ex sectionibus laterum esse tertiam sui lateris, protraham a puncto .d. lineam .dz. equidistantem linee .ge., 
+et ponam superficiem .dz. in .zi. equalem tertie parti superficiei .ag. in .bg., et applicabo linee .gi. superficiem equiangulam, cui deficiat figura tetragona equalem superficiei .gz. in .zi., 
+que sit superficies .it. in .tg.; et copulabo rectam .td., et perducam eam in .k. Dico quidem quod a trigono .abg. abscisa est tertia pars, 
+scilicet triangulum .tkg. a linea .tk. transeunte per punctum .d.; quod sic probatur: quia factum ex .gi. in .gz. equatur facto ex .it. in .tg., 
+erit sicut .gi. ad .it., ita .tg. ad .gz.: permutatim ergo est sicut .ig. ad .gt., ita .gt. ad .zt. Sed sicut .gt. ad .zt., ita .kg. ad .dz.; 
+ergo sicut .kg. ad .dz., ita .gi. ad .tg.; quare factum ex .tg. in .gk. equale est facto ex .dz. in .zi. 
+Sed factum ex .dz. in .gi. est tertia pars facti ex .ag. in .gb.; quare et superficies .tg. in .gk. est tertia pars superficiei .ag. in .gb.; 
+quare trigonum .tkg. est tertia pars trigoni .agb., ut dictum est.
+
+.. rubric:: *Demonstratio qualiter abscidatur pars data a dato triangulo per lineam egredientem a puncto dato extra triangulum.*
+
+**ESTO** trigonum .abg., et extra ipsum datus sit punctus .d.; et oportet ut a triangulo .abg. abscidatur pars data, ut dicamus tertiam per lineam egredientem a puncto .d.; 
+copulabo primum rectam .ad. secantem latus .bg. super punctum .c.; et si .bc. uel .cg. est tertia pars linee .bg., 
+nimirum abscisa est tertia pars trigonj .abg. per lineam .ad. ascendentem a puncto .d.: quod si ita non est, protraham latera .ab. et .ag. extra triangulum .abg. in punctis .ez., 
+et per punctum .d. lateri .bg. equidistantem protraham lineam .ez., et ponam superficiem .de. in .gi. equalem tertie parti superficiei .ag. in .gb., 
+et applicabo recte .gi. paralilogramum, cui superhabundet figura tetragona equale ei quod fit ex .eg. in .gi.: sitque superficies .ik. in .kg.; et per punctum .k. ducam rectam .kmd. 
+Dico, triangulum .kmg. esse tertiam ex triangulo .abg.; quod sic probatur: quoniam equalis est superficies .eg. in .gi. superficiei .gk. in .ki., 
+est sicut .eg. ad .gk., ita .ki. ad .ig.: coniunctim ergo est sicut .ek. ad .gk., ita .gk. ad .ki. Sed sicut .ek. ad .gk., ita .de. ad .gm.; 
+ergo est sicut .ed. ad .gm., ita .gk. ad .gi.: superficies ergo .gk. in .gm. equalis est superficiei .de. in .gi. 
+Sed superficies .de. in .gi. est tertia pars superficiei .ag. in .gb.; quare et superficies .gk. in .gm. est tertia pars superficiei .ag. in .gb.: 
+et quia est sicut superficies .kg. in .gm. ad superficiem .ag. in .gb., ita trigonum .kgm. ad trigonum .agb.: est ergo trigonum .kgm. tertia pars trigoni .abg., ut predixi. 
+Similiter eodemque modo possemus abscidere a quolibet triangulo partem quamlibet datam per lineam egredientem a puncto dato in protractu lateris ipsius extra ipsum, uel infra protractionem duorum laterum continentium

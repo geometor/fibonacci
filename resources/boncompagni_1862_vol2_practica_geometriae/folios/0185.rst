@@ -1,0 +1,36 @@
+:folio: 0185
+:page: 178
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0185.g1.svg
+   :alt: Geometric diagram on folio 0185 (figure 1)
+
+.. picture:: 0185.g2.svg
+   :alt: Geometric diagram on folio 0185 (figure 2)
+
+.. picture:: 0185.g3.svg
+   :alt: Geometric diagram on folio 0185 (figure 3)
+
+.kit., ita trigonum .kit. ad trigonum .dez.; ergo trigonum .kit. est in proportione media inter trigonum .abg., et trigonum .dez. Eleuetur siquidem super trigonum .kit. cathetus .km. equalis catheto cadenti inter triangulum .daz., et triangulum .abg.;
+et copulentur recte .mi. et .mt.; et erit altitudo pyramidis .mkit. equalis altitudini pyramidis decurtate .abgdez. De inde protrahantur recte .ae. et .eg. et .dg.; et fient in dicta pyramide decurtata tres pyramides continue proportionales,
+quarum maior est pyramis .abge., media .agde., minor uero .dgze. Quod sic probatur. Quoniam linee .de. et .ab. equidistantes sunt; et in eis sunt trigona .abe. et .ade., erit altitudo utriusque trianguli una;
+quare erit sicut .ab. ad .de., ita trigonum .abe. ad trigonum .ade.; ita pyramis .gabe. maior ad pyramidem .gade. mediam. Sunt enim ambe pyramides sub altitudine una, que est a .g. puncto;
+quia est sub tractus eorum ad planum .dabe.; ergo est sicut .ab. ad .de., ita pyramis .gab. ad pyramidem .gdae. Rursus quia equidistantes sunt recte .ag. ad .dz., ita trigonum .agd. ad trigonum .gdz.
+Sed sicut trigonum .agd. ad trigonum .gdz., ita pyramis .eagd. media ad pyramidem .edgz. minorem, cum sint sub una altitudine: habent enim caput unum, quod est .e.; et bases eorum sunt in uno plano,
+scilicet in eo, in quo est quadrilaterum .dagz.; ergo est sicut .ag. ad .dz., ita pyramis .edg. ad pyramidem .edgz. minorem. Sed sicut .ag. ad .dz., ita .ab. ad .de., cum trigona .abg. et .dez. sint equidistantia.
+Ostensum est etiam et sicut .ab. ad .de., ita pyramis .gab. maior ad pyramidem .gade. mediam; et est etiam sicut .ab. ad .de., hoc est sicut .ag. ad .dz., ita pyramis .gade. media ad pyramidem .gdez. minorem.
+Quare est sicut pyramis .eabg. ad pyramidem .eagd., ita pyramis .eagd. ad pyramidem .gedz. Quare tota pyramis .abgdez. decurtata diuisa est in tres pyramides continue proportionales, in ea uidelicet, in qua est recta .ab. ad rectam .de.:
+sed sicut .ab. ad .de., ita fuit triangulus .abg. ad triangulum .kit. Sed sicut triangulus .abg. ad triangulum .kit., ita pyramis .eabg. ad pyramidem .mkit.: sunt enim ambe sub equali altitudine; ergo est sicut .ab. ad .de.,
+ita pyramis .eabg. ad pyramidem .mkit. Demonstratum est etiam sicut .ab. ad .de., ita piramis .eabg. ad pyramidem .gdae.; ergo pyramis .eabg. ad duas piramides, que sunt .mkit. et .gdae., eandem proportionem habent: quare equalis est pyramis .mkit. pyramidi .gade.
+Quare erit sicut pyramis .gdae. ad pyramidem .gdez., hoc est sicut .ab. ad .de., ita pyramis .mkit. ad pyramidem .gdez.: pyramides ergo .eabg. et .mkit. et .gdez. continue proportionales sunt, et sub equali altitudine, nec non et toti pyramidi .abgdez. equantur.
+Vnde si ducatur altitudo eorum in bases ipsorum, scilicet in trigona .abg.kit.dez., nimirum triplum ipsorum pyramidum, hoc est totius decurtate pyramidis .abgdez. deueniet; et hoc est quod uolui demonstrare.
+
+.. rubric:: *Explicatis his que ad areas cubicas pyramidum, et earum partium pertinent.*
+
+.. rubric:: *Nunc tractemus de his que spectant ad mensurationem, et earum partium.*
+
+**SI** infra speram sumatur punctus, a quo quatuor recte sibi inuicem equales ad superficiem spere concurrant: et termini ipsarum non sint in una superficie plana; punctus erit centrum spere.
+Verbi gratia: sit spera .ab.; et in ipsa sit punctus .z., a quo protracte sint quatuor recte .zb. zg. zd. ze. sibi inuicem equales; et non sint puncta .b.g.d.e. in una superficie plana. Dico, punctum .z. esse centrum spere .ab.

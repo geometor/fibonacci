@@ -1,0 +1,37 @@
+:folio: 0050
+:page: 43
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0050.g1.svg
+   :alt: Geometric diagram on folio 0050 (figure 1)
+
+.. picture:: 0050.g2.svg
+   :alt: Geometric diagram on folio 0050 (figure 2)
+
+.abg. Et si unum tantum latus alicuius trigoni proponatur notum; et uolueris per ispum reliquorum laterum, et ipsius embadi habere notitiam. Vt trigoni .dez.; 
+cuius latus .dz. sit notum, accipiam in rectam .dz. partem aliquam, que sit .az.; et a puncto .a. super rectam .az. protraham lineam .ab. equidistantem linee .de.; et mensurabo lineas .ab. et .bz., 
+ut sint nota latera trigoni .abz.: et quia recta .ab. equidistat recte .de., proportionaliter est sicut .za. ad .zd., ita recta .zb. ad .ze., nec non et recta .ab. ad .de. 
+Sed proportio .za. ad .zd. est nota; quare latera .de. et .ez. erunt nota. Verbi gratia : sit .dz. .18., et .az. .6., et .ab. sit .7., et .bz. sit .5.; 
+et sic .zd. ex .za. est tripla; quare .de. erit tripla ex .ab., et .ez. ex .bz. similiter est tripla: ergo latus .de. est .21., et latus .ez. est .15.; 
+et cum latera trigoni .dez. sint nota, erit notum embadum ipsius per ea que dicta sunt superius. Vel habeatur embadum trigoni .abz. per modum predictum, 
+scilicet accipiatur dimidium laterum ipsius, quod est .9.; et accipiamus differentiam laterum, que est usque in .9., scilicet .2., et .3., et .4.; et multiplicemus .2. per .3.; 
+quod totum per .4.; quod totum per .9., erunt .216.; quorum radix est embadum trianguli .abz.
+
+Et quoniam simile est trigonum .abz. trigono .dez., erit embadum trigoni .abz. 
+ad trigonum .dez., sicut quadratum lateris .za. ad quadratum lateris .zd., ut euclides ostendit: et quia latus .dz. est triplum ex .az., erit quadratum linee .dz. nonuplum quadrati linee .az.; 
+quare embadum trigoni .dez. est nonuplum trigoni .abz. Quare si multiplicaueris .216. per quadratum nouenarij, scilicet per .81., habebis .17496. pro quadrato embadi trigoni .dez.; 
+quorum radix, que est parum plus de 132 1/4, habebitur pro embado ipsius. Diximus autem, simile esse trigonum .abz. trigono .dez.; com ad inuicem habeant angulos equales: 
+est enim recta .ab. equidistans recte .de.; quare angulus .zab. equalis est angulo .zde., exterior interiori: propter eadem et angulus .zba. equalis est angulo .zed.; 
+et habent enim angulum qui sub .dze. comunem; quare equiangulum est trigonum .abz. trigono .dez.; et sic ipsa trigona sunt similia.
+
+.. rubric:: *Modus uulgaris quo uti debent agrimensores, et est sufficiens in mensuratione omnium trigonorum.*
+
+**STET** mensor super maiorem trigoni angulum, et aspiciat super latus maius, ubi ab ipso angulo cathetus cadere debeat;
+et si hoc ad oculum perfecte comprehendere nequiuerit, habeat lensam fili, et figat unum caput in ipso angulo; et extendat ipsum filum in partes, in quibus cathetus cadere ei uidebitur; et producat ipsum aliquantulum extra maius latus trigoni;
+et tunc ducat eam lensam circiter, donec in utraque parte cum manu tanget ipsum maius latus; et signet utrumque contactum, et diuidat spatium quod fuerit inter utrumque in duo equalia, et ibi erit casus catheti :
+tunc mensuret cum pertica cathetum, et multiplicet eam per longitudinem dimidij basis, scilicet per medietatem maioris lateris; et habebit aream trigoni. Ad cuius euidentiam esto trigonum .abc. habens latus .bc. maius quam .ab., uel quam .ac. Quare ab angulo .a. cathetus dirigendus est super latus .bc.; et si latus .ab. equalis est lateri .ac.;
+cadet cathetus in medio lateris .bc.; si minus cadet uersus .b.; et si maius cadet uersus .c. Vnde stabit mensor super punctum .a.; et considerabit ubi ab ipso puncto .a.
+cadere debeat super lineam .bc.: quo facto figet lensam in puncto .a.; et extendet eam super lineam .bc. uersus .ab. latus, cum sit minor lateri .ac.: sitque lensa illa .ad.;

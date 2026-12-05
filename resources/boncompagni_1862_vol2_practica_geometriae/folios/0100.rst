@@ -1,0 +1,34 @@
+:folio: 0100
+:page: 93
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+uenient 24 radices de 72; et sic habentur pro quadrato lineę .cf. 216, minus 24 radicibus de 72, que sunt una radix de 41472.
+Vel quia linea .ef. diuisa ut libet super punctum .c., erunt duo quadrata linearum .ef. et .ec. equalia quadrato .cf.,
+et duplo rectiangulę superficiei .ec. in .ef. Nam quadrata linearum .ef et ec. sunt 216; de quibus si auferamus duplum multiplicationis .ef. in .ec.,
+scilicet 24. in radicem de .72., prouenient utique 216 minus radice de 41472; et uocatur recisum primum, ut in suo demonstrabitur loco:
+cui quadrato si addiderimus quadratum lineę .bc., hoc est 72, habebimus 288 minus radice de 41472 pro quadrato corde .bf.;
+quod uocatur recisum quartum, cuius radix est illa linea, que dicitur minor. Nam si secundum propinquitatem notitiam lineę .bf. habere uis,
+radicem de 41472, que est parum minus de 2/3 203, de 288 extrahe, remanebunt parum plus de 3/8 84 pro quadrato unius cuiusque IIIIor
+cordarum .gf. fb. bh. ha.: uel aliter quadrato lineę .ce. radicem inuenias, que est parum minus de 1/2 8; et ipsam extrahe ex linea .ef.,
+scilicet ex 12., remanebunt parum plus de 1/2 3 pro linea .cf.; quorum quadratum, quod est parum plus de 1/4 12, si addiderimus cum quadrato lineę .bc.,
+habebimus similiter parum plus ex 1/3 84 pro quadrato unius cuiusque suprascriptarum IIIIor cordarum : quod si multiplicauerimus per quadratum quaternarij, scilicet per 16.,
+habebimus 1350 pro quadrato summę ipsarum IIIIor cordarum, quorum radix est circa 3/4 36. Sed arcus .abg est 5/7 37.
+Vnde adhuc sumus aliquantulum longe a notitia ipsius per inuentionem quatuor cordarum. Quare diuidam iterum unam ex IIIIor predictis cordis in duo equa;
+et sit corda .ah. diuisa super punctum .I.; et protraham per puncta .i.e. dyametrum .kl., que diuidit arcus .akh. in duo equa super punctum .k.;
+et protraham cordam .ak., erit latus figurę cadentis in circulo .abgd. habentis latera 16: et ueniam ad notitiam eius secundum id quod demonstratum est,
+uidelicet ex quadrato lineę .ae., hoc est ex 144., auferam
+quadratum lineę .ai., quod est circa 1/11 22., scilicet quarta pars quadrati lineę .ah., remanebunt 10/11 121 pro quadrato lineę .ei.:
+quare ipsa linea est circa 1/11 11.; que si auferamus ex linea .ek., remanebit .ak. circa 10/11 unius perticę; cuius quadrato, quod
+est circa 9/11, si addiderimus cum quadrato linee .ai., habebimus 10/11 21 pro quadrato corde .ak., que est corda octaue partis arcus .abg.:
+quare si multiplicauerimus 10/11 21 per quadratum octonarij, scilicet per 64, habebimus circa .1402. pro quadrato octo equalium cordarum cadentium in semicirculo .abg.,
+quorum radix est minus de 1/2 37. Sed arcus .abg. est plus, uidelicet 5/7 37. Quare si eodem modo si inueniemus cordam semiarcus .ak.,
+erimus propius longitudine arcui .abg.; et sic semper diuidendo arcus ueniemus ad notitiam cordę, cuius differentia ad suum arcum erit quasi insensibilis;
+et sic poteris ad notitiam cuius uis arcus circulj deuenire. **ET** ut hoc liquidius deprehendatur, adiaceat circulus .abcd., cuius dyameter .ac. sit 10;
+et in eo data sit corda nota .bd., que sit .8.; et uolumus arcum .bad per notitiam ipsius cordę inuenire: primum quidem ostendam
+inuenire per notitiam cordę longitudinem utriusque sagiptę; et per notitiam sagiptę inuenire etiam longitudinem cordę; et est ista demonstratio super hoc;
+quia linea .ac. diuisa est in duo equalia super punctum .f., et in duo inequalia super punctum .e.;
+erit utique multiplicatio .ae. in .ec. cum quadrato lineę .ef. equalis quadrato lineę .fa.
+Sed .fa. equalis est .fb., cum utraque ipsarum producantur á centro .f., et terminentur in periferia circulj: quare multiplicatio .ae. in .ec. cum quadrato

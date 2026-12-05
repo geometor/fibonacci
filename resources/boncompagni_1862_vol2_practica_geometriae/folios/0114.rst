@@ -1,0 +1,22 @@
+:folio: 0114
+:page: 107
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0114.g1.svg
+   :alt: Geometric diagram on folio 0114 (figure 1)
+
+.. picture:: 0114.g2.svg
+   :alt: Geometric diagram on folio 0114 (figure 2)
+
+dyameter est .8.; inuenimus esse superius perticas quadratas .20, et pedes .4., et uncias 3/4 12. Embadum quidem tetragonj est 32, scilicet dimidium de 64., scilicet ex tetragono dyametri. Penthagoni uero 1/24 38. Exagoni quoque .41, et pedes .3, et uncie 1/2 7. Octagoni embadum quidem est perticarum 45, et pedis .1, et uncie 4/9 9, que habentur ex multiplicatione dupli dyametri in medietatem lateris tetragoni, scilicet ex 16 in radice de .8. Embadum quoque decagonj est perticarum 47, et unciarum 1/2 2, que habentur ex multiplicatione quincuplationis quarte partis dyametrj in latus penthagonicum, scilicet ex .10., in perticas .4, et pedes .4., et uncias .3, et puncta .17. Embadum namque dodecagonj est .48 perticarum, que proueniunt ex multiplicatione medietatis dyametrj in medietate omnium laterum exagoni cadentis in ipso circulo. Cvmque omnium harum notitiam habueris: poteris embadum similium figurarum cadentium in alijs circulis de facilj habere: si in memor non fueris ex predictis. Explicatis itaque que ad circulorum demonstrationes pertinent; nunc ad diminutionem camporum, qui in ascensione montium iacent, accedamus.
+
+.. rubric:: *Incipit pars quinta in dimensione camporum qui in montibus iacent.*
+
+**CVM** itaque campum aliquem qui sit in ascensione, siue in decliuibus montium metiri desideras, latera superficiei iacentis in plano sub ipso diligenter inquiras, per que embadum ipsius planę superficiei habere studeas.
+
+Nam ipsum erit embadum quarti campi. Non enim mensurantur montes secundum superficies apparentes in eis; cum domus, et edificia, arbores, nec non et semina non secundum rectum angulum super ipsas superficies eleuentur. Vnde queruntur embada ipsorum planorum, super que apparentes superficies montium iacent: et super que plana predicta omnia secundum rectum angulum eleuantur. Nam qualiter per latera decliuarum superficierum habeas notitiam laterum planarum superficierum existentium sub ipsis, uolo presentialiter demonstrare. Adiaceat quidem linea .ab. pro latere alicuius decliuis superficiei iacentis in monte; et sit linea .bg. latus plani existentis sub latere .ab.; et cadat super .bg. perpendiculariter recta .ag. faciens angulum qui ad .g. rectum: oportet quidem per notitiam apparentis lateris .ab. occultum latus .bg., nec non et notitiam perpendicularis .ag. uerissime reperire. Quod dupliciter fit. Primus enim modus: et quo sapientes agrimensores utuntur: ut in puncto .a. caput metientis perticę ponas, extendens eam uersus .b. super lineam .ab., et caput perticę, quod est super .a. immobiliter tene: aliud uero sursum erige donec ipsa pertica iaceat equidistanter linee .gb.; quod scitur per quoddam instrumentum, quod uocatur archipendulum, ut inferius demonstrabo: et tunc per inferius caput perticę lapillum cadere relinquas super lineam .ab.; et ubi lapillus ceciderit, ibi cum eadem pertica incipias eodem ordine cum pertica mensurare; et sic facies donec expleueris mensurando totam lineam .ab.
+
+Verbi gratia: sit pertica primo posita .ae., que equidistet lateri .gb.; et per .e. punctum cadat lapillus super punctum .c.; super quem punctum ponat iterum caput perticę, tenendo eam cum archipendulo equidistantem cum linea .gb., que sit .cf.; et à puncto .f. cadat lapillus super punctum .h., et à puncto .h. uersus .b.; et ponas iterum perticam equidistantem linee .bg., que sit .hi.; et per .i. cadat lapillus super punctum .b. Nam quotiens pertica sit posita cadens super lineam .ab., totiens pertica

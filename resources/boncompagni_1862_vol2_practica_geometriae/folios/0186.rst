@@ -1,0 +1,31 @@
+:folio: 0186
+:page: 179
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0186.g1.svg
+   :alt: Geometric diagram on folio 0186 (figure 1)
+
+.. picture:: 0186.g2.svg
+   :alt: Geometric diagram on folio 0186 (figure 2)
+
+Probatio: protrahantur a puncto .b. in puncta .g.d.e. recte .bg. bd. be.; et copulentur recte .dg. de., et erunt omnes iste recte infra speram. Et quoniam omne trigonum, ut in undecimo habetur **EVCLIDIS**,
+est in uno plano, erunt puncta .b.g.d. in uno plano; et puncta .b.d.e. in alio; circa que puncta circinentur circulj .bgd. et .bde.; et a puncto .z. ad plana circulorum .bgd. bde.
+perpendiculares protrahantur .zi. zt., et emittantur ab utraque parte in puncta .k.l.m.n.; et per punctum recte protrahatur .ib. ig. id. Et quoniam .zi. stat orthogonaliter super planum circuli .b.g.d., erunt siquidem anguli .zib. et .zig. et .zid. recti:
+et quia recte .zb. zg. zd. sibi inuicem equales sunt; et in comune iacet recta .zi.; erit itaque recte .ib. et .ig. et .id. sibi inuicem. Quare ut in **EVCLIDE** habetur, .i. punctus centrum est circulj .bgd.:
+et quoniam .kl. transit per centrum circuli .bgd. orthogonaliter, erit ipsa .kl. dyameter spere; et puncta .k.l. erunt poli circuli .bgd., ut in libro **MILES.** et **TEODOSII** probatum est; propter quod in linea .kl. est centrum spere:
+Similiter ostendetur, punctum .t. esse centrum circulj .bde.; propter quod et linea .mn. probatur esse dyameter spere .ab.; quare in recta .mn. est centrum spere: et quia .z. punctus est in utroque dyametro .kl. et .mn., patet ipsum esse centrum spere, ut predixi.
+
+**CVM** linea que protrahitur ex puncto capitis omnis pyramidis columne ad centrum basis eius perpendicularis super basim ipsius; tunc linee recte, que protrahuntur ex puncto capitis eius ad circulum continentem superficiem basis eius sunt equales:
+et multiplicatio unius linearum que protrahuntur ex capite eius ad circulum continentem basim eius in medietatem circuli continentis basi eius est embadum superficiei pyramidis columne, hoc est eius que est inter punctum capitis,
+et lineam continentem circulum basis. Verbi gratia: esto pyramis columne .abgd., cuius summitas sit .a.; et eius basis sit circulus .bgd., cuius centrum est .e.; et linea .ae. orthogonaliter erecta sit super planum circuli .bgd.;
+et a puncto .a. ad lineam continentem circulum .bgd. per superficiem pyramidis .abgd. protrahantur quotcumque recte .ab. ag. ad. Dico quidem, rectas .ab. ag. ad. equales esse. Probatio: protrahantur a centro .e.
+recte .eb. eg. ed.; que omnes sibi inuicem equales sunt a centro. Et quoniam .ae. perpendicularis est super planum circuli .bgd., erunt anguli .aeb. et .aeg. et .aed. recti. Quare orthogonia sunt trigona .aeb. et .aeg. et .aed.,
+et habent bases equales, que sunt .eb. eg. ed.; et latus .ae. est comune eis. Quare latera subtendentia angulos rectos, que sunt .ab. ag. ad. sibi inuicem sunt equalia: et propter hoc est manifestum, quod omnes recte,
+que protrahi possunt ab .a. ad lineam circumferentem .bgd., equantur linee .ab. Item dico, quod ex ductu .ab. in dimidium linee circumferentis .bgd. prouenit area superficiei pyramidis .abgd., que est a circulo basis .bgd.
+usque ad summitatem eius: si non fuerit ita, tunc sit multiplicatio linee .ab. in quantitatem longiorem, aut breuiorem medietate circumferentie circuli .bgd. ipsum embadum superficiei pyramidis .abgd.; et sit quantitas .iz.;
+et duplum .iz. est longius circulo .bgd. Ergo faciam super circulum .bgd. figuram rectilineam habentem latera, et angulos equales continentem ipsum; et sint latera eius aggregata, minus duplo linee .iz.,
+que sit figura .tkl.: et protraham lineas .at. ak. al.; et ostendam, lineam .ab. perpendicularem esse super lineam .bk.
+hoc modo: protraham lineam .et., et erunt quadrata linearum .eb. et .bt. equalia quadrato linee .et. Comune adiaceat quadratum

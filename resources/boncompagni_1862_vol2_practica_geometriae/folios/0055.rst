@@ -1,0 +1,45 @@
+:folio: 0055
+:page: 48
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0055.g1.svg
+   :alt: Geometric diagram on folio 0055 (figure 1)
+
+.. picture:: 0055.g2.svg
+   :alt: Geometric diagram on folio 0055 (figure 2)
+
+.. picture:: 0055.g3.svg
+   :alt: Geometric diagram on folio 0055 (figure 3)
+
+.. picture:: 0055.g4.svg
+   :alt: Geometric diagram on folio 0055 (figure 4)
+
+equidistans basi .bg.; et sint .de. et .bg. note, remanebit .ea. nota; cum tota .ab. sit nota. Et sumatur in .ab. punctus .z. notus; et copuletur .dz.;
+et emictatur in punctum .i. Dico, quod proportio .gi. ad .ia. erit nota; compleatur figura. Et quoniam trigonum .dze. simile est trigono .zat., est sicut .ez. ad .za.;
+quorum proportio est nota, ita nota .de. est ad .at. Quare .at. erit nota. Rursus quoniam similia sunt trigona .hzb. et .zat., est sicut .az. ad .zb., que sunt note,
+ita .at. nota est ad .bh. Quare .bh. erit nota posita est .bg.; ergo nota est tota .hg. Et quoniam similia sunt trigona .hig. et .iat. est
+sicut .hg. nota ad notam .at., ita .gi. ad .ia.: ergo proportio .gi. ad .ia. est nota, ut oportebat ostendere. Rursus sit trigonum notum .gab., cuius cathetus sit .gd.;
+et sumatur in ipso punctus notus .e.; et per puncta quidem .ae. protrahatur linea .aez. Dico quidem, quod proportio .bz. ad .zg. erit nota:
+protrahatur itaque linea .gi. equidistans linee .ab.; et producatur .az. in .i., et erunt trigona .aed. et .ieg. sibi inuicem similia. Quare est sicut .de. ad .eg., ita .ad. ad .gi.;
+erit itaque nota .gi., cum nota sit .ad.; ad quam .gi. proportionem habet recta .ab., sicut .bz. ad .zg.: ergo proportio .bz. ad .zg. est nota; quod oportebat ostendere.
+
+Et si punctus, per quem transierit linea ab angulo nequaquam in catheto fuerit, ut in trigono .dez., in quo datus est punctus .a. in lineam .dg., que non est cathetus,
+per quem punctus transit linea .eab.; et sit nota proportio .ga. ad .ad., nec non et sit nota .ge. Dico quidem, proportionem .zb. ad .bd. notam esse: eisdem dispositis.
+Compleatur quidem figura; et quoniam est sicut .ga. nota ad .ad. notam, ita .eg. nota ad .di. Quare .di. nota erit; et est sicut .ez. nota ad notam .di.,
+ita .zb. ad .bd.: ergo proportio .zb. ad .bd. nota est, ut oportebat ostendere. Et si proportio sectionum linee transeuntis per punctum .a. datum,
+que sit equidistans catheto, nota fuerit que linea terminata sit ab una parte super basem in puncto .g., et ab alia super lineam .di. in puncto .t., ut in hac
+alia cernitur figura. Dico iterum, proportionem .zb. ad .bd. notam esse. Quoniam simile est trigonum .eag. ei quod est .ait., est sicut .ga. ad .at., ita .eg. ad .ti.:
+protrahatur quidem in trigono .dez. cathetus .dk., et erit .dt. equalis .gk.; quia paralilogramum est quadrilaterum .dg. Quare si addatur linee .ti. equalis linee .gk., scilicet .td., erit nota tota .di.:
+et quoniam est sicut .ez. ad .di., ita .zb. ad .bd. Quare proportio .zb. ad .bd. nota est, ut prediximus. Et si punctus datus infra trigonum fuerit inter cathetum, et angulum,
+a quo per punctum extenditur linea ad latus subtendens ipsum angulum; similiter sectiones illius lateris note erunt. Sitque in trigono .abg., cuius cathetus est .ad. datus, punctus .e.;
+et a puncto .b. per .e. ducta est linea .bez.
+
+Dico iterum, sectiones .gz. et .za. note erunt: protrahatur per punctum .a. linea .it. equidistans linee .bg.; et expleatur linea .bt.,
+et per punctum .e. equidistans catheto .ad. protrahatur .hi.; et sit nota proportio .he. ad .ei.; et sint nota latera trigoni .abg., nec non et linea .bh. sit nota:
+et quoniam nota sunt latera trigoni .abg., notus erit et casus .bd.; de quo si extrahatur .bh. nota, reliqua .hd. nota erit. Quare et .ia. nota est,
+cum sit equalis .hd. propter .id. paralilogramum; et quia trigona .beh. et .eit. similia sunt, est sicut .he. ad .ei., ita .bh. ad .it.; ergo nota erit .it.;
+de qua si auferatur .ia., remanebit .at. nota. Et quoniam est sicut .bg. ad .at., ita .gz. ad .za. Ergo sectiones .gz. ad .za. note erunt, ut prediximus.
+Similiter si per punctum datum infra trigonum a puncto dato in uno laterum trigoni linea protrahatur usque ad unum. Ex

@@ -1,0 +1,23 @@
+:folio: 0091
+:page: 84
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0091.g1.svg
+   :alt: Geometric diagram on folio 0091 (figure 1)
+
+per resolutionem ipsarum in trigona multilatere figure mensurare possint, tamen quandoque subtilius in quibusdam procedere possumus, scilicet cum figura fuerit penthagona, hoc est ex quinque lateribus; et poteris ex ea facere
+duo petia, quorum unum erit trigonum, et alterum fit quadrilaterum, in quo latera ipsius erunt equidistantia, ut in penthagono .abcde., ex quo absciso trigono .abe., remanet quadrilaterum .ebcd.
+caput abscisum, cuius .be. latus equidistans est lateri .cd.; tunc colliges aream trigoni .abe., et addes eam cum area quadrilateri .bcde., et habebis aream penthagoni .abcde.
+Similiter cum possibile fuerit de exagono, scilicet ex figura que habent sex latera, facies duo quadrilatera, quorum unumquodque habeat duo latera equidistantia. Vel faciat inde unum quadrilaterum, quod
+habeat duo latera sibi inuicem equidistantia, et duo trigona; et sic studeas in reliquis figuris multilateribus operari. Verum si figura multilatera fuerit equilatera et equiangula, quam metiri desideras,
+aliter quam dictum sit, poteris ad ipsius embadum peruenire, cum in ipsa cadat circulus contingens medium unius cuiusque laterum ipsius. Multiplicabis itaque semidyametrum ipsius circulj per dimidium laterum ipsius
+figurę, et habebis embadum ipsius. Ad cuius rei euidentiam adiaceat penthagonum equilaterum et equiangulum .abcde. In quo uolumus describere circulum contingentem laterum ipsius, quod sic fit: diuidam angulos
+.eab. et abc. in duo equa á duobus (sic) lineis .af et fb., et protraham lineas .fc. fd. fe., et signabo puncta .g.h.i.k.l. in medio laterum ipsius, et copulabo lineas .fg. fh.
+fi. fk. fl.; quas demonstrabo esse sibi inuicem equales. Quoniam equiangulum est penthagonum .abcde., erit angulus .fab. equalis angulo .fba.; cum sint dimidium angulorum penthagoni. Quare trigonum .fab. est equicrurium
+habens latera equales angulos subtendentia sibi inuicem equalia. Quare equalis est recta .fa. recte .fb. et .fg., que est cathetus super lineam .ab., cum cadat in medio ipsius:
+est enim .la., cum sit medietas recte .ae., equalis recte .ag.: comuniter adiaceat recta .fa., erunt due recte .ga. et .af. equales duobus rectis fa et al.; et angulus qui sub .gaf.
+equalis est angulo qui sub .fal.: quare et basis .fl. equalis est basi .fg.; et angulus .afl. equalis est .afg. angulo
+.agf., rectus qui sub .agf., et qui sub .alf. erit rectus: quare recta .fl. cathetus est

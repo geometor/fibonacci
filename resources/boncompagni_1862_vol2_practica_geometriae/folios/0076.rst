@@ -1,0 +1,29 @@
+:folio: 0076
+:page: 69
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0076.g1.svg
+   :alt: Geometric diagram on folio 0076 (figure 1)
+
+tetragonum est quadrilaterum .nh., tetragona quidem sunt .pimk. et .ilfg.; et est latus tetragoni .do. recta .db.
+Quare .do. tetragonum equale est quadrato dyametri; et tetragonum quidem .pm. est latus; recta .pk., que est equalis recte .cd., et .cd. est equalis minori lateri. Ergo tetragonum .pm. equale est tetragono
+minoris lateris. Similiter ostendetur, tetragonum .lg. equale esse quadrato maioris lateris propter rectas .fg. et .li., que sunt equales recte .ac.; et .ac. iacet equalis maiori lateri dati parte altera longioris. Et
+quoniam tetragonum est .pm., equalis est recta .kp. recte .pi.; ergo .pi. est equalis minori lateri, et .il. est equalis maiori. ergo supplementum .ni. est equale aree dati quadrilateri; et suplementum .ih.,
+ut euclides ostendit, est equale suplemento .ni. Ergo supplementa .ni. et .ih. dupla sunt embado dati parte altera longioris; que supplementa sunt 96.: si tollantur ex area tetragoni .ae., scilicet ex 576,
+remanebunt tetragona .lg. et .pm., et gnomon .rst. 480. Sed tetragona .lg. et .pm. equalia sunt tetragono .do., scilicet dyametri; ergo .do. tetragonum cum gnomone .rst. sunt .480. Sed ex .do.
+tetragono et gnomone .rst. dimidium est superficies .ao.; ergo superficies .ao. est 240., que constat ex ductu .ab. in .bo.: ergo si .240. diuiserimus per .ab., scilicet per .24., uenient .10. pro
+linea .ob., scilicet pro linea .bd., que est equalis dyametro; ergo dyameter est .10. Vel secundum aliam supradictam regulam cum de quadrato linee .ab., scilicet de .24. uicibus .24. tollitur duplum
+embadj, scilicet supplementa .ni. et .ih.; et embadum est duplum quantitatis linee .ab.; ergo duplum embadi est quadruplum de .24.; ergo si ex 24. uicibus .24. tollatur quadruplum de .24., remanebunt
+.20. uicibus .24. pro area tetragonorum .lg. et .pm., et ignomoni .rst.; ex quibus superficies .ao. dimidium continet, ut ostensum est. Quare superficies .ao. constat ex .10. uicibus 24.: ergo cum .ab.
+sit .24., sequitur necessario, .bo. esse .10.; que oportebat ostendere. Item aggregatio duorum laterum cum dyametro est .24.; et maius latus addit supra minus .2. Quantum est ergo quodque latus: duplica
+itaque quadratum de .24., scilicet .1152.; super que adde quadratum superhabundantię, in qua maius latus superhabundat minus, scilicet duorum, erunt .1156.; de quorum radice, scilicet de .34., tolle .24. predicta, remanent
+.10., que sunt dyameter; a quibus usque in .24. desunt .14., que sunt duo latera: de quibus .14. tolle .2., remanent .12.; quorum medietas, scilicet .6., est breuius latus. Ad cuius regule
+demonstrationem adiaceat tetragonum .abcd. habens in singulis lateribus quantitatem duorum laterum et dyametrj; et sit .be. equalis maiori lateri, et .ef. minorj. Remanebit .fc. equalis dyametro: et protrahatur dyameter .ac.; et per
+punctum .f. protrahatur linea .fgh. equidistans utrique linearum .ba. et .cd.; et per punctum .g. protrahatur recta .igk.; et erit recta .ig. equalis recte .bf.: et auferatur a recta .gi. recta .gl.,
+que sit equalis recte .fe.; remanet ergo .li. equalis recte .eb.; ergo .gl. est equalis minori lateri, et .li. maiori: auferatur itaque ab .li. recta .im., scilicet id in quo maius latus
+superaddit minus, remanebit .ml. equalis .lg., scilicet maiori lateri: et educatur .ad. in puncto .n.; et sit .dn. equalis .fc., scilicet dyametro; et constituatur super .an. tetragonum .nopa.; et quoniam tetragona sunt
+.bd. et .pn., et sunt circa unum angulum, qui ad .a. circa eumdem dyametrum sunt; ergo si protrahatur dyameter .ac. in punctum .o., ueniet ergo recta .ao. dyameter. Protrahatur quidem recta .dc.
+in .q., et recta .bc. in .r.; tetragonum ergo est .qr. continens in se quadratum dyametri dati parte altera longioris: totum igitur tetragonum .pn. equatur tetragono .bd. et ignomini .stu.

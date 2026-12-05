@@ -1,0 +1,38 @@
+:folio: 0151
+:page: 144
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0151.g1.svg
+   :alt: Geometric diagram on folio 0151 (figure 1)
+
+.. picture:: 0151.g2.svg
+   :alt: Geometric diagram on folio 0151 (figure 2)
+
+.. picture:: 0151.g3.svg
+   :alt: Geometric diagram on folio 0151 (figure 3)
+
+.. picture:: 0151.g4.svg
+   :alt: Geometric diagram on folio 0151 (figure 4)
+
+in directo recte .zi., aut non: esto primum una earum in directo alterius, ut in hac tertia cernitur figura: et erit manifestum quod linea .id. diuidet penthagonum .abgde. in duo equa:
+quod etiam si á puncto .t. dato super rectam .ab. ipsum penthagonum diuidere uis, copulabo rectam .td.; et ipsi ponam ei equidistantem rectam .ik., et copulabitur .tk.;
+que etiam diuidet idem penthagonum in duo equa: demonstratio est eadem ut supra. Sed non sit recta .zd. in directo .zi.; copulabo quidem rectam .id.; et ponam ei equidistantem rectam .zl.;
+et copulabo rectam .il.; que etiam diuidet penthagonum .abgde. in duo equa. Probatio. Recte quidem .iz. et .zd. diuidunt penthagonum .abgde. in duas portiones equales: et sunt trigona .idz. et .idl. sibi inuicem equalia:
+quibus si addatur quadrilaterum .ibgd., erit penthagonum .ibgdl. equale penthagono .ibgdz., hoc est dimidio penthagoni .abgde., ut oportet:
+et sic secundum hunc modum possumus perducere diuisionem super omne latus penthagoni, et ab omni puncto dato super ipsum; nec non et poterimus in plures partes diuidere cum per ea que dicta sunt.
+Nam si rectam .eg. in tres equas partes diuiserimus; et per puncta sectionum in equas partes diuiserimus quadrilaterum .abge., et trigonum .egd.; et deinceps processerimus ordine demonstrato, habebimus optatum.
+Et si penthagonum habuerit formam mitre, ut penthagonum .bcdef., protrahemus ad rectos angulos super latus .cd. lineam .fa.; et inuestigabo embadum quadrilateri .bcaf., nec non et quadrilateri .fade.:
+que si inuenero esse equalia, erit utique penthagonum .bcdef. diuisum in duo equa á linea .af. Si autem embada eorum inequalia fuerint, sit maius eorum embadum quadrilateri .ae. secundum quantitatem numeri .g.;
+et ponam superficiem .fa. in .az. equalem numero .g.; et copulabo rectam .fz.; et erit embadum trigoni .faz. quantitas medietatis numeri .g.: quare linea .fz. diuidit penthagonum .bcdef. in duo quadrilatera equalia,
+que sunt .bczf. et .fzde.; et hoc fit secundum uulgarem modum. **SED** si geometrice hoc operari uolumus, copulabimus .be., et diuidemus .be. in duo equa super punctum .i.,
+ut in hac alia cernitur figura: et diuidemus quadrilaterum .bcde. in duo equa á linea .ik.; que si transierit per punctum .f., diuiditur per lineam .fk. penthagonum .bcdef. in duo equa;
+quia si ex quadrato .bcki. auferamus triangulum .bif.; et á quadrilatero .ikde. auferamus triangulum .ief., remanebunt quadrilatera .fc. et .fd. sibi inuicem equalia.
+
+Et si recta .ik. secat latus .ef. super punctum .l., ut in hac ultima figura cernitur. Ponam .ml. ad .lf. sicut .il. ad .lk.; et copulabo rectam .km., que diuidet penthagonum .bcdef. in duas sectiones equales,
+quarum una erit quadrilaterum .mkde., alia penthagonum .bckmf.: probatio: copulabo rectam .if., et erunt trigona .ifl. et .kml. sibi inuicem equalia, cum sit proportio .ml. ad .fl. sicut .il. ad .lk.:
+quare trigonum .ife. equale est trigonis .ile. et .klm.: est enim et trigono .ief. equale trigonum .bif.; quare trigonum .bif. equale est trigonis .iel. et .klm.:
+unde si á quadrilatero .bcki. auferamus trigonum .bfi.; et á quadrilatero .ikde. auferamus trigona .ile. et .klm., remanebunt quadrilaterum .bckl., et trigonum .ifl. equalia quadrilatero .kdem.:
+est enim trigonum .klm. equale trigono .ilf.; quare penthagonum .bckmf. equale est quadrilatero .mkde., ut predixi: quam etiam diuisionem perducemus á puncto .f., si copulauerimus .fk., et ponemus .ei. equidistantem lineam .mn., et copulauerimus .fn.; et sic erunt

@@ -1,0 +1,36 @@
+:folio: 0044
+:page: 37
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0044.g1.svg
+   :alt: Geometric diagram on folio 0044 (figure 1)
+
+est equidistans linee .fc.; paralilogramum ergo est quadrilaterum .kbcf. Quare opposita latera sibi inuicem sunt equalia: equalis ergo est recta .fk. recte .bc., et recta .bk. recte .cf. Ergo .bk. est 13, 
+remanet .ke. 2. Nam recta .ih. equalis est utrique rectarum .fc. et .kb.
+
+Paralilogramina enim sunt quadrilatera .kbhi. et .ihcf. Ergo recta .hi. est 13. Item quoniam in equidistantibus .eb. et .gh. 
+recta incidit .ef., exterior angulus, qui sub .fgi. equalis est opposito interiori, qui sub .gel. Et angulus quidem qui sub .fig. equalis est .ei., qui sub .gle.: est enim uterque rectus. 
+Reliquus qui sub .gfi. reliquo, qui sub .egl. est equalis; et recta .fg. recte .ge. est equalis. Quare reliqua latera reliquis lateribus equalia erunt, que equales angulos subtendunt: 
+latus quippe .gi. lateri .el. est equale; et latus .fi. lateri .gl. est similiter equale. Sed recta .gl. recte .ik. est equalis; quia paralilogramum est quadrilaterum .lkig. 
+Ergo recta .fi. equalis est recte .ik.; quare recta .ch. equa est recte .hb.: diuisa est ergo basis .bc. in duo equa super punctum .h.; quare .ch. est 7. 
+Item quia paralilogramum est quadrilaterum .lkig.; equalis est recta .lk. recte .ig. Sed recta .ig. demonstrata est esse equalis recte .le.; quare et .kl. equa est recte .le. 
+Sed tota .ke. est .2.; ergo unaqueque rectarum .kl. et .le. et .ig. est .1.: unde tota .hg. est .14. Rursus quoniam rectus est angulus .dgf., duo quidem angulj qui sunt .dgh. 
+et .hgf. uni recto sunt equales. Similiter quoniam orthogonium est trigonum .gif. habens rectum angulum, qui sub .gif.; reliqui duo anguli qui sub .igf. et .gfi. uni recto sunt equales; 
+ergo anguli .dgh. et .hgf. sunt equales angulis .hgf. et .gfi. Quare si comuniter auferatur angulus .hgf., remanebit angulus .dgh. equalis angulo .gfi. Nam et angulus .gif. angulo .ghd. est equalis. 
+Reliquus .igf. reliquo .hdg. est equalis. Simile ergo est trigonum .fig. trigono .ghd.; quare est sicut .fi. ad .ig., scilicet sicut .7. est ad unum, ita .gh., scilicet .14., est ad .hd. 
+Quare multiplicatio .gi. in .gh. diuisa per .fi. reddit .hd.; et hoc est quod in secundo modo fecimus. Videlicet addidimus latus .ab. cum latere .ac., hoc est .fc. cum .eb., 
+et habuimus .28.; quorum dimidium, scilicet .14., fuit linea .gh.; que multiplicauimus per .ig., quod est id, in quo .gh. recta superhabundat rectam .fc., hoc est .ab., 
+uel .gi. est illud, in quo .ac., scilicet .eb., superhabundat lineam .gh.; ex qua multiplicatione habuimus .14.; que diuisimus per dimidium basis .bc., scilicet per .ch., hoc est per .fi.; 
+quarum unaqueque est .7., et habuimus .2. pro quantitate .hd.; que addidimus dimidio basis, scilicet .ch., que est .7., et habuimus .9. pro .cd. recta, que est maior casus; 
+uel extraximus .hd. ex .hb., scilicet .2. de .7., remanserunt nobis .5. pro minore casu .db.; quod oportebat ostendere.
+
+.. rubric:: *modus tertius.*
+
+Adiaceat iterum supradictum trigonum .abg., 
+cuius latus .ab. sit .13.; latus quoque .ag. sit .15.; basis quidem .bg. sit .14.; et protrahatur super .bg. cathetus .ac., et quoniam maior est latus .ag. quam .ab., 
+maior est casus .gc. quam .cb.: quare ex .cg. auferatur .cd., que sit equalis recte .cb., et erit recta .bd. diuisa in duo equa super punctum .c.; cui recte .bd. 
+in directo addita est .dg. Quare multiplicatio .dg. in .bg. cum quadrato linee .cd., uel .cb. equatur quadrato linee .cg. Quare quadratus linee .cg., scilicet maioris casus, superhabundat quadrato linee .bc., 
+scilicet minoris casus

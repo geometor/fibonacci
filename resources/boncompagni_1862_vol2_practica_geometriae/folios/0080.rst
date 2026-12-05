@@ -1,0 +1,38 @@
+:folio: 0080
+:page: 73
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0080.g1.svg
+   :alt: Geometric diagram on folio 0080 (figure 1)
+
+Et si proponatur: est quadrilaterum longius altera parte, cuius dyametri proportio ad ipsius longitudinem est sicut proportio longitudinis eius ad eius latitudinem, etiam dyameter est 10.
+In hac autem diuidende sunt .10. secundum mediam et extremam proportionem; et quod medie proportioni ceciderit, erit minus latus; ipsumque per .10 multiplicandum est;
+et ipsius multiplicationis radix erit latus longius: verbi gratia: adiaceat trigonum orthogonium .abg., scilicet dimidium quadrilateri parte altera longioris, cuius dyameter est .ag., latus longius .ab., breuius quoque .bg.;
+et protrahatur super .ag. cathetus .bd.; et sit sicut .ga. ad .ab., ita .ab. ad .bg. Et quoniam recta .bd. cathetus est super rectam .ag., trigona .bdg. et .bda.
+sibi inuicem similia sunt, et toti trigono .abg. Quare est sicut .ga. ad .ab., ita .ba. ad .ad. Sed sicut .ga. ad .ab., ita .ab. est ad .bg.;
+ergo recta .ab. ad rectas .bg. et .ad. eandem habet proportionem. Quare recta .ad. recte .bg. est equalis. Item quia trigona .abg. et .bdg. sibi inuicem similia sunt,
+est sicut .ag. ad .gb., ita .bg. ad .gd.; nam .bg. equalis est recte .ad.: est ergo sicut .ag. ad .ad., ita .ad. est ad .dg.
+Ergo .ag., scilicet .10., diuisa est secundum mediam et extremam proportionem; et est media, scilicet maior pars eius .ad., cuius minus latus quesiti parte altera longioris, scilicet .gb., iacet equalis.
+Nam ut inuenias quantitatem eius, secundum Euclidis regulam, dimidium de .10., scilicet .5., in se multiplica; et quod prouenerit adde cum quadrato linee .ag., scilicet cum .100., erunt .125.;
+de cuius radice abice .5., scilicet dimidium linee .ag.; et sic habebis pro minori latere, scilicet pro linea .gb., radicem de .125. minus .5.
+Nam ut habeamus maius latus .ab. Quoniam est sicut .ga. ad .ab., ita .ab. ad .bg.; erit quidem superficies .bg. in .ga. equalis quadrato linee .ab.
+Quare multiplica .ag. in .gb., scilicet 10., in radice de .125. minus .5., et egredietur radix de 12500 minus .50. pro latere .ab.
+Procedunt multe et diuerse questiones ex lateribus etiam et ex dyametro, seu ex area supradictorum duorum quadrilaterorum, quarum solutiones, per ea que dicta sunt, poteris inuenire.
+
+.. rubric:: *Incipit pars secunda tertię differentię.*
+
+**RELIQVI** quidem quadrilateri in IIIIor partes diuiduntur: in prima quorum sunt rumbi, qui omnia IIIIor latera sibi inuicem equalia habent, sed angulos minime rectos habent.
+In secunda quidem sunt rumbi, idest qui tantum habent latera opposita sibi inuicem equalia et equidistantia, nec non et angulos oppositos equales habent.
+In tertia sunt campi, qui duo latera habent equidistantia, sed non equalia: qui diuiduntur in IIIIor genera, secundum quod inferius demonstrabimus.
+In quarta uero sunt diuersilateri campi, qui nullam equidistantiam in eorum lateribus habent.
+
+.. rubric:: *Incipit de rumbo.*
+
+**SIT** Rumbus .a.b.c.d. habens in singulis lateribus perticas 13.;
+cumque hunc mensurare uolumus, oportet nos habere notitiam unius dyametrorum. Esto itaque dyameter eius breuius .bd. perticarum .10. Erit itaque rumbus .a.b.c.d. ab ipso dyametro
+in duo trigona equalia diuisus, quorum unumquodque est equicrurium. Nam duo latera, que sunt .ab. et .ad., duobus lateribus .cb. et .cd. equantur; et comunis eorum est .bd.
+Quare angulus, qui sub .bad., angulo, qui sub .bcd. est equalis; et totum trigonum .abd. toti trigono .cbd. equatur. Ergo si aream huius rumbi habere uolumus,
+duplicabimus aream trigoni .abd. uel .bcd.; et sic habebimus propositum. Nam area trigoni .abd. colligitur ex ducto catheto .ae. in dimidium basis .bd., ut in trigonis

@@ -1,0 +1,40 @@
+:folio: 0085
+:page: 78
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0085.g1.svg
+   :alt: Geometric diagram on folio 0085 (figure 1)
+
+.. picture:: 0085.g2.svg
+   :alt: Geometric diagram on folio 0085 (figure 2)
+
+.. picture:: 0085.g3.svg
+   :alt: Geometric diagram on folio 0085 (figure 3)
+
+cuius dimidium si diuisum fuerit per basem .cd., scilicet per 30, reddit .5. pro quantitate .dg. uel .ah.; cuius potentia, scilicet .25., extracta ex potentia .bd., scilicet de .169.,
+remanet .144.; cuius radix, scilicet .12., est cathetus .bg. Quo multiplicato per basem .cd., scilicet 12 per 30, reddunt perticas .360 pro embado dicti rumboidis, ut superius docuimus.
+Inuestigatur siquidem huius rumboidis area per duos alios cathetos, qui sunt .di. et .ak., qui reperiuntur per dyametrum .ad. et per latera rumboidis.
+Quia protracto ipso dyametro resoluitur ipse rumboides in duobus trigonis oxigonijs, ut in hac alia figura depingitur, quorum unum est trigonum .acd., aliud .abd.; et est cathetus .id.,
+uel .ak. perticarum .12.: et notandum quia ab .a. in .i., ubicomque cathetum protraxerit infra rumboidem inter k et d., super lineam .kd. cadet.
+Nam casus catheti illius poteris inuenire per ea que in trigonis oxigonijs diximus, uel cum lensa quemadmodum in triangulis docuimus.
+EST enim quandoque rumboides, qui per breuiorem dyametrum resoluitur in duobus trigonis orthogonijs, ut rumboides .bcde.; cuius .bc et .de. latera sunt perticarum 35.;
+reliqua uero duo latera .bd et .ce. perticarum .37.; dyameter quoque .be. breuior sit perticarum 12. Dico quidem, rumboidem .bcde. diuisum esse in duo trigona orthogonia
+propter potentiam linee .ec., que equatur potentijs linearum .cb et .be. Quare rectus est angulus qui sub .cbe. Similiter reperitur rectus qui sub .bed.
+Et est equale trigonum .cbe. trigono .bed. Et quoniam ex multiplicatione catheti .be. in basem .ed. dimidium colligitur area trigoni .bed.
+Sed si multiplicauerimus itaque .be. dyametrum in .ed. latus, habebimus perticas .420. pro embado totius rumboidis .bc.de.: similiter fit rumboides, qui per unamquamque dyametrum diuiditur in duobus trigonis ampligonijs.
+
+.. rubric:: *Incipit de figuris que habent capita abscisa de quibus IIIIor sunt genera in differentia prima.*
+
+**PRIMVM** genus tertię differentię camporum quadrilaterorum, qui habent duo latera equidistantia et inequalia, est figura,
+que eque caput abscisa dicitur, cuius reliqua duo latera equalia sibi inuicem sunt, ut quadrilaterum .abcd., cuius latus .ab. est pertice .8.; et est equidistans lateri .cd.,
+quod latus est pertice 18; quodlibet reliquorum .ac. et .bd. sit pertice .13. In hac aut figura latus .a.b. capitis abscissio, et latus .cd. abscissio basis appellatur.
+Cuius figure embadum colligitur ex multiplicatione catheti in dimidio laterum .ab. et .cd.; et cathetus ducitur a capite in basim. Vnde si a puncto .a., uel a puncto .b.
+cathetum super basim .cd. erigere uolueris; abscisio capitis, scilicet .8., ex abscissione basis deme, scilicet de .18., remanent 10; cuius dimidium, scilicet .5., erit casus .ce. uel .df.:
+a puncto enim .a. cathetus cadit super .e.; a puncto uero .d. cadit super .f. Quare si potentiam .ce. ex potentia .ae., uel potentiam .df. ex potentia .bd., scilicet .25 de 169 extraxeris,
+remanebunt .144.; cuius radix, que est .12., est perpendicularis .ae. uel .bf.: quibus .12. multiplicatis in dimidium laterum .ab. et .cd., scilicet in dimidium de .26., hoc est in .13.,
+reddent .156. pro embado ipsius quadrilateri .abcd. Verbi gratia: protractis cathetis .ae. et .bf. efficitur quadrilaterum parte altera longius .aefb.; cuius area colligitur ex multiplicatione catheti .ae. in .ef.,
+equalis est lineę .ab.; ergo .ef. est pertice .8. In quibus multiplicatis perticis .12. catheti .ae. reddunt perticas .96. pro embado quadrilateri .aefb.:
+quo quadrilatero extracto ex quadrilatero .abcd., remanent duo trigona orthogonia et equalia, que sunt .aec. et .bfd.:

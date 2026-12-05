@@ -1,0 +1,7 @@
+Folio 0239 (p. 232) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0239`` (printed page ``232``).
+- **Classification**: ``body`` · Unit: ``dist_08`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 232; Flos (1225) edited alongside Distinctio VIII in dist_08.
+- **Calibrated Diagrams (1)**: ``0239.g1.svg`` (bbox ``[98, 540, 126, 502]``, ``publish_png: false``).

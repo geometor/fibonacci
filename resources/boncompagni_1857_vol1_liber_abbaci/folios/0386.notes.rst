@@ -1,0 +1,6 @@
+Folio 0386 (p. 380) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0386`` (printed page ``380``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 380; unedited Liber Abbaci Chapters XII.8–XV outside current selected-chapters scope.

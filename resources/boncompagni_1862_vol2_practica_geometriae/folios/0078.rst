@@ -1,0 +1,32 @@
+:folio: 0078
+:page: 71
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0078.g1.svg
+   :alt: Geometric diagram on folio 0078 (figure 1)
+
+4, et per .3., erunt .16. et 12, que sunt latera. Item latus longius sit .20.; diuide ergo ipsum per .4., quia quaternarius est similis lateribus longioribus et 3 breuioribus et 5 dyametris.
+Diuisis ergo .20. per .4., ueniunt .5. pro superhabundantia; quam multiplica per .3. et per .5., uenient .15. pro latere breuiori et 25 pro dyametro. Rursus latus breuius sit .18.:
+diuide ergo ipsum per .3., exibunt .6. pro superhabundantia laterum; quam multiplica per 4. et per 5., uenient 24 pro latere longiori, et 30 pro dyametro.
+Nam si superhabundantie inequales fuerint ut in quadrato, in quo proponitur, dyametrum addere .1. super latus maius, et maius supra minus .7.; tunc operabimus per algebram:
+ponemus siquidem latus breuius rem, eritque latus longius res et 7; et dyameter erit res et .8.: multiplica itaque rem in rem, facit censum. Et rem, et .7. in se,
+facit censum et 14 res et 49 dragmas; quibus insimul iunctis, erunt duo census et 14 res et .49., que equantur quadrato dyametri, scilicet multiplicationi unius rei et 8 in se;
+que multiplicatio est census et 16 res et 64.: tolle ergo ab utraque parte censum et 14 res et .49., remanebit census, qui equatur duabus radicibus et 15.
+Quare media radices, ueniet .1.; quod multiplica in se, erit .1.; quod adde cum .15., erunt .16.: super quorum radicem, scilicet super .4., adde medietatem radicum, erunt .5., que sunt minus latus:
+super que adde .7., erunt 12, que sunt maius latus: super que adde .1., erunt .13., que sunt dyameter. ITEM maius latus addit super minus .7.; et dyameter est
+.13.; quantum est ergo quoque latus: quadratum itaque superhabundantię ex quadrato dyametri abice, scilicet 49 de 169., remanebunt .120.; cuius dimidium, scilicet 60., est area.
+Exempli causa: adiaceat recta .ab. equalis duobus lateribus; et sit .bg. equalis minori lateri, remanet .ga. equalis maiori; et sit .ac. 7., in quo maius latus .ag. superhabundat minus .bg.;
+ergo .gc. equalis est recte .gb. Constituatur itaque super rectam .ab. tetragonum .ad., et expleatur figura; erit quidem latus tetragoni gk. recta .gb., hoc est .gi.;
+latus quoque tetragoni hf. est recta .hi. uel .if., que sunt equales recte .ag.: suplementum ergo .ai. est equale quadrilatero dato, quia constat ex rectis .ag. et .gi.,
+que sunt equales duobus lateribus dati quadrilateri. Et suplementum .id. est equale suplemento .ai.; ergo suplementa .ai. et .id. dupla sunt aree dati quadrilateri; ergo duplum aree
+cum tetragonis .hf. et gk. est equale tetragono .ad. Sed duo tetragona .hf. et .gk. sunt equalia quadrato dyametrj; ergo suplementa .ai. et .id. cum quadrato dyametrj dati
+parte altera longioris equalia sunt tetragono .ad. Sed tetragonum .ad. cum eo quod a recta .ac. describitur duplum est tetragonis, que describuntur a rectis .ag. et .gb.
+Sed ea que describuntur a rectis .ag. et .gb. equalia sunt tetragono dyametri. Ergo duplum tetragoni dyametri equale est tetragono .ad., et ei quod a recta .ac. describitur.
+Sed semel tetragonum dyametri equale est tetragonis .hf. et .gk.; remanet ergo tetragonum dyametri equale suplementis .ai. et .id., et tetragono quod a recta .ac.
+Quare extraximus tetragonum, quod est a recta .ac., scilicet .49., ex quadrato dyametri, et remanserunt nobis .120. pro suplementis .ai. et .id.: quorum dimidium, scilicet .60., est area .ai. quadrilateri,
+quod est equale dati quadrilateri. ergo area dati quadrilateri est .60. ut predixi. Sed ut habeas latera, dices: aream est 60; et maius latus addit .7. super minus;
+fac ergo ut supra docuimus. Aliter pone latus minus rem; eritque latus maius res et .7.: multiplica ergo rem in re, et rem et 7 in se; et adde ea,
+et erunt duo census et 14 radices et 49 dragmas; que oppone quadrato dyametri, et habebis quod queris.

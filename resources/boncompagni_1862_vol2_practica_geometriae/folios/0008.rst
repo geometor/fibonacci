@@ -1,0 +1,42 @@
+:folio: 0008
+:page: 1
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+.. _dist-01-prol-la:
+.. _unit-1-prol-la:
+
+Epistola et Prologus ad Magistrum Dominicum
+-------------------------------------------
+
+*Versio Anglica*: :ref:`Epistle & Prologue (p. 1) <dist-01-prol-en>` · *Commentarius*: :ref:`Notae ad Prologum <dist-01-s1-notes>`
+
+.. enunciation::
+
+   Incipit pratica geometrie composita a :person:`Leonardo pisano <fibonacci>` de filijs bonaccij anno .M.° cc.° xx.°
+
+**ROGASTI AMICE** :person:`DOMINICE <dominicus>` **ET REVERENDE** magister, ut tibi librum in pratica geometrie conscriberem; igitur amicitia tua coactus, tuis precibus condescendens, opus iam dudum inceptum taliter tui gratia edidi,
+ut hi qui secundum demonstrationes geometricas: et hi qui secundum uulgarem consuetudinem, quasi laicalj more, in dimensionibus uoluerint operari super .viij. huius artis distinctiones, que inferius explicantur, perfectum inueniant documentum. Quarum prima est, qualiter latitudines camporum quatuor equales angulos habentium in eorum longitudines triplici modo multiplicentur.
+Secunda est de quibusdam regulis geometricis : et de inuentione quadratarum radicum in tantum quantum eis, qui per rationes solumodo geometricas uoluerint operari, necessarium esse putaui. Tertia de inuentione embadorum omnium camporum cuiuscunque forme. Quarta de diuisione omnium camporum inter :term:`consortes`. Quinta de radicibus cubicis inueniendis.
+Sexta de inuentione embadorum omnium corporum cuiuscunque figure, que continentur tribus dimensionibus, scilicet longitudine, latitudine, et profunditate. Septima de inuentione longitudinum planitierum, et inuentione altitudinum rerum eleuatarum. Optaua de quibusdam subtilitatibus geometricis. Tamen antequam ad harum distinctionum perueniam doctrinam, quedam introductoria necessaria preponenda esse putaui.
+Ad hec igitur secundum ingenij mei capacitatem perficienda, tue correctionis aggressus fiducia, hoc opus curaui tuo magisterio destinare, ut que in eo fuerint emendanda, tua sapientia corrigantur.
+
+----
+
+.. _dist-01-intro-la:
+.. _unit-1-intro-la:
+
+Incipiunt Introductoria
+-----------------------
+
+*Versio Anglica*: :ref:`Introductory Definitions (pp. 1–3) <dist-01-intro-en>` · *Commentarius*: :ref:`Notae ad Introductoria <dist-01-s2-notes>`
+
+**PVNCTVS** est id quod nullam habet dimensionem, idest quod non potest diuidj. **Linea** est longitudo carens latitudine, cuius termini puncta sunt. **Recta linea** est que de puncto ad punctum recte protrahitur. **Superficies** quidem est que latitudinem, et longitudinem tantum habet, cuius termini sunt linee : et est plana, cum undique infra
+suos terminos super rectas lineas dilatatur. **Planus uero angulus** est inclinatio duarum linearum sese in plano tangentium, cum non iaceant indirecto; et est rectilineus, cum linee continentes angulum sunt recte. Cumque linea recta super lineam rectam steterit, feceritque circa se duos angulos sibi inuicem equales, dicitur **rectus** uterque angulus; et
+linea stans super ea, cui superstat, :term:`cathetus`, siue perpendicularis appellatur. Amplus uero, uel obtusus angulus est qui maior est recto. Acutus namque qui minor recto inuenitur. Et terminus est finis rei. Figura quidem est que sub uno, uel pluribus terminis iacet. Figura quidem rectilinea est que a rectis lineis circumdatur. Trilatere
+quippe figure sunt que sub tribus rectis lineis continentur.
+
+Quadrilatere uero sunt que quatuor rectis lineis ambiuntur. Multilatere autem figure sunt que sub pluribus quam quatuor lateribus comprehenduntur. **Circulus** enim est quedam plana figura sub una linea contempta; que linea uocatur circumferens, uel periferia, infra quem est punctus:
+a quo omnes recte protracte ad circumferentem lineam sibi inuicem sunt equales : punctus uero ille centrum circuli appellatur. Cumque per centrum aliqua recta protracta fuerit, et terminata in utraque parte periferie,

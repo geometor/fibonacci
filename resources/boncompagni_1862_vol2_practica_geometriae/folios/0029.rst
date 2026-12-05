@@ -1,0 +1,26 @@
+:folio: 0029
+:page: 22
+:unit: dist_02
+:kind: body
+:language: la
+:status: ok
+
+que posita sunt sub .1., remanent .18., uidelicet .1. super .2., et .8 super .9.: et copulabis ipsa .18 cum .5 primi gradus, erunt .185.; 
+de quibus extrahes multiplicationem de .4. in se ipsis, remanent .169.; et sic habes .314 pro radice de 98765, et remanent 169. Et si uolueris inuenire radicem alicui numero sex figurarum. Inuenias primum radicem quatuor ultimis figuris; 
+et residuum quod superfuerit, copulabis cum sequentibus duabus figuris; et deinceps operabis ut supra. Verbi gratia : uolumus reperire radicem de 123456. Inuenies primum radicem de .1234, que est 35, et remanent .9.; et pone .35 sub .45.; 
+et .9. que remanent pone sub .4.; et copulabis ipsa .9. cum .56., faciunt .956.; et duplicabis inuentum .35., erunt .70.; de quibus pone .0. sub .5., et 7 sub .3.; et quoniam figure sunt tres que restant; 
+et multiplicationes sunt tres, quarum prima debet fieri per .7., secunda pro zefiro, tertia exponenda figura in se; tunc scimus, quia prima multiplicatio debet exire de .9.: 
+quare diuide .9. per .7., exibit unum pro ponenda figura ante .35. Quo uno multiplicato per .7., et extracta ipsa multiplicatione de .9., remanent .2. super .9.; quibus copulatis cum .5., et inde extracta secunda multiplicatione, scilicet de .1. in zefiro, remanent 25: 
+quibus copulatis cum sequente figura, faciunt .256.; ex quibus extracta multiplicatione de .1. in se ipso, remanent .255.; et sic habemus .351. pro radice de .123456., et remanent .255. 
+Rursus si uolueris inuenire radicem de 987654. Inuenies primum radicem de .9876., que est .99., et remanent .75.: pone .99. sub 65., et 75 super .76.; 
+et duplicabis radicem inuentam, erunt .198.: de quo numero pones 8 sub .9., que sunt in secundo gradu, et 9 sub 9, que sunt in tertio gradu; et .1. pones post ipsa; 
+et copulabis 75 cum 54., erunt .7554., in quo numero sunt quatuor figure, quas debemus delere gradatim per quatuor multiplicationes, quas facere debemus cum ponenda figura, scilicet per tres figuras de .198., et per se ipsam: 
+quare primam multiplicationem oportet extrahere de .7. tantum: et si cognoscimus ponendam figuram esse .3. ante .99.; quo .3. multiplicato per .1. de .198., et extracta ipsa multiplicatione de .7., 
+remanent .4. super ipsis .7.: quibus copulatis cum .5. tertij gradus, faciunt .45.: de quo extracta multiplicatione de .3. in .9. de .198., remanent .18. super quartum et tertium gradum: 
+quo 18 copulato cum .5., qui est in secundo gradu, faciunt .185.; de quibus extracta multiplicatione de .3. in .8. de 198, remanent .161. super quartum, et tertium, et secundum gradum: 
+quibus 161. copulatis cum .4. primi gradus, faciunt 1614.: de quibus extracta multiplicatione de .3. in se, remanent .1605.; et in radice habemus .993. 
+Item si uolueris inuenire radicem alicuius numeri septem figurarum. Inuenies primum radicem quinque figuris ultimis; et residuum, si fuerit, copulabis cum reliquis duabus figuris; et operaberis ut supra. 
+Verbi gratia : uolumus inuenire radicem de .9876543.; et quoniam radix septem figurarum sunt quatuor figure, oportet ponere primam figuram radicis sub quarto gradu, et sequentem figuram sub tertio, aliam sub secundo: 
+quas tres figuras inuenies inueniendo radicem quinque figurarum ultimarum, scilicet de 98765.; quorum radix est .314., et remanent .169. super quintum, et quartum, et tertium gradum: 
+quibus 169. copulatis cum duabus reliquis figuris, scilicet cum .43, faciunt .16943.: deinde duplica inuenta .314., et habebis .8. sub .4., et 2 sub .1., et 6 sub .3.: 
+per quas tres figuras multiplicanda est gradatim ponenda figura, et deinceps in se ipsam; et sic erunt quatuor multiplicationes, quas debemus extrahere gradatim de quinque figuris predictis, scilicet

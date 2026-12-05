@@ -1,0 +1,37 @@
+:folio: 0022
+:page: 15
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0022.g1.svg
+   :alt: Line segment bag divided at a (3, 7)
+
+.. picture:: 0022.g2.svg
+   :alt: Line segment adgb with midpoint g (5)
+
+.bg., scilicet .49., et duplum .ab. in .bg. equabuntur .100., scilicet multiplicationi .ag. in se ipsam. Iterum si recta linea diuidatur ubilibet in duas portiones,
+erit duplum multiplicationis unius portionis in totam lineam cum quadrato alterius portionis, equale duobus quadratis, scilicet quadrato totius linee, et quadrato ipsius portionis,
+que multiplicatur bis in totam lineam. Vt si linea .bg. diuidatur ubilibet super punctum .a. Dico quod duplum multiplicationis .ab. in .bg. cum quadrato linee .ag.
+equatur duobus quadratis linearum .bg. et .ba. Quoniam linea .bg. diuisa est in duo super punctum .a., erit multiplicatio .ba. in se cum .ba. in .ag.,
+sicut multiplicatio .ba. in .bg. Quare in duplo multiplicationis .ba. in .bg. est bis quadratus linee .ba., et bis multiplicatio .ba. in .ag.
+Verum semel quadratus .ba. cum quadrato .ag. cum duplo multiplicationis .ba. in .ag. equatur quadrato totius linee .bg. Quare duo quadrati linee .ba.
+cum quadrato linee .ag., et cum duplo multiplicationis linee .ba. in .ag. equatur duobus quadratis linearum .bg. et ba. Sed duo quadrati linee .ba.
+cum duplo multiplicationis .ba. in .ag. ostensi sunt equales duplo multiplicationis linee .ba. in totam lineam .bg.: propter quod duplum multiplicationis linee .ba. in totam lineam .bg.
+cum quadrato linee .ag. equatur duobus quadratis linearum .bg. et ba., quod oportebat ostendere. Quod idem ostendamus cum numeris. Sit tota linea .bg. 10;
+de qua sit portio .ba. 3., et portio .ag. 7.; duplum quidem multiplicationis .ba. in .bg., scilicet de 3. in .10., cum multiplicatione linee .ag. in se,
+que surgit in .49., nimirum in .109. ascendunt, que equantur multiplicationj linee .bg. in se, scilicet .100., et linee .ab. in se, scilicet .9.
+Si recta linea diuidatur in duo equalia, et totidem inequalia, erit multiplicatio inequalium portionum, scilicet unius in aliam cum quadrato linee, que iacet inter utramque
+sectionem, equalis quadrato dimidię linee diuisę. Vt si linea .ab. diuidatur in duo equalia super punctum .g., et inequalia super .d. Dico quod multiplicatio .ad. in .db.
+cum quadrato linee .dg. equatur quadrato linee .ag. Quoniam linea .db. diuisa est ubilibet super punctum .g., cui adiacet quedam alia recta .ad.,
+erit multiplicatio .ad. in .db. equalis duabus multiplicationibus linee .ab. in .bg. et in .gd. Verum linee .bg. equalis iacet linea .ga. Quare multiplicatio linee .ad.
+in lineam .ag., et in lineam .gd. est sicut multiplicatio linee .ad. in lineam .db. Rursus quoniam linea .ag. diuisa est ubilibet in duo super .d. punctum, erit
+multiplicatio portionum .ad. et .gd. in .ag., sicut multiplicatio .ag. in se. Sed .dg. in .ag. equatur quadrato .dg., et multiplicationi .ad. in .dg.
+Ergo multiplicatio .ad. in .ag. cum .ad. in .dg., et cum quadrato linee .dg. equatur multiplicationi .ag. in se. Inuenimus autem superius .ad. in .ag.
+cum .dg. in .da. equari multiplicationi .ad. in .db. Quare .ad. in .db. cum quadrato .dg. equatur quadrato linee .ag., quod oportebat ostendere.
+Quod etiam ostendamus cum numeris: sit linea .ab. 10. ulnarum diuisa in .5., et 5. super punctum .g.; et in .3, et in .7. super punctum .d.;
+erit tunc multiplicatio .ad. in .db., scilicet de .3. in .7., cum quadrato .dg. equalis multiplicationi .ag. in se, scilicet de 5 in .5.
+Si recta linea diuidatur in duo equalia, et adiungatur ei in directo quedam alia linea cuiuslibet longitudinis, erit multiplicatio totius linee, que fit ex prima
+linea, et ex adiuncta in lineam adiunctam cum quadrato dimidię lineę diuisę, equalis quadrato linee, que fit ex dimidio primę linee, et ex adiuncta.
+Vt si linea .ab. diuidatur in duo equalia super punctum .g., et adiungatur

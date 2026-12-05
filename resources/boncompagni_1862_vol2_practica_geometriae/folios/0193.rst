@@ -1,0 +1,36 @@
+:folio: 0193
+:page: 186
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0193.g1.svg
+   :alt: Geometric diagram on folio 0193 (figure 1)
+
+.. picture:: 0193.g2.svg
+   :alt: Geometric diagram on folio 0193 (figure 2)
+
+quadruplica; uel quadratum dyametri, quod est 49., per 1/7 3. multiplica, et habetur 154. pro area superficiei ipsius spere:
+et si medietatem quadrati dyametri per 1/7 3 multiplicaueris, uel duplicaueris aream suprascripti circulj, habebis utique .77. pro area superficiei medietatis spere predicte.
+Et si 154., que sunt area superficiei totius spere, in sextam dyametri spere, scilicet in 1/6 1.; uel si tertiam partem de 154.
+in medietatem dyametri, que est 1/2 3., duxeris, habebis 2/3 179., que sunt area magnitudinis totius spere: quia probatum est a sapientibus,
+quod multiplicatio tertie partis superficiei spere in medietatem totius dyametri facit embadum totius spere. Ad quod etiam demonstrandum adiaceat spera .ab.;
+et medietas dyametri eius sit linea .ag., et centrum eius sit punctus .g. Dico ergo quod multiplicatio .ag. in tertiam superficiei spere .ab.
+est equalis embado corporis spere .ab.; cuius hec est demonstratio. Si enim non est multiplicatio .ag. in tertiam superficiei spere .ab. equalis corpori spere,
+erit tunc equalis corpori spere maioris spera .ab. aut minoris. Sit itaque in primis equalis spere maiori spera .ab.; et sit spera .de.,
+que sit cum spera .ab. super centrum unum; possibile igitur est ut sit spera .de. figura corporis plurium basium, cuius basis sint non contingentes superficiem spere .ab.
+Quare erit unaqueque perpendicularium, uel cadentium productarum ex centro .g. super superficiem eius maior linea .ag.: si ergo continuentur anguli illius corporis uenientis in spera .de.
+cum centro spere, prouenient pyramides, quarum omnium capita erit centrum spere, et earum bases erunt bases corporis; et embadum uniuscuiusque pyramidis earum
+proueniet ex multiplicatione sue perpendicularis in tertiam basis sue. Et propterea quod linea .ag., que est medietas dyametri spere .ab.,
+est minor unaquaque illarum perpendicularium, est uel erit propter illud multiplicatio linee .ag. in tertiam cuiusque basis minor embado pyramidis, cuius basis est illa:
+ergo multiplicatio linee .ag. in tertiam superficiei illius corporis est minor embado corporis: At superficies illius corporis est maior superficie .ab.;
+multiplicatio igitur .ag. in tertiam superficiei spere .ab. erit multu minor embado corporis: et iam fuit posita multiplicatio linee .ag. in tertiam superficiei spere .ab.
+equalis spere .de.; ergo oportet ut sit spera .de. multum minor corpore, quod est intra ipsam; quod est in possibile. Non igitur multiplicatio linee .ag.
+in tertiam superficiei spere .ab. est maior spera .ab. Et dico iterum quod non erit minor spera .ab. Quod si possibile est, tunc sit; erit ergo equalis spere,
+que est minor spera .ab., sicut est spera .zh., que sit super centrum .g.: et possibile iterum est ut sit in spera .ba. corpus plurium basium,
+cuius bases non contingant superficiem spere .zh. Quare erit unaqueque perpendicularium cadentium ex centro spere .ab. super superficies illius corporis minor medietate dyametri spere .ab.,
+que est linea .ag.: erit ergo multiplicatio .ag. in tertiam cuiusque superficiei eorum maior embado pyramidis, cuius basis est illa superficies, et cuius caput est centrum .g.:
+multiplicatio igitur linee .ag. in tertiam cuiusque superficiei spere .ab. est maior plurimum embado corporis. Iam ante posita fuit equalis embado spere .zh.;
+ergo spera .zh. est multo maior corpore: et ipsa est inter ipsum; hoc uero impossibile est: non igitur multiplicatio linee .ag., que est medietas dyametri spere .ab.,
+in tertiam superficiei sue est maior corpore eius; ipsa igitur est equalis corpori eius; et id est cuius uolumus declarationem. Et cum hoc declaratum sit; et uolumus habere medietatem alicuius spere,

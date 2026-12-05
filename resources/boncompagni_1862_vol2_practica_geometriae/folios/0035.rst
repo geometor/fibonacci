@@ -1,0 +1,42 @@
+:folio: 0035
+:page: 28
+:unit: dist_02
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0035.g1.svg
+   :alt: Triangle agb with parallel de to bg
+
+.. picture:: 0035.g2.svg
+   :alt: Line segment agb
+
+.. picture:: 0035.g3.svg
+   :alt: Line segment agb
+
+minus :math:`\frac{1}{98}`; quibus inuenies radicem, et habebis propositum: uel inuenias radicem de 20 et de .30. quam propius potes; et adde eas insimul, et habebis similiter propositum.
+
+.. _dist-02-sub-la:
+
+De extractione radicum
+~~~~~~~~~~~~~~~~~~~~~~
+
+**Si** uero radicem quadrati numeri de radice quadrati numeri extrahere uolueris, ut radicem de 16 ex radice de 49., extrahes radicem de .16., scilicet .4., ex radice de .49., scilicet de .7.,
+remanebunt .3. pro residuo dicte extractionis. Et si radicem de .45 ex radice de .125 extrahere uis; quia proportio eorum est proportio quadratorum, scilicet de .9. et de 25., extrahe radicem de 9 ex
+radice de .25., scilicet .3 de .5, remanent .2.; que multiplica in se, erunt .4.; que multiplica per 5. propter 45 et .125., que sunt quincupla de 9 et de .25., exibunt 20.;
+quorum radix est residuum dicte extractionis. Verbi gratia: adiaceat recta .ab., que sit radix de 125.; et a puncto .a. protrahatur recta .ag. faciens angulum .bag.; et sit .ag. .5., scilicet radix de 25.;
+et auferatur ex .ag. recta .gd., que sit 3, remanebit .da. 2.; et per punctum .d. protrahatur recta .de. equidistans lateri .gb.; et quoniam in trigono .agb. protracta est recta .de. equidistans
+lateri .bg., erunt latera .ab et .ag. proportionaliter secta in punctis .de., scilicet quod est sicut .ae. ad .eb., ita .ad. ad .dg. Coniunctim ergo est sicut .ba. ad .be., ita .ga. ad .gd.:
+et si permutauerimus, erit sicut .ba. ad .ag., ita .be. ad .gd. Quare est sicut quadratum lateris .ba. ad quadratum lateris .ag., ita quadratum linee .be. ad quadratum linee .gd.
+Sed quadratum lateris .ba. est quincuplum quadrati lateris .ag.; quare et quadratum recte .be. est quincuplum quadrati linee .gd.: est enim .9. quadratum linee .gd.; quare quadratum linee .be. est 45.:
+ergo linea .be. est radix de 45.; quam uolumus extrahere ex .ab., scilicet ex radice de .125., et inuenire residuum, scilicet lineam .ae.; cuius quadrati proportio est ad quadratum linee .ad.,
+sicut quadratum linee .be. ad quadratum linee .gd. Quare quadratum linee .ae. est quincuplum quadrati linee .ad. Sed quadratum linee .ad. est .4.; ergo quadratum linee .ae., scilicet quesiti residui, est .20.;
+et sic .ae. inuenta est esse radix de .20., ut supra. Vel si radices de 45 et de 125. reduxerimus in radices de .5., habebimus pro radice de .45. tres radices de 5.,
+et pro radice de 125. habebimus .5. radices de .5.: unde si de 5 radicibus de .5. auferantur .3. radices de .5., remanent 2 radices de .5., que sunt una radix de .20.,
+ut inuentum est. Aliter adde .45 cum .125., erunt .170.; de quibus extrahes duplum radicis multiplicationis de .45. in .125., idest 150., remanent .20. pro quadrato quesiti residui. Ad cuius exemplum sit
+linea .ab. radix de .125.; de qua summatur linea .bg., que sit radix de 45.: dico quod linea .ga. est radix de 20. Quoniam linea .ab. in duo diuisa est super punctum .g.,
+erunt duo quadrati linearum .ab. et .gb. equales quadrato .ag., et duplo multiplicationis .gb. in .ab.: sunt enim duo quadrati .ab. et .gb. .170.; quibus equantur quadratus linee .ag., et duplum multiplicationis
+.bg. in .ba. Sed .bg. in .ba. est radix multiplicationis de 45 in 125., scilicet .75.; que .75. duplicata faciunt .150.; que extracta de 170, remanent .20. pro quadrato linee .ag.; quod oportebat ostendere.
+Et si uis extrahere radicem de 20 ex radice de 30.; quia .20 et 30 non sunt in proportione quadratorum numerorum. Inuenies radicem de .20. et de 30 quam propius potes; et extrahe
+radicem de 20 de radice de 30.; et sic habebis residuum non ad plenum, sed fere: uel aliter adde .20 cum .30., erunt .50.; et multiplica .20 per 30., erunt .600.;
+de quibus accipe duas radices, scilicet duplum radicis eius, hoc est radicem quadrupli

@@ -1,0 +1,36 @@
+:folio: 0189
+:page: 182
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0189.g1.svg
+   :alt: Geometric diagram on folio 0189 (figure 1)
+
+triplum eius, et septimam, erit sicut circulus .abg. ad suum dyametrum .bg., ita circulus .dez. ad suum dyametrum .ez.:
+et propter hoc erit sicut arcus .bag., qui est medietas circulj .abg. ad dyametrum .bg., ita arcus .edz., qui est medietas circulj .dez. ad dyametrum .ez.:
+permutatim ergo est arcus .bag. ad arcum .edz., sicut .bg. ad .ez. Sed sicut .bg. ad .ez., ita .mb. ad .me., cum in triangulo .mbg. recta .ez. equidistans sit basi .bg.:
+abscidam quidem ex arcu .bag. arcum .ag. equalem arcui .edz.; et erit proportio arcus .bag. ad arcum .ag., sicut recta .mb. ad rectam .me.:
+quare disiunctim erit arcus .ba. ad arcum .ag., sicut recta .be. ad rectam .em. Ergo multiplicatio .me. in arcum .ba. est sicut multiplicatio .be. in arcum .ag.,
+hoc est in arcum .edz. Comuniter si addatur multiplicatio .be. in arcum .bag., erunt multiplicationes .be. in arcum .bag., et .be. in arcum .edz.
+equales multiplicationibus .be. in arcum .bag., et .em. in arcum .ba.: comuniter addatur multiplicatio .em. in .ag., hoc est ex .em. in arcum .edz.,
+erit multiplicatio totius .mb. in arcum .bag. equalis multiplicationibus .be. in arcus .bag. et .edz., et ex .em. in urcum .edz.
+Sed multiplicatio .mb. in arcum .bag. est area superficiei pyramidis .mabg., que est inter circulum .abg., et punctum .m.;
+ergo multiplicatio .be. in arcus .bag. et .edz. cum multiplicatione .em. in arcum .edz. facit eandem aream. Sed ex multiplicatione .me. in arcum .edz.
+prouenit area pyramidis .medz., que est inter circulum .dez., et punctum .m. Quare residuum aree pyramidis .abcd., quod est inter circulos .abg. et .dez.,
+prouenit ex .be. in arcus .bag. et .edz. qui arcus sunt medietas circunferentie utriusque circulj; et hoc uolui demonstrare. Et ut probentur cum numeris;
+ponam dyametrum .bg. 14., et dyametrum .ez. duas quintas eius, que sunt 3/5 5.; et lineam .be. 15, et .it. 2/5 14.;
+et copulabo rectam .mi.; et per puncta .e.z. protraham lineas .ec.zf. equidistantes recte .it.; et erunt recte .ct. et .tf. equales,
+sicut sunt (sic) .ei. et .iz.; relique .bc. et .gf. sibi inuicem equantur. Quare trigona .ecb. et .zfg. similia sunt sibi inuicem et equalia:
+et anguli qui ad .b. et .g. equales sibi inuicem sunt: ergo trigonum .mbg. equicrurium est habens latera .bm. et .mg. equalia:
+et quia recta .ez. equidistat recte .bg., erit trigonum .mez. simile trigono .mbg.; ergo trigonum .mez. equicrurium est habens angulos qui ad .e. et .z. equales.
+Quare recta .mi. cathetus erit super .ez., cum punctus .i. sit super dimidium .ez.: fuit autem angulus .tib. rectus; quare patet, lineam .mit. esse continuatam;
+ergo .mt. est perpendicularis pyramidis .mbag., et transit per centrum circuli .edz.: et quoniam recte .mb. et .mg. sunt equales; si ab ipsis auferatur .me. et .mz.,
+remanebunt .eb. et .zg. sibi inuicem equales: ergo .zg. est .15.: et quia .ez. ad .bg. est sicut .2. ad .5., est propter hoc .me. ad .mb. sicut .2. ad .5.;
+quare .me. ex .eb. est 2/3, scilicet .10.: tota ergo .mb. erit .25.: de cuius quadrato si auferatur quadratum ex .tb., quod est .49.,
+remanebunt .576. pro quadrato catheti .mt.; et erit arcus .bag. 22., que proueniunt ex .tb. ducta in 1/7 3.;
+et erit arcus .edz. 4/5 8., scilicet 2/5 ex arcu .bag.: quibus arcubus in unum coniunctis faciunt 4/5 30.; quibus multiplicatis in lineam .eb.,
+scilicet in 15. faciunt .462. pro area superficiei contente inter circulos .abg. et .dez. Et si ex area superficiei pyramidis .mabg.,
+que prouenit ex .mb. in arcu .bag., scilicet de .25. in .22. tollatur area superficiei pyramidis .mez., que prouenit ex .me. in arcu .dz., scilicet de .10.
+in 4/5 8., remanebunt similiter .462. pro area contenta inter circulum .edz. et circulum .bag.; et hoc uolui declarare.

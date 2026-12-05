@@ -1,8 +1,13 @@
 :type: la
 :title: DISTINCTIO V — DE RADICIBUS CUBICIS INVENIENDIS
 :layout: book
+:canonical_id: Distinctio V
+:breadcrumb_title: Distinctio V
 :order: 5
+:language: la
 :folio: boncompagni_1862_vol2_practica_geometriae:0155
+:folios: pg:0155, pg:0156, pg:0157, pg:0158, pg:0159, pg:0160, pg:0161, pg:0162, pg:0163, pg:0164, pg:0165
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Explicit distinctio quarta, incipit quinta de radicibus cubicis inueniendis tam in integris quam in surdis.
 
 .. _dist-05-la:
@@ -19,9 +24,6 @@ DISTINCTIO V — DE RADICIBUS CUBICIS INVENIENDIS
 
 .. _dist-05-roots-la:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0155
-   :page: 148
-
 Incipit Quinta de Radicibus Cubicis Inueniendis
 -----------------------------------------------
 
@@ -37,12 +39,7 @@ possim facilius peruenire.
 Cubus quidem numerus est, qui surgit ex multiplicatione trium equalium numerorum, uel ex aliquo quadrato numero in suam radicem ducto. Vt .8. et .27., nam .8. surgunt ex multiplicatione de .2.
 in .2. ducta in .2., uel ex multiplicatione quaternarij in suam radicem, scilicet in .2., et .27. surgunt ex tribus ternarijs, uel ex nouenario ducto in suam radicem, que est .3. Nam radix cubica
 octonarij est .2.; et radix cubica de .27. est .3.; et sic intelligas de reliquis cubis numeris, et eorum radicibus: reliqui autem numeri, qui cubi non sunt, radices cubicas in numeris habere non
-possunt: unde radices ipsorum cubice dicuntur surde. Nam qualiter secundum propinquitatem radix cubica cuiusuis nu-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0156
-   :page: 149
-
-meri reperiri ualeat, demonstrabo. Sed primum, unde modus reperiendi has radices procedat, uolo presentialiter demonstrare. Cum itaque linea
+possunt: unde radices ipsorum cubice dicuntur surde. Nam qualiter secundum propinquitatem radix cubica cuiusuis numeri reperiri ualeat, demonstrabo. Sed primum, unde modus reperiendi has radices procedat, uolo presentialiter demonstrare. Cum itaque linea
 diuisa in duas partes fuerit: erunt cubi ipsarum portionum cum triplo multiplicationis quadrati unius cuiusque sectionis in alia equales cubo totius linee. Verbi gratia: sit linea .ab. ut libet diuisa super punctum
 .g. Dico, cubos portionum .ag. et .gb. cum triplo quadrati portionis .ag. in .gb., et cum triplo quadrati portionis .bg. in .ga. equales esse cubo totius linee .ab.; quod uideatur in numeris: sit
 tota .ab. 5.; et .ag. sit .3., remanebit .gb. .2.; quarum portionum cubi sunt .27. et .8.: quibus insimul iunctis faciunt .35.; et ex triplo quadrati de 3 in 2 ueniunt .54.; et
@@ -60,12 +57,7 @@ quesita: que .19., si addantur super cubum, qui fit a binario, scilicet super .8
 radicem, quam habent .47. in integris, et est .3.; quorum cubum, scilicet .27., extrahe de .47., remanent .20.; ergo radix cubica de .47. est .3., et remanent .20. Que .3. sit linea .ab.; et
 proportionabis .20. ad differentiam, que est inter cubum, qui fit a .3., et cubum, qui fit a .4.; quam differentiam inuenies ex triplo multiplicationis de .3. in .4., uno addito, uel extractione .27.
 de .64.; que differentia est .37.; ex quibus .20. sunt plus medietate: quare adde 1/2 super lineam .ab., sitque .bg.; et inueniatur cubus numeri .ag.; qui sic inuenietur: cubicabo sectiones .ab. et .bg.,
-erunt 1/8 27; quibus superaddam triplum quadrati numeri .ab. in .bg., nec non et triplum quadrati numeri .gb. in .ba., hoc est 1/2 13 et 1/4 2, erunt 7/8 42; quibus usque in .47. desunt 1/8 4; ergo radix cubica de 47 est 1/2 3, et su-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0157
-   :page: 150
-
-perhabundat 1/8 4; que etiam proportionabis ad numerum, qui uenit ex triplo .ag. in .4., que sunt radix sequentis cubi; qui numerus est .42.: ex quibus predicta 1/8 4 sunt quasi decima pars:
+erunt 1/8 27; quibus superaddam triplum quadrati numeri .ab. in .bg., nec non et triplum quadrati numeri .gb. in .ba., hoc est 1/2 13 et 1/4 2, erunt 7/8 42; quibus usque in .47. desunt 1/8 4; ergo radix cubica de 47 est 1/2 3, et superhabundat 1/8 4; que etiam proportionabis ad numerum, qui uenit ex triplo .ag. in .4., que sunt radix sequentis cubi; qui numerus est .42.: ex quibus predicta 1/8 4 sunt quasi decima pars:
 quare adde uumero .bg. 1/10, que sit .gd.; cuius cubus, qui est 1/1000 cum triplo quadrati .ag. ducto in .gd., scilicet cum 1/4 8/40 3, nec non et cum triplo quadrati .gd. ducto
 in .ga., scilicet cum 1/2 10/100 extrahe de 1/8 4, remanebunt 344/1000, que sunt 43/125: ergo radix cubica de 47 est 1/10 1/2 3, scilicet 3/5 3, et remanet inde parum plus 1/3 unius
 integri: quam tertiam si proportionaueris ad numerum, qui peruenit ex triplo .ad. in .4., propius nimirum ad radicem de 47 deuenies. Item si uis inuenire radicem cubicam de 900. Iam scis quia
@@ -85,12 +77,7 @@ sequentem in ordine numerorum. Quam figuram inuenire non poteris nisi ex usitato
 tertio gradu; quia cum multiplicatur secundus gradus in se, tertium gradum facit; et multiplicabis posita .3. sub .5. per posita .3. sub .3., erunt .9.; que extrahe ex copulatione de .1.
 posito super .2. cum sequentibus .3., scilicet .13., remanebunt .4., que pone super .5. tertij gradus; et triplicabis quadratum positorum trium sub .5., erunt .27., que pones sub secundo et primo
 gradu; quia cum primus gradus multiplicat se ipsum, primum gradum facit, uel terminationem in ipso, multiplicabis ipsa .27. per .1. positum sub .4., et extrahes ipsam multiplicationem ex copulatione quaternarij positi
-super .3., et se-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0158
-   :page: 151
-
-quentis quaternarij, scilicet de .44., remanent .17. super ipsa .44.; que copulabis cum .5. primi gradus, erunt .175.;
+super .3., et sequentis quaternarij, scilicet de .44., remanent .17. super ipsa .44.; que copulabis cum .5. primi gradus, erunt .175.;
 de quibus extrahe cubum ternarij positi sub .5., scilicet .27., remanebunt .148., que non excedunt triplum multiplicationis radicis inuencte, scilicet de .13. in numerum sibi sequentem, scilicet in .14.: ergo radix
 cubica de .2345. est .13., et remanent .148.: accipe ergo triplum multiplicationis de .13. in .14., et adde .1., erunt .547.: ex quibus 148. sunt parum amplius quarte partis. Quare adde 1/4
 inuencte radici, erunt 1/4 13.: extrahe ergo cubicationem de 1/4, scilicet 1/64 ex 148., remanent 63/64 147.; et accipe triplum quadrati de 13, erunt .507.; que multiplica per 1/4, uenient 3/4 126;
@@ -111,12 +98,7 @@ suos gradus, scilicet sub tertio, et secundo, et primo; et multiplica ultimam fi
 ex ultima figura de .81., remanent .5. super .8.; et multiplica sequentem figuram de .192., scilicet .9. per eadem .3., erunt .27. terminantia in tertio gradu; quia cum secundus gradus multiplicat
 secundum, tertium gradum facit: quare extrahe .27. de .51., que sunt in tertio gradu, remanent in eisdem gradibus .24.; quibus copulatis cum .8. sequentibus, erunt .248.; ex quibus extrahe multiplicationem
 figure primi gradus de .192. in .3. predicta, remanebunt .242.: quibus copulatis cum .9., erunt .2429.: ex quibus extrahe cubum octonarij, scilicet .512., remanebunt .1917. Vel aliter multiplica .8. in se, erunt
-.64.; que pone sub secundo, et primo gradu; mul-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0159
-   :page: 152
-
-tiplicans .6. per .8., et extrahens de .242., remanent .194. super ipsis .242.; quibus
+.64.; que pone sub secundo, et primo gradu; multiplicans .6. per .8., et extrahens de .242., remanent .194. super ipsis .242.; quibus
 copulatis cum .9. sequentibus, faciunt .1949.; ex quibus extrahe multiplicationem prime figure de .64. in .8., scilicet .32., remanebunt similiter .1917., que superhabundant triplum multiplicationis de .38. in .39.
 Ergo radix cubica de .56789. est .38., et remanebunt inde .1917.; quod residuum addit 3/7 super predicta .38., et parum amplius.
 
@@ -138,29 +120,18 @@ sextum gradum; quia cum primus gradus sextum multiplicat, sextum gradum facit: e
 .21., remanebunt .9. super .1.; et 4 per 2, et extrahes de 95., remanebunt .87. super quintum, et quartum gradum; et 4 per .3, et extrahes de .875., remanebunt 863.
 super quintum, et quartum, et tertium gradum: deinde accipe triplum quadrati de .4., scilicet .48., et pone sub secundo, et primo gradu; et multiplicabis .4. ex ipsis .48. per 2. de
 21 positis in radice, erunt .8., que extrahenda sunt de numero terminante in quarto gradu, scilicet de 86.; quia cum secundus gradus multiplicat tertium, quartum gradum facit, remanebunt .78. ex ipsis
-.86. super quintum, et quartum gradum: et eadem .4. multiplicabis per .1. de .21., erunt .4., que extrahenda sunt de numero terminante in tertio gradu, scilicet de .783.; quia cum secundus gradus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0160
-   :page: 153
-
-.. picture:: 0160.g1.png
-   :alt: Archival folio 0160 g1
-
-.. picture:: 0160.g1.svg
-   :alt: Two given quantities f and c
-
-.. picture:: 0160.g2.png
-   :alt: Archival folio 0160 g2
-
-.. picture:: 0160.g2.svg
-   :alt: Archytas doubling-the-cube construction on circle abgd with tangent gz
-
-secundum multiplicat, tertium gradum facit, remanebunt .779. super quintum, et quartum, et tertium gradum. Deinde multiplicanda sunt .8., que restant de .48., gradatim per eadem .21.;
+.86. super quintum, et quartum gradum: et eadem .4. multiplicabis per .1. de .21., erunt .4., que extrahenda sunt de numero terminante in tertio gradu, scilicet de .783.; quia cum secundus gradus secundum multiplicat, tertium gradum facit, remanebunt .779. super quintum, et quartum, et tertium gradum. Deinde multiplicanda sunt .8., que restant de .48., gradatim per eadem .21.;
 ergo multiplicabis .8. per .2., erunt .16., que extrahes de numero terminante in tertio gradu; quia cum primus gradus multiplicat tertium, tertium gradum facit, remanebunt .763. super quintum, et quartum, et
 tertium gradum; et 8 per 1. faciunt 8, que extrahes de numero terminante in secundo, scilicet de .7634.; quia cum primus gradus multiplicat secundum, secundum gradum facit, remanebunt inde .7626.
 super quintum, et quartum, et tertium, et secundum gradum; que copula cum .3., que sunt in primo gradu, erunt .76263.; de quibus extrahe cubum de .4., scilicet 64., remanebunt .76199. super
 radicem inuenctam, que est .214. Eodem modo si radicem alicuius numeri octo, uel nouem figurarum reperire uis; relictis primis figuris: radicem reliquarum per demonstratum modum inuenire studeas; et de inde,
 copulato residuo earum cum tribus dimissis figuris, facies secundum quod modo fecimus, et inuenies quesitum. Si deus uoluerit: eadem uia et ordine poteris operari in reperiendis radicibus cubicis numerorum decem, uel plurium figurarum.
+
+.. picture:: 0160.g1.svg
+   :alt: Two given quantities f and c
+
+.. picture:: 0160.g2.svg
+   :alt: Archytas doubling-the-cube construction on circle abgd with tangent gz
 
 **CVM** inter unitatem, et numerum aliquem duo numeri in proportione continua ceciderint, primus eorum radix cubica ultimi numeri esse in Geometria monstratur aperte. Vnde si geometrice radicem cubicam alicuius numeri inuenire
 uolumus, oportet nos uti modis antiquorum, per quos docetur ponere inter duas quantitates datas alias duas quantitates; ita ut omnes quatuor quantitates sint in proportione una: et quamuis hoc facili operari
@@ -173,30 +144,19 @@ semicirculum .aeg., stabit immobiliter punctus .g.; et hoc faciam donec arcus .a
 et copulabo rectam .ht. cadens orthogonaliter super superficiem columne super arcum .atd., et copulabo rectam .ah.: deinde intelligam, arcum .dkb. signatum esse a puncto .d., cum reuoluitur triangulus
 .zaig., et cadit punctus .d. super punctum .b. in reuolutione sua; et copulabo rectam .gh., et signabo punctum .l., ubi recta .gh. occurrit arcui .d.k.b.; et ducam .l.m. rectam, que cadit
 orthogonaliter super circulum .abgd.; et protraham rectam .lt.: et quoniam in semicirculo .bkd. protracta est recta .lm. orthogonaliter super dyametrum eius .bd., erit superficies .bm. in .md. equalis eius quod a
-recta .lm. Sed superficiei .bm. in .md. equatur superficies .g.m. in .mt., cum recte .db. et .gt. secent se in circulo
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0161
-   :page: 154
-
-.. picture:: 0161.g1.png
-   :alt: Archival folio 0161 g1
-
-.. picture:: 0161.g1.svg
-   :alt: Philo / Heron cube-root construction on circle abg with ruler ebh
-
-.. picture:: 0161.g2.png
-   :alt: Archival folio 0161 g2
-
-.. picture:: 0161.g2.svg
-   :alt: Two given quantities b and a
-
-.abgd.; quare angulus .glt. est rectus.
+recta .lm. Sed superficiei .bm. in .md. equatur superficies .g.m. in .mt., cum recte .db. et .gt. secent se in circulo .abgd.; quare angulus .glt. est rectus.
 Est enim et angulus .gth. rectus, cum recta .ht. sit in superficie columne. Et quoniam semicirculus est arcus .geha., erit et angulus .gha. rectus: similiter et angulus .g.m.l. est rectus; orthogonia
 ergo sunt trigona .gha., et .gth., et .glt., et .gml., et habent unum angulum comunem, eum uidelicet qui sub .lgm.; ergo ipsa trigona sibi inuicem sunt similia: et habent circa comunem
 angulum latera proportionalia; quare est sicut .ag. ad .gh., ita recta .hg. ad .gt., et .tg. ad .gl., et .lg. ad .gm.: posite quidem sunt tres recte continue proportionales inter rectas
 .gm. et .ga., que sunt .gl. .gt. .gh. Inter rectas quoque .gl. et .ga. cadunt due recte .gt. et .gh. in proportione continua. Sed .gl. recte equalis est recta .gd.
 Sed .gd. equalis fuit recte .c.; et .ga. equalis est recte .f.; ergo inter .c. .f. quantitates posite sunt due quantitates in proportione continua, que sunt .gt. et .gh.; quare si
 quantitas .c. fuerit unum, erit quantitas .gt. radix cubica numeri .f.; quod oportebat facere.
+
+.. picture:: 0161.g1.svg
+   :alt: Philo / Heron cube-root construction on circle abg with ruler ebh
+
+.. picture:: 0161.g2.svg
+   :alt: Two given quantities b and a
 
 **OSTENDAM** aliter qualiter inueniam inter duas lineas. Duas lineas ita ut continuentur omnes secundum proportionem unam.
 Ponam ergo duas lineas .ab. .bg.; et angulus eorum sit rectus. Deinde continuabo .ag.; et faciam super lineam .ag. trianguli .abg. circulum .abg. Deinde protraham ex puncto .a. perpendicularem .ad.
@@ -213,30 +173,19 @@ et linea .az. et .az. sequitur unum in proportione; ergo est radix cubica.
 Ponam quantitatem .gd. equalem quantitati .a.; et erigam ei lineam .de. rectum angulum; et ponam lineam .de. equalem quantitati .b.; et protraham lineam .ge.; et extendam duas lineas .gd. .ed. secundum
 rectitudinem; et non ponam eis utrisque finem determinatum; et erigam super punctum .e. linee .ge. lineam orthogonaliter erectam; et protraham ipsam donec occurrat linee, que extenditur secundum rectitudinem cum linea .gd.
 super punctum .z.; et ponam ei equidistantem lineam .gm.; et extendam lineam .mg. in partem alteram secundum rectitudinem usque ad punctum .p., ut sit linea .mp. equalis linee .ez.; et extimabo
-quod possit .ez. moueri ex parte puncti .z. inseparabilis in motu suo in lineam .zd.; et linea in motu suo non cesset transire super punctum .e. linee .ge., ut quando mo-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0162
-   :page: 155
-
-.. picture:: 0162.g1.png
-   :alt: Archival folio 0162 g1
-
-.. picture:: 0162.g1.svg
-   :alt: Plato moving-square construction for two mean proportionals (first variant)
-
-.. picture:: 0162.g2.png
-   :alt: Archival folio 0162 g2
-
-.. picture:: 0162.g2.svg
-   :alt: Plato moving-square construction for two mean proportionals (second variant)
-
-uetur .ze. sicut narrauimus, tunc .z. est extremitas eius ex linea .zg.; tunc linea .ze. est in illa dispositione, ut secundum rectitudinem sit ostendendum, quod est
+quod possit .ez. moueri ex parte puncti .z. inseparabilis in motu suo in lineam .zd.; et linea in motu suo non cesset transire super punctum .e. linee .ge., ut quando mouetur .ze. sicut narrauimus, tunc .z. est extremitas eius ex linea .zg.; tunc linea .ze. est in illa dispositione, ut secundum rectitudinem sit ostendendum, quod est
 inter motum puncti extremitatis eius, et punctum .e., sicut linea .ze. Deinde signabo super lineam extensam secundum rectitudinem signum .k.; et in maginabo quod linea .mp. moueatur ex parte
 puncti .m. ad partem puncti .k.; et sit extremitas eius, que est apud .m. inseparabilis in motu suo in linea .dk.; et linea .mp. in motu suo non cesset ire super
 punctum .g. linee .ge., sicut narrauimus de motu linee .ze. Et in maginabo quod due linee .mp. .ze. in motu suo sint equidistantes: et in maginabo quod super extremitatem linee .ze.
 super punctum .e. sit linea erecta orthogonaliter super lineam .ze. sequens eam in omni motu suo: et non ponam huic linee finem determinatum; et hec linea non cesset abscidere lineam .mp.
 apud motum duarum linearum .ze. .mp. Cum ergo mouentur due linee .ze. .mp.; et sint in motibus suis equidistantes, adherent extremitates utrarumque duabus lineis .zd. .mk., sicut narrauimus: procul dubio linea
 erecta super lineam .ze. orthogonaliter, que mouetur cum ea, et secat lineam .mp., peruenit ad punctum .p.
+
+.. picture:: 0162.g1.svg
+   :alt: Plato moving-square construction for two mean proportionals (first variant)
+
+.. picture:: 0162.g2.svg
+   :alt: Plato moving-square construction for two mean proportionals (second variant)
 
 Quando ergo peruenit linea erecta super punctum .e. ad punctum .p., perueniunt
 illic due linee .ze. .mp.; et copulabimus duas lineas .ep. .zm. Et scitum quidem est, quod linea .ep. erigit unamquamque duarum linearum .ze. .mp. orthogonaliter. Quoniam est linea, quam posuimus in
@@ -255,12 +204,7 @@ cubicam de .90.; quare multiplicabis .125. per .90.; et eius quod prouenerit rad
 de .40., redige eas ad radicem cubicam unius numeri sic: pro duabus radicibus de .20. cubicabis .2., erunt .8.; que multiplica per .20., erunt .160., quorum radix cubica equatur duabus radicibus
 de .20.: similiter pro tribus radicibus de .40. cubica .3., erunt .27.; que multiplica per .40., erunt .1080., quorum radix cubica habetur pro tribus radicibus de 40.: multiplica ergo .160. per
 .1080.; et eius quod prouenerit radix cubica erit illud quod queris. Item si uis multiplicare radicem cubicam de .20. per aliquid, unde proueniat aliquis numerus datus, ut dicamus .10., cubica .10.,
-erunt .1000.; que diuide per .20., exibunt .50.,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0163
-   :page: 156
-
-quorum radix cubica est id quod queris. Et si uis inuenire duas radices cubicas numerorum non cuborum,
+erunt .1000.; que diuide per .20., exibunt .50., quorum radix cubica est id quod queris. Et si uis inuenire duas radices cubicas numerorum non cuborum,
 que insimul multiplicate faciant numerum ratiocinatum, cubica unum numerum qualem uis: et inuenias duos numeros, qui insimul multiplicati faciunt ipsum cubum numerum. Cubice autem radices ipsorum duorum numerorum erunt quesita:
 uerbi gratia: cubicentur .6., erunt .216.; et inuenias duos numeros, qui insimul multiplicati faciant .216.; eruntque .9. et .24., quorum radices cubice sunt quesita. Aliter adiaceant duo numeri quadrati quales uis;
 sintque .4. et .9.; multiplica per unum quemque ipsorum per radicem alterius, exibunt .12. et .18., quorum radices insimul multiplicate faciunt radicem cubi numeri, ut querebatur.
@@ -286,30 +230,7 @@ Et si ipsas radices disgregare uis, radicem de .8. ex radice de .27. extrahe, re
 cubi. Quare radicem cubicam de .1. adde cum radice de .8., erunt .3.; quorum cubum, scilicet .27., quadruplica, erunt .108., quorum radix cubica est additio quesita. Et si radicem de .4.
 extrahere uis ex radice de .32., radicem de .1. extrahe ex radice de .8., remanet .1., cuius cubum, scilicet .1., quadruplica, erunt .4., quorum radix cubica est residuum quesite extractionis.
 
-Aliter sit linea .ab. radix cubica de .32.; et .bc. sit radix de .4.; et uolo scire quan-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0164
-   :page: 157
-
-.. picture:: 0164.g1.png
-   :alt: Archival folio 0164 g1
-
-.. picture:: 0164.g1.svg
-   :alt: Divided line segment abc
-
-.. picture:: 0164.g2.png
-   :alt: Archival folio 0164 g2
-
-.. picture:: 0164.g2.svg
-   :alt: Divided line segment agb
-
-.. picture:: 0164.g3.png
-   :alt: Archival folio 0164 g3
-
-.. picture:: 0164.g3.svg
-   :alt: Square cdef partitioned into rectangles around h
-
-titatem totius .ac. Quoniam linea .ac. diuisa est
+Aliter sit linea .ab. radix cubica de .32.; et .bc. sit radix de .4.; et uolo scire quantitatem totius .ac. Quoniam linea .ac. diuisa est
 in duo super punctum .b., erunt duo cubi portionum .ab. et .bc. cum triplo quadrati .ab. in .bc., nec non et cum triplo quadrati .bc. in .ab. equales cubo totius linee
 .ac. Quare addantur cubi portionum .ab. et .bc., scilicet .32. cum .4., erunt .36.; et multiplicetur .ab. in se, scilicet radix cubica de .32., in radicem cubicam de .32., ueniet radix
 cubica de .1024.; quam radicem triplica, scilicet multiplica .1024. per .27., ueniet radix cubica de .27648.; quam radicem multiplica in .bc., scilicet in radicem cubicam de .4., ueniet radix cubica de
@@ -330,12 +251,7 @@ linee .de.; quam intelligo eleuatam in altum, scilicet radicem de .16. per radic
 prouenit idem quod ex dimidio de .16. in duplo de .32., scilicet ex .8. in .64.: sed ex ductis .8. in .64. prouenit numerus cubus, cum .8. et .64. sint cubi,
 cuius radix est illud quod prouenit ex radice de .8. in radice de .64., scilicet de .2. in .4.; et sic habentur .8. pro solido, qui fit a quadrato linee .ez.
 in lineam .ed.: quibus .8. additis cum .32., scilicet cum cubo linee .ed., faciunt .40.; de quibus si auferatur duplum solidi, qui fit a superficie .a.d.e., et a linea .ed., hoc
-est duo solidi, qui fiunt a superficie predicta, et a superficie .zefg. eleuatis in altum secundum lineam .ed., remanebit so-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0165
-   :page: 158
-
-lidum, quod fit eleuatum in altum
+est duo solidi, qui fiunt a superficie predicta, et a superficie .zefg. eleuatis in altum secundum lineam .ed., remanebit solidum, quod fit eleuatum in altum
 secundum quantitatem linee .de. super quadratum linee .za. ignote, scilicet super quadratum .cahg. Nam solidus qui fit a superficie .adzh. eleuata in .de. habetur ex multiplicatione .be. in .ed. ducta in
 .ed., hoc est ex quadrato linee .ed. in .ez.; ergo multiplicabis radicem de .32. in se, ueniet radix de .1024.; quam multiplicabis per .be., hoc est per .ez., scilicet per radicem
 de .4., ueniet radix illius, quod prouenit ex duplo de .1024., scilicet ex .8. in .512.: sed radix eius quod prouenit ex .8. in .512. est id quod prouenit ex .2.
@@ -352,3 +268,12 @@ septem radicibus de 5; ex qua iunctione proueniunt decem radices cubice de 5, ho
 tres radices de 5 ex septem radicibus de 5, remanebunt quattuor radices de 5, scilicet una radix de 320. Et sic intelligas in omnibus radicibus cubis inter se comunicantibus: relique uero
 radices, que proportionem non habent, addi, nec disgrari (sic) possunt. Vnde si uis addere radicem cubicam de 5 cum radice cubica de 3, proueniet ex eorum addictione
 radix de 5, et radix de 3: et si uis eas disgregare, habebis radicem de 5, minus radice de 3; et aliter dici non possunt pulcrius. Vnde huic capitulo finem in ponimus.
+
+.. picture:: 0164.g1.svg
+   :alt: Divided line segment abc
+
+.. picture:: 0164.g2.svg
+   :alt: Divided line segment agb
+
+.. picture:: 0164.g3.svg
+   :alt: Square cdef partitioned into rectangles around h

@@ -1,0 +1,64 @@
+{
+  "folio": "0025",
+  "page": "18",
+  "source_image": "0025.png",
+  "width": 913,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        100,
+        430,
+        155,
+        90
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0025.g1.png",
+      "image": "0025.g1.png",
+      "svg_file": "0025.g1.svg",
+      "svg": "0025.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 4.22,
+      "caption": "Four proportional quantities a, b, g, d"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        85,
+        692,
+        165,
+        160
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0025.g2.png",
+      "image": "0025.g2.png",
+      "svg_file": "0025.g2.svg",
+      "svg": "0025.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 4.9,
+      "caption": "Circle abgd with intersecting chords ag and bd at e"
+    }
+  ]
+}

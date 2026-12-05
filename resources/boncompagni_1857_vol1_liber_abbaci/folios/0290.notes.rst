@@ -1,0 +1,6 @@
+Folio 0290 (p. 284) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0290`` (printed page ``284``).
+- **Classification**: ``body`` · Unit: ``cap_12`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 284; Liber Abbaci (cap_12).

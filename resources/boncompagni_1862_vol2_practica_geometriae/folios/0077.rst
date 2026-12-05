@@ -1,0 +1,26 @@
+:folio: 0077
+:page: 70
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+Demonstrabo siquidem, ignomon .stu. equale esse tetragono .bd., et tetragono linee .im., que est superhabundantia, in qua maius latus superhabundat minus. Sunt enim suplementa .pc. et .cn. equalia superficiebus .bk. et .fd.
+Sed due superficies .bk. et .fd. equantur ignomonj .xyz. et tetragono .fk. Quibus superaddatur equale tetragono .qr., quod est equale tetragono .fk., erit duplum tetragoni .fk. cum ignomone .xyz. equale ignomoni .stu.
+Restat siquidem demonstrandum, duplum tetragoni .fk. equale esse tetragono .ih. et .ei., quod describitur a recta .im.; est enim recta .gm. in duo equa diuisa in puncto .l., cui in directo
+adiuncta est recta .mi.; erit itaque tetragonum, quod describitur a recta .gi., scilicet tetragonum .ih. cum eo quod describitur a recta .im., duplum eorum, que describuntur a rectis .gl. et .li.
+Sed tetragona que describuntur a rectis .gl. et .li. equantur tetragono .fk.; quare duplum tetragonj .fk. equatur tetragono .ih. et .ei., quod describitur a recta .im.; ergo ignomon .stu. equatur tetragono .bd.,
+et quadrato superhabundantię maioris lateris, ut prediximus. Nunc ueniamus ad causam. Multiplicauimus superius .24. per .24., et habuimus quadratum .bd.; que duplauimus, hoc est addidimus super eum equale illius; et superaddidimus
+postea .4.; hoc est super quadratum .bd. superaddidimus ignomon .s.t.u.; et sic habuimus .1156. pro quadrato .pn., cuius latus est radix illius: ergo .po. est 34.; de qua extracta .pq., scilicet .bc.,
+remanet .qo. 10., cui equalis est recta .cf.; ergo .cf. est .10., ut predixi. Possumus etiam aliter ad notitiam supradictorum laterum deuenire. Videlicet ut ponas latus minus rem. Eritque latus longius
+res et duo; quibus extractis de .24., remanent pro dyametro .22., exceptis duabus rebus. multiplica rem in se, erit census et rem. et duo in se, erit census et 4. res et
+IIIIor dragme: quibus in unum coniunctis, erunt duo census et .4. res et .4. dragme, que equantur quadrato dyametri, scilicet multiplicationi de 22, exceptis duabus rebus in se; que multiplicatio est 4
+census et 484, exceptis .88. radicibus. Restaura ergo radices, et oppone duos census et 4 dragmas, et inuenies, 92 radices equari duobus censibus et 480. Redige ergo hec ad censum unum, et
+erit census et 240, que equantur 46 radicibus et cetera. Vel pone latus longius rem, eritque latus breuius res minus duo; que extrahe de 24., remanent .26., exceptis duabus
+rebus: et operare de inde ut supra; et inuenies, census et 336 equari 50 radicibus. Si autem dyameter addiderit super latus maius .2., et maius super minus totidem; et uis scire
+dyametrum et quodque latus. Semper cum superhabundantie laterum erunt equales, multiplicabis ipsam superhabundantiam per 5., et habebis dyametrum; et ipsam per .4., et habebis longius latus; et ipsam per 3, et habebis
+breuius. Verbi gratia: superhabundantia quidem laterum est .2.; quibus multiplicatis per .5. et per .4. et per .3., egrediuntur .10. pro dyametro, et 8 pro latere longiori et 6 pro breuiori: et
+hec contingunt propter quadrilaterum parte altera longius; cuius latus longius est .4., breuius .3., dyameter quoque .5.: horum quidem laterum superhabundantia est unum. Quare sicut .1. erit ad quam uolueris superhabundantiam,
+ita hec tria latera erunt ad latera illius parte altera longioris, de quo superhabundantia aliqua data fuerit. Verbi gratia: si superhabundantia erit .3.; quia 3 tripla sunt de uno, ideo tripla erunt
+latera ex lateribus predictis, scilicet dyameter erit .15.; latus quoque maius .12., minus autem .9. Vnde si proponatur, dyametrum esse .20.; et uis scire superhabundantiam laterum, diuide .20. per .5., exibunt .4.,
+que sunt superhabundantia laterum: quam multiplica per

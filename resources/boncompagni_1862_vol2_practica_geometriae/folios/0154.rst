@@ -1,0 +1,33 @@
+:folio: 0154
+:page: 147
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0154.g1.svg
+   :alt: Geometric diagram on folio 0154 (figure 1)
+
+.gab. et .dab. equalia: quibus cum in comune additur portio .abe., erit figura contenta sub rectis .ga. et .gb., et arcu .aeb. equalis sectori .daeb., qui est tertia pars circuli .abg.;
+ergo figura contenta sub rectis .ga. et .gb., et arcu .aeb. est tertia pars circuli .abg.: et quia recte .bg. et .ez. equidistantes sunt, erunt arcus .eb. et .gz. equales.
+Sed arcui .eb. equalis est arcus .ae.; ergo et arcus .ae. equalis est arcui .gz.: comune addatur arcus .bg., erit quidem arcus .aebg. equalis arcui .ebgz.; quare portio circuli .ezgb. equalis est portioni circuli .agbe.:
+comuniter auferatur portio contenta sub recta .bg., et arcu .gb., remanebit figura contenta sub rectis .gb. et .ez., et arcubus .be. et .gz. equalis tertie parti circuli,
+scilicet figure contente sub rectis .ga. et .gb., et arcu .aeb.; quod oportebat ostendere. Ostendam rursus quomodo auferatur á circulo dato qualiscunque pars data per circulum equidistantem ei.
+Sit datus circulus .abcd. super centrum .e., uolo á circulo .abcd. auferre partem datam, que sit tertia per circulum equidistantem ei: protraham dyametrum .ag.;
+et ponam quadratum linee .ae. triplum quadrati linee .ez.; et centro quidem .e. spatio .ez. circinabo circulum .zit. Dico: á dato circulo .abcd. secta est tertia eius, que est circulus .zit.
+Probatio. Quoniam .ea. recta dimidium est dyametri .ag., erit quadratum dyametri .ag. quadruplum ex quadrato linee .ae.: propter eandem ergo et quadratum linee .zt. est quadruplum quadrati linee .ez.;
+quare est sicut quadratum linee .ea. ad quadratum linee .ez., ita quadratum dyametri .ag. ad quadratum dyametri .tz.: sed sicut quadratum dyametri .ag. ad quadratum dyametri .tz., ita circulus .abcd. ad circulum .zit.:
+sunt enim circuli ad se inuicem sicuti ad quadrata dyametrorum; ut in duodecimo Evclidis monstratum est: quare erit sicut quadratum linee .ea. ad quadratum linee .ez., ita circulus .abcd. ad circulum .zit.:
+est enim quadratum linee .ea. triplum quadrati linee .ez.; quare circulus .abcd. triplus est circuli .zit.; et sunt ambo circuli equidistantes, cum unum habeant centrum.
+Secta est ergo á circulo .abcd. tertia eius pars per circulum .zit. equidistantem ei; quod oportebat facere.
+
+.. rubric:: *Incipit De diuisione portionum circulorum.*
+
+**SI** Semicirculum .abg. in duo equa secare uis;
+diuide rectam .ag. in duo equa super punctum .d.; et a puncto .d. ad rectos angulos rectam protrahe .db. Dico, diuisum esse semicirculum .abg. in duo equa á recta .db.
+Probatio: productis rectis .ba. et .bg., erunt trigona .bdg. et .bda. sibi inuicem equalia; est enim latus .ad. lateri .dg. equale: et in comuni iacet recta .bd.; nec non et anguli ad .d. sunt recti; quare recta .bg. equalis est recte .ba.;
+equales uero recte equales sectiones auferunt; quare sectio .bg. sectioni .ba. equalis est. Sunt et trigona .bdg. et .bda. equalia; quare sectio .bdai. sectioni .bdge. est equalis:
+diuisum est ergo semicirculum .abgd. in duo equa; quod oportebat facere. Et si ipsum cum recta equidistante basi .ag. diuidere uis;
+semidyametrum .bd. super punctum .z. diuide: et sit .dz. ad .zb. sicut .611. ad .1512.: et per punctum .z. protrahe rectam .ei., que diuidet similiter semicirculum .abg. in duo equa;
+que habentur ex his que diximus in diuisione circuli in quatuor partes. Et si portio circuli, siue sit minor, siue maior semicirculo, in duo equa diuidere uis, simili modo
+super dimidium corde eius sagittam protrahe: uerbi gratia: sit data portio maior semicirculo .abg.; et super dimidium corde ipsius sagittam .da.

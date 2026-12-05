@@ -1,0 +1,35 @@
+:folio: 0152
+:page: 145
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0152.g1.svg
+   :alt: Geometric diagram on folio 0152 (figure 1)
+
+.. picture:: 0152.g2.svg
+   :alt: Geometric diagram on folio 0152 (figure 2)
+
+quadrilatera .bcnf. et .fnde. sibi inuicem equalia: quod etiam penthagonum si in tres equas partes diuidere uolumus, ascidemus á quadrilatero .bcnf. tertiam partem cum linea .op.; et á quadrilatero .fnde. secabimus similiter tertiam partem cum linea .qd.;
+et erit penthagonum .bcdef. diuisum in tres equas partes, quarum una est quadrilaterum .bcpo., secunda penthagonum .opdqf., tertia trigonum .qde.
+Et notandum quod si exagonum diuidere uolumus, diuidemus ipsum in duo quadrilatera á linea protracta in ipso, que ponat tria latera eius in unam partem, et reliqua tria in aliam;
+et super dimidium ipsius linee ponemus punctum, á quo diuidemus utrumque quadrilaterum in duo equa; ut si in exagono .abcdef. protraxerimus lineam .ad., diuidet ipsum exagonum in duo quadrilatera, que sunt .abcd. et .adef.:
+unde si super dimidium linee .ae. posueramus punctum .g.; et ab ipso protraxerimus rectas diuidentes utrumque quadrilaterum in duo equa; et deinceps immitati fuerimus ea que dicta sunt superius, poterimus ipsum exagonum cum linea una in duo equa diuidere;
+nec non et poterimus permutare sectiones ab omni puncto dato super aliquod ex lateribus eius; nec non, si secundum hoc processerimus in reliquis figuris plurium laterum, poterimus ad notitiam diuisionis ipsarum sauissime peruenire.
+
+.. rubric:: *Incipit de diuisione circulorum, et eorum partium.*
+
+**SI** Circulum aliquem in duo equa secare uolumus, per lineam protractam á puncto dato super periferiam eius, aut extra circulum, ipsum punctum cum centro copula; et ipsam rectam usque ad periferiam ducere studeas;
+Verbi gratia: Esto datus circulus .abgd.; et extra ipsum sit datus punctus .e., et sit .z. centrum circuli; copulata quidem recta .ez., et emissa usque in punctum .g., erit recta .ag. dyameter circuli .abgd.
+Nam dyameter circuli est recta per centrum ducta: et in utraque parte periferie terminata. Ducitur quidem recta .ag. per centrum .z.; ergo dyameter est .ag.;
+quare semicirculus est unaqueque portionum .abg. et .adg.: diuisus est ergo circulus .abgd. á recta protracta á puncto .e. dato extra circulum.
+Et si infra circulum punctus datus fuerit .i., copulabo rectam .iz., et ducam eam in utramque partem in puncta .b.d.; et erit recta .bd. dyameter circuli, qui secat circulum .abgd. similiter in duo equa.
+Et si circulum aliquem in tres partes diuidere uolumus, constituemus in ipsum trigonum equilaterum .a.b.g.; et centrum circuli sit .d.; et copulabimus rectas .da. db. dg.,
+que diuident circulum .abg. in tres equas partes, quarum una est sector .dab., secunda est sector .dbg., tertia quoque est sector .dga. Verbi gratia: quia equales sunt recte .ab. bg. ga., equales erunt arcus .ab. bg. ga.;
+quia equales recte in equalibus circulis equales arcus subtendunt. Sunt enim á centro sibi inuicem equales recte .da. db. dg.; et anguli qui ad .d. sibi inuicem sunt equales: quare sectiones .e.z.i. sibi inuicem sunt equales:
+diuisus est ergo circulus .abg. in tres sectiones equales, ut oportet. Et si in plures partes ipsum á centro diuidere uis, in tot equales partes periferiam ipsius circuli diuide, quot partes ex eo facere uolueris;
+et puncta ipsarum sectionum cum centro copulare studeas, et peruenies ad optata.
+
+Si uero circulum per lineas equidistantes in tria diuidere uolumus, hoc sine labore maximo fieri non posse cognosce;
+tamen qualiter hoc secundum propinquitatem fieri debeat, demonstrabo. Ponam primum in circulo .abg. rectam .ag., que sit latus trigoni equilateri cadentis in ipso; quare periferia .ag. erit tertia pars periferie totius circuli

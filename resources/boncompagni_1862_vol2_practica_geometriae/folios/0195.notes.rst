@@ -1,0 +1,8 @@
+Folio 0195 (p. 188) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0195`` (printed page ``188``).
+- **Classification**: ``body`` · Unit: ``dist_06`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 188; Practica Geometriae (dist_06).
+- **Calibrated Diagrams (3)**: ``0195.g1.svg`` (bbox ``[64, 376, 412, 738]``, ``publish_png: false``), ``0195.g2.svg`` (bbox ``[608, 966, 92, 62]``, ``publish_png: false``), ``0195.g3.svg`` (bbox ``[1114, 1062, 90, 78]``, ``publish_png: false``).
+- **Hyphenation**: Restored trailing hyphen in ``cor-`` (p. 188, last line) matching the 1862 scan so cross-folio assembly heals ``corporis`` with folio ``0196``.

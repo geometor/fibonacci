@@ -1,8 +1,12 @@
 :type: notes
 :title: NOTES — DISTINCTIO VII: SURVEYING WITH THE QUADRANS
 :layout: book
+:canonical_id: Distinctio VII (Notes)
+:breadcrumb_title: Notes
 :order: 7
 :folio: boncompagni_1862_vol2_practica_geometriae:0209
+:folios: pg:0209, pg:0210, pg:0211, pg:0212, pg:0213
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Philological and mathematical commentary on the medieval quadrans, shadow scales, and optical triangle similarity.
 
 .. _dist-07-notes:
@@ -37,3 +41,9 @@ Exact symbolic verification in ``geometor.fibonacci``:
 
    quad = construct_quadrans_surveying()
    # Validates zero floating-point operations in model construction
+
+----
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0209``–``0213`` (pp. 202–206) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/fibonacci/tree/main/resources/boncompagni_1862_vol2_practica_geometriae/folios>`_ · `Edit this unit <https://github.com/geometor/fibonacci/tree/main/docsrc/practica_geometriae/dist_07>`_.

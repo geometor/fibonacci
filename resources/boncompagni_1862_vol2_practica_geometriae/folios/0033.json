@@ -1,0 +1,39 @@
+{
+  "folio": "0033",
+  "page": "26",
+  "source_image": "0033.png",
+  "width": 921,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        70,
+        910,
+        195,
+        100
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0033.g1.png",
+      "image": "0033.g1.png",
+      "svg_file": "0033.g1.svg",
+      "svg": "0033.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.97,
+      "caption": "Similar triangles adb and aeg with parallel db and eg (3, 4, 27, 48)"
+    }
+  ]
+}

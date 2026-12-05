@@ -1,0 +1,40 @@
+:folio: 0090
+:page: 83
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0090.g1.svg
+   :alt: Geometric diagram on folio 0090 (figure 1)
+
+.. picture:: 0090.g2.svg
+   :alt: Geometric diagram on folio 0090 (figure 2)
+
+.. picture:: 0090.g3.svg
+   :alt: Geometric diagram on folio 0090 (figure 3)
+
+.40.; quorum dimidium, scilicet 20, diuidenda sunt per suprascripta .4., exibunt .5. pro exteriori casu .ce., ut in trigono ampligonio demonstrauimus: quibus .5. additis cum base .cb.,
+scilicet cum .16., reddunt .21. pro tota linea .eb.; ex qua extractis .12., que sunt quantitas capitis, remanent .9. pro quantitate casus .fb. interioris.
+Quare extracta potentia ex .fb., scilicet .81., ex potentia lateris .ba., scilicet .225.; uel extracta potentia .ce., scilicet .25., ex potentia .cd., scilicet ex 169, remanebunt .144.;
+quorum radix, scilicet .12., est cathetus .af. uel .de.: quibus scilicet 12 multiplicatis per dimidium capitis et basis, scilicet per 14., reddunt perticas .168. pro area totius quadrilateri .abcd.
+In similibus quoque figuris, que capita declinantia nuncupantur, duo catheti que producuntur ab angulis capitis in basem, quandoque una cadit interius, et alia exterius, ut in suprascripta figura.
+Quandoque una cadit interius super angulum basis, qui oppositus est ei angulo, a quo cathetus producitur: et alia cadit exterius; quandoque utreque cadunt exterius, ut in his subscriptis figuris ostenditur;
+quarum figurarum catheti inueniuntur, secundum quod superius demonstrauimus. QVADRATVM quidem ex .be. est .441., et .ed. est .144.; quibus in unum coniunctis faciunt 585. pro quadrato dyametri .bd.
+Item quadrato linee .cf., scilicet .49., addito cum quadrato catheti .fa., scilicet cum .144., egredientur .193. pro quadrato dyametrj .ac. Secationem uero dyametrorum per ea que superius dicta sunt habere potes.
+Verum si in partes .a.d. latera .ba. et .cd. in puncto .k. protraxerimus, erit quidem ka. ad kb., et kb et kd. ad kc., sicut .ad. est ad .bc., hoc est 3/4.
+Quare .ab. ex kb., et dc ex kc. sunt quarta pars. ergo .ka. est triplum ex .ab., et kd. ex .dc. Quare ka. est .45., et kd est .29.
+
+SI QVADRILATERI
+latera nequaquam equidistantia fuerint, ut in quadrilatero .abcd., cuius latus .ab. est pertice .13.; latus quoque bc sit pertice .15.; latus quoque .dc. pertice .17.; latus quoque da pertice .16.;
+quod quadrilaterum mensurati (sic) potest, si habeatur notitia unius dyametrorum, a quo ipsum quadrilaterum diuiditur in duo trigona, quorum area in unum coniuncta reddit aream totius quadrilateri.
+Verbi gratia: sit dyameter .ac. pertice .14., eritque area trigonj .abc. pertice .84.; trigonj .acd. pertice 1/3 104.; quibus areis in unum coniunctis reddunt 1/3 188. pro embado tutius quadrilateri .abcd.:
+et est hic modus uniuersalis in omnibus quadrilateribus. Vel aliter a puncto .a. protrahatur recta .ae. equidistans lateri .bc.; et secundum ea que dicta sunt in precedenti parte
+accipiatur area quadrilateri .abce., cui superaddatur triangulus .ade., et habebitur area totius quadrilateri .abcd. Preterea est figura, que barbata dicitur, similiter diuersa habens latera,
+in qua una ex dyametris cadit interius, altera uero exterius, ut in quadrilatero .defg., cuius dyameter .eg. cadit interius a puncto .f. in puncto .d., cadit linea .fd. extra quadrilaterum .d.e.f.g.:
+huius itaque figure aream habebis, si aream trigonj .deg. cum area trigonj .feg. coadunaueris; uel si ex area trigonj .def. dempseris aream trianguli .d.g.f.
+
+.. rubric:: *Incipit pars tertia in dimensione camporum plura latera quam quatuor habentium.*
+
+**MODVS** itaque metiendi multilateras figuras est, ut diuidas ipsas in trigonos, et areas omnium trigonorum in unum colligas, et sic habebis aream cuiuslibet multilaterę figurę.
+Et notandum quia multilatera figura, que constat ex quinque lateribus, soluitur adminus in tria trigona. Que uero constant ex sex lateribus in quatuor; et sic semper omnis multilatera figura soluitur in duo trigona minus laterum ipsius. et quamuis

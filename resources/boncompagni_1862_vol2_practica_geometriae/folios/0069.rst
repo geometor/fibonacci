@@ -1,0 +1,36 @@
+:folio: 0069
+:page: 62
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0069.g1.svg
+   :alt: Geometric diagram on folio 0069 (figure 1)
+
+.. picture:: 0069.g2.svg
+   :alt: Geometric diagram on folio 0069 (figure 2)
+
+.. picture:: 0069.g3.svg
+   :alt: Geometric diagram on folio 0069 (figure 3)
+
+Erit itaque superficies .dz. equalis quatuor lateribus tetragoni .db., remanet itaque superficies .eb. 4.;
+ergo quatuor radices et .4. equantur tetragono .db.: diuidatur itaque recta .az. in duo equalia super .i.; eritque multiplicatio .zb. in .ab. cum quadrato linee .iz. sicut tetragonum linee .ib. Sed .zb.
+in .ab. est sicut .zb. in .ze. Sed .zb. in .ze. facit superficiem .eb., scilicet .4.; ergo ex .zb. in .ab. proueniunt .4.; quibus addito trigono linee .iz., erunt .8. pro quadrato
+linee .ib.; ergo recta .ib. est radix de .8.: cui si addatur recta .ia., scilicet .2., habebimus .2. et radicem de .8. pro tota linea .ab., que est latus tetragoni .db.
+
+Et si dyametri quadrati supra unumquodque latus eiusdem quadrilateri addatur .6.; quantum erit latus eius. Multiplica itaque .6. in se, erunt .36.; que duplica, erunt .72.; supra radicem quorum adde .6., et
+habebis latus; ergo latus est .6. et radix septuaginta duorum. Verbi gratia. Adiaceat quedam recta .ab., et sit equalis dyametro dati quadrilateri; et latus eius sit .bg., remanet .ga. 6., in quibus
+dyameter superhabundat latus: et constituatur super rectam .ab. tetragonum .ad.; et protrahatur in ipso dyameter .eb.; et per punctum .g.; protrahatur recta .gz. equidistans rectis .ae. et .bd.; et per punctum .i.
+protrahatur recta .tk. equidistans rectis .ed. et .ab.: deinde sumatur in .bg. recta punctus .l.; et sit .gl. equalis .ga.; et compleatur figura eadem in tetragono .gk.: et quoniam tetragonum est
+quadrilaterum .ad., tetragona sunt ea que sunt circa dyametrum ipsius, scilicet .tz. et .gk.: est enim latus tetragoni .tz. recta .t.i., que est equalis recte .ag.; ergo .ti. est .6.; et tetragonum
+.tz. est .36. Item tetragona sunt quadrilatera .om. et .lp.; sunt enim circa dyametrum tetragoni .gk.; et est tetragonum .om. equale tetragono .tz. propter rectam .on., que est equalis recte .gl., et
+.gl. recte .ga., et .ga. recte .ti. ostensa est equalis. Et quoniam recta .bg. est latus tetragonj, cuius .ba. est dyameter; quod a recta .ba. describitur tetragonum duplum est eius, quod describitur
+a recta .bg.; ergo tetragonum .ad. duplum est tetragoni .gk. Quare ignomon .q.r.s. equatur tetragono .gk.: auferatur itaque ex gnomone .q.r.s. tetragonum .tz.; et ex tetragono .gk. tetragonum .om., que sunt
+equalia, remanent supplementa .ai. et .id. equalia gnomonj .c.f.h. Sed supplementum .ai. equale est superficiei .il.; habet enim unum latus comune, quod est .ig.; et recta quidem .lg. recte .ga. est
+equalis. Similiter et supplementum .id. equale est superficiei .ip.; ergo due superficies .il. et .ip. equales sunt gnomonj .c.f.h. Quare si comuniter auferatur superficies .gn. et .nk., remanebit duplum tetragoni .om. equale
+tetragono .lp. Sed tetragonum .om. est .36. Quare tetragonum .lp. est .72.; cuius latus, scilicet .bl., est radix septuaginta duorum: cui si addatur .lg., que est .6., habebimus pro tota .6. et
+radicem septuaginta duorum, ut oportebat ostendere. Cui si addatur .ga., erit tota .ag., scilicet dyameter dati quadrilateri .12. et radix septuaginta duorum. Vel aliter quoniam recta .ag. est .6.; et .gi.
+est latus tetragoni, cuius dyameter est equalis linee .ab., erit propter hoc quadrilaterum .ai. equale sex radicibus tetragoni .gk.; et est quadrilaterum .id. equale quadrilatero .ai.; ergo quadrilaterum .id. est sex
+radices quadrati .gk.; et quadratum .tz. est .36.: quare totum gnomon .q.r.s. est .36. et .12. radices tetragoni .gk. Et est gnomon .q.r.s. equale tetragono .gk., ut ostensum est. Vnde si ponamus
+rectam .bg. rem, erit tetragonum .gk. census, qui equatur .12. suis radicibus et .36. dragmis: operare ergo in hoc secundum quod dictum est quando census equatur radicibus et numero.

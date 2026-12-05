@@ -1,0 +1,36 @@
+:folio: 0211
+:page: 204
+:unit: dist_07
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0211.g1.svg
+   :alt: Wooden triangle ecf sighting summit a (cf=3, fb=30, ab=40)
+
+.. picture:: 0211.g2.svg
+   :alt: Geometric quadrant (horoscopum) with shadow square ahdi and plumb line ad
+
+gitte sit .bc., et filum alterius sit .ac. Cumque utriusque fili mensuram habuerint: quadratum fili .bc. extrahetur ex quadrato fili .ac., remanet eis quadratum arboris .ab.: ut si filum
+.ac. fuerit cubitorum .50., et filum .bc. fuerit .30., auferatur quadratum de .30., quod est .900., de quadrato de .50., quod est .2500., remanebunt pro quadrato arboris .ab. 1600.; cuius radix, que est .40., est altitudo arboris .ab.
+Possumus etiam dimensionem cuiuscumque altitudinis per aliquem triangulum ligneum habere, dum in ipso triangulo ab uno angulorum cathetus producta fuerit; et basis super quam cathetus cadet ponatur in plano. Verbi gratia: sit altitudo metienda .ab.;
+et triangulus ligneus esto .e.c.f., cuius cathetus esto .ed.; et stet trigonum .ecf. super planum altitudinis, ita ut linea .ed. stet orthogonaliter super ipsum planum: et tunc ponant oculum super latus trigoni .ec.; qui oculus sit
+.h., et aspiciat per punctum .e.: et si uisus tuus transeundo per .e. uenerit ad .a., erit sicut .cd. ad .de., ita .cb. ad .ba.: et si uisus transeundo per .e. uenerit inter .ab., apropinquabis
+triangulum ad altitudinem .ab.: et si idem uisus ascendet super altitudinem .ab., reduces triangulum retro, et facies semper cathetum .ed. orthogonaliter stare super planum, fulciendo ipsum triangulum cum lapillis et cum terra; et hoc
+facies donec oculus tuus per .e. uideat .a.: et cum hoc factum fuerit, erit ut dixi sicut .cd. ad .de., ita .cb. ad .ba.: ut si .cd. fuerit .3. cuiuscumque mensure, et .de. fuerit
+.4., et .cb. 30. passuum, erit propter hoc altitudo .ab. passus .40.; quia .ed. addit super .cd. tertiam eius: quare et .ab. addit similiter tertiam super .cb.: uel si .cb. multiplicetur per .ed.,
+et summa diuidatur per .cd., uenient similiter .40. pro altitudine .ab. Et quia pulcre et subtiliter et facile cum quadrante, quem quidem oroscopum uocant, altitudines metiuntur, ipsum quadrantem, et ea
+que in ipso ponuntur ad nostrum propositum facientia designare curaui ad presens ut subtilius que intendo ualeam demonstrare.
+
+.. picture:: /_static/figures/quadrans_surveying.svg
+   :alt: Descriptio Quadrantis cum Quadrato Umbrae (12 x 12 puncta)
+   :caption: Quadrans cum quadrato < D H A I > per 12 uel 60 puncta diuiso et perpendiculo / D P /.
+
+Pono punctum .a. centrum et ab ipso protraho duas rectas equales .ab. et .ac. continens angulum rectum et spatio unius rectarum .ab. uel .ac. circino arcum .bdc. producens ipsum extra aliquantulum in puncto .e.;
+nec non et lineam .ab. produco usque ad .g. et pono lineam .eg. equidistantem linee .ac. et diuido angulum .bac. in duo equa cum linea .ad. et protraho a puncto .d. super rectas .ab. et .ac.
+cathetos .dh. di.; et ex hoc monstrabitur, quadrilaterum .dhai. equilaterum et rectiangulum esse; quia tres anguli eius, qui sunt ad puncta .a.h.i., recti sunt; reliquus qui ad .hdi. rectus est, cum omne quadrilaterum
+habeat quatuor angulos equales quatuor rectis: et quia augulus .bac. diuisus est in duo equa a linea .ad., erit unusquisque angulorum .dab. et .dac. semirectus sunt enim et anguli .ahd. et .aid. recti;
+quare unusquisque angulorum .adh. et .adi. semirectus est. Quare trigona .hda. et .ida. equicruria sunt; sunt enim et orthogonia: quare linea .ad. subtendens angulos rectos trigonorum .ahd. et .aid. est duplum uniuscuiusque
+laterum .ah. dh. id. ai.; ergo et ipsa quatuor latera sibi inuicem sunt equalia: tetragonum ergo est quadrilaterum .ahdi.; et in puncto .a. figi filum cum quodam plumbino, quod pendeat extra arcum
+.bdc.; et diuidam utrumque latus .dh. et .di. in partes .12. uel .60. equales, et notabo ipsas partes omnes, ut in similibus instrumentis notate inueniuntur: et sic perfecta est forma quadrantis; et
+non est in ea linea .eg.: sunt enim .e. et .g. foramina: et si cum hoc instrumento altitudinem aliquam metiri uolueris; poneres oculum ad foramen .e., et stabis contra altitudinem me-

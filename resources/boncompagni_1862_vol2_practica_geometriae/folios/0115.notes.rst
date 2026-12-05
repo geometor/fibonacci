@@ -1,0 +1,7 @@
+Folio 0115 (p. 108) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0115`` (printed page ``108``).
+- **Classification**: ``body`` · Unit: ``dist_03`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 108; Practica Geometriae (dist_03).
+- **Calibrated Diagrams (3)**: ``0115.g1.svg`` (bbox ``[462, 354, 146, 72]``, ``publish_png: false``), ``0115.g2.svg`` (bbox ``[100, 376, 170, 150]``, ``publish_png: false``), ``0115.g3.svg`` (bbox ``[114, 794, 166, 200]``, ``publish_png: false``).

@@ -1,0 +1,10 @@
+:folio: 0014
+:page: 7
+:unit: cap_01
+:kind: body
+:language: la
+:status: ok
+
+.. qed::
+
+   Prescriptas itaque in tabulis iunctiones et multiplicationes in manibus addiscendo semper utantur colligere, ut animus pariter cum manibus in additationibus et multiplicationibus quorumlibet numerorum expeditior fiat.

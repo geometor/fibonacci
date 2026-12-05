@@ -1,0 +1,35 @@
+:folio: 0234
+:page: 227
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+----
+
+.. _dist-08-flos-la:
+.. _unit-5-flos-la:
+
+Flos super Solutionibus Quarundam Questionum (1225)
+---------------------------------------------------
+
+*Versio Anglica*: :ref:`Flos (1225) — The Imperial Cubic & Book X Irrationals (pp. 227–234) <dist-08-flos-en>` · *Commentarius*: :ref:`Notes on the Flos Cubic & Congruum <dist-08-s3-notes>`
+
+.. rubric:: *Incipit flos Leonardi bigolli pisani super solutionibus quarumdam questionum ad numerum et ad geometriam, uel ad utrumque pertinentium.*
+
+Intellecto, beate pater et domine uenerande .R. dei gratia Scē. Mar. In Cosmidin diac. Cardinalis dignissime, quod meorum operum copiam non preceptiue saltim, quod uos magis decebat, sed simpliciter petere fuistis per litteras uestre sanctitatis dignati; 
+nihilominus tamen petitionem ipsam reuerenter suscipiens in mandatis, non solum parere uoto uestro sattegi deuotius in hac parte, verum etiam de quarumdam solutionibus questionum à quibusdam philosophis serenissimi domini mei Cęsaris, et alijs per tempora mihi oppositarum, 
+et plurium que subtilius quam in libro maiori de numero, quem composui, sunt solute, ac de multis, quas ipse met ad inueni, ex diffusa quidem multitudine compilans hunc libellum ad laudem et gloriam nominis uestri compositum 
+ideo uolui titulari; quia illa nobis florida clericorum elegantia radiantibus dictaui, atque etiam quia ibi nonnulle sunt floride quamquam nodose apposite questiones, tanque geometrice quam arismetrice indagatione uigili sic probabiliter enodate, 
+ut ne dum non solum floreant inse ipsis, immo et quod per eas, uelut ex radicibus plantule emergunt innumere questiones, quibus interdum uacare sidignabiminj, poteritis, si placebit, inter curas et occupationes uestras ab otiositate illa, 
+que uirtutum est nouerca, uacando sub exercitatione ingenij, solatia etiam nec sterilia, sed officiosa captare. Si autem hoc nouero à uestrę clementię benignitate acceptari; quicquid amene subtilitatis uel utilitatis ulterius adinuenero, 
+eidem operi, ut uestram merear gratiam adipisci, obnoxius cumulabo, eadem et me ipsum correctioni dominationis uestre affectuosius supponendo.
+
+.. rubric:: *Explicit prologus; incipit tractatus eiusdem.*
+
+Cvm coram maiestate uestra, gloriosissime princeps Frederice, magister Iohannes panormitanus, phylosophus uester, pisis mecum multa de numeris contulisset, interque duas questiones, que non minus ad geometriam quam ad numerum pertinent, proposuit. 
+Quarum prima fuit ut inueniretur quadratus numerus aliquis, cui addito uel diminuto quinario numero, egrediatur quadratus numerus; quem quadratum numerum, ut eidem magistro Iohanni retuli, inueni esse hunc numerum, 
+vndeccim et duas tertias et centesimam quadragesimam quartam unius. Cuius numeri radix est ternarius et quarta et viª. unius. Cui quadrato numero si addantur quinque, prouenient .xvi. et due tertie et una centesima quadragesima quarta; 
+qui numerus est quadratus. Cuius radix est quatuor et una duodemima. Item si auferantur .v. ab eodem quadrato numero, remanebunt vi. et due tertie et una centesima quadragesima quarta; qui numerus etiam quadratus est. 
+Cuius radix est duo et tertia et quarta unius. Et cum diutius cogitassem unde oriebatur predictę questionis solutio, inueni ipsam habere originem ex multis accidentibus, que accidunt quadratis numeris, et inter quadratos numeros: 
+quare hinc sumens materiam, libellum incepi componere ad uestrę maiestatis celsitudinis gloriam; quem libellum quadratorum intitulaui, in quo continebuntur rationes et probationes, geometrice solutiones questionis predictę, et multarum aliarum questionum solutiones, quem habere poterit uestra immensitas, si celsitudini uestre placuerit.

@@ -1,0 +1,37 @@
+:folio: 0149
+:page: 142
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0149.g1.svg
+   :alt: Geometric diagram on folio 0149 (figure 1)
+
+.. picture:: 0149.g2.svg
+   :alt: Geometric diagram on folio 0149 (figure 2)
+
+.. picture:: 0149.g3.svg
+   :alt: Geometric diagram on folio 0149 (figure 3)
+
+ad .md., ita quadrilaterum .gk. ad quadrilaterum .ma.:
+est etiam sicut .gm. ad .md., ita trigonum .gcm. ad trigonum .cmd.; quare coniunctim erit sicut .gm. ad .md., ita quadrilaterum .kbcm. ad penthagonum .akmcd.:
+sed quadrilatero .kbcm. equale est quadrilaterum .bo.; quare est sicut quadrilaterum .kbcm. ad penthagonum .akmcd., ita quadrilaterum .bo. ad quadrilaterum .ao. Sed sicut .gm. ad .md., ita .ez. ad .zt.
+Similiter ostendetur, quadrilaterum .lo. ad quadrilaterum .ld. esse sicut .mn. ad .nd., hoc est sicut .zi. ad .it.;
+ergo est sicut .ez. ad .zi., ita quadrilaterum .bo. ad quadrilaterum .kp.; et sicut .zi. ad .it., ita .kp. quadrilaterum ad quadrilaterum .ld. Erit ergo quadrilaterum .ac. diuisum in proportiones datas, ut oportebat facere.
+Et ut hec que necessaria sunt in diuidendis campis perfecte in hoc opere proponantur, quemdam uulgarem modum proponimus.
+Vt si quadrilaterum .abgd. super dimidium lateris .ab. diuidere uolumus in duo equa, ponam .ef. in medio inter .ab. et .gd.; et copulabo rectam .ef., que diuidet quadrilaterum .ag. in duo equa,
+si equidistantia fuerint sibi inuicem latera .ab. et .dg.: que si equidistantia non fuerint, erunt utique quadrilatera .eg. et .af. inequalia: mensurabo quidem ea inuestigando embada eorum;
+et sit quadrilaterum .af. minus quadrilatero .ge. secundum quantitatem perticarum numeri .h.; et inueniam longitudinem catheti cadentis ab .e. super rectam .gd., qui sit recta .ei., numerum:
+diuidam siquidem .h. per .ei., et proueniat ex diuisione quantitas .kf.; et copulabo rectam .ek.: dico siquidem, quadrilaterum .ag. diuisum esse in duo equa á linea .ek.
+Quod sic probatur: ponam .lk. equalem .kf.; et copulabo .el.; et erit embadum trigoni .efl. equale superficiei catheti .ei. in lineam .fk.;
+ergo embadum trigoni .efl. prouenit ex ducto .ei. in lineam .kf.: sed ex .ei. in .kf. prouenerit numerus .h., in quo quadrilaterum .ebgf. superhabundat quadrilaterum .af.; quare quadrilaterum .ebgf. superhabundat quadrilaterum .af. secundum quantitatem trigoni .elf.:
+quare si auferatur trigonum .elf. ex quadrilatero .bf., remanebit quadrilaterum .bl. equale quadrilatero .af. Sunt enim et trigona .ekf. et .ekl. sibi inuicem equalia, cum sint super equas bases, et sub eadem altitudine.
+Et quoniam cum equalibus equalia addantur, que proueniunt sunt equalia. Equalia erunt quadrilatera .kb. et .ak. sibi inuicem, ut prediximus. Eodemque modo diuidemus in duo equa quadrilatera similia quadrilatero sequenti .abcd., quod habet formam fulminis,
+cuius dyametra minime se se secare possunt: producam primum dyametrum .db.; et inueniam embada trigonorum .abd. et .cbd.: que si equalia inuenero, erit utique quadrilaterum .abcd. in duo equa diuisum á linea .bd.:
+que si inequalia fuerint, erit embadum unius eorum maius. Esto quidem maius trigoni .cbd. secundum quantitatem numeri .e.; protraham quidem á puncto .d. super latus .cb. cathetum .dz.;
+et ponam superficiem .dz. in .bi. equalem numero .e.; et copulabo rectam .di., que diuidet quadrilaterum .abcd. in duas portiones equales, que sunt trigonum .cdi., et quadrilaterum .abid.; quod probabitur per ea que diximus in precedenti figura.
+
+**SED** si geometrice operari uolumus, copulabo rectam .ac., ut in hac alia cernitur figura; et diuidam eam super punctum .e. in duo equa, et copulabo rectam .be. Recta uero .be. aut transibit per punctum .d., aut non: transeat primum per punctum .d.
+Dico, quadrilaterum .abcd. diuisum esse in duo equa á linea .db.; quod sic probatur: trigona quidem .abe. et .ebc. sibi inuicem sunt equalia, nec non et trigonum .aed. equale est trigono .ced.
+Vnde si ab equalibus equalia auferamus, que remanebunt,

@@ -1,0 +1,28 @@
+:folio: 0157
+:page: 150
+:unit: dist_05
+:kind: body
+:language: la
+:status: ok
+
+perhabundat 1/8 4; que etiam proportionabis ad numerum, qui uenit ex triplo .ag. in .4., que sunt radix sequentis cubi; qui numerus est .42.: ex quibus predicta 1/8 4 sunt quasi decima pars:
+quare adde uumero .bg. 1/10, que sit .gd.; cuius cubus, qui est 1/1000 cum triplo quadrati .ag. ducto in .gd., scilicet cum 1/4 8/40 3, nec non et cum triplo quadrati .gd. ducto
+in .ga., scilicet cum 1/2 10/100 extrahe de 1/8 4, remanebunt 344/1000, que sunt 43/125: ergo radix cubica de 47 est 1/10 1/2 3, scilicet 3/5 3, et remanet inde parum plus 1/3 unius
+integri: quam tertiam si proportionaueris ad numerum, qui peruenit ex triplo .ad. in .4., propius nimirum ad radicem de 47 deuenies. Item si uis inuenire radicem cubicam de 900. Iam scis quia
+radix eorum quam habent in integrum, cum sint uumerus tertij gradns, est una figura tantum; quam accipe, et est .9., quorum cubus est .729.: quibus extractis ex .900., remaaent .171.; et inuenies
+differentiam, que est a cubo nouenarij in cubo decenarij; que differentia est .271.: proportionare ergo residua .171. cum .271., ueniunt parum minus de 2/3, quarum duarum tertiarum cubum, scilicet 8/27, extrahe de
+.171., remanebunt 19/27 170.: deinde multiplica triplum quadrati de .9., scilicet .243. per 2/3, hoc est accipe 2/3 de 243, erunt .162.; que extrahe de 19/27 170., remanent 19/27 8.: deinde accipe
+quadratum de 2/3, erunt 4/9; quas triplica, ueniet 1/3 1; quem numerum multiplica per .9., uenient .12.; que cum non possint extrahi de 19/27 8., extrahes 19/27 8 de .12., remanent 8/27 3.:
+diminuta ergo radix de .900. est 2/3 9, et desunt inde 8/27 3., hoc est cubus de 2/3 9 est 8/27 903.: que inuenies si de 2/3 9 facies tertias, scilicet
+29., et cubicaueris .29., et eorum cubum per .27. diuiseris, scilicet per cubum ternarij. Et sic propius ad radicem de .900. uenire uis, multiplica 2/3 9 per .10; et quod prouenerit,
+triplica; uel triplum de 2/3 9 per 10. multiplica, exibunt .290.; in quibus diuide 8/27 3; et quod prouenerit abice de 2/3 9, et habebis propositum. Rvrsus si uis inuenire radicem
+de .2345., iam scis quia radix eorum, quam habent in integrum, est numerus duarum figurarum: quare ultima figura ipsius radicis ponenda est sub secundo gradu; nam que figura ipsa esse debeat, indicabo.
+Relinque itaque ex 2345 tres figuras, que faciunt tertium: et secundum: et primum gradum, remanent .2.; ex quibus accipe maiorem radicem, quam habent in integrum, que est .1., et remanent .1.; quam
+radicem, scilicet .1., pones sub .4.; et pro uno, quod remanet, pone .1. super .2.; et copulabis ipsum cum .345., erunt .1345.; et sic pro radice de .2345. habentur .10., scilicet
+.1. in secundo gradu, remanent .1345.; pro quibus antepositum .1. oportet ponere talem figuram sub .5.; que multiplicata per triplum quadrati posite figure sub .4., nec non et multiplicata eadem posita
+figura per triplum quadrati ponende figure: etiam et cubicata ipsa ponenda figura; et hec omnia extracta cum fuerint de .1345., non remaneat inde ultra triplum multiplicationis totius inuencte radicis in numerum
+sequentem in ordine numerorum. Quam figuram inuenire non poteris nisi ex usitato arbitrio; erit enim ipsa figura .3., que posita sub .5., triplicabis quadratum posite figure, erunt .3., que pones sub
+tertio gradu; quia cum multiplicatur secundus gradus in se, tertium gradum facit; et multiplicabis posita .3. sub .5. per posita .3. sub .3., erunt .9.; que extrahe ex copulatione de .1.
+posito super .2. cum sequentibus .3., scilicet .13., remanebunt .4., que pone super .5. tertij gradus; et triplicabis quadratum positorum trium sub .5., erunt .27., que pones sub secundo et primo
+gradu; quia cum primus gradus multiplicat se ipsum, primum gradum facit, uel terminationem in ipso, multiplicabis ipsa .27. per .1. positum sub .4., et extrahes ipsam multiplicationem ex copulatione quaternarij positi
+super .3., et se-

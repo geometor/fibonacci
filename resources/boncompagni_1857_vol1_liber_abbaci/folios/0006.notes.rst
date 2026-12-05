@@ -1,0 +1,6 @@
+Folio 0006 (p. [iii]) — Philological & Structural Notes
+=======================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0006`` (printed page ``[iii]``).
+- **Classification**: ``frontmatter`` · Unit: ``title-la`` · Language: ``it``.
+- **Summary**: Boncompagni Vol. I work title page (Il Liber Abbaci secondo il Codice Magliabechiano C. I, 2616, Roma, 1857).

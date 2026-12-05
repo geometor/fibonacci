@@ -1,0 +1,34 @@
+:folio: 0107
+:page: 100
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0107.g1.svg
+   :alt: Geometric diagram on folio 0107 (figure 1)
+
+.ei., que erit similis corde .ad. dati circulj .abgd. ex inuento arcu .ezi.; et extrahes arcum .ez., remanebunt pedes .4., et uncie .1., et puncta .6., que sunt in summa puncta
+1466.; que multiplica per differentiam, que est inter cordam .ez., et cordam .et., que sunt note ex tabulis; et est illa differentia linea .nt., que est punctorum 1856; et diuides
+summam per puncta unius pertice, scilicet per arcum .t.i.z., exibunt pedes 1/2 3. pro linea .oi.; quibus superadde lineam .eo., que est equalis corde .ez., habebis perticas
+22, et pedes 1/2 3. pro corda .ei., que est similis corde tue .ad.: quare multiplicabis eam per sextam de 12, et diuides eam per sextam de 42., exibunt pertice .6, et pes
+unus pro corda .ad.; et sic secundum ea que diximus, cum dyametri circulorum erunt noti, poterimus per datas cordas notas in ipsis arcus eorum ignotos reperire, et cetera.
+
+**CVM** itaque arcus per cordas: et cordas per arcus, per ea que diximus, inuenire sciueris; et uolueris aream alicuius sectoris circulj inuenire, arcum eius inuenire studeas,
+et dimidium ipsius per semidyametrum circulj multiplica; et quod prouenerit, erit area ipsius sectionis. Verbi gratia: sit sector .abgd. contentus sub rectis .ab. et .ad.
+et arcu .bgd., quoniam sector est figura .abgd., erit unaqueque rectarum .ab. et .ad semidyameter circulj; quare punctus .a. est centrum circulj, de quo recisus est sector
+.abgd., qui sit circulus .gbed.; et sint arcus .be. et .ez. equales arcui .bgd.; et compleantur recte .ae. et .az., erit itaque unus quisque sectorum .abe. et .aez. equalis sectori .abgd.:
+quare est sicut arcus .db. ad arcum .be., ita sector .abgd. ad sectorem .abe.: similiter et sector .aez; equalis est sectorj .adb.; quare est sicut arcus .db. ad arcum .ez., ita sector .abgd.
+ad sectorem .aez.; tres itaque sectores .abgd. et .abe. et .aez. sibi inuicem sunt equales.
+
+Duo enim illorum reliquo sunt dupli. Quare sector .adbe. duplus est sectorj .aez.;
+et arcus .dbe. duplus est arcui .ez.; quare est sicut arcus .dbe. ad arcum .ez., ita sector .adbe. ad sectorem .aez. Vnde si totum circulum diuiserimus in sectores, inueniemus
+quod proportio unius eorum ad totum circulum est sicut arcus ipsius ad totam lineam circumferentem circulj; sed proportio arcus cuiuscumque sectoris ad totam lineam
+circumferentem est sicut dimidium arcus ipsius ad dimidium linee circumferentis. Nam proportio numeri facti ex semidyametro circulj in semiarcum sectoris est ad
+numerum factum ex semidyametro in dimidium lineę circumferentis, sicut semiarcus sectoris ad dimidium lineę circumferentis. Sed ex facto á semidyametro, et in medietatem
+linee circumferentis linee prouenit embadum circulj. Ergo est sicut multiplicatio semidyametri circulj in dimidium arcus sectoris ad embadum circulj, ita sector est
+ad embadum circulj; ergo aree sectorum omnium colliguntur ex multiplicationis (sic) semidyametri suorum circulorum in dimidium arcus ipsorum; et huc uolui demonstrare.
+Et ut hoc in numeris declarescat; sit quelibet rectarum .ab. et .ad. perticarum .5.; et arcus .bgd. sit perticarum .8; erit ergo dyameter tota perticarum .10.; multiplicabis itaque
+semidyametrum .ad. per dimidium arcus .bgd., scilicet .5 per 4, uenient 20 pro area sectoris .abgd.: et si aream sectoris .abez. habere uis, multiplicabis semidyametrum
+.ae. in dimidium arcus .bez., uenient 40. pro area sectoris .abez. ET si aream tantum alicuius sectoris minoris semicirculo habere uis, ut aream sectoris .abg., cuius corda
+.ag. sit perticarum 16; et sagitta .bd. sit perticarum 4; dyametrum circulj, unde ipsa sectio est, inuenire studeas hoc modo: protrahes lineam .bd. in directo usque ad

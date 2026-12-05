@@ -1,0 +1,28 @@
+:folio: 0065
+:page: 58
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0065.g1.svg
+   :alt: Geometric diagram on folio 0065 (figure 1)
+
+.. picture:: 0065.g2.svg
+   :alt: Geometric diagram on folio 0065 (figure 2)
+
+quadratum, et duodecim radices equantur .64. dragmis: et sic semper debemus questiones redigere ad unum censum; et secundum illud quod proportionaliter ceciderit reductio plurium quadratorum, uel partes unius quadratj ad unum quadratum in eadem
+proportione reducende sunt radices et numeri, qui cum quadratis, uel contra eos proponentur, ut ueniamus ad notitiam quadratorum et radicum eorum, ut in sequentibus ostendemus. Si in quadrato quidem .abgd., quod in singulis
+lateribus habet perticas .10., dyametrum eius .ag., uel .bd. habere desideras, ipsius embadum, scilicet .100., duplica, erunt .200.; quorum radicem accipe, et habebis longitudinem unius dyametrorum. Verbi gratia: quoniam rectus est angulus, qui
+sub .abg. orthogonium est est, trigonum .abg.; quare multiplicatio lateris .ag. in se, quod recto subtenditur angulo, equatur duobus quadratis linearum .ab. et .bg. Sed quadratum lateris .bg. est embadum tetragoni .abgd.;
+et quadratum lateris .ab. equatur quadrato lateris .bg.; quare duo quadrata linearum .ab. et .bg. dupla sunt quadrato lateris .bg. Sed quadratum dyametri .ag. equum est quadratis linearum .ab. et .bg.;
+ergo quadratum dyametri .ag. duplum est quadrati lateris .bg.; sed quadratum lateris .bg. est area tetragoni .abgd.; ergo quadratum lateris .ag. duplum est embado tetragoni .abgd.; quod oportebat ostendere.
+
+Et est id in
+quo census equatur numero, scilicet embadum equatur 100. Quare duplum embadi, scilicet quadratum dyametri, erit 200. Dico iterum, dyametrum .ag. equum esse dyametro .bd.; quoniam recta .bg. equa est recte .ad. Si comuniter
+accipiatur recta .ad., erunt due recte .ab. et .bg. equales duabus rectis .ba. et .ad.; et angulus .abg. equalis est angulo .bad.: quare dyametrum .ag. equum est dyametro .bd. Dico iterum quod
+dyamitri .ag. et .bd. se se inuicem secant per equalia super punctum .e. Quoniam sibi inuicem equales sunt recte .ad. et .bg.; et in eorum terminis copulate sunt recte .ab. et .gd.,
+que sibi inuicem equantur; erunt siquidem equidistantes recte .ad. et .bg.: et quoniam in eis recte incidunt .bd. et .ag., equatur quidem angulus .adb. angulo .dbg.; et angulus .dag. angulo .agb.; reliquus
+.aed. reliquo .beg. est equalis. Quare trigonum .aed. trigono .beg. equatur; et recta .be. recte .ed. est equalis. Similiter et recta .ge. recte .ae. est equalis; ergo per equalia sese secant dyametri
+.ag. et .bd.; que oportebant ostendere. Nam si dyameter tetragoni dati fuerit radix ducentorum; et ignoraueris embadum, nec non et eius latus, accipe dimidium de .200., erunt .100., que habeas pro embado;
+et earum radicem, scilicet .10., habebis pro

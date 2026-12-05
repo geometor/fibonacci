@@ -1,8 +1,12 @@
 :type: notes
 :title: NOTES — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS
 :layout: book
+:canonical_id: Distinctio I (Notes)
+:breadcrumb_title: Notes
 :order: 1
 :folio: boncompagni_1862_vol2_practica_geometriae:0008
+:folios: pg:0008, pg:0009, pg:0010, pg:0011, pg:0012, pg:0013, pg:0014, pg:0015, pg:0016, pg:0017, pg:0018, pg:0019, pg:0020, pg:0021, pg:0022, pg:0023, pg:0024, pg:0025
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Philological and mathematical commentary on Fibonacci's prologue, Dominicus, Pisan metrology, and SymPy verification.
 
 .. _dist-01-notes:
@@ -67,3 +71,9 @@ Section 3: Geometric Algebra of Book II
 ---------------------------------------
 
 Leonardo embeds :person:`Euclid <euclid>`'s Book II propositions directly into the surveyor's art. Proposition [II. 4] gives the algebraic basis for rectangular expansions :math:`(a + b)^2 = a^2 + 2ab + b^2`, while [II. 5–6] provide the geometric foundation for solving quadratic equations by completing the square without symbolic notation.
+
+----
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0008``–``0025`` (pp. 1–18) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/fibonacci/tree/main/resources/boncompagni_1862_vol2_practica_geometriae/folios>`_ · `Edit this unit <https://github.com/geometor/fibonacci/tree/main/docsrc/practica_geometriae/dist_01>`_.

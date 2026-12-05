@@ -1,0 +1,37 @@
+:folio: 0109
+:page: 102
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0109.g1.svg
+   :alt: Geometric diagram on folio 0109 (figure 1)
+
+.. picture:: 0109.g2.svg
+   :alt: Geometric diagram on folio 0109 (figure 2)
+
+protrahatur triangulus; et in residuis pectoribus illud idem operari studueris, resoluetur tota figura elana suprascripta dicta in figuris rectilineis; et non remanebit ex
+ea aliquid sensibile; quarum rectilinearum figurarum omnium, si embada in unum reduxerimus, nimirum embadum totius figurę incontanter habebimus. Aliter dyametros
+.ag. et .bd. in unum coniunge, et ipsorum dimidium per 1/7 3 multiplica; et quod prouenerit erit quantitas curue linee .a.b.g.d.; cuius dimidium si per dimidium medietatis
+duorum dyametrorum multiplicaueris, embadum suprascripte figurę prouenerit. Et ut hec in numeris habeantur, sit dyameter .bd. 16., et dyameter .ag. 12; quibus insimul
+iunctis faciunt .28.; quorum dimidium si per 1/7 3 diuiseris, uenient .44. pro curua linea .abgd.; cuius dimidium, scilicet .22., si per medietatem medietatis dyametrorum,
+scilicet per .7., multiplicaueris, reddent .154 pro embado ipsius.
+
+SI in circulo trigonum describatur, cuius tres anguli periferiam circulj contingant, possibile est per notitiam ipsius trigoni laterum dyametrum inuenire.
+Ad cuius rei euidentiam adiaceat trigonum .a.b.g. descriptum in circulo .abdg., cuius tres anguli contingunt cingulum in punctis .a.b.g.: á puncto quidem .a. protrahatur dyameter
+.ad. secans latus trigonj .bg. super punctum .e. Dico per notitiam laterum trigoni .abg. esse possibile quantitatem dyametri .ad. inuenire. Adiaceant quidem primum
+duo latera trigonj .ab. et .ag. sibi inuicem equalia; et compleantur recte .bd. et .dg.; et erit unumquodque trigonorum .abd. et .agd. orthogonium, cum unumquodque ipsorum
+sit in semicirculo: et quia latus .ab. est equale lateri .ag., equalis erit latus .bd. lateri .dg.; quare periferia .bd. periferie .dg. est equalis. Super equales ergo periferias
+equales anguli consistunt; quare angulus, qui sub .bad. angulo qui sub .dag. est equalis; quare basis .be. basi .eg. est equalis. Ergo dyameter .ad. secat rectam .eg. in
+duo equalia; quare ad rectos angulos ipsa secare necesse est, ut EVCLIDES in tertio suo libro demonstrat; orthogonia quidem sunt, et equalia trigona .aeb. et .aeg., et
+similia, cum anguli unius equales sint angulis alterius; et quia trigonum .adb. habet angulum .bad. comunem cum trigono .abe.; et angulus .aeb. angulo .abd. est equalis,
+cum unusquisque ipsorum sit rectus: reliquus uero qui sub .adb. reliquo qui sub .abe. est equalis; equiangula ergo sunt trigona .abd. et .aeb. Similiter ostendetur, trigonum
+.agd. equiangulum esse cum trigono .aeg. Quatuor ergo trigona .aeb. aeg. abd. agd. sibi inuicem sunt similia. Similia enim trigona circa equales angulos habent latera
+proportionalia. Quare est sicut .da. subtendens angulum rectum, qui sub .abd. ad .ab. continentem ipsum, ita .ab., uel .ag., qui subtendens subtendentes angulos
+rectos ad rectam .ae.; quare multiplicatio .ad. in cathetum .ae. equatur unicuique quadratorum linearum .ab. et .ag., uel multiplicationi ex .ab. in .ag.
+
+Quare si multiplicauerimus .ab. in .ag., uel acceperimus quadratum lineę .ab., uel linee .ag., et summam diuiserimus per cathetum .ae., proueniet quantitas dyametri
+.ad.; et est nota cathetus .ae., cum sint nota latera trigoni .abg.; quare et dyameter .ad. erit nota. Que ut demonstrentur in numeris, sit quelibet rectarum .ab. et .ag.
+perticarum 10, et recta .bg. sit 12. Quare cathetus .ae. erit 8: ex ductu quidem .ab. in .ag., uel ex quadrato lineę .ab. uel .ag. proueniunt 100; quibus diuisis per .ae.,
+scilicet per .8., uenient 1/2 12 pro dyametro .ad.: uel aliter quia due recte .ad. et .bg. se se inuicem secant in circulu .abdg., erit multiplicatio .ae. in .ed. sicut

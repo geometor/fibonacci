@@ -1,0 +1,24 @@
+:folio: 0206
+:page: 199
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0206.g1.svg
+   :alt: Geometric diagram on folio 0206 (figure 1)
+
+.g., qui est centrum spere, lineentur recte ad omnes angulos .20. triangulorum continentium ipsum ycosaedron, nimirum ipsum in .20. pyramides equales diuidetur, quarum una est pyramis .gabc., cuius magnitudinem si in .20. duxerimus, habebimus utique magnitudinem
+totius solidi .20. basium: et quia ut in **EVCLIDE** habetur, circulus continens unum ex trigonis ycosaedri est equalis circulo continenti unum ex penthagonis dodecaedri, cum ambo solida sint in eadem spera constructa; erit propter hoc quod diximus superius, semidyameter circuli
+.abc. nota; hoc quadratum ex .af. erit .6. minus radice de 1/5 7., et quadratum perpendicularis .gf. erit .3. et radix de 1/5 7. Est enim semidyameter spere .ag. 3., et eius quadratum est .9.:
+et quia quadratum lateris trianguli equilateri descripti in circulo est triplum quadrati semidyametri ipsius circuli; si triplicauerimus quadratum semidyametri .af., quod est .6. minus radice de 1/5 7., habebimus .18. minus tribus radicibus
+de 1/5 7. pro una ex lateribus trigoni .abc.: de inde copulabo rectas .db. et .dc., et erunt trigona .abd. et .acd. orthogonia et equalia. Est enim latus .ab. equale lateri .ac.;
+quare arcus .ab. equalis est arcui .ac.: est enim et totus arcus .abd. toti arcui .acd. equalis: reliquus ergo arcus .bd. reliquo .cd. est equalis; quare recta .bd. recte .cd. est equalis: equilatera enim sunt trigona
+.abd. et .acd., nec non et equiangula; quare angulus .bad. equalis est angulo .cad.. Est enim et angulus .abc. equalis angulo .acb.; quare anguli qui ad .e. equales sibi inuicem sunt: et si equales, ergo recti.
+Et quoniam in circulo .abc. dyameter .ad. quandam rectam .bc. ad rectos angulos secat: et per equalia eam secat; ergo recta .be. equalis est recte .ec.;
+ergo .be. medietas est ex .bc., hoc est ex .ab.; quare quadratum ex .ab. quadruplum est ex quadrato .be.. Sed quadrato linee .ab. equalia sunt quadrata linearum .ae. et .eb.; ergo quadrata linearum .ae.
+et .eb. quadrupla sunt quadrato linee .eb.. Quare quadratum linee .ae. triplum est quadrato linee .eb.; ergo et quia in trigono orthogonio .abd. ab angulo .b. recto cathetus .ae. protracta est super basem .ad., erit sicut .ae. ad .eb., ita .be. ad .ed..
+Quare est sicut quadratum lateris .ae. ad quadratum lateris .eb., ita .ae. ad .ed.. Sed quadratum lateris .ae. ad quadratum lateris .ed. est triplum; et .ae. ergo ex .ed. tripla est. Quare patet .ed. totius dyametri .ad. quartam esse.
+Est enim et .af. medietas dyametri .ad.; reliqua .ef. est alia quarta pars ex tota .ae. continent tres quartas totius dyametri .ad.. Quare .ae. ad .af. est proportio sexqualtera. Demonstratum est recta .ae. cathetum esse super rectam .bc..
+Quare ex ductu .ae. in .bc. prouenit duplum trigoni .abc.; quod si multiplicauerimus per .10., habebimus aream .20. triangulorum equalium continentium solidum .20. basium. Sed quia proportio ex .ae. ad .af. est sicut .15. ad .10., ueniet ex multiplicatione .af. in .bc. ducta in .15.
+superficies eorumdem .20. triangulorum: quam superficiem si duxerimus in tertiam perpendicularis .gf.; que perpendicularis est altitudo

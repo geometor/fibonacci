@@ -1,0 +1,34 @@
+:folio: 0082
+:page: 75
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0082.g1.svg
+   :alt: Geometric diagram on folio 0082 (figure 1)
+
+Rursus aggregaui duos dyametros cum area rumbi, et prouenerunt .154.; et maior dyameter addit super minorem .14. Quoniam duo dyametri rumbi equantur .IIIIor lateribus quadrilateri .ef.:
+pone latus breuius rem; eritque latus longius res et 7.: multiplica ergo rem in re et in .7., proueniet census et .7. radices, que sunt area quadrilateri .ef.
+Et quoniam quadrilaterum .ef. dimidium continet rumbi. Duplica ergo censum et 7 radices, erunt duo census et .14 res, que equantur rumbo: super que adde .4 res et 14.,
+scilicet quatuor latera, erunt duo census et 18. radices et .14., que equantur .154.: tolle ergo ab utraque parte .14.; et redige ea ad censum unum,
+ueniet census et 9. radices, que equantur .70.: media ergo radices, erunt 1/2 4.; que multiplica in se, erunt 1/4 20.; que adde cum .70, erunt 1/4 90;
+de quorum radice abice 1/2 4., remanebunt .5. pro .be.; quorum duplum, scilicet .10., est dyameter .bd.: quibus additis .14., erunt .24. pro dyametro longiori;
+a quibus dyametris usque in .154. remanet .120. pro area. ADhuc aggregaui dyametrum breuiorem, et latus rumbi, et fuerunt .23.; et dyameter maior addit super minorem .14.
+Quantum est ergo latus, nec non et queque dyameter. Quoniam dyameter maior addit .14 super minorem; ergo medietas dyametri longioris addit .7. super medietatem breuioris, scilicet latus .ae. super latus .eb.
+Ergo .be. cum .ae. addit .7. super dyametrum .bd. Sed .bd. cum latere .ab. sunt 23; ergo .be. et .ea. cum .ab. sunt .30. Vnde talis est hec questio.
+Aggregaui duo latera quadrilateri cum dyametro ipsius, et fuit .30.; et maius latus addit super minus .7: fac ergo ut supra dictum est, et cetera.
+Item multiplicasti unam quamque dyametrum in se, et aggregasti eas: et quod prouenerit fuit .676.; et area est .120. Queque igitur dyameter quanta est.
+Accipe itaque quartum de .676.; quia quadrata linearum .ae. et .eb. quarta pars sunt ex quadratis dyametrorum; cum ipsarum latera sint dimidium ipsorum, exibunt .169.,
+quorum radix, scilicet .13., est dyameter quadrilateri .ef., scilicet latus rumbi. Et quoniam ostensum est superius, quod quadratum dyametri parte altera longioris addit super duplum embadi
+quadratum superhabundantię laterum ipsorum. Iccirco si extraxerimus embadum rumbi .abcd., quod est duplum aree quadrilateri .ef., ex quadrato dyametri ipsius, scilicet 120 ex .169., remanebunt .49.,
+quorum radix, scilicet .7., est superhabundantia laterum: ergo area quadrilateri est .60., et maius latus addit super minus .7.; quantum est ergo quodque latus, et cetera.
+Item multiplicaui maiorem dyametrum rumbi per minorem, et prouenit 240.; et maior dyameter addit super minorem .14.; quanta est ergo queque dyameter: ex multiplicatione quidem medietatis unius dyametri
+in totam aliam prouenit embadum rumbj; ergo .240., scilicet multiplicatio unius dyametri in aliam sunt dupla ex area rumbi; ergo area rumbi est .120., que est duplum aree quadrilateri .ef.
+Ergo area quadrilateri .ef. est .60. Vnde talis oritur questio. Est quadrilaterum parte altera longius, cuius area est .60.; et maius latus addit super minus .7., scilicet dimidium de .14.,
+in quibus maior dyameter superhabundat minorem, et cetera.
+
+Rursus aggregaui dyametros, et quod prouenit fuit .34.; et ex multiplicatione unius dyametri per aliam prouenerunt .240.
+Quanta est ergo queque dyameter. Ad hec quidem ostendenda, adiaceat recta .ab. 34. perticarum; et sit diuisa in duo equa, et totidem inequalia super puncta .g.d.;
+et sit .ad. equalis dyametro breuiori; remanet ergo .db. equalis maiori. Ex multiplicatione quidem .ad. in .db. cum quadrato linee .dg. egreditur quadratum linee .gb., scilicet de .17., quod est .289.:
+ex quibus si extraxeris

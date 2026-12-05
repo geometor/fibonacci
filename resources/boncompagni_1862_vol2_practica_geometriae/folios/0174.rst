@@ -1,0 +1,35 @@
+:folio: 0174
+:page: 167
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0174.g1.svg
+   :alt: Geometric diagram on folio 0174 (figure 1)
+
+.. picture:: 0174.g2.svg
+   :alt: Geometric diagram on folio 0174 (figure 2)
+
+per .20., et uenient .280. pro embado basis quadrilateri .eg.; quibus ductis in dimidium .al., scilicet in .6., uenient .1680., ut supra, pro embado seratilis .abgdez.
+
+**SI** uero corpus aliquod commistum fuerit ex solido sex basium equidistantium, et aliquo cuno, ut sunt arce, in quibus tenetur frumentum: embadum solidi cum embado seratilis in unum coniunge,
+et habebis propositum, uel catheti trianguli dimidium super altitudinem solidi equidistantium laterum adde; et quod prouenerit, in basem arce multiplica. Verbi gratia: esto arca, cuius basis sit quadrilaterum orthogonium
+.abcd.; et super angulos eius stent orthogonaliter recte .ae. bf. cg. dh., que sint sibi inuicem equales; et super puncta .e.h. protracte recte .ie. ih. facientes angulum .eih.:
+similiter super puncta .f.g. eleuentur recte .fk. kg. facientes angulum .fkg.; et sit penthagonum .aeihd. in superficie una: penthagonum quoque .bfkgc. in superficie alia; et sint ambo penthagona sibi inuicem equalia;
+et copulentur recte .ik. ef. fg. gh. et .he.; et erit quadrilaterum .eg. equidistans, et equale basi .ac.: quadrilaterum quoque .af. quadrilatero .gd., nec non et quadrilaterum .fc. quadrilatero .ad.
+Solidum ergo equidistantium laterum est .dhf., cuius embadum habebitur ex .ab. in .da. ducta in .ae.: embadum quoque seratilis .efghik. habebitur ex superficie .ef. in .eh., hoc est ex .ba.
+in .ad. ducta in dimidium catheti trianguli .fkg. Verbi gratia: sit .ab. 8.; et .ad. sit .6., et .ae. sit .9.; et unumquodque laterum trigonorum .eih. et .fkg. sit .5.; quare cathetus .kl.
+erit .4.; et multiplicetur .ba. in .ad., erunt .48.; pro quo ducto per .ae., et per dimidium .kl., hoc est per .11., uenient .528. pro embado totius arce. Et si commistio solidi et seratilis fiat
+secundum alium modum, ita quod una ex superficiebus, que supra basem erecta est, sit altior superficiei sibi equidistanti; et relique due superficies coniungantur eis, secundum quod fit in domibus, uel ut in
+sequenti figura patet, in qua ponimus superficiem .abgd. erectam orthogonaliter super superficiem .af.; et sit unaqueque rectarum .ab. et .gd. ulnarum .20.; et altitudo superficiei, que est .ag., uel .bd.
+sit ulnarum .15.; et ponimus superficiem .efch. equidistantem superficiei .ad.; et sit una queque rectarum .ec. fh. ulnarum .8.; et in unoquoque laterum .ae. et .bf. contineat ulnas .24.
+Quare una queque rectarum .gc. et .dh. erit .25; quod sic cognoscitur: per puncta quidem .ch. rectis .ea. et .fb. equidistantes protraham rectas .ci. hl., eritque unaqueque earum .24.,
+cuius quadratum, scilicet .576., si addatur cum quadrato linee .ig., quod est .49., uenient .625. pro quadrato linee .gc., quorum radix, que est .25., erit linea .gc.
+Vnde si embadum huius corporis habere uis, lineas .ec. et .ag. in unum coniunges; et eorum dimidium, quod est 1/2 11, per embadum basis .af. multiplica, scilicet per .480.,
+erunt 5520 pro embado totius corporis.
+
+**ETSI** basis alicuius corporis huius prime partis quadrilatera, sed non rectiangula fuerit, non etiam latera sint equidistantia, cum in simili superficie, et equali, et equidistanti basi
+terminetur. Nimirum habebitur embadum eius, si area basis in altitudinem corporis ducatur; quod manifeste uidebitur, si per dyametros basis, et superficiei sibi equidistanti superficiem transire fecerimus secantem ipsum
+corpus in duo seratilia, quorum embadum habebitur, ut demonstratum est, per multiplicationem basis uniuscuiusque: que triangula erunt in eorum altitudine, que est eadem. Simili quoque modo si basis
+alicuius corporis huius partis fuerit penthagona, uel plurium laterum, poterunt

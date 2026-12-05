@@ -1,0 +1,6 @@
+Folio 0001 (p. Cover) — Philological & Structural Notes
+=======================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0001`` (printed page ``Cover``).
+- **Classification**: ``archive_boilerplate`` · Unit: ``frontmatter`` · Language: ``it``.
+- **Summary**: Front marbled binding cover of Biblioteca Nazionale Vittorio Emanuele Roma copy.

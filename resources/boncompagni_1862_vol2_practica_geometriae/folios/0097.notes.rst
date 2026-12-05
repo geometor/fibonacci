@@ -1,0 +1,7 @@
+Folio 0097 (p. 90) — Philological & Structural Notes
+====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0097`` (printed page ``90``).
+- **Classification**: ``body`` · Unit: ``dist_03`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 90; Practica Geometriae (dist_03).
+- **Calibrated Diagrams (1)**: ``0097.g1.svg`` (bbox ``[338, 182, 498, 492]``, ``publish_png: false``).

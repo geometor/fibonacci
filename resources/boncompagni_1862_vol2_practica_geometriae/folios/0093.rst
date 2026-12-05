@@ -1,0 +1,47 @@
+:folio: 0093
+:page: 86
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0093.g1.svg
+   :alt: Geometric diagram on folio 0093 (figure 1)
+
+.. picture:: 0093.g2.svg
+   :alt: Geometric diagram on folio 0093 (figure 2)
+
+**SI** uero campus rectilineus non fuerit, ut quadrilaterum .abcdez., cuius duo latera .az. et .cd. sunt rectilinea, reliqua uero .abc. et .dez. sunt curua;
+qualiter ipsum etiam et similia mensurarj debeas, indicabo. Ex .a. quidem in .c. et ex .z. in .d. recte protrahantur .ac. et .dz.; deinde quadrilaterj .acdz. rectilinej aream, secundum ea que dicta
+sunt, colligere studeas; super quam aream uentris .zed. superadde; et ex quo toto diminuas aream uentris .abc., et habebis aream quesitj campi. Nam qualiter habeatur area
+uentris .zed. indicabo : super dimidium arcus .zed. punctum fige .e., et copulabis rectas .ez. ed., et erit trigonum .ezd. rectilineum, et remanebunt ex toto uentre .zed. uentres .zge. et .ead.;
+in unoquoque quorum, si eodem modo trigona rectilinea ordinaueris, remanebunt uentres IIIIor, quos solueris eos in triangulos rectilineos; et hoc eodem modo si semper fiet in reliquis uentribus,
+ueniet aliquando quod ex toto uentre .zed. non remanebit aliquid sensibile: unde si arem omnium trigonorum contentorum infra uentrem .zed. coniunxerit, habebis siquidem aream uentris .zed.
+Similiter si eodem modo processeris in uentre .abc., habebis utique aream ipsius.
+
+----
+
+.. _dist-03-circle-la:
+.. _unit-2-circle-la:
+
+Incipit Pars Quarta Tertie Distinctionis de Mensuratione Circulorum
+-------------------------------------------------------------------
+
+*Versio Anglica*: :ref:`Archimedes' Circle Measurement (pp. 88–91) <dist-03-circle-en>` · *Commentarius*: :ref:`Notae ad Mensurationem Circuli <dist-03-s4-notes>`
+
+.. rubric:: *Incipit pars quarta in dimensione circulorum et eorum partium.*
+
+**CVM** itaque campum rotundum, idest circulum, mensurare desideras, ipsius dyametrj notitiam habeas; quem in 1/7 3 multiplica, uel in .22 extende; et quod ex multiplicatione prouenerit per 7 partire,
+et habebis quantitatem linee circumferentis, et continentis ipsum circulum. Cum dimidium dyametrj per dimidium circumferentis lineę duxeris, nimirum area ipsius circulj inde proueniet : uel ex quadrato sui dyametrj undecim
+quartas decimas accipe; et habebis similiter circuli embadum. Vel si secundum pisanum modum mensurare desideras, dyametrum in se multiplica; et quod prouenerit diuide per 7, et habebis panora embadj
+ipsius circulj. Et ut hec omnia apertius declarentur; adiaceat circulus .abgd., in quo sumantur duo puncta .b.d.; et copuletur recta .bd., et diuidatur in duo equa super .e. punctum,
+á quo protrahatur recta .ag., faciens rectos angulos cum recta .bd.; et erit utique recta .ag. dyameter circulj, in cuius dimidio est centrum ipsins circulj, quod sit .z.;
+et ponamus, dyametrum .ag. esse .14 perticarum; que si multiplicauerimus per 1/7 3., prouenient pertice .44. pro linea circumferente .abgd.; que uocatur periferia: uel 14. per 22 multiplica;
+et quod prouenerit diuide per 7, et uenient similiter 44 pro curua .abgd.; cuius dimidium, scilicet .22., si per dimidium dyametrj multiplicauerimus, prouenient 154 pro embado circulj .abgd.
+Vel si de quadrato dyametrj, quod est 196., acceperis 11/14, scilicet multiplicabis 196 per 11, et diuides per 14.; uel quartam decimam partem de 196., que est .14., extende per .11.,
+et prouenient similiter 154 pro embado ipsius. Similiter si dyametrum in se multiplicauerimus, erunt 196; quibus diuisis per 7, uenient panora 28 pro embado circulj .abgd., quibus equantur pertice 154.
+superius inuente; cum unumquodque panorum contineat perticas 1/2 5.
+**ET** si per notitiam circumferentis linee dyametrum circulj habere desideras, ipsam in 1/7 3 diuide, hoc est septuplum eius diuide per 22.
+Verbi gratia : sit linea circumferens 44.; quorum septuplum si diuiserimus per 22; uel si uigeximamsecundam partem de 44 multiplicauerimus per .7., nimirum .14. pro eius dyametro prouenient:
+et si embadum circulj ex linea circumferente tantum habere desideras, quadratum medietatis ipsius per 7 multiplica; et quod proueniet diuide per 22.
+Verbi gratia : medietas curuę .abgd. est 22, quorum quadratum est .484.; quod per 7 multiplicatum facient 3388.; quibus per

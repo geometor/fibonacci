@@ -1,0 +1,39 @@
+{
+  "folio": "0024",
+  "page": "17",
+  "source_image": "0024.png",
+  "width": 921,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        660,
+        240,
+        155,
+        35
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0024.g1.png",
+      "image": "0024.g1.png",
+      "svg_file": "0024.g1.svg",
+      "svg": "0024.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.8,
+      "caption": "Line segment agbd"
+    }
+  ]
+}

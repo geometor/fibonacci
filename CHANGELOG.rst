@@ -1,3 +1,11 @@
+0.2.0 (2026-12-05)
+------------------
+
+- Standardized both archival witnesses (``resources/boncompagni_1862_vol2_practica_geometriae/`` — 294 scans, 235 content folios, 370 FFT-matched paired diagram crops/SVGs; ``resources/boncompagni_1857_vol1_liber_abbaci/`` — 468 scans, 11 content folios) into the canonical flat ``folios/`` Digital Scriptorium architecture with exact ``[x, y, w, h]`` bounding boxes, complete ``structure_map.json`` and ``folio_map.json``, and full ``publish folio`` side-by-side reviewability.
+- Implemented deterministic multi-book assembler (``geometor.fibonacci.assemble``) compiling both ``docsrc/practica_geometriae/`` (8 distinctions, 429 files) and ``docsrc/liber_abbaci/`` (2 chapters, 11 files) strictly from ``resources/``, with footer-only ``:folios:`` badges (1,036/1,036 resolved), book-root summaries, cross-folio word-split healing across all 6 Latin boundaries, verified Euclid InterSphinx links, and 7 cold-rebuild parity tests (``tests/test_assemble.py``).
+- Retired legacy ``resources/boncompagni/`` preview duplicates, ``extracted_text/``, and ``extracted_graphics/`` directories, and pruned 370 superseded raster diagram PNGs from ``docsrc/`` while preserving them in ``resources/`` for side-by-side folio review.
+- Verified with ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` issues, ``0`` advisories), ``pytest`` (26 passed), ``ruff`` (0 issues), and clean Sphinx build (0 warnings).
+
 0.1.5 (2026-11-15)
 ------------------
 

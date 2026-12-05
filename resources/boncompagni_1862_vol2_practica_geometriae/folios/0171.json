@@ -1,0 +1,39 @@
+{
+  "folio": "0171",
+  "page": "164",
+  "source_image": "0171.png",
+  "width": 921,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        92,
+        694,
+        186,
+        338
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0171.g1.png",
+      "image": "0171.g1.png",
+      "svg_file": "0171.g1.svg",
+      "svg": "0171.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.12,
+      "caption": "Geometric diagram on folio 0171 (figure 1)"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+:folio: 0010
+:page: 3
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+cum his que ostendam inferius, conuenienti loco poterunt sufficienter procedere.
+
+----
+
+.. _dist-01-pertica-la:
+.. _unit-1-pertica-la:
+
+De Pertica Pisana et Eius Partibus
+----------------------------------
+
+*Versio Anglica*: :ref:`The Agrarian Metrology of Pisa (pp. 3–5) <dist-01-pertica-en>` · *Commentarius*: :ref:`Notae ad Perticam Pisanam <dist-01-s2-notes>`
+
+His ita determinatis; cum quibus mensuris mensurentur agri, breuiter proposui explicare.
+
+.. picture:: /_static/figures/pisan_pertica_grid.svg
+   :alt: Pertica Superficialis Pisana (6 x 6 Denarii)
+   :caption: Pertica superficialis pisana < A B D C > ex sex pedibus superficialibus < A B P2 P1 > sive triginta sex denariis < C U1 U3 U2 > constituta.
+
+Quidam enim mensurare consueuerunt agros cum mensuris cubitalibus, uel ulnis, aut cum passibus. Alij cum perticis, siue cum alio quolibet mensurabilj instrumento; quelibet tamen suprascriptarum mensurarum intelligenda est quandoque linealis, quandoque superficialis. Linealis est que sola longitudine constat. Superficialis que tantum habet in longitudine, quantum in latitudine, et in se ipsa
+quadrata existens, et quatuor rectis constat angulis. Ex his superficialibus mensuris quidam in multiplicando colligunt quandam quantitatem, quam uocant iugerum, uel aripennium, siue carrucam, siue tornaturam, uel culturam, uel alias quantitates, que alijs censentur uocabulis. Ego uero, secundum pisanorum incedere uolens consuetudinem, a pertica sumam initium.
+:term:`Pertica <pertica>` pisana linealis, sex linealibus :term:`pedibus <pes>` constat: pes uero linealis decem et octo punctis linealibus constat. Pertica quoque quadrata, scilicet superficialis, sex pedibus superficialibus constat. Habet enim pes superficialis unam perticam in longitudine, et sextam partem pertice in latitudine. :term:`Vntia <uncia>` uero superficialis habet unam perticam in longitudine, et
+optauam decimam partem longitudinis pedis in latitudine. Quare superficialis pes est sexta pars superficialis pertice. Vncia superficialis est octaua decima pars superficialis pedis, uel centesima optaua pars superficialis pertice. Item superficialis pertica continet in se :term:`denarios <denarius>` .xxxvj. de mensura; et ita contingunt unicuique pedi denarij sex: et uncia superficialis est tertia pars
+denarij. Denarius quoque habet unum pedem in longitudine, et unum in latitudine; et ita denarius quadratus ex quatuor rectis constat angulis: et sic denarius est trigesima sexta pars totius pertice superficialis. Quatuor quidem pertice superficiales faciunt quandam mensuram, que uocatur scala. Quinque enim superficiales pertice, et semis faciunt unum :term:`panorum`.
+Sexaginta nempe, et sex pertice quadrate faciunt mensuram quandam, que uocatur :term:`stariorum`, ad quam uenduntur, et emuntur agri in episcopatu pisano ; et ad quam mensuram colligere :term:`embada <embadum>`, hoc est areas camporum monstrabo: ex suprascripto uero starioro multiplicato colligitur quedam alia suma (sic), siue quantitas, que uocatur modiorum. Est enim modiorum id
+quod continet in se staiora .xxiiij.
+
+Item scale .xvj. et semis sunt staiorum unum; et scala una est undecima pars de duabus tertijs stariori; uel est scala soldi .xij. de mensura. Rursus panora .xij. sunt stariorum unum; quare panorum est duodecima pars stariori; et est panorum soldi .xvj., et stariorum est soldi .cxcviij.
+Mensurantur quidem agri, et spatia domorum cum perticis, et pedibus, et uncijs linealibus. Sed camporum embada colliguntur in starioris, et panoris, et soldis, et denarijs, uel in partes unius panori: domorum quoque spatia colliguntur in scalis, et in partibus scale, et in soldis, et denarijs. His ita explicatis, ostendendum
+est, quid ex multiplicatione perticarum, et suarum partium in suprascriptis mensuris eueniat. Quicquid enim multiplicatur in perticam uel perticas, illud idem procedit ex ipsa multiplicatione: vt si pertica, uel pertice multiplicentur in perticas, quicquid ex multiplicatione colligitur, pertice erunt. Verbi gratia: tres pertice in nouem perticas multiplicate, faciunt perticas .xxvij.
+Et si pertica, uel pertice multiplicantur in panora, uel panora in perticas, quicquid ex multiplicatione consurgit, erunt panora. Verbi gratia: tres pertice multiplicate in nouem panora, uel nouem panora in tres

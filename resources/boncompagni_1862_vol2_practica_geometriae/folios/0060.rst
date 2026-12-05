@@ -1,0 +1,36 @@
+:folio: 0060
+:page: 53
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0060.g1.svg
+   :alt: Geometric diagram on folio 0060 (figure 1)
+
+.. picture:: 0060.g2.svg
+   :alt: Geometric diagram on folio 0060 (figure 2)
+
+.4. ad .3.; quia multiplicatio de .3. in .5.
+equa est multiplicationi de .5. in .3.; et sunt .3. et .5. in utraque compositione consequentes; et .2. et .4. sunt antecedentes. Simili quoque modo ostendetur, quod proportio .ba. ad .ad.
+componitur ex proportione .be. ad .ez.; et ex ea quam habet .gz. ad .gd.: si protraxerimus infra trigonum a puncto .d. lineam equidistantem linee .be.;
+et sic ex proportione quam habet .ga. ad .ae. ostensa est una concubinatio compositarum proportionum. Rursus dico, quod proportio .bd. ad .da. componitur ex proportione .bz. ad .ze.,
+et ex proportione .ge. ad .ga.; quod sic probatur: a puncto quidem .a. protrahatur recta .at. equidistans linee .be., ut in hac alia cernitur figura, que cata dicitur disiunctum;
+et emictatur recta .gd. usque ad punctum .t.; et quia equidistantes sunt recte .at. et .zb.; et in eis incidit recta .ab., equalis est angulus, qui sub .tad. angulo, qui sub .dbz.:
+propter eadem et angulus qui sub .atd. equalis est angulo, qui sub .dzb.; et anguli qui ad .d. cum sint a uertice sibi inuicem sunt equales:
+ergo equiangula sunt trigona .atd. et .dbz., et circa equales angulos habent latera proportionalia: quare erit sicut .db. ad .bz., ita .da. ad .at.: permutatim ergo erit sicut .bd. ad .da.,
+ita .bz. ad .at.: eiciamus ergo rectam .ze. inter .zb. et .at.; erit tunc proportio .bz. ad .at., hoc est proportio .bd. ad .da. composita ex proportione, quam habet .bz. ad .ze.,
+et ex ea quam habet .ze. ad .at., hoc est .ge. ad .ga.; cum simile sit trigonum .gez. trigono .gat.: ergo proportio .bd. ad .da. componitur ex
+proportione .bz. ad .ze., et .ge. ad .ga. Vel proportio .bd. ad .da. componitur ex proportione .bz. ad .ga., et ex proportione .ge. ad .ez.; quod sic ostenditur:
+inter .bz. et .at. eiciatur recta .ga., erit proportio quidem .bz. ad .at. composita ex proportione .bz. ad .ga., et ex proportione .ga. ad .at.
+Sed proportio .ga. ad .at. est sicut proportio .ge. ad .ez.; ergo proportio .bz. ad .at., hoc proportio .bd. ad .db. componitur ex proportione .bz. ad .ga., et ex proportione .ge. ad .ez.;
+quod oportebat ostendere. Et sic ostensa est una combinatio compositionis proportionis .bd. ad .da. Similiter ostendetur, quod proportio .ge. ad .ea. componitur ex proportione .gz. ad .zd., et ex proportione .bd. ad .ba.:
+si protraxerimus a puncto .a. equidistantem linee .gd., et copulauerimus eam cum linea .be. **NVNC** reuertamur ad propositum; et ostendam, quod si proportiones .ge. ad .ea.,
+et .bd. ad .da. fuerint note; eruntque utique proportiones .bz. ad .ze. et .gz. ad .zd. note. Cum itaque proportio quam habet .ge. ad .ea. nota
+componatur ex proportione quam habet .gz. ad .zd., et ex proportione quam habet .bd. ad .ba. Si ex proportione quam habet .ge. ad .ea. auferatur proportio .bd. ad .ba.,
+que est nota, remanebit nota proportio .gz. ad .zd. Similiter si ex proportione quam habet .bd. ad .da. auferatur proportio .ge. ad .ga., remanebit nota proportio .bz. ad .ze.:
+que omnia ut clarius uideantur, ponamus lineam .ag. esse 16, et lineam .ab. esse .15.; et sit .ge. tertia pars ex .ea.; et .bd. sit dimidium ex .da.;
+erit ergo proportio .ge. ad .ea. sicut 1 ad 3: de qua si extrahatur proportio .bd. ad .ba., scilicet ea quam habet 1 ad 3, remanebit proportio .gz. ad .zd.,
+sicut .3. ad .3.; quare equalis est recta .gz. recte .zd.; et sic proportio .gz. .zd. inuenta est nota. Similiter si ex proportione quam habet .1. ad .2.,
+scilicet .bd. ad .da., extraxerimus proportionem quam habet .1. ad .4., scilicet .ge. ad .ga., remanebit proportio, quam habet .2. ad .1., proportione .bz. ad .ze.
+Et quamuis proportiones sectionum reflexarum sint note, tamen longitudines ipsarum reflexarum habere non possumus nisi per basis notitiam; quam ponamus esse radicem de .97.; et studeamus super latus

@@ -1,0 +1,29 @@
+:folio: 0158
+:page: 151
+:unit: dist_05
+:kind: body
+:language: la
+:status: ok
+
+quentis quaternarij, scilicet de .44., remanent .17. super ipsa .44.; que copulabis cum .5. primi gradus, erunt .175.;
+de quibus extrahe cubum ternarij positi sub .5., scilicet .27., remanebunt .148., que non excedunt triplum multiplicationis radicis inuencte, scilicet de .13. in numerum sibi sequentem, scilicet in .14.: ergo radix
+cubica de .2345. est .13., et remanent .148.: accipe ergo triplum multiplicationis de .13. in .14., et adde .1., erunt .547.: ex quibus 148. sunt parum amplius quarte partis. Quare adde 1/4
+inuencte radici, erunt 1/4 13.: extrahe ergo cubicationem de 1/4, scilicet 1/64 ex 148., remanent 63/64 147.; et accipe triplum quadrati de 13, erunt .507.; que multiplica per 1/4, uenient 3/4 126;
+que extrahe de 63/64 147., remanent 15/64 21. Item accipe triplum quadrati de 1/4, scilicet 3/16; et multiplica eas per 13., uenient 7/16 2.; que extrahe de 15/64 21, remanent 51/64 18.:
+et sic pro radice de 2345. habentur 1/4 13., et superhabundat ex eis 51/64 18.: quare multiplica triplum de 1/4 13. per primum sequentem numerum, scilicet per .14., erunt 1/2 556.:
+in quibus diuide 51/64 18., exibit circa 1/30; qua addita cum 1/4 13, reddent 17/60 13. pro quesita radice; et sic studeas facere in similibus.
+
+Et si radicem cubicam de 56789.
+habere desideras; Iam scis per ea que dicta sunt quia radix eorum est numerus duarum figurarum. Quare dimissis tribus primis figuris, radicem reliquarum, scilicet de .56. accipe, eritque .3., et remanent
+.29.: pone igitur .3. sub secundo gradu, et 29 super .56.; et triplica quadratum positi ternarij, erunt .27., que pone sub quarto et tertio gradu; quia cum secunda figura multiplicatur in se,
+facit tertium gradum, uel terminantem in ipso: et studeas antepositum ternarium ponere talem figuram que, cum multiplicata fuerit per .27., que sunt in quarto et tertio gradu; et ipsa multiplicatione extracta
+de .297., scilicet ex multiplicatione predictorum .29. et sequentium .7., remaneat inde numerus qui, cum copulatus fuerit cum sequenti figura, scilicet cum .8., possis ex ipsa copulatione extrahere multiplicationem tripli quadrati
+ponende figure in positam figuram; et remaneat inde numerus qui, cum copulatus fuerit cum .9. primi gradus, ualeas inde extrahere cubum ipsius ponende figure; et non remaneat inde ultra triplum multiplicationis
+totius radicis inuencte in numerum sequentem. Et hanc considerationem habeas in omni ponenda figura; eritque illa figura .8.; qua posita sub primo gradu, multiplicabis eam per .27., hoc est primo per
+.2., et postea per 7. Nam ex ductis .8. in .2. ueniunt .16.; quibus extractis de .29., remanent .13. super ipsis; et ex ductis .8. in .7., ueniunt .56.; quibus extractis
+de .137., remanent .81. super ipsis: post hec multiplica .8. in se, erunt .64. terminantia in primo gradu; que triplica, erunt .192. similiter terminantia in primo gradu: quare pones ea super
+suos gradus, scilicet sub tertio, et secundo, et primo; et multiplica ultimam figuram de .192. per .3. posita sub secundo gradu, facient .3. in quarto gradu: quare extrahe eadem .3., scilicet
+ex ultima figura de .81., remanent .5. super .8.; et multiplica sequentem figuram de .192., scilicet .9. per eadem .3., erunt .27. terminantia in tertio gradu; quia cum secundus gradus multiplicat
+secundum, tertium gradum facit: quare extrahe .27. de .51., que sunt in tertio gradu, remanent in eisdem gradibus .24.; quibus copulatis cum .8. sequentibus, erunt .248.; ex quibus extrahe multiplicationem
+figure primi gradus de .192. in .3. predicta, remanebunt .242.: quibus copulatis cum .9., erunt .2429.: ex quibus extrahe cubum octonarij, scilicet .512., remanebunt .1917. Vel aliter multiplica .8. in se, erunt
+.64.; que pone sub secundo, et primo gradu; mul-

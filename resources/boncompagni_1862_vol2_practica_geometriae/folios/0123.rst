@@ -1,0 +1,36 @@
+:folio: 0123
+:page: 116
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0123.g1.svg
+   :alt: Geometric diagram on folio 0123 (figure 1)
+
+.gz.; et sic habebuntur .10. pro linea .gi., remanebunt pro linea .iz. 6.: deinde si per .gi. diuiserimus .105., uenient predicta 1/2 10 pro linea .gt. 
+Demonstrabo aliter lineam .gt. esse 1/2 10: protraham a puncto .i. cathetum .imn. super lineam .gb.; et erit linea .in. equidistans linee .ac.; 
+quare erit sicut .gi. ad .ga., hoc est sicut 10. ad .15., ita .in. ad .ac.; quare .in. erit .8.; et quia paralilogramum est .mk. quadrilaterum, erit linea .mn. equalis linee .dk.; 
+quare .mn. est .3., remanet .im. 5. Rursus quia recta .in. equidistans est recte .ac., erit sicut .gi. ad .ga., ita .gn. ad .gc.; quare .gn. est .6.; 
+remanent ergo .3. pro linea .nc.; cui cum sit equalis recta .ml. erunt et recta .ml. similiter .3.; de qua si extrahatur .dl., scilicet 3/16, remanebunt pro linea .md. 13/16 2: 
+et quia trigona .imd. et .dkt. orthogonia sunt, et sibi inuicem similia, erit sicut .im. ad .md., hoc est sicut .5. ad 13/16 2, ita .dk., scilicet .3., ad lineam .kt.: 
+quare si multiplicauerimus 13/16 2 per 3., et quod prouenerit diuiserimus per .5., ueniet 11/16 1 pro linea .kt.; de qua si extraxerimus .kc., scilicet 3/16, remanebit 1/2 1 pro linea .ct.; 
+cui si addiderimus lineam .cg., que est .9., habebunt utique 1/2 10 pro linea .gt., ut prediximus. Ostendam rursus per numerum, si in eodem trigono protraxerimus lineas .ao. et .bp. 
+transeuntes per .d. punctum, portionem .gp. minorem esse medietate sui lateris, et .go. maiorem. Quoniam trigono .aog. protracta est recta .de. equidistans recte .og., 
+erit sicut .ae. ad .ag., ita .de. ad .og.; ergo est sicut .3. ad .4., ita .de., scilicet 9/16 6. ad .og.; 
+quare si multiplicauerimus .4. per 9/16 6., et summam diuiserimus per .3., uenient 3/4 8 pro linea .go. Rursus quia in trigono .pbg. protracta est recta .de. equidistans recte .bg., 
+erit sicut .bg. ad .de., ita .gp. ad .pe.: unde erunt sicut superhabundantia .bg. super .de., ita .ge. ad .ep.; ergo est sicut 7/16 7 ad 9/16 6, 
+hoc est sicut .119. est ad .105., uel sicut .17. ad .15., ita .ge., scilicet 3/4 3 ad .ep.; quare si multiplicauerimus .15 per 3/4 3; 
+et diuiserimus per .17., uenient 21/68 3 pro linea .ep.; quare tota .gp. erunt minus 1/2 7., que sunt medietas totius linee .ga. 
+Et notandum, quod semper per subtendentem angulum contentum ab inequalibus sectionibus potest transire linea diuidens triangulum in duo equa; et aliquando poterit linea transiens per punctum datum 
+subtendenti angulo contento a maioribus sectionibus, que etiam diuidet triangulum in duo equa; et nunquam transibit recta per datum punctum, qui diuidat triangulum in duas equas partes, 
+que subtendat angulum contentum a minoribus sectionibus.
+
+Diuisum est ergo trigonum .abg. in duas equas partes a linea .it. transeunte per punctum datum .t., 
+et est una ipsarum portionum quadrilaterum .abti.; et alia est trigonum .itg.; quod oportebat facere.
+
+.. rubric:: *Demonstratio quomodo diuiditur trigonum in duo equa per lineam egredientem a puncto dato extra ipsum.*
+
+**SI** trigonum .abg. per lineam egredientem a puncto dato .d. extra ipsum in duas equas partes diuidere uis, lineam .ad. secans latus .bg. super .e. protrahe; 
+siquidem si recta .be. equalis est recte .eg., factum utique erit propositum; quia .abe. et .aeg. super equas bases sunt, et sub eadem altitudine; unde trigonum .abe. trigono .aeg. iacet equale. 
+Sed non sit .be. equalis recte .eg., erit utique una earum maior; sitque recta .be. maior; a puncto quidem .d. recta protrahatur .zd. equidistans recte .be.; et

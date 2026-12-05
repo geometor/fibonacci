@@ -1,0 +1,39 @@
+:folio: 0141
+:page: 134
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0141.g1.svg
+   :alt: Geometric diagram on folio 0141 (figure 1)
+
+.. picture:: 0141.g2.svg
+   :alt: Geometric diagram on folio 0141 (figure 2)
+
+ut si ab angulo .b. hoc facere uolueris. Signabis punctum .n. ad quem prouenit ab angulo .d. diuisio supradicta; et pones superficiem .bg. in .gc. equalem superficiei .dg. in .gn.;
+et copulabis rectam .bc.; uel dyametro protracto ex .b. in .d. equidistantem rectam protrahe ex .n. in .c., et copulabitur .bc., ut diximus.
+Similiter faciamus si ab angulo .g. operari uolumus, scilicet intelligam punctum .l., ad quem prouenit diuisio supradicta, ab angulo .a.; et ponam superficiem .gb. in .bf.
+equalem superficiei .ab. in .bl.; uel dyametro protracto ex .a. in .g. ponam equidistantem ex .l. in .f., et copulabo .gf., que diuidet quadrilaterum .abgd. in proportione data;
+quia erit sicut .ez. ad .zi., ita trigonum .fbg. ad quadrilaterum .afgd., nec non et triangulus .bgc. ad quadrilaterum .abcd. erit sicut .ez. ad .zi.;
+que probabuntur per ea que dicta sunt; nec non et diuidemus ipsum quadrilaterum ab omni puncto dato super aliquod laterum ipsius, et etiam ab omni puncto dato infra, uel extra.
+
+.. rubric:: *Incipit de diuisione quadrilaterorum in plures partes.*
+
+**SI** uero aliquod caput ascisum in tres partes equales a rectis equidistantibus sue basi diuidere uis, ut quadrilaterum .abgd., cuius latera .ad. et .bg. sint equidistantia,
+reliqua uero latera .ab. et .dg. a punctis .a.d. producam, donec concurrant in puncto .e.; et adiaceat recta .zti.;
+et sit proportio .zi. ad .it. sicut proportio quadrati linee .eb. ad quadratum .ae.; et diuidam .tz. in tres equas sectiones, que sint .tk. kl. lz.,
+et ponam quadratum linee .em. ad quadratum linee .eb. sicut .ki. ad .zi. Rursus ponam quadratum linee .en. ad quadratum linee .eb. sicut .li. ad .zi.,
+et per puncta .m.n. equidistantes basi .bg. producam rectas .mo. np.. Dico, quadrilaterum .ag. diuisum esse in tria equa, que sunt quadrilatera .ao. mp. ng.; quod sic probatur.
+Est enim, ut diximus, sicut quadratum linee .be. ad quadratum linee .ae., ita trigonum .ebg. ad trigonum .ead.; quare erit sicut .zi. ad .it., ita trigonum .ebg. ad trigonum .ead.
+Item quia est sicut .zi. ad .ik., ita quadratum linee .be. ad quadratum linee .me. Sed sicut quadratum linee .be. ad quadratum linee .me., ita trigonum .ebg. ad trigonum .emo.;
+ergo sicut .zi. ad .ik., ita trigonum .ebg. ad trigonum .emo. Erit etiam sicut .zi. ad .il., ita trigonum .ebg. ad trigonum .enp.:
+disiunctim erit sicut .it. ad .tk., ita trigonum .ead. ad quadrilaterum .ao.; erit etiam sicut .tk. ad .kl., ita quadrilaterum .ao. ad quadrilaterum .mp.; est enim .tk. equalis .kl.;
+quare et .ao. quadrilaterum quadrilatero .mp. est equale. Rursus erit sicut .kl. ad .lz., ita quadrilaterum .mp. ad quadrilaterum .ng.: est enim .kl. equalis .lz.;
+et .pm. quadrilaterum equale erit quadrilatero .ng.: equalia ergo sunt sibi inuicem quadrilatera .ao. mp. ng., ut prediximus; et ut hec operentur cum numeris;
+.ad. sit .6., et .bg. 15., et .ab. .12., et .dg. .15.; et sit rectus angulus qui ad .b.; quare tota .eb. erit .20.,
+cuius quadratum ad quadratum linee .ea. est sicut 25. ad .4.: ponam .zi. 25., et .ti. 4., remanet .zt. 21.;
+quibus in tres equas partes diuisis, erunt in una quaque partium .tk. kl. lz. 7; quare .ik. est .11.: multiplicabo ergo .11. per .400; et diuidam per .25.;
+uel uigesimam quinctam partem quadrati linee .eb., que est .16., extendam per .11., uenient .176 pro quadrato linee .em. Rursus extendam .il., scilicet .18. per 16, que sunt 1/25 quadrati linee .eb.,
+uenient .288. pro quadrato linee .en.: ergo .am. est radix de .176., minus .8., cum .ea. sit .8.; et linea .mn. est radix de .288., minus radice de .176.:
+linea uero .nb. est .20, minus radice de .288.:

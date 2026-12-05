@@ -1,0 +1,28 @@
+:folio: 0008
+:page: 1
+:unit: cap_01
+:kind: body
+:language: la
+:status: ok
+
+.. _cap-01-prologue-la:
+
+Prologus ad Michaelem Scotum
+----------------------------
+
+*Versio Anglica*: :ref:`Prologue to Michael Scot (pp. 1–2) <cap-01-prologue-en>` · *Commentarius*: :ref:`Notae de Michaele Scoto et Bugia <cap-01-s1-notes>`
+
+.. enunciation::
+
+   Incipit liber Abaci Compositus a :person:`leonardo <fibonacci>` filio Bonacij Pisano In Anno :math:`M.^\circ\ cc.^\circ\ ij.^\circ`
+
+Scripsistis mihi domine mi :person:`magister Michael Scotte <michael-scot>`, summe philosophe, ut librum de numero, quem dudum composui, uobis transcriberem: unde uestrae obsecundans postulationi, ipsum subtiliori perscrutans indagine ad uestrum honorem et aliorum multorum utilitatem correxi. In cuius correctione quedam necessaria addidj, et quedam superflua resecaui.
+In quo plenam numerorum doctrinam edidj, iuxta modum indorum, quem modum in ipsa scientia prestantiorem elegi. Et que arismetrica et geometria (*sic*) scientia sunt connexe, et suffragatorie sibi ad inuicem, non potest de numero plena tradi doctrina, nisi intersecantur geometrica quedam, uel ad geometriam spectantia, que hic tantum iuxta modum numerj operantur;
+qui modus est sumptus ex multis probationibus et demonstrationibus, que figuris geometricis fiunt. Verum in alio libro, quem de practica Geometrie composui, ea que ad Geometriam pertinent et alia plura copiosis explicaui, singula subiectis approbationibus geometricis demonstrando. Sane hic liber magis ad theoricam spectat quam ad praticam.
+Vnde qui per eum huius scientie practicam bene scire uoluerint, oportet eos continue usu et exercitio diuturno in eius praticis perstudere: quod scientia per practicam uersa in habitum, memoria et intellectus adeo concordent cum manibus et figuris, quod quasi uno impulsu et anelitu in uno et eodem instanti circa idem per omnia naturaliter consonent:
+et tunc cum fuerit discipulus habitudinem consecutus, gradatim poterit ad perfectionem huius facile peruenire. Et ut facilior pateret doctrina, hunc librum per .xv. distinxi capitula: ut quicquid de his lector uoluerit, possit leuius inuenire. Porro si in hoc opere reperitur insufficientia uel defectus, illud emendationi uestre subicio.
+
+Cum genitor meus a patria publicus scriba in duana :term:`bugee <Bugia>` pro pisanis mercatoribus ad eam confluentibus constitutus preesset, me in pueritia mea ad se uenire faciens, inspecta utilitate et commoditate futura, ibi me studio abbaci per aliquot dies stare uoluit et doceri.
+Vbi ex mirabili magisterio in arte per nouem figuras indorum introductus, scientia artis in tantum mihi pre ceteris placuit, et intellexi ad illam, quod quicquid studebatur ex ea apud egyptum, syriam, greciam, siciliam et prouinciam cum suis uariis modis, ad que loca negotiationis tam postea peragraui per multum studium et disputationis didici conflictum.
+Sed hoc totum etiam et algorismum atque arcus pictagore quasi errorem computaui respectu modi indorum. Quare amplectens strictius ipsum modum indorum, et attentius studens in eo, ex proprio sensu quedam addens, et quedam etiam ex subtilitatibus :person:`euclidis <euclid>` geometrice artis apponens, summam huius libri, quam intelligibilius potui, in .xv. capitulis distinctam componere laboraui,
+fere omnia que inserui, certa probatione ostendens, ut extra, perfecto pre ceteris modo, hanc scientiam appetentes instruantur, et gens latina de cetero, sicut hactenus, absque illa minime inueniatur. Si quid forte minus aut plus iusto uel necessario intermisi, mihi deprecor indulgeatur; cum nemo sit qui uitio careat, et in omnibus undique sit circumspectus.

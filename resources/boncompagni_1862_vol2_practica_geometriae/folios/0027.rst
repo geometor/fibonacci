@@ -1,0 +1,26 @@
+:folio: 0027
+:page: 20
+:unit: dist_02
+:kind: body
+:language: la
+:status: ok
+
+6.; que cum copulata fuerint cum .0., quod est in primo gradu, faciunt .60.; 
+de quibus .60. cum extracta fuerit multiplicatio de .0. in se ipso, remanebunt .60., que sunt duplum de 30, scilicet de radice inuenta. 
+Si autem uolueris scire radicem numeri quatuor figurarum, inuenias primum radicem duarum figurarum ultimarum; et superfluum copulabis cum remanentibus duabus figuris, et operabis secundum hoc quod diximus in tribus figuris: 
+ad cuius rei euidentiam sint .1234.; quibus uolumus radicem inuenire: pone sub .3. radicem ultimarum figurarum, scilicet de .12.; que radix est .3., et remanentia .3. pones super .2. de .12.; et copulabis ipsa .3. cum sequentibus figuris, erunt .334.; 
+et duplicabis radicem inuentam, erunt .6.; que pones sub .3., scilicet sub radice inuenta: et considera, quot sunt multiplicationes, que multiplicande sunt secundum hoc quod dictum est superius; 
+et quot sunt figure in numero, de quo debemus extrahere ipsas multiplicationes: sunt enim multiplicationes due, quarum una est multiplicatio ponende figure per duplum radicis inuente, scilicet per .6.; alia multiplicatio est ipsius ponende figure in se ipsam: 
+has quidem duas multiplicationes debemus extrahere de .334., et finire ultimam multiplicationem sub figura primi gradus. Ideo primam multiplicationem oportet extrahere de copulatione duarum figurarum ultimarum, scilicet de .33.; 
+et ex copulatione superflui, et quaternarij, qui est in primo gradu, extrahes aliam. Quare pones .5. sub primo gradu; quia diuisis .33 per .6., reddunt .5.; 
+et multiplicetur .5. per .6., et extrahatur ipsa multiplicatio, scilicet 30 de 33, et remanebunt .3. in secundo gradu: que .3. copula cum .4. primi gradus, faciunt .34.; de quibus extrahe multiplicationem de .5. in se ipsum, remanent .9.; 
+et sic habes 35 pro radice de 1234, et remanent .9. Rursus si uolueris inuenire radicem de .6142. Inuenias radicem de .61., quem (sic) est .7., et remanent .12.: pone .7. sub .4., et 12 pone super .61.; 
+et duplicabis .7. inuenta, erunt .14.; pones .4. sub .7., et 1 post ipsum septenarium; et intelligas copulationem remanentium .12. cum .42.; que copulatio facit .1242., in quo numero sunt .4. figure, 
+ex quibus sunt extrahende tres multiplicationes. Quarum prima est ponende figure per positum unum, et alia per .4., que sunt ante ipsum .1., et alia per se ipsam: quas tres multiplicationes debemus gradatim extrahere de .4. dictis figuris, 
+ita ut ultima multiplicatio cadat in primo gradu. Et quoniam numerus figurarum excedit numerum multiplicationum in una figura, pro ipsa una figura oportet copulare ultimam figuram de 1242. cum sequente, erunt .12.; 
+de quo .12. extrahe primam multiplicationem; et deinceps cadet secunda multiplicatio sub secundo gradu, et ultima sub primo: quare pones .8. ante posita .7.; et multiplicabis .8. per .1. predictum, et extrahes de .12., 
+remanebunt tibi .4.: que copulabis cum sequentibus .4., que sunt in secundo gradu, erunt .44.; de quibus extrahe multiplicationem de .8. in .4.; que .4. sunt sub .7., remanent .12., que pone super .44.; 
+et copulabis ipsa cum .2. primi gradus, erunt .122. : de quibus extrahes 64., scilicet multiplicationem de .8. in se, remanent .58.; et sic habes .78. pro radice de .6142., et remanent .58. 
+Verum si radicem de .8172. reperire uolueris, radicem de 81., scilicet .9., pone sub .7.; et de duplo ipsius .9 pone .8 sub .9., et .1. post ipsum uersus sinistram; 
+in quibus .1. et 8 oportet multiplicare ponendam figuram singulariter, et de inceps ipsam figuram in se ipsam; et sic sunt tres multiplicationes, que sunt extrahende gradatim de 72., que remanent de .81. post inuentionem radicis de .81.: 
+unde euidenter cognoscimus, nullam post se cadere preter .0., cum deficiat gradus, unde possit extrahi prima multiplicatio; quia si prima multiplicatio extrahatur de .7., oportet

@@ -1,0 +1,33 @@
+:folio: 0120
+:page: 113
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0120.g1.svg
+   :alt: Geometric diagram on folio 0120 (figure 1)
+
+.. picture:: 0120.g2.svg
+   :alt: Geometric diagram on folio 0120 (figure 2)
+
+et erunt trigona .azi. et .gzb. sibi inuicem similia; quare est sicut recta .az. ad .zg., ita .iz. ad .zb., et .ia. ad .bg. equalis est enim .az. ex .zg.; 
+equales ergo erunt .zi. ex .zb., et .ia. ex .bg. Rursus quia similia sunt trigona .adi. et .bde., est sicut .ia. ad .be., ita .ad. ad .de., et .id. ad .db. 
+Sed .ia. recte equalis est recta .bg.; quare est sicut .bg. ad .be., ita recta .ad. ad .de., et .id. ad .db.: dupla est enim .bg. ex .be.; 
+quare dupla est .ad. ex .de., et .id. ex .db.: et quoniam equalis est .iz. ex .zb., comuniter si adiungatur recta .zd., erit tota recta .id. equalis duabus .bz. et .zd. 
+Sed .id. ostensa est dupla ex .db.; quare due recte .bz. et .zd. duple sunt recte .bd.: comuniter si auferatur recta .db., remanebit recta .bd. equalis duplo recte .dz.; quare .bd. ex .dz. est dupla: 
+ostensa est enim rectam .ad. duplam esse ex .de.; ergo est sicut .ad. ad .de., ita .bd. ad .dz.; quod oportebat ostendere. Et si ab angulo .g. per punctum .d. transeat linea .gt. 
+Dico quod latus .ab. diuisum est in duo equa super punctum .t.: protraham quidem rectam .gt. extra triangulum .abg., donec concurrit super punctum .k. linee .ik., 
+et erunt trigona .adk. et et (sic) .edg. sibi inuicem similia; quare est sicut .ad. ad .de., ita .ak. ad .ge.: sed .ad. ex .de. est dupla; 
+quare recta .ak. est dupla recte .ge., cui etiam dupla est recta .bg., cum equalis sit .be. ex .eg.: que uero eidem dupla sunt, et sibi inuicem sunt equalia; 
+quare equalis est recta .ak. recte .bg. Rursus quia similia sunt trigona .atk. et .btg., est sicut .ak. ad .bg., ita .at. ad .tb.; 
+est enim .ak. equalis recte .bg., et .at. quidem equalis est recte .tb.: diuisum est ergo latus .ab. in duo equa a linea .gt.; quod oportebat ostendere.
+
+**ET** quia in trigono .abg. ab angulis .abg. et .agb. due recte concurrunt super dimidium laterum subtendentium ipsos, que sunt recte .bz. et .gt. se inuicem secantes super punctum .d., 
+erit proportio sectionum ipsarum, una uidelicet est sicut .bd. ad .dz., ita .gd. ad .dt. Dico Rursus quod si a reliquo angulo super dimidium lateris subtendentis ipsum recta trahatur, 
+transibit per punctum sectionum reliquarum duarum linearum a reliquis angulis descendentium super dimidium reliquarum basium. Verbi gratia: describatur rursus trigonum .abg.; 
+et super dimidium basium ipsius signentur puncta .t.ez.; et copulentur recte .ae. et .bz. sese inuicem secantes super punctum .d. 
+Dico siquidem si a puncto .g. in punctum .t. recta trahatur, per punctum .d. transibit: quod si ita non est, transibit recta ex .g. in .t. super lineam .bz. inter puncta .bd., 
+uel inter puncta .dz.: transeat primum super rectam .bd. per punctum .f.; et quoniam due recte .bz. et .gt. ab angulis .abg. et .bga. 
+descendunt super dimidium laterum .ab. et .ag. sese inuicem secantes super punctum .f., erit .bf. dupla ex .fz.: sed .ad. ex .dz. est dupla; 
+ergo est sicut .bf. ad .fz., ita .bd. ad .dz.: permutatim ergo est sicut .bf. minor ad .bd. maiorem, ita .bd. maior ad .dz. minorem;

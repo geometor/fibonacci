@@ -1,0 +1,31 @@
+:folio: 0086
+:page: 79
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+multiplicatio enim catheti .ae. in dimidium .ec. reddit aream trigoni .aec. Quare multiplicatio linee .ae. in totam .ec. reddit embadum duorum trigonorum .aec. et .bfd., que multiplicatio est .60.;
+qua addita cum 96., scilicet cum embado quadrilateri .aefb., reddit .156., ut prediximus pro area quadrilateri .abcd. Nam si dyametrum .da. uel .cb. inuenire uolueris,
+potentiam linee .de. uel .cf., scilicet .169. cum potentia catheti .ae. uel .bf., scilicet cum .144. adde, erunt 313.; cuius radix est longitudo dyametri .da. uel .bc.
+Et si punctus in quo se intersecant dyametri habere uis, adde caput cum base, erunt .26.; que in se multiplica, erunt 676. Item caput .ab. in se multiplica, erunt .64.;
+et basis in se, erunt 324.: multiplica ergo .64. per quadratum unius dyametrorum, scilicet per 313, et diuide summam per 676.; uel quartum de 64, scilicet .16,
+multiplica per 313, et diuide per quartum de 676., hoc est per 169., exibunt 3/13 8/13 29.; quorum radix est linea .ag. uel .bg.
+Similiter multiplica quartum de 324., scilicet 81. per 313; et diuide summam per quartum de 676., scilicet per .169., et habebis quadratum linee .gc. uel .gd.
+Et nota, quia ideo accepimus quadrata predictarum linearum, quia 313, scilicet quadratum unius dyametrorum non habet radicem. Nam si dyameter rationabilis esset, multiplicauissemus eum per 8 et per 18,
+et diuisissemus summam eorum per 26; et sic haberemus abscissiones dyametrorum; que omnia uolumus geometrice demonstrare. Quoniam recta .ab. equidistans est linee .cd.
+Simile est ergo trigonum .agb. trigono .dgc.; et est angulus .abg. angulo .gcd. equalis; et angulus .bag. angulo .gdc. Quare est sicut .ab. ad .bg., ita .dc. ad .cg.;
+et permutatim est sicut .ab. ad .cd., ita .bg. ad .gc. Similiter est iterum sicut .ab. ad .cd., ita .ag. ad .gd. Est enim ab ex cd 4/9.;
+quare .bg. ex .gc., uel .ag ex gd. sunt similiter 4/9. Et quoniam disiuncte proportionales sunt, et coniuncte proportionales erunt: est ergo sicut .ab. ad se et ad .cd.,
+hoc sicut 8 est ad .26.; uel 4 ad 13., qui minimi sunt eandem proportionem habentes, ita .bg. est ad totam .bc., et .ag. ad totam .ad.;
+ergo .bg. est ex .bc. 4/13., et .ag. ex .ad. similiter est 4/13. Quare si ratiocinata ex dyametro .bc. acciperemus 4/13., haberemus lineam .bg. uel .ag.
+Reliquum uero .gc. uel .gd. esset 9/13. ex toto dyametro. Sed quia quadratum dyametri, scilicet de .313., radicem non habet, accepimus quadrata de 4. et de 13, scilicet 16 et 169;
+et multiplicauimus 16 per 313, et diuisimus per 169.; quia cum est sicut .ab. ad se et ad .cd., ita .bg. ad .bc.; erit itaque sicut quadratum linee .ab.
+ad quadratum summe iunctionis linearum .ab. et .cd., scilicet sicut 64. est ad 676, uel sicut quartum de 64. est ad quartum de 676., scilicet 16. ad 169,
+ita quadratum linee .bg. est ad quadratum dyametri .bc., scilicet ad 313.; et in eadem proportione est quadratum linee .gc ad quadratum linee .ad. Quare recta .ag. equalis est recte .bg.;
+habent enim eandem proportionem ad equalia: et quoniam cum de equalibus equalia tolluntur, que remanent sibi inuicem equalia sunt. Equalis est ergo recta .gc. recte .gd.;
+et habent proportionem ad totum dyametrum, scilicet ad radicem de .313., sicut .cd. habet ad se et ad .ab. rectam. Que proportio est sicut .9. ad 13.
+Quare proportio quadrati linee .gc. uel .gd. est ad 313., scilicet ad quadratum dyametri, sicut quadratum de .9. est ad quadratum de 13, scilicet sicut .81. est ad 169.
+Quare multiplicauimus superius 81 per 313, et diuisimus per 169, et habuimus quadratum linee .gc. uel .gd.; que oportebat ostendere.
+
+NAM si linea .ca et .db. in partes .ab. protrahantur, donec ad punctum .h.

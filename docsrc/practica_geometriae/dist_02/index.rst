@@ -1,7 +1,11 @@
 :title: DISTINCTIO II — ON THE FINDING OF ROOTS
 :layout: book
+:canonical_id: Distinctio II
+:breadcrumb_title: Distinctio II
 :order: 2
 :folio: boncompagni_1862_vol2_practica_geometriae:0025
+:folios: pg:0025, pg:0026, pg:0027, pg:0028, pg:0029, pg:0030, pg:0031, pg:0032, pg:0033, pg:0034, pg:0035, pg:0036, pg:0037
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Second Distinction: here begins the chapter on finding square roots, both in integers and in fractions.
 
 .. _dist-02-en:
@@ -18,9 +22,6 @@ DISTINCTIO II — ON THE FINDING OF ROOTS
 
 .. _dist-02-roots-en:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0025
-   :page: 18
-
 Second Distinction — On the Finding of Roots
 --------------------------------------------
 
@@ -33,12 +34,7 @@ Second Distinction — On the Finding of Roots
 **When** we wish to measure fields by geometrical rules, it is necessary for us in certain measurements to find the roots of numbers. Wherefore I have taken care to demonstrate presently how the roots of numbers are found, so far as seems sufficient for this work. 
 For the root of a number is the side of some square; because when a side is multiplied into itself, the area (:term:`embadum`) of that square is completed: wherefore the sum of the multiplication of the side is rightly called a square, since it contains in itself a square surface.
 
-And it is to be noted that one figure is the root of numbers of one figure and of two; two
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0026
-   :page: 19
-
-figures are the root of three and four; three figures are the root of five figures and six; four figures are the root of seven figures and eight, and so forth. 
+And it is to be noted that one figure is the root of numbers of one figure and of two; two figures are the root of three and four; three figures are the root of five figures and six; four figures are the root of seven figures and eight, and so forth. 
 Now the roots of square numbers of one figure and of two must be known by heart, so that we may proceed more subtly with them in finding the roots of many figures. For 1 is the root of 1, because once one makes one; and 2 is the root of 4, and 3 of 9, 
 and 4 of 16, and 5 of 25, and 6 of 36, and 7 of 49, and 8 of 64, and 9 of 81, and 10 of 100. But the remaining numbers, which lie below these square numbers, have no root. 
 Yet we can subtly approximate their root with fractions as closely as is necessary in several ways; which will be demonstrated in its proper place. And when you wish to find the whole root of any number of three figures, find first the root of the last figure; and set it under the second place, 
@@ -54,12 +50,7 @@ and from the remaining 10 set 0 above 6, and 1 above 4; and join that 10 with th
 
 Again, if you wish to find the root of 960, set the root of 9, namely 3, under 6; and double this 3, making 6, which you will set under that 3; by which 6 it is necessary to multiply some figure, which is to be set before 3; and subtract that multiplication from the upper 6, 
 and let a figure remain from it such that, when joined with 0, you may also subtract the multiplication of that figure into itself, and there may not remain beyond double the root found; and that figure will be 0: 
-which 0, when multiplied by 6, which was double 3, and that multiplication subtracted from 6, there will remain the same
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0027
-   :page: 20
-
-6; which when joined with 0, which is in the first place, makes 60; 
+which 0, when multiplied by 6, which was double 3, and that multiplication subtracted from 6, there will remain the same 6; which when joined with 0, which is in the first place, makes 60; 
 from which 60, when the multiplication of 0 into itself has been subtracted, there will remain 60, which is double 30, namely the root found. And if you wish to know the root of a number of four figures, find first the root of the last two figures; and you will join the excess with the remaining two figures, 
 and you will work according to what we said in three figures: for the demonstration of which let there be 1234, of which we wish to find the root: set under 3 the root of the last figures, namely of 12, which root is 3, and the remaining 3 you will set above the 2 of 12; 
 and you will join that 3 with the following figures, making 334; and you will double the root found, making 6; which set under 3, namely under the root found: and consider how many multiplications there are that must be multiplied according to what was said above, and how many figures are in the number 
@@ -74,12 +65,7 @@ wherefore set 8 before the placed 7; and you will multiply 8 by the aforesaid 1,
 12 remains, which set above 44; and you will join it with the 2 of the first place, making 122: from which you will subtract 64, namely the multiplication of 8 into itself, and 58 remains; and thus you have 78 for the root of 6142, and 58 remains. 
 But if you wish to find the root of 8172, set the root of 81, namely 9, under 7; and from double that 9 set 8 under 9, and 1 behind it toward the left; into which 1 and 8 it is necessary to multiply the figure to be placed singly, and thereafter that figure into itself; 
 and thus there are three multiplications which are to be subtracted step by step from 72, which remain from 81 after the finding of the root of 81: whence we clearly know that nothing falls after it except 0, since a place is wanting from which the first multiplication could be subtracted; 
-because if the first multiplication be subtracted from 7, it is necessary
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0028
-   :page: 21
-
-to subtract the second from 2; and thus we have nothing from which we might subtract the third multiplication. Or otherwise, since the first place multiplies whatever place it multiplies into that same place, therefore the figure to be placed, 
+because if the first multiplication be subtracted from 7, it is necessary to subtract the second from 2; and thus we have nothing from which we might subtract the third multiplication. Or otherwise, since the first place multiplies whatever place it multiplies into that same place, therefore the figure to be placed, 
 which falls in the first place, being multiplied into the third place, namely into 1, makes a third place; which place is not at all in 72: therefore the root of 8 thousand and 172 is 90, and 72 remains. And if you wish to find a root for some number of five figures, 
 you will find by the preceding teaching the root for the last three figures: and if anything remains over from it, you will set that excess above that place, or above those places from which it remained; and you will join that excess with the two remaining figures; and you will set double the root found under that root, 
 like place under like place; and by the preceding knowledge you will take care to set another figure under the first place; because the first figure in the root of five figures falls under the third place, since three figures are the root of numbers of five figures. For example: we wish to find the root of 12345. 
@@ -93,12 +79,7 @@ which divided by 7 leaves 1; adding which to the check of 24, which is 3, makes 
 you will find the root of 987, which is 31, and 26 remains: set 3 under 7, and 1 under 6; set the remaining 26 above 87, namely 2 above 8, and 6 above 7; and you will join 26 with the other two figures, making 2665; and you will double 31, and you will have 6 under 3, and 2 under 1: 
 and because four figures remain in the number, which we ought step by step to cancel by three multiplications that ought to be made with the figure to be set before 31; of which one will be by 6, and another by 2, and another by itself; therefore it is necessary that we take the first multiplication from 26: 
 wherefore you will divide 26 by 6, which is double the 3 found in the root and placed under 3, and 4 will come out; and therefore 4 is to be set before 31; we shall set 4 before 31, since it can be done; and you will multiply that 4 by 6, and subtract from 26, 
-and set the remaining 2 above 6; and join it with 6, which is in the second place, making 26: from which number you will subtract the multiplication of 4 into 2,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0029
-   :page: 22
-
-which is placed under 1, and 18 remains, namely 1 above 2, and 8 above 9: 
+and set the remaining 2 above 6; and join it with 6, which is in the second place, making 26: from which number you will subtract the multiplication of 4 into 2, which is placed under 1, and 18 remains, namely 1 above 2, and 8 above 9: 
 and you will join that 18 with the 5 of the first place, making 185; from which you will subtract the multiplication of 4 into itself, and 169 remains; and thus you have 314 for the root of 98765, and 169 remains. And if you wish to find a root for some number of six figures, 
 find first the root for the four last figures; and the remainder that stays over, you will join with the two following figures; and thereafter you will work as above. For example: we wish to find the root of 123456. Find first the root of 1234, which is 35, and 9 remains; and set 35 under 45; 
 and set the 9 that remains under 4; and you will join that 9 with 56, making 956; and you will double the 35 found, making 70; of which set 0 under 5, and 7 under 3; and since the figures that remain are three, and the multiplications are three, 
@@ -112,12 +93,7 @@ from which subtracting the multiplication of 3 into 8 of 198, there remain 161 a
 Likewise, if you wish to find the root of some number of seven figures: find first the root for the five last figures; and the remainder, if there be any, join with the remaining two figures; and you will work as above. For example: we wish to find the root of 9876543; 
 and since the root of seven figures is four figures, it is necessary to set the first figure of the root under the fourth place, and the following figure under the third, and the other under the second: which three figures you will find by finding the root of the five last figures, namely of 98765; 
 whose root is 314, and 169 remains above the fifth, and fourth, and third places: joining which 169 with the two remaining figures, namely with 43, makes 16943: then double the 314 found, and you will have 8 under 4, and 2 under 1, and 6 under 3: 
-by which three figures the figure to be placed must be multiplied step by step, and thereafter into itself; and thus there will be four multiplications, which we ought to subtract step by step from the five aforesaid figures, namely
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0030
-   :page: 23
-
-from 16; wherefore you will divide 16 by 6, 
+by which three figures the figure to be placed must be multiplied step by step, and thereafter into itself; and thus there will be four multiplications, which we ought to subtract step by step from the five aforesaid figures, namely from 16; wherefore you will divide 16 by 6, 
 which is first to be multiplied, and 2 will come out: wherefore set 2 in the first place of the root; and multiply it by 6 of 628, making 12; which you will subtract from 16, and 4 remains above 6; which you will join with 9, making 49: 
 from which you will subtract the multiplication of 2 into 2, and 45 remains above 49; which you will join with the 4 of the second place, making 454; from which you will subtract the multiplication of 2 into 8, and 438 remains, 
 namely 4 above the fourth place, and 3 above the third, and 8 above the second: and you will join 438 with the 3 of the first place, making 4383; from which you will subtract the multiplication of 2 into itself, and 4379 remains, which is less than double the root found; 
@@ -135,12 +111,7 @@ For example: we wish to find the root of 67 *perticae*; multiply 67 by 11664, ma
 therefore the root of 67 *perticae* is 884 *unciae* and :math:`\frac{1}{55}`; which *unciae*, divided by 18, give 49 *pedes*, and 2 *unciae* and :math:`\frac{1}{55}` remain: which 49 *pedes*, divided by 6, give 8 *perticae*, and 1 *pes* remains: therefore the root of 67 *perticae* is 8 *perticae*, and 1 *pes*, and 2 *unciae*, and :math:`\frac{1}{55}`; 
 and so take care to do in all similar cases. And if you wish to find the root for a number of degrees: multiply the seconds of one degree, namely 3600, into themselves, making 12960000; by which number multiply the degrees for which you desire to find the root; and find the root of the sum of the multiplication; 
 and divide the excess by double the root found, and you will have the seconds that are in the root sought: which seconds, divided into 60, will give minutes: which minutes, divided into 60, will give degrees; 
-and thus you will have degrees, and minutes, and seconds, and parts of one second, that are
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0031
-   :page: 24
-
-in the root of any degrees whatsoever. 
+and thus you will have degrees, and minutes, and seconds, and parts of one second, that are in the root of any degrees whatsoever. 
 And if you desire to find step by step first the *perticae*, then the *pedes*, after this the *unciae*, and lastly the parts of an *uncia*, that are in the root of any *perticae* whatsoever: find first the root of the *perticae*, as has been said: then from the *perticae* that remain, 
 make half-*soldi*, namely *pedes*; and divide them by double the *perticae* found in the root, and you will have *pedes*; and from what remains, make *denarii*; from which subtract the multiplication of the *pedes* found into themselves; and the remainder you will triple, namely make *unciae* therefrom; 
 which you will divide again by double the *perticae* and *pedes* found in the root, and you will have *perticae*, and *pedes*, and *unciae*, and parts of an *uncia*, that are in the root of any *perticae* whatsoever. 
@@ -158,27 +129,16 @@ which divide by 70, and 13 *unciae* and :math:`\frac{7}{8}` will come out; and n
 because doing thus, you will be able to deviate very little; and thus, according to this manner, you can subtly find the root for any number of *perticae*, or of *perticae* and *pedes*, and also of *perticae*, and *pedes*, and *unciae*.
 
 Indeed, concerning the finding of fractions of degrees in minutes and seconds, in our book of the abacus we have shown clearly enough; truly indeed the roots of numbers which are not square can be had in lines, but in numbers not at all. 
-For the manner of finding roots in lines is that you draw a line of that quantity, or number, whose root
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0032
-   :page: 25
-
-.. picture:: 0032.g1.png
-   :alt: Archival folio 0032 g1
+For the manner of finding roots in lines is that you draw a line of that quantity, or number, whose root you desire to have, and add upon it a line of one unit, and fix the center in the middle of that line, and with the interval of half the line draw a circle; 
+and from the point which is between the unit and the line, draw a line at right angles as far as the circle; and that line will be the true root of the number sought. For example: we wish to find the root of 67. 
+Let a certain straight line .ab. lie adjacent, which is 67; to which let the unit .ag. be added in a straight line, and the whole .gb. will be 68: and let .gb. be divided into two equal parts at the point .d.; and with interval .dg. or .db. let the circle .gebz. be described. 
+And let the line .ae. be drawn at right angles; I say that line .ae. is the true root of line .ab., namely of 67.
 
 .. picture:: 0032.g1.svg
    :alt: Circle gebz with diameter bg, center d, and perpendicular chord ez
 
-.. picture:: 0032.g2.png
-   :alt: Archival folio 0032 g2
-
 .. picture:: 0032.g2.svg
    :alt: Proportional segments a=20, e=600, b=30 and g, z, d
-
-you desire to have, and add upon it a line of one unit, and fix the center in the middle of that line, and with the interval of half the line draw a circle; 
-and from the point which is between the unit and the line, draw a line at right angles as far as the circle; and that line will be the true root of the number sought. For example: we wish to find the root of 67. 
-Let a certain straight line .ab. lie adjacent, which is 67; to which let the unit .ag. be added in a straight line, and the whole .gb. will be 68: and let .gb. be divided into two equal parts at the point .d.; and with interval .dg. or .db. let the circle .gebz. be described. 
-And let the line .ae. be drawn at right angles; I say that line .ae. is the true root of line .ab., namely of 67.
 
 Let the straight line .ea. be drawn in a straight line to the point .z.; and since straight line .ba. stands upon straight line .ez., 
 it makes two angles either right, or equal to two right angles. Right indeed is that which is under .bae., right also is that which is under .baz. And since the straight line .ag. drawn through the center cuts a certain straight line .ez. at right angles, it is necessary that it cut that straight line into equal parts. 
@@ -199,12 +159,6 @@ so is any multiple of the one to the same multiple of the other; and whatever pa
 and thereafter the quadruple, and the multiples that follow. Similarly, in what ratio 12 is to 24, in the same ratio is half of 12 to half of 24, and a third to a third, and so on: these things therefore being demonstrated, let us return to what was proposed. 
 Since the number .g. is the root of the number .a., namely of 20; therefore .g., multiplying itself, makes .a.; and .g. indeed multiplying .d. makes the number .z. Therefore as great a multiple as .a. is of .g., so great a multiple is .z. of .d.: wherefore as .g. is to .d., so .a. is to .z. 
 Again, since .d. is the root of .b., namely of 30; therefore when .d. multiplies itself, it makes .b. But .d. multiplying .g. makes .z. Therefore as great a multiple as .z. is of .g., so great a multiple is .b. of .d. Wherefore as .g. is to .d., so .z.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0033
-   :page: 26
-
-.. picture:: 0033.g1.png
-   :alt: Archival folio 0033 g1
 
 .. picture:: 0033.g1.svg
    :alt: Similar triangles adb and aeg with parallel db and eg (3, 4, 27, 48)
@@ -234,23 +188,11 @@ then the root of some rational number comes out. Whence let us show in two ways 
 which triple on account of 27 and 48, which are triple 9 and 16, making 147; whose root is the sum of the aforesaid joining. Which rule is proved by proportions of similar triangles in this manner: let straight lines .ab. and .bg. lie adjacent in a straight line; of which let .ab. be the root of 27, and .bg. of 48; 
 and from point .a., making an angle, let straight line .ad.de. be drawn; and let .ad. be 3, and let .de. be 4; and let .eg.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0034
-   :page: 27
-
-.. picture:: 0034.g1.png
-   :alt: Archival folio 0034 g1
-
 .. picture:: 0034.g1.svg
    :alt: Similar triangles adb and aeg
 
-.. picture:: 0034.g2.png
-   :alt: Archival folio 0034 g2
-
 .. picture:: 0034.g2.svg
    :alt: Line segment abg (27, 48)
-
-.. picture:: 0034.g3.png
-   :alt: Archival folio 0034 g3
 
 .. picture:: 0034.g3.svg
    :alt: Line segment bag
@@ -271,31 +213,17 @@ and the multiplication of line .ab. into .bg. rises to the root of the multiplic
 because 20 and 30 do not have among themselves the ratio as a square number to a square number; and this is known because the multiplication of 20 into 30 rises to a number not having a root. Therefore the sum of the joining of those roots does not rise to a number, nor to the root of a number. 
 For example: let straight line .ba. be the root of 20, and let straight line .ag. be the root of 30; the square of line .ba. with the square of line .ag. will be 50; and the multiplication of .ba. into .ag. rises to the root of 600; 
 wherefore double the multiplication of .ba. into .ag. rises to the root of four times 600, namely to the root of 2400: which since they have no root, we know that from the aforesaid joining we cannot have a number, or the root of a number; but we have for their joining the root of a number and of a root, 
-that is, the root of 50, and of the root of 2400. Whence, that we may have from it that which we can, let the root of 2400 be found as closely as possible, which is 49 minus :math:`\frac{1}{98}`; and let 50 be added to the aforesaid, making 99
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0035
-   :page: 28
-
-.. picture:: 0035.g1.png
-   :alt: Archival folio 0035 g1
+that is, the root of 50, and of the root of 2400. Whence, that we may have from it that which we can, let the root of 2400 be found as closely as possible, which is 49 minus :math:`\frac{1}{98}`; and let 50 be added to the aforesaid, making 99 minus :math:`\frac{1}{98}`; 
+of which you will find the root, and you will have what was proposed: or you will find the root of 20 and of 30 as closely as you can; and add them together, and you will likewise have what was proposed.
 
 .. picture:: 0035.g1.svg
    :alt: Triangle agb with parallel de to bg
 
-.. picture:: 0035.g2.png
-   :alt: Archival folio 0035 g2
-
 .. picture:: 0035.g2.svg
    :alt: Line segment agb
 
-.. picture:: 0035.g3.png
-   :alt: Archival folio 0035 g3
-
 .. picture:: 0035.g3.svg
    :alt: Line segment agb
-
-minus :math:`\frac{1}{98}`; 
-of which you will find the root, and you will have what was proposed: or you will find the root of 20 and of 30 as closely as you can; and add them together, and you will likewise have what was proposed.
 
 .. _dist-02-sub-en:
 
@@ -315,19 +243,11 @@ as has been found. Otherwise add 45 with 125, making 170; from which you will su
 from which let line .bg. be taken, which is the root of 45: I say that line .ga. is the root of 20. Since line .ab. is divided into two at point .g., the two squares of lines .ab. and .gb. will be equal to the square of .ag., and double the multiplication of .gb. into .ab.: 
 for the two squares of .ab. and .gb. are 170; to which the square of line .ag. and double the multiplication of .bg. into .ba. are equal. But .bg. into .ba. is the root of the multiplication of 45 into 125, namely 75; which 75 doubled makes 150; which subtracted from 170 leaves 20 for the square of line .ag.; 
 which it was necessary to show. And if you wish to subtract the root of 20 from the root of 30; since 20 and 30 are not in the ratio of square numbers: you will find the root of 20 and of 30 as closely as you can; and subtract the root of 20 from the root of 30; 
-and thus you will have the residue not fully, but nearly: or otherwise add 20 with 30, making 50; and multiply 20 by 30, making 600; from which take two roots, namely double its root, that is, the root of four times
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0036
-   :page: 29
-
-.. picture:: 0036.g1.png
-   :alt: Archival folio 0036 g1
+and thus you will have the residue not fully, but nearly: or otherwise add 20 with 30, making 50; and multiply 20 by 30, making 600; from which take two roots, namely double its root, that is, the root of four times 600, which is nearly 49 minus :math:`\frac{1}{98}`; 
+and subtract it from 50, and :math:`1\ \frac{1}{98}` remains; of which find the root, and you will have the sought residue, according to approximation.
 
 .. picture:: 0036.g1.svg
    :alt: Proportional segments a=40, g=15, b=600 and d, z, e
-
-600, which is nearly 49 minus :math:`\frac{1}{98}`; 
-and subtract it from 50, and :math:`1\ \frac{1}{98}` remains; of which find the root, and you will have the sought residue, according to approximation.
 
 .. _dist-02-div-en:
 
@@ -348,12 +268,7 @@ when 64 is divided by 16, 4 comes out; whose root, namely 2, comes out from the 
 And note that the same comes out from the division of the roots of all numbers having the same ratio that 16 has to 64: as if we wish to divide the root of 80 by the root of 20, 2 will likewise come out from the said division. If you desire to find a root for some fraction or fractions, 
 we shall demonstrate to you in two ways how to do this. The first way is that you take that part, or parts, from some large number; and whatever you shall have, multiply by that number; and find the root of the sum of the multiplication; and divide it by the aforesaid number; and thus you will have what was proposed. 
 For example: we wish to find the root of :math:`\frac{2}{3}`: take :math:`\frac{2}{3}` from some large number. And let that number be 60. For the larger the number you take, the nearer you will come to the true root: indeed :math:`\frac{2}{3}` of 60 is 40; which multiplied by 60 gives 2400; 
-whose root, which is 49, minus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0037
-   :page: 30
-
-:math:`\frac{1}{98}`, divide by 60, and you will have what was proposed. For if you desire to have this in *pedes* and *unciae*, take :math:`\frac{2}{3}` from the *unciae* of one *pertica*, namely from 108, and 72 will come out; which multiplied by 108 come to 7776; 
+whose root, which is 49, minus :math:`\frac{1}{98}`, divide by 60, and you will have what was proposed. For if you desire to have this in *pedes* and *unciae*, take :math:`\frac{2}{3}` from the *unciae* of one *pertica*, namely from 108, and 72 will come out; which multiplied by 108 come to 7776; 
 of which take the root, and it will be :math:`88\ \frac{2}{11}`; and so many *unciae* are in the root of :math:`\frac{2}{3}` of one *pertica*. Similarly, if you wish to have in minutes and seconds the root of :math:`\frac{4}{5}` of one degree, take :math:`\frac{4}{5}` from the seconds of one degree, namely from 3600, making 2880; 
 which multiply by 3600, making 10368000 fourths; whose root will give you the seconds that are in the root of :math:`\frac{4}{5}`.
 

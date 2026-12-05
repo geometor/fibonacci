@@ -1,0 +1,6 @@
+Folio 0031 (p. 25) — Philological & Structural Notes
+====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0031`` (printed page ``25``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 25; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope.

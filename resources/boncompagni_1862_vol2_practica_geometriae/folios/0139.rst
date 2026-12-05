@@ -1,0 +1,40 @@
+:folio: 0139
+:page: 132
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0139.g1.svg
+   :alt: Geometric diagram on folio 0139 (figure 1)
+
+.. picture:: 0139.g2.svg
+   :alt: Geometric diagram on folio 0139 (figure 2)
+
+.. picture:: 0139.g3.svg
+   :alt: Geometric diagram on folio 0139 (figure 3)
+
+et ponam quadratum linee .tl. ad quadratum linee .at. sicut .zi. ad .ez.; et sit quadratum linee .ht. ad quadratum linearum .bt. et .tl., sicut .ez. ad .ei.;
+et per puncta .l.h. equidistantes utrique rectarum .hg. et .ad. protraham rectas .lm. et .hk.
+Dico, quadrilaterum .ag. diuisum esse in proportione data numeri .ez. ad numerum .zi. a linea .hk.; quod sic probatur. Quoniam trigona .tlm. et .tad. similia sunt,
+erit sicut quadratum linee .tl. ad quadratum linee .ta., ita trigonum .tlm. ad trigonum .tad.: est enim sicut .zi. numerus ad numerum .ez., ita quadratum linee .tl. ad quadratum linee .ta.:
+per equale ergo erit sicut .zi. ad .ez., ita trigonum .tlm. ad trigonum .tad.: coniunctim ergo erit sicut .ei. ad .ez., ita trigona .tlm. et .ead. ad trigonum .tad.:
+permutatim ergo erit sicut .ez. ad .ei., ita trigonum .tad. ad trigona .tad. et .tlm.: est enim sicut .ez. ad .ei., ita quadratum linee .ht. ad quadrata linearum .bt. et .tl.
+Sed est sicut quadratum linee .ht. ad quadrata linearum .bt. et .tl., ita trigonum .thk. ad trigona .tbg. et .tlm.:
+per equale ergo erit sicut .ez. ad .ei., ita trigonum .thk. ad trigona .tbg. et .tlm. Sed trigono .thk. equalia sunt quadrilaterum .ak. et trigonum .tad.
+Similiter et trigonis .tbg. et .tlm. equalia sunt quadrilaterum .ag. et trigona .tad. et .tlm.: ergo est sicut .ez. ad .ei.,
+ita quadrilaterum .ak. cum trigono .tad. ad coniunctum ex quadrilatero .ag. et trigonis .tad. et .tlm.: ita fuit trigonum .tad. ad trigona .tad. et .tlm.
+Vnde proportio quadrilateri .ak. ad quadrilaterum .ag. est sicut .ez. ad .ei.: disiunctim et ergo erit sicut .ez. ad .ei., ita quadrilaterum .ak. ad quadrilaterum .hg.,
+ut oportet: quod etiam ostendamus cum numeris. Sit latus .ad. 6. et .ab. 12., et .bg. 15., et .dg. 15.; et sit rectus angulus qui ad .b.;
+quare productis .ba. et .gd. in .t., erit .at. 8., et .td. 10.: quare tota .tb. erit .20.; et sit proportio .ez. ad .ei., sicut .4. ad .3.;
+erit ergo quadratum recte .tb. 400., et quadratum linee .tl. erit .48.; quia .iz. ex .ze. est 3/4; unde tres quarte de .64., scilicet quadrati linee .ta. sunt .48.;
+quibus insimul iunctis erunt .448.; de quibus si acceperimus proportionem .ez. ad .ei., scilicet quatuor septimas, uenient .256. pro quadrato linee .th.: ergo .th. est .16:
+et quia recta .th. dupla est ex .ta., erit ergo .hk. ex .ad. similiter dupla; ergo .hk. est .12. Vnde si coniunxerimus .kh. cum .ad.,
+et coniunctum multiplicauerimus per dimidium catheti .ah., quod est .4., uenient 72. pro area quadrilateri .ak.: item multiplicato dimidio ex .bh., quod est .2.
+in coniunctum ex .bg. et .hk., scilicet in .27., uenient .54. pro area quadrilateri .hg.: est enim proportio de 72 ad 54. sicut .4. ad .3., que est proportio data ex .ez. ad .zi.
+Aliter prontius adiaceat .ms. ad .ls. sicut proportio quadrati linee .tb. ad quadratum linee .ta.; et diuidatur .ml. super .n., et sit .ln. ad .nm. proportio data;
+et accipiatur quadratum linee .th. ad quadratum linee .tb. sicut .ns. ad .sm.; et protrahatur .hk. equidistans basi .bg.: probatur rursus, quadrilaterum .ak. ad quadrilaterum .hg. esse sicut .ln. ad .nm.;
+quoniam est sicut quadratum linee .tb. ad quadratum linee .ta., ita trigonum .tbg. ad trigonum .tad.; et est proportio .ms. ad .ls. sicut quadratum linee .tb. ad quadratum linee .ta.:
+quare erit sicut .ms. ad .ls., ita trigonum .tbg. ad trigonum .tag. Rursus quia est sicut .ms. ad .sn., ita quadratum linee .tb. ad quadratum linee .th.:
+est enim sicut quadratum linee .tb. ad quadratum linee .ht., ita trigonum .tbg. ad trigonum .thk.: erit etiam et sicut .ms. ad .ns., ita trigonum .tbg. ad trigonum .thk.:
+conuersim ergo sicut .sm. ad .nm.; ita trigonum .tbg. ad quadrilaterum .hg.;

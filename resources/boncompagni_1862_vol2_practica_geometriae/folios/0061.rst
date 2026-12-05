@@ -1,0 +1,31 @@
+:folio: 0061
+:page: 54
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0061.g1.svg
+   :alt: Geometric diagram on folio 0061 (figure 1)
+
+.ag. inuenire casum perpendicularis cadentis super eam ab angulo .b.; et inueniemus ipsum esse, per ea que demonstrata sunt inuentione casuum, punctum .e.; quare recta .be. cathetus est super rectam .ag.
+Orthogonia ergo sunt trigona .beg. et .eba.: quare si quadratum lateris .eg., quod est .16., auferatur ex quadrato linee .bg., scilicet de .97., remanebunt .81. pro quadrato linee .be.;
+quare recta .be. est .9.: et quia .bz. ad .ze. est sicut .2. ad .1.; si coniungerimus proportionem .bz. ad .ze., inueniemus ipsam sicut .3. ad .1. Quare recta .be. tripla est recte .ze.:
+quare cum .be. sit .9., erit .ze. 3, et .zb. erit .6. Item ut inueniamus longitudinem recte .gd., faciemus cadere cathetum a puncto .g. super lineam .ab.,
+que sit linea .gk.; et erit notus casus .bk. per ea que demonstrauimus in inuentione casuum: quare .kd. remanebit nota, et erit 4/5 2.: unde si ex quadrato linee .gb.
+extraxerimus quadratum linee .bk., que est 1/5 2., remanebunt pro quadrato linee .gk. 4/25 92.; quibus si addiderimus quadratum linee .dk., scilicet .8. minus 4/25., uenient .100. pro quadrato linee .gd.;
+ergo linea .gd. est .10.: quare quelibet rectarum .gz. .zd. est .5., cum ambe sibi inuicem inuente sint equales. Iterum sine base reiteretur figura trigoni supradicti,
+dico quod proportio .gd. ad .dz. componitur ex duabus proportionibus linearum .ga. ad .ae., et .be. ad .zb.; quod sic probatur. In puncto quidem .z. protraham lineam .zi. equidistantem linee .ga.;
+et erit trigonum .dzi. simile trigono .dga.; quare proportionaliter est sicut .gd. ad .dz., ita .ga. ad .zi.: et eiciatur .ae. inter .ga. et .zi.; et erit proportio .ga. ad .zi.
+composita ex proportione .ga. ad .ae., et ex .ae. ad .iz. Sed proportio .ea. ad .zi. est sicut proportio .eb. ad .bz., cum simile sit trigonum .bzi. trigono .bea.;
+ergo proportio .ga. ad .zi., hoc est proportio .gd. ad .dz., componitur ex proportione .ga. ad .ae., et ex proportione .eb. ad .bz.; quod oportebat ostendere.
+Ex hoc ergo manifestum est, quod quando proportio duarum quantitatum componatur ex proportione tertie quantitatis ad quartam, et ex proportione quinte quantitatis ad sextam;
+tunc proportio tertie quantitatis ad quartam erit composita ex proportione prime quantitatis ad secundam, et sexte ad quintam: fuit enim proportio prime quantitatis .ag. ad secundam .ae.
+composita ex duabus proportionibus, scilicet ex ea quam habet tertia quantitas .gd. ad quartam .zd., et ex proportione quinte .bz. ad sextam .be.: modo inuenimus, proportionem tertie quantitatis
+.gd. ad quartam .zd. compositam esse ex proportione prime quantitatis .ga. ad secundam .ae., et ex proportione sexte quantitatis .be. ad quintam .bz.
+Ostendam rursus in eadem figura, quod proportio .gd. ad .dz. componitur ex proportione .ga. ad .zb., et ex proportione quam habet .be. ad .ae.; quod sic probatur:
+est enim sicut .gd. ad .dz., ita .ga. ad .zi.: adiaceat quidem recta .zb. inter .ea. et .zi.; et erit proportio .ga. ad .zi.
+composita ex .ga. ad .zb., et ex .zb. ad .zi.: si proportio .bz. ad .zi. est sicut proportio .be. ad .ea.; ergo proportio .ga. ad .zi., scilicet proportio .gd. ad .dz.
+componitur ex proportione .ga. ad .bz., et ex proportione .be. ad .ea., ut prediximus: et sic in hac figura ostensa est alia combinatio proportionum. Sunt enim decem et octo combinationes proportionum,
+que ostendi possunt in hac figura cata, et quas etiam in libro meo in regula baracti demonstraui. Sed quia ex his colligitur tantum
+scientia habendi notitiam alicuius ignote quantitatis per notitiam quinque quantitatum notarum; ex quibus sex quantitatibus proportio unius ad aliam componatur ex duabus proportionibus reliquarum quatuor quantitatum, non curo reliquas combinationes

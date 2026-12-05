@@ -1,0 +1,17 @@
+:folio: 0004
+:page: [i]
+:unit: title-la
+:kind: frontmatter
+:language: it
+:status: ok
+
+LA PRACTICA GEOMETRIAE
+======================
+
+| LA
+| **PRACTICA GEOMETRIAE**
+| DI
+| **LEONARDO PISANO**
+| SECONDO LA LEZIONE
+| DEL CODICE URBINATE n.° 292
+| DELLA BIBLIOTECA VATICANA

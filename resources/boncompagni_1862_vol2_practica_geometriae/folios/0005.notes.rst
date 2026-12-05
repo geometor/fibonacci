@@ -1,0 +1,6 @@
+Folio 0005 (p. [ii]) — Philological & Structural Notes
+======================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0005`` (printed page ``[ii]``).
+- **Classification**: ``blank`` · Unit: ``frontmatter`` · Language: ``it``.
+- **Summary**: Blank verso of half-title leaf bearing library shelfmark oval stamp 201 36 I 5.

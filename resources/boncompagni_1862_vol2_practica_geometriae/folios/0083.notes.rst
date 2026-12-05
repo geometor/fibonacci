@@ -1,0 +1,7 @@
+Folio 0083 (p. 76) — Philological & Structural Notes
+====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0083`` (printed page ``76``).
+- **Classification**: ``body`` · Unit: ``dist_03`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 76; Practica Geometriae (dist_03).
+- **Calibrated Diagrams (1)**: ``0083.g1.svg`` (bbox ``[158, 230, 94, 232]``, ``publish_png: false``).

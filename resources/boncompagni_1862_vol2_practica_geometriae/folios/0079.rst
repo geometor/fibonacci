@@ -1,0 +1,28 @@
+:folio: 0079
+:page: 72
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+ITEM est pars altera longior, cuius dyameter est .20.; et id quod addit dyameter super latus maius non est equale ei quod addit maius super minus. Quantum est ergo quodque latus.
+Inuenias quidem aliquod quadrilaterum, cuius latera et dyameter sit rationabilia; et augmentum ipsius non sit equale. Sitque supradictum quadrilaterum, cui latus minus est .5.; maius quoque est .12.;
+dyameter quidem est .13.; que .13 habeas pro antecedente, cum ponatur dyametrum esse .20. Quare multiplicabis 20 per 12, et 20 per 5; et diuide utramque multiplicationem per 13,
+et habebis maius latus 6/13 18., minus quoque 9/13 7. Et si maius latus fuerit .20.; et uis inuenire minus latus seu dyametrum; tunc multiplicabis .20 per 5, et 20 per 13;
+et diuides utramque multiplicationem per 12; et habebis minus latus 1/3 8.; dyametrum quoque 2/3 21. Rursus minus latus sit .20.; tunc multiplicabis .20 per 12, et 20 per 13,
+et diuides utramque multiplicationem per 5.; uel quintam de .20., scilicet .4., multiplica per 12 et per 13; et inuenies, maius latus esse 48., et dyametrum .52.
+Sed ut in similibus sanius procedere ualeamus, quedam adiaceant demonstranda. Videlicet ut super quemlibet datum numerum doceamus addere quadratum numerum, et proueniat numerus quadratus.
+Esto datus numerus .a., oportet super numerum .a. quadratum numerum addere, et earum summa fiat quadrata, hoc est quod habeat radicem. Inuenias quidem duos numeros inequales, qui insimul multiplicati
+faciant numerum .a. : sintque .bg. gd.; et diuidatur .bd. in duo equalia super punctum .e.; et quoniam numerus .bd. diuisus in duo equalia super punctum .e.
+et inequalia super punctum .g.; erit multiplicatio .dg. in .gb. cum quadrato numeri .ge. equalis quadrato .de. Sed multiplicatio .dg. in .gb. numerum .a. facit; ergo numerus .a.
+cum quadrato numeri .ge. equatur quadrato numeri .de.; quod oportebat facere. SI autem unum ex lateribus quadrilateri continentibus angulum rectum datum fuerit; et uis aliud latus,
+nec non et dyametrum in numeris inuenire; et sit datum latus .13., multiplica itaque 13. in se, erunt .169., que sint linea .ab.; et inueniantur duo numeri,
+qui insimul multiplicati faciant numerum .ab. Sintque .ab., et unitas .bg. Nam ducta unitate in quo uis numero, idem prouenit numerus; ergo multiplicatio .bg. in .ba.
+numerum facit, scilicet .169.: diuidaturque numerus .ag. in duo equalia super punctum .d., eritque .gd. dimidium ex .ag., scilicet .85., que est dyameter; remanebit .bd. 84., quod est aliud latus.
+Et quoniam infinitos duos inequales numeros tamen cum fractionibus inuenire possimus, quorum superficies contineret numerum .ab. Infinita quidem latera et dyametri inueniri possunt conuenientia dato lateri.
+Verum si proponatur, dyametrum esse 34; et uis latera inuenire. Duplica quidem 34, et egrediatur inde numerus .ef., scilicet .68.: et diuidatur .ef. in duo equalia super punctum .g.,
+eritque .gf. 34.; et sumatur super numerum .ef. punctus .d., et sit proportio .fd. ad .de sicut aliquis quadratus numerus ad aliquem quadratum numerum.
+Sit itaque .fd. 4., remanebit .de. 64: et quoniam .fd. et .de. habent proportionem quadratorum ex .fd. in .de., egredietur quadratus numerus, scilicet .256., quorum radix, scilicet .16., erit unum latus;
+reliquum erit .dg., quod est .30.; dyameter autem .gf., scilicet .34. Item si dictum fuerit: augmentum dyametri super latus longius est equale augmento longioris super breuius;
+et multiplicatio augmenti in dyametrum faciat .20. Supradicta ratione diuide .20 per 5, egrediuntur .4., quorum radix, scilicet .2., est augmentum; multiplica ergo augmentum in .5. et in .4 et in .3.,
+et habebis dyametrum .10.; latus quoque maius .8., minus uero .6.

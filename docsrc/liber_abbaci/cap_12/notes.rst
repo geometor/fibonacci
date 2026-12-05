@@ -1,8 +1,12 @@
 :type: notes
 :title: CAPITULUM XII.7 NOTES — MATHEMATICAL & PHILOLOGICAL COMMENTARY
 :layout: book
+:canonical_id: Capitulum XII.7 (Notes)
+:breadcrumb_title: Notes
 :order: 12
 :folio: boncompagni_1857_vol1_liber_abbaci:0289
+:folios: la:0289, la:0290
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Mathematical commentary on the Fibonacci recurrence, Binet's formula, Cassini's identity, and SymPy verification in geometor.fibonacci.
 
 .. _cap-12-notes:
@@ -93,3 +97,9 @@ In ``geometor.fibonacci``, the sequence and its convergence to :math:`\phi` are 
    assert verify_cassini_identity(12)
 
 The connection between *Liber Abbaci* Cap. XII and *Practica Geometriae* Distinctio VIII is direct: the irrational segment :math:`s_{10} = \frac{5}{\phi}` and pentagon side :math:`s_5` constructed by ruler and compass in *Practica Geometriae* are the exact geometric realization of the algebraic ratio towards which Fibonacci's rabbits multiply.
+
+----
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0289``–``0290`` (pp. 283–284) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/fibonacci/tree/main/resources/boncompagni_1857_vol1_liber_abbaci/folios>`_ · `Edit this unit <https://github.com/geometor/fibonacci/tree/main/docsrc/liber_abbaci/cap_12>`_.

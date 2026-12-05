@@ -1,0 +1,29 @@
+:folio: 0184
+:page: 177
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0184.g1.svg
+   :alt: Geometric diagram on folio 0184 (figure 1)
+
+circulj. Verbi gratia: semi .bd. pone inter utrumque in proportione media semidyametrum .bk. et .i.f.l.m. lineam, cuius spatio circinetur circulus .mno. Dico primum, circulum .mno. cadere in proportione media inter circulum .abc.,
+et circulum .efg. Probatio. Quoniam est sicut .bk. recta ad rectam .lm., ita recta .lm. ad rectam .if. Quare erit sicut .bk. ad .fi., ita quadratum ex .bk. ad quadratum ex .lm.
+Sed sicut quadratum ex .bk. ad quadratum ex .ml., ita quadratum dyametri .bd. ad quadratum dyametri .pm. Est enim sicut quadratum dyametri .bd. ad quadratum dyametri .pm., ita circulus .abcd. ad circulum .mnpo.:
+ergo est sicut quadratum semidyametri .bk. ad quadratum semidyametri .ml., ita circulus .abc. ad circulum .mno.; et quia est sicut .bk. ad .lm., ita .lm. ad .if. erit sicut quadratum ex .bk.
+ad quadratum ex .n.q.m., ita quadratum ex .lm. ad quadratum ex .if. Quare est sicut quadratum ex .ml. ad quadratum ex .if., ita circulus .abc. ad circulum .omn. Est etiam et sicut quadratum ex .lm.
+ad quadratum ex .if., ita circulus .omn. ad circulum .ofg. Ostensum est enim esse sicut quadratum ex .mb. ad quadratum ex .if., ita circulus .abc. ad circulum .omn.; ergo est sicut circulus .abc. ad circulum .omn.,
+ita circulus .omn. ad circulum .efg.; ergo circulus .omn. medius est in proportione inter circulum .abc., et circulum .efg.; et hoc uolui demonstrare. Et ut habeamus summam ex horum suma trium circulorum,
+aggregabimus quadrata semidyametrorum .bk. ml. fi. in unum; et quod prouenerit, ducemus in 1/7 3., et habebimus summam arearum ipsorum trium circulorum; quam si duxerimus in tertiam altitudinis .ik., habebimus embadum curte pyramidis .ec.
+Que ostendantur cum numeris. Sit semidyameter .bk. 4., et semidyameter .if. sit .1. Quare semidyameter .lm. erit .2.; quia est sicut .4. ad .2., ita .2. ad .1.;
+et agregemus quadrata horum trium semidyametrorum, scilicet .16. et .4. et .1., erunt .21.; quibus ductis in 1/7 3., uenient .66.; quibus ductis in tertiam altitudinis .ik., que sit .15., uenient pro embado totius pyramidis .ec. 330.
+Et si uolumus supplere totam pyramidem .qabcd., intelligemus, trigonum .qbd. secare pyramidem .qabcd. in duo equa, in cuius superficie protracto est cathetus .ik.: quo catheto protracto in .q., erit linea .kq.
+cathetus trianguli .qbd.; in quo si protrahamus lineam .fr. equidistantem linee .ik., erit linea .fr. equalis linee .ik., cum equidistans sit linea .fi. ke. bk.; et erit .rk. equalis linee .fi.;
+et trigona .qif. et .frb. erunt sibi inuicem similia. Vnde si extraxerimus .kr., hoc est .if. ex .kb., remanebit .br. 3.: et quia est sicut .br. ad .rf., ita .fi. ad .iq.:
+si multiplicamus .rf. per .if., et diuiserimus per .br., uenient .5. pro catheto .qi. Quare tota .qk. est 20., que est altitudo pyramidis .qabcd.
+
+**DEMONSTRABO** rursus aliter quomodo ex ductu altitudinis cuiuscumque pyramidis decurtate in summam superficierum basis et capitis ipsius, et eius superficiei, que media est in proportione inter utramque,
+egrediatur triplum ipsius pyramidis decurtate. Ad quod demonstrandum, adiaceat pyramis decurtata .abgdez., cuius basis sit .q., triangulus .abg. maior; et eius caput sit triangulus .dez. minor equidistans basi.
+Iaceat quidem inter .ab. et .de. in proportione media recta .it., et triangulus .kit. similis unicuique triangulorum .abg. et .dez.; et erit sicut .ab. prima ad .de. tertiam, ita trigonum .abg. ad trigonum .kit.
+Sit rursus sicut .it. ad .de., hoc est sicut .ab. ad .it., ita .de. ad .i.: permutatim erit sicut .bg. ad .de., ita .it. ad .i. Sed sicut .it. ad .b., ita trigonum .kit. ad trigonum .dez.; ergo equale est sicut trigonum .abg. ad trigonum

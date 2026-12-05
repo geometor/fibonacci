@@ -1,0 +1,31 @@
+:folio: 0018
+:page: 11
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+multiplica eas per perticas .31., erunt panora .62.; et multiplicabis perticas .3., que remanserunt de perticis .14., per perticas .31.; primum per 22, et postea per .9.; uel in una multiplicatione per .31., erunt panora .16
+et soldi .15.; et habebis in summa stariora .6., et panora .9., et soldos .2, et denarios :math:`5\frac{2}{3}` mensurę.
+
+Rursus si uis multiplicare perticas 17, et pedes .4., et uncias :math:`9\frac{1}{2}`. per perticas .32, et pedes .5., et uncias :math:`14\frac{3}{4}`; collocabis perticas sub perticis, et pedes sub pedibus, et uncias sub uncijs;
+multiplicabisque uncias :math:`9\frac{1}{2}` per uncias :math:`14\frac{3}{4}`; sic primum .9 per 14. faciunt .126; super que adde medietatem de 14, et :math:`\frac{3}{4}` de 9 in cruce, faciunt plus de 139;
+quibus diuisis per .18., ueniunt plus de .7.; que .7. serua in manu; et multiplicabis in cruce uncias :math:`9\frac{1}{2}` per pedes .5., et uncias :math:`14\frac{3}{4}` per pedes 4.;
+et adde cum .7 seruatis, et erunt plus de .113; que diuide per 18., erunt denari :math:`6\frac{1}{3}`; et multiplicabis :math:`\frac{1}{3}` de :math:`9\frac{1}{2}`, scilicet :math:`3\frac{1}{6}` per perticas .32.,
+erunt denari :math:`101\frac{1}{3}`; quibus additis cum denaris :math:`6\frac{1}{3}` seruatis, facient soldos .9., minus :math:`\frac{1}{3}` unius denarij: super quos adde multiplicationem tertie partis de unciis :math:`14\frac{3}{4}` in .17., uel econtra;
+quam multiplicationem sic facies: de :math:`14\frac{3}{4}` accipe 12., cuius :math:`\frac{1}{3}` in integrum est .4.; que .4. multiplica per perticas .17, erunt denari .68.:
+post hec ex :math:`2\frac{3}{4}` accipe 2; et multiplica eas per 17., erunt uncie .34.; ex quibus fac denarios, scilicet diuide eas per 3, erunt denari :math:`11\frac{1}{3}`;
+et sic habes denarios :math:`79\frac{1}{3}`: post hec accipe :math:`\frac{1}{3}` de :math:`\frac{3}{4}` que restant, erit :math:`\frac{1}{4}`; quod multiplica per 17, erunt denari :math:`4\frac{1}{4}`; et sic habes denarios :math:`83\frac{1}{3}\frac{1}{4}` pro multiplicatione de :math:`14\frac{3}{4}` unciarum in .17.:
+uel aliter accipe :math:`\frac{1}{3}` de 17., quod est :math:`5\frac{2}{3}`.; et multiplica ea per :math:`14\frac{3}{4}`. sic: 5 per 14 faciunt denarios .70.; et :math:`\frac{2}{3}` de 14 sunt denari :math:`9\frac{1}{3}`;
+et :math:`\frac{3}{4}` de 5 sunt denari :math:`3\frac{3}{4}`.; et :math:`\frac{2}{3}` de :math:`\frac{3}{4}` sunt :math:`\frac{1}{2}` unius denarij; et sic habes denarios :math:`83\frac{7}{12}` ut supra:
+uel aliter: super :math:`14\frac{3}{4}` adde :math:`\frac{1}{4}`, erunt 15; cuius :math:`\frac{1}{3}` est .5.; et multiplica per 17., erunt denari .85.; et ex ipso :math:`\frac{1}{4}`, quam iunxisti, accipe :math:`\frac{1}{3}`, erit :math:`\frac{1}{12}`;
+quam partem accipe de .17., que est denarius :math:`1\frac{5}{12}`; quem extrahe de 85., remanent, ut prediximus, denari :math:`83\frac{7}{12}`.; et sic studeas in similibus procedere melius quod tibi uidebitur, secundum numerum unciarum:
+additis ergo denarijs :math:`83\frac{7}{12}`. cum soldis 9, minus :math:`\frac{1}{3}` unius denarij, faciunt soldos 16, minus :math:`\frac{3}{4}` unius denarij; cum quibus adde multiplicationem peduum in pedes,
+scilicet 4. in .5., erunt denari .20., erunt soldi 17, et denari :math:`7\frac{1}{4}`.: super quos adde, ut supra, multiplicationem medietatis peduum per perticas in cruce, et perticarum in perticas,
+et habebis in summa stariora 8, et panora 10., et soldos .7., et denarios :math:`1\frac{1}{4}`.: potes enim aliter de fractionibus unciarum facere, uidelicet in principio, antequam incipias multiplicare.
+Accipe fractiones unciarum superiorum de perticis inferioribus: et fractiones unciarum inferiorum de perticis superioribus, ut in hac multiplicatione: pro uncia :math:`\frac{1}{2}`, que est in superioribus uncijs, accipe medietatem de 32;
+et pro :math:`\frac{3}{4}`, que sunt in uncijs inferioribus, accipe :math:`\frac{3}{4}` de 17 in cruce, erunt 16: et :math:`12\frac{3}{4}`, hoc est uncie :math:`28\frac{3}{4}`, que sunt fere denari .10., quos serua;
+et delebis ipsas fractiones unciarum de multiplicatione; et multiplicabis tantum perticas 17, et pedes .4., et uncias 9 per perticas 32, et pedes .5., et uncias .14.;
+et super summam adde denarios .10. seruatos. Si uolueris multiplicare perticas 13, et pedes .2. per perticas .21., et pedes .3., cum pes sit :math:`\frac{1}{6}` unius perticę,
+pone tot sextas post perticas, quot sunt pedes positi cum ipsis perticis, et habebis perticas :math:`13\frac{2}{6}` ad multiplicandum per perticas :math:`21\frac{3}{6}`: pone sextas sub sextis, et perticas sub perticis, ut hic ostenditur;
+et pones ex parte .6. bis sub una uirga; et nihil super sic :math:`\frac{0\ 0}{6\ 6}`; et multiplicabis pedes 2 per 3, qui sunt super ambobus .6., erunt .6.; quem diuide

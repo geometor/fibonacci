@@ -1,0 +1,31 @@
+:folio: 0016
+:page: 9
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+pedes .2., et uncias .5. per perticas .67, et pedes .4., et uncias .10. erunt stariora .38., et panora .4., et soldi .8., et denari .5. et parum amplius:
+super que adde multiplicationem de tertia unius uncie in perticas .67, et pedes .4., et uncias :math:`10\frac{1}{4}`, scilicet parum amplius de uncijs :math:`22\frac{1}{2}`.
+Et addes etiam multiplicationem de quarta unius uncię in perticas .37, et pedes .2., et uncias :math:`5\frac{1}{3}`, scilicet parum minus de unciis :math:`9\frac{1}{3}`,
+erunt in summa stariora 38, et panora .4., et soldi .9., et denari .5. parum minus. Et sic crebro studio utendo suprascriptis multiplicationibus poteris habere notitiam similium.
+
+SI uolueris multiplicare perticas .17, et pedes .3. in perticas .28., et pedes .4., collocabis pedes lateris longioris sub pedibus lateris breuioris, et perticas sub perticis, scilicet pedes .4. sub pedibus .3.;
+et post ipsos pedes pone perticas .28. sub perticis .17. uersus sinistram retro, ut hic ostenditur; et multiplicabis pedes .3. per pedes .4., erunt denari .12.;
+quia cum multiplicamus pedes in pedes, egrediuntur ex multiplicatione denari, ut dictum est. Serua ergo pro illis denarijs .12., soldum .1. in manu sinistra;
+et multiplicabis pedes .3. per perticas 28; et pedes .4. per perticas .17 in cruce, secundum quod docui in multiplicationibus duarum figurarum contra duas in libro maioris guice abbaci; sed
+dimidiabis has multiplicationes multiplicando; hoc est multiplicabis dimidium peduum .3. in .28., uel dimidium de 28. in .3. Similiter multiplicabis dimidium pedum .4. per 17., uel dimidium de 17.
+per .4.; et hoc facies, quia ex multiplicato pede in perticam, egreditur inde pes, scilicet medietas unius soldi: quare multiplicatio pedum .3. in dimidium perticarum .28., scilicet in .14., faciunt soldos 42;
+quos adde cum soldo.1.seruato in manu, erunt soldi .43. in eadem manu; et multiplicatio medietatis pedum .4. in perticas .17. facit soldos .34; quibus additis cum soldis 43., faciunt soldos .77.;
+ex quibus facies panora, erunt panora .4., et soldi .11. Serua quidem his panora in manu dextra, et soldos in sinistra: post hec multiplicabis perticas .17 per perticas .28 per demonstratum modum;
+quia de multiplicatione perticarum in perticas satis subtiliter dictum est superius; et habebis in summa stariora .7., et panora .7., et soldos .3., et denarios .6.
+
+ET Si uolueris multiplicare tantum perticas .19. in perticas .41., et pedes .4., collocabis perticas .41. sub perticis .19.; et in loco pedum ante .19. pones zefirum; et sub
+ipso ante perticas .41. pones pedes .4., ut hic ostenditur; et multiplicabis zefirum per pedes .4., faciet zefirum; et zefirum per dimidium de 41 faciet iterum zefirum; medietatem de pedibus .4.
+in .19. faciunt soldi 38., qui sunt panora .2. in manu dextra, et soldi 5 in sinistra; et perticas 19. in perticas .33 faciunt stariora :math:`9\frac{1}{2}`; et sic habebis in corde
+stariora .9., et in manu dextra panora .8., et in sinistra soldos .5.: et multiplicabis perticas .8., que sunt a 33 usque in .41., in perticas .19., scilicet in .11.,
+et in .8., facient panora .16., et perticas .64.; que pertice 64 sunt panora .11., et soldi .9.; et sic capiunt in summa stariora 12, minus denaris .12.
+Item si uolueris multiplicare perticas .20., et pedes .4., et uncias .11. in perticas .46, et pedes .5., et uncias .12., collocabis perticas sub perticis, et pedes sub pedibus, et uncias sub unciis,
+ut hic ostenditur; et multiplicabis ad modum multiplicationum trium figurarum contra tres; et erunt uncie in loco prime figure, scilicet in loco unitatum, et pedes in loco secunde,
+scilicet decenarum; et pertice in loco tertie, scilicet centenariorum: quare multiplicabis uncias .11. per uncias .12, faciunt :math:`\frac{132}{324}` unius denarij; quia ex uncia multiplicata in unciam, prouenit :math:`\frac{1}{324}` unius denarij;
+nam regula de 324 est :math:`\frac{1\ 0}{18\ 18}`: quare si .132 diuiserimus per primum .18., qui est sub

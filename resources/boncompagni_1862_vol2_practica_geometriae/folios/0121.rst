@@ -1,0 +1,31 @@
+:folio: 0121
+:page: 114
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0121.g1.svg
+   :alt: Geometric diagram on folio 0121 (figure 1)
+
+quod est inconueniens; non enim recta protracta ex .g. in .t. transiet per .bz. inter puncta .bd. Similiter ostendetur, ipsam transire non posse inter puncta .dz.; per punctum enim .d. transiet ut dictum est. 
+Ex hoc ergo manifestum est, quod infra trigona non est punctus preter unum, per quem ab angulis transeant recte diuidentes latera trigonj in duo equa. 
+Quare si per punctum ipsum rectam transire uolumus, que diuidat triangulum in duas equas partes, erit utique unaqueque ex descendentibus rectis ab angulis super dimidium laterum ipsius, 
+per quam trianguli in equas portiones diuidentur. Verbi gratia: in trigono suprascripto .abg. datus sit punctus .d., per quem transeant protracte ab angulis recte .ae. et .bz. et .gt. 
+diuidentes latera ipsius trigonj in portiones equales; quelibet enim ipsarum diuidit trigonum .abg. in duo equa: sunt enim trigona .aeb. et .aeg. super equas bases, que sunt .be. et .eg., 
+et sub una altitudine, que est ex .a. in .bg. perpendicularis ducta; quare equale est trigonum .aeb. trigono .aeg., propter eadem et trigona .bzg. et .bza. sibi inuicem sunt equalia; 
+nec non et trigona .gat. et .gtb. sibi inuicem equantur. Sectum est ergo trigonum .abg. in duas medietates ab una quaque linearum .ae. et .bz. et .gt. transeunte per datum punctum .d. 
+Similiter si datus punctus cadat super lineam .ae. inter .ad. uel .de., diuidetur etiam in duo equa trigonum .abg. a linea .ae. transeunte per punctum datum infra triangulum: 
+quod idem intellige si punctus datus fuerit in protractu alicuius duarum linearum .bz. et .gt. Et si punctus datus non ceciderit in lineis descendentibus ab angulis super dimidium laterum ipsius: 
+tunc si ab angulis transire fecerimus rectas per ipsum punctum uenientes usque ad latera trigonj, erunt sectiones unius cuiusque lateris sibi inuicem inequales; 
+ex quibus due sectiones maiores medietate ipsorum laterum erunt circa unum ex angulis trigonj, et due minores circa alium, et una maior, et altera minor reliquum angulum continebant. 
+Verbi gratia: in trigono quidem .dez. protrahantur recte .da. eb. zg. diuidentes latera ipsius per equalia in punctis .a.b.g., et sese inuicem secantes super punctum .i. 
+Et sit punctus datus aliquis infra triangulum .dez., qui non sit in lineis .da. eb. zg., quem oportebit esse infra unum ex sex trigonis continentibus totum triangulum .dez.: 
+que trigona sunt .dib. et .dig. et .die. et .aie. et .aiz. et .zib.: sit primum datus punctus .f. infra triangulum .dib.; 
+cumque duxerimus lineam ex .d. in .f.; et fecerimus eam penetrare super latus .ez., nimirum inter puncta .az. ueniet; et hoc fiet, quia punctus .f. est infra triangulum .daz.: 
+ueniet ergo super punctum .k.; quare .zk. est minus medietate sui lateris .ez. et .ek. est plus. Item ab angulo .z. per punctum .f. rectam fecerimus penetrare 
+cadet utique inter .dg. super rectam .de. cum punctus .f. sit infra triangulum .gzd.; quare ponamus ipsam cadere super punctum .c., erit ergo .ec. plus medietate lateris .de. et .cd. minus. 
+Ergo circa angulum .e. sunt due sectiones maiores, que sunt .ke. et .ec. Rursus si ab angulo .dez. protraxerimus per .f. punctum, rectam cadentem super latus .zd., nimirum inter .db. cadet, 
+cum punctus .f. sit infra triangulum .deb.: cadat ergo recta ducta ab .e. per .f. super punctum .h.; quare .zh. erit plus, et .hd. erit minus medietate lateris .zd.: 
+quare et circa angulum .edz. sunt due sectiones minores medietate laterum, que sunt .cd. et .dh.; et angulus quidem .dze. remanet contentus ab inequalibus sectionibus, 
+scilicet ab una maiore, et ab altera minori medietate suorum laterum; quarum maior est sectio .hz., minor est sectio .zk. Similiter si datus

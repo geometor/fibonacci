@@ -1,0 +1,26 @@
+:folio: 0156
+:page: 149
+:unit: dist_05
+:kind: body
+:language: la
+:status: ok
+
+meri reperiri ualeat, demonstrabo. Sed primum, unde modus reperiendi has radices procedat, uolo presentialiter demonstrare. Cum itaque linea
+diuisa in duas partes fuerit: erunt cubi ipsarum portionum cum triplo multiplicationis quadrati unius cuiusque sectionis in alia equales cubo totius linee. Verbi gratia: sit linea .ab. ut libet diuisa super punctum
+.g. Dico, cubos portionum .ag. et .gb. cum triplo quadrati portionis .ag. in .gb., et cum triplo quadrati portionis .bg. in .ga. equales esse cubo totius linee .ab.; quod uideatur in numeris: sit
+tota .ab. 5.; et .ag. sit .3., remanebit .gb. .2.; quarum portionum cubi sunt .27. et .8.: quibus insimul iunctis faciunt .35.; et ex triplo quadrati de 3 in 2 ueniunt .54.; et
+ex triplo quadrati de .2. in .3. ueniunt .36.; et sic habentur in summa .125., scilicet cubus quinarij, scilicet linee .ab. Nam .5. est radix cubica de .125.; quia ductis 5. in se
+faciunt .25.; quibus ductis in .5. faciunt .125. Et cum super hanc diffinitionem diutius cogitarem: inueni hunc modum repperiendi radices, secundum quod inferius explicabo. Sed primum uolo demonstrare quomodo secundum hanc
+diffinitionem debeat quilibet numerus cubicari, ut si uis cubicare .12., accipe cubum de .10., et cubum de .2., in quibus portionibus sicut .12. diuisa, erunt .1008.; super que adde triplum quadrati
+de 10 ductum in .2., et triplum quadrati de .2. ductum in .10., scilicet 600 et 120, erunt in summa .1728., que sunt cubus de .12.: et sic potes operari in cubicatione cuiusque uis
+numeri. Vnde reuertatur ad inuentionem radicum cubicarum quorumlibet numerorum. Sed primum sciendum est, qui sunt numeri cubi, qui fiunt a numeris primi gradus. Nam cubus unitatis est .1., binarij .8., ternarij .27.,
+quaternarij .64., quinarij .125., sexnarij 216., septenarij .343., optonarij .512., nouenarij .729., et cubus itaque decenarij .1000.; quibus per ordinem cordetenus cognitis; scias quod radix cubica numerorum unius
+et duarum et trium figurarum est una figura; quattuor uero figurarum et quinque et sex radix cubica est numerus duarum figurarum. Septem autem figurarum et otto et nouem radix est numerus trium figurarum:
+et sic semper deinceps crescendo unam, uel duas, uel tres figuras numero in eius radice crescet una figura tantum: his itaque intellectis, oportet docere qualiter inueniatur differentia, que est inter aliquem cubum
+numerum, et suum sequentem; multiplicabis itaque radicem unius per radicem alterius; et quod prouenerit, triplicabis, et summe addes .1., quod prouenit ex cubicatione unitatis, in qua radix maioris cubi superhabundat
+radicem minoris: uerbi gratia: uolo scire quantum addit cubus, qui fit a .3., super cubum qui fit a .2.: multiplicationem itaque de .2. in .3. triplica, erunt .18.; quibus adde .1., erunt .19. pro differentia
+quesita: que .19., si addantur super cubum, qui fit a binario, scilicet super .8., uenient .27., scilicet cubus, qui fit a ternario: his explicatis, ut inueniatur radix de .47., secundum propinquitatem accipe maiorem
+radicem, quam habent .47. in integris, et est .3.; quorum cubum, scilicet .27., extrahe de .47., remanent .20.; ergo radix cubica de .47. est .3., et remanent .20. Que .3. sit linea .ab.; et
+proportionabis .20. ad differentiam, que est inter cubum, qui fit a .3., et cubum, qui fit a .4.; quam differentiam inuenies ex triplo multiplicationis de .3. in .4., uno addito, uel extractione .27.
+de .64.; que differentia est .37.; ex quibus .20. sunt plus medietate: quare adde 1/2 super lineam .ab., sitque .bg.; et inueniatur cubus numeri .ag.; qui sic inuenietur: cubicabo sectiones .ab. et .bg.,
+erunt 1/8 27; quibus superaddam triplum quadrati numeri .ab. in .bg., nec non et triplum quadrati numeri .gb. in .ba., hoc est 1/2 13 et 1/4 2, erunt 7/8 42; quibus usque in .47. desunt 1/8 4; ergo radix cubica de 47 est 1/2 3, et su-

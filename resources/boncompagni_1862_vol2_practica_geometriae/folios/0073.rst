@@ -1,0 +1,30 @@
+:folio: 0073
+:page: 66
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+latere. Ergo in qua proportione est .3. ad .4.,
+in eadem est breuius latus ad maius: multiplica itaque .3. per .4., erunt .12.; in quibus diuide 48., uenient .4.; de quibus accipe radicem, que est .2.; et multiplica in eam posita
+.3. et 4, et habebis .6. pro breuiori latere, et .8. pro maiori. uel aliter: multiplica 3 per 48, et diuide per 4, exibunt .36.; quorum radix est breuius latus. Item multiplica
+.4. per 48, et diuide per .3., exibunt .64., quorum radix est latus longius. Et si latus minus diuidatur per maius, et prouenient 3/4.; pone pro maiori latere .4. propter 3/4., que
+denominantur ab ipso; et accipe 3/4. de .4., erunt .3.; que pone pro minore, et fac ut supra, et habebis .6. pro minori latere, et .6. pro maiori.
+
+Item latus breuius cum
+dyametro sit .16.; et latus maius addat .2. super latus minus; et uis scire quantum sit dyameter et unum quodque latus. Quoniam maius latus excidit minus latus in .2.; Ergo si addiderimus
+maius latus cum dyametro, uenient .18.: multiplica itaque .16. in se, et .18. in se; et aggrega multiplicationes eorum, erunt .580.; de quibus tolle quadratum duorum predictorum, remanent .576.; quorum radix,
+scilicet .24., est summa duorum laterum et dyametri: de quibus tolle dyametrum et latus breuius, scilicet .16., remanebunt .8., que sunt latus maius: de quo tolle .2., remanent .6. pro latere breuiori
+uel .16., scilicet maius latus; et dyametrum tolle de .24. Que si ad computationem algebre reducere uis, pone latus breuius rem, remanebit dyameter .16., excepta re: multiplica ergo rem in re, proueniet
+census; quem aggregabis cum quadrato maioris lateris; quod quadratum inuenies sic: quia maius latus excidit minus in .2.; pones ipsum maius latus rem et duas dragmas; que multiplica in se, egredientur census
+et .4. radices et .4. dragme pro quadrato longioris lateris: que adde cum quadrato breuioris, scilicet cum censu, erunt duo census, scilicet duo quadrata breuioris lateris et .4. radices et .4. dragme,
+que equantur quadrato dyametrj, scilicet multiplicationi de 16., excepta re in se. Que multiplicatio est 256 et census, exceptis triginta duabus radicibus. Restaura ergo radices, remanebunt 256 et census, que equantur
+duobus censibus et 36 radicibus et .4. dragmis: tolle itaque ab utraque parte censum et .4. dragmas, remanebunt census et radices 36, que equantur 252.: media ergo radices et censum, secundum quod
+superius diximus, ubi census et radices equantur numero. Et si maius latus cum dyametro sit 18.; et maius excedat minus in .2.; tunc minus latus cum dyametro esset .16.; cum quibus operaberis
+ut supra. Rursus duo latera cum embado surgunt in 62.; et maius latus addit super minus .2.; quantum est igitur unumquodque latus: modus inueniendi hoc erit ut minuas .2. ex 62.,
+et remanebunt .60. Duo igitur adiunge medietati laterum, et prouenient .4.; ipsum itaque adiunge .60., et prouenient .64.: horum ergo radicem, que est .8., assume; ipsum namque est latus longius: quod si
+uis breuius, minue .2. ex .8., remanebunt 6, quod est latus breuius. Exempli causa: pone latus minus rem, erit tunc latus maius res et due dragme. Ex multiplicatione quidem multiplica rem, scilicet
+minus latus, in rem et in duas dragmas, et babebis censum et duas radices pro embado: quibus si addantur duo latera, scilicet 2 radices et .2. dragme, erunt census et 4 radices
+et 2 dragme, que equantur dragmis .62.: tolle ergo ab utraque parte dragmas .2., et remanent census et 4 radices, que equantur 60 et cetera.
+
+Et si multiplicatio maioris lateris in dyametrum sit 80., et latus breuius .6., multiplica 80 in se et 6 in se, erunt .6400 et 36: accipe ergo quadratum medietatis de
