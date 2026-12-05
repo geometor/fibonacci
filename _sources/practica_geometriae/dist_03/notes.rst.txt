@@ -1,8 +1,12 @@
 :type: notes
 :title: NOTES — DISTINCTIO III: MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS
 :layout: book
+:canonical_id: Distinctio III (Notes)
+:breadcrumb_title: Notes
 :order: 3
 :folio: boncompagni_1862_vol2_practica_geometriae:0037
+:folios: pg:0037, pg:0038, pg:0039, pg:0040, pg:0041, pg:0042, pg:0043, pg:0044, pg:0045, pg:0046, pg:0047, pg:0048, pg:0049, pg:0050, pg:0051, pg:0052, pg:0053, pg:0054, pg:0055, pg:0056, pg:0057, pg:0058, pg:0059, pg:0060, pg:0061, pg:0062, pg:0063, pg:0064, pg:0065, pg:0066, pg:0067, pg:0068, pg:0069, pg:0070, pg:0071, pg:0072, pg:0073, pg:0074, pg:0075, pg:0076, pg:0077, pg:0078, pg:0079, pg:0080, pg:0081, pg:0082, pg:0083, pg:0084, pg:0085, pg:0086, pg:0087, pg:0088, pg:0089, pg:0090, pg:0091, pg:0092, pg:0093, pg:0094, pg:0095, pg:0096, pg:0097, pg:0098, pg:0099, pg:0100, pg:0101, pg:0102, pg:0103, pg:0104, pg:0105, pg:0106, pg:0107, pg:0108, pg:0109, pg:0110, pg:0111, pg:0112, pg:0113, pg:0114, pg:0115, pg:0116, pg:0117
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Scholarly commentary on Heron's formula, the Banu Musa Arabic transmission, Archimedes' circle quadrature, and SymPy verification.
 
 .. _dist-03-notes:
@@ -76,3 +80,9 @@ In demonstrating :person:`Archimedes <archimedes>`' circle bounds (:cite:`archim
    \frac{1440}{458\frac{1}{3}} = \frac{864}{275} \approx 3.141818\dots
 
 yields an approximation whose error is under :math:`0.007\%`, closer to :math:`\pi` than Archimedes' upper bound :math:`\frac{22}{7} \approx 3.142857`.
+
+----
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0037``–``0117`` (pp. 30–110) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/fibonacci/tree/main/resources/boncompagni_1862_vol2_practica_geometriae/folios>`_ · `Edit this unit <https://github.com/geometor/fibonacci/tree/main/docsrc/practica_geometriae/dist_03>`_.

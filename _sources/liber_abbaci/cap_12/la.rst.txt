@@ -1,8 +1,13 @@
 :type: la
 :title: CAPITULUM XII.7 — QUOT PARIA CONICULORUM (TEXTUS LATINUS)
 :layout: book
+:canonical_id: Capitulum XII.7
+:breadcrumb_title: Cap. XII.7
 :order: 12
+:language: la
 :folio: boncompagni_1857_vol1_liber_abbaci:0289
+:folios: la:0289, la:0290
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Textus criticus Boncompagni de paribus coniculorum et serie numerorum Fibonacci in Liber Abbaci.
 
 .. _cap-12-la:
@@ -19,9 +24,6 @@ CAPITULUM XII.7 — QUOT PARIA CONICULORUM (TEXTUS LATINUS)
 ----
 
 .. _cap-12-rabbits-la:
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0289
-   :page: 283–284
 
 Quot Paria Coniculorum in Uno Anno Ex Uno Pario Germinentur
 -----------------------------------------------------------
@@ -44,12 +46,7 @@ ex quibus in ipso pregnantur paria 3; et sunt in quarto mense **paria 8**;
 
 ex quibus paria 5 geminant alia paria 5: quibus additis cum parijs 8, faciunt **paria 13** in quinto mense;
 
-ex quibus paria 5, que geminata fuerunt in ipso mense, non concipiunt in ipso mense, sed alia 8 paria pregnantur; et sic sunt in sexto mense **paria 21**;
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0290
-   :page: 284
-
-cum quibus additis parijs 13, que geminantur in septimo, erant in ipso **paria 34**;
+ex quibus paria 5, que geminata fuerunt in ipso mense, non concipiunt in ipso mense, sed alia 8 paria pregnantur; et sic sunt in sexto mense **paria 21**; cum quibus additis parijs 13, que geminantur in septimo, erant in ipso **paria 34**;
 
 cum quibus additis parijs 21 que geminantur in octauo mense, erant in ipso **paria 55**;
 

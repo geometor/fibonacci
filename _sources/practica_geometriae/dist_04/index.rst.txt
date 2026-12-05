@@ -1,7 +1,11 @@
 :title: DISTINCTIO IV — DIVISION OF PLANAR FIGURES AMONG CONSORTS
 :layout: book
+:canonical_id: Distinctio IV
+:breadcrumb_title: Distinctio IV
 :order: 4
 :folio: boncompagni_1862_vol2_practica_geometriae:0117
+:folios: pg:0117, pg:0118, pg:0119, pg:0120, pg:0121, pg:0122, pg:0123, pg:0124, pg:0125, pg:0126, pg:0127, pg:0128, pg:0129, pg:0130, pg:0131, pg:0132, pg:0133, pg:0134, pg:0135, pg:0136, pg:0137, pg:0138, pg:0139, pg:0140, pg:0141, pg:0142, pg:0143, pg:0144, pg:0145, pg:0146, pg:0147, pg:0148, pg:0149, pg:0150, pg:0151, pg:0152, pg:0153, pg:0154, pg:0155
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Division of triangles, quadrilaterals, polygons, and circles among partners and co-heirs, transmitting Euclid's lost On Divisions of Figures.
 
 .. _dist-04-en:
@@ -28,12 +32,6 @@ Dividing Triangles from a Vertex or Given Boundary Point
    :alt: Bisecting a Triangle from an Arbitrary Point D on a Side
    :caption: Triangle < A B G > (13, 14, 15) bisected from point D (BD = 5, DG = 9) via midpoint E (BE = EG = 7): drawing [ E Z ] parallel to [ A D ] determines cut / D Z / (GZ = 11 2/3), making < D Z G > equal in area to quadrilateral < A B D Z >.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0117
-   :page: 110
-
-.. picture:: 0117.g1.png
-   :alt: Archival folio 0117 g1
-
 .. picture:: 0117.g1.svg
    :alt: Geometric diagram on folio 0117 (figure 1)
 
@@ -49,23 +47,11 @@ for triangles .abd. and .adg. are equal to one another, since they are upon equa
 Therefore, as .bd. is to .dg., so is triangle .abd. to triangle .adg.: for base .bd. is equal to base .dg.; wherefore triangles .abd. and .adg. are equal to one another, as we said before; 
 or if we draw a perpendicular from .a. onto line .bg., that same perpendicular will belong to both triangles .abd. and .adg., equalled by the multiplication of half that same perpendicular by base .bg.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0118
-   :page: 111
-
-.. picture:: 0118.g1.png
-   :alt: Archival folio 0118 g1
-
 .. picture:: 0118.g1.svg
    :alt: Geometric diagram on folio 0118 (figure 1)
 
-.. picture:: 0118.g2.png
-   :alt: Archival folio 0118 g2
-
 .. picture:: 0118.g2.svg
    :alt: Geometric diagram on folio 0118 (figure 2)
-
-.. picture:: 0118.g3.png
-   :alt: Archival folio 0118 g3
 
 .. picture:: 0118.g3.svg
    :alt: Geometric diagram on folio 0118 (figure 3)
@@ -102,12 +88,6 @@ Concurrency of Medians & Three-Consort Centroid Division
    :alt: Concurrency of Medians and Three-Consort Partition at Centroid D
    :caption: Triangle < A B G > with side midpoints E, Z, T and medians [ A D ], [ B D ], [ G D ] concurring at centroid D in 2:1 ratio, partitioning the field into three equal consort shares < D A B >, < D B G >, and < D G A >.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0119
-   :page: 112
-
-.. picture:: 0119.g1.png
-   :alt: Archival folio 0119 g1
-
 .. picture:: 0119.g1.svg
    :alt: Geometric diagram on folio 0119 (figure 1)
 
@@ -126,24 +106,7 @@ so is triangle .abg. to triangle .zdg. But the product of .bg. by .ga. is double
 
 If from two angles of a triangle two straight lines are drawn to the midpoints of the sides subtending them, they will cut one another proportionally, so that each portion between the angle and the intersection is double its remainder: 
 and if from the remaining angle a straight line is drawn to the remaining side through the point of intersection, it will indeed divide that side into two equal parts. In triangle .abg., from angles .abg. and .bag., let straight lines .ae. and .bz. be drawn to the midpoints of sides .ag. and .bg., intersecting one another at point .d. 
-I say that the ratio of .ad. to .de. is as the ratio of .bd. to .dz., and each of them is double its remainder; which is proved thus: from point .a. I will draw straight line .ai. parallel to straight line .bg.; and I will produce straight line .bz. until it meets .ai. at point .i.,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0120
-   :page: 113
-
-.. picture:: 0120.g1.png
-   :alt: Archival folio 0120 g1
-
-.. picture:: 0120.g1.svg
-   :alt: Geometric diagram on folio 0120 (figure 1)
-
-.. picture:: 0120.g2.png
-   :alt: Archival folio 0120 g2
-
-.. picture:: 0120.g2.svg
-   :alt: Geometric diagram on folio 0120 (figure 2)
-
-and triangles .azi. and .gzb. will be similar to one another; wherefore as straight line .az. is to .zg., so is .iz. to .zb., and .ia. to .bg. For .az. is equal to .zg.; therefore .zi. will be equal to .zb., and .ia. to .bg. 
+I say that the ratio of .ad. to .de. is as the ratio of .bd. to .dz., and each of them is double its remainder; which is proved thus: from point .a. I will draw straight line .ai. parallel to straight line .bg.; and I will produce straight line .bz. until it meets .ai. at point .i., and triangles .azi. and .gzb. will be similar to one another; wherefore as straight line .az. is to .zg., so is .iz. to .zb., and .ia. to .bg. For .az. is equal to .zg.; therefore .zi. will be equal to .zb., and .ia. to .bg. 
 Again, because triangles .adi. and .bde. are similar, as .ia. is to .be., so is .ad. to .de., and .id. to .db. But straight line .bg. is equal to straight line .ia.; wherefore as .bg. is to .be., so is straight line .ad. to .de., and .id. to .db.: 
 for .bg. is double .be.; wherefore .ad. is double .de., and .id. is double .db.: and since .iz. is equal to .zb., if straight line .zd. is joined in common, the whole straight line .id. will be equal to the two .bz. and .zd. But .id. has been shown to be double .db.; 
 wherefore the two straight lines .bz. and .zd. are double straight line .bd.: if straight line .db. is taken away in common, straight line .bd. will remain equal to double straight line .dz.; wherefore .bd. is double .dz.: for straight line .ad. was shown to be double .de.; therefore as .ad. is to .de., 
@@ -152,23 +115,18 @@ and triangles .adk. and .edg. will be similar to one another; wherefore as .ad. 
 things that are double the same are equal to one another; wherefore straight line .ak. is equal to straight line .bg. Again, because triangles .atk. and .btg. are similar, as .ak. is to .bg., so is .at. to .tb.; for .ak. is equal to straight line .bg., and .at. is equal to straight line .tb.: 
 therefore side .ab. has been divided into two equal parts by line .gt.; which was to be shown.
 
+.. picture:: 0120.g1.svg
+   :alt: Geometric diagram on folio 0120 (figure 1)
+
+.. picture:: 0120.g2.svg
+   :alt: Geometric diagram on folio 0120 (figure 2)
+
 And because in triangle .abg. from angles .abg. and .agb. two straight lines meet upon the midpoints of the sides subtending them, which are straight lines .bz. and .gt. cutting one another at point .d., 
 the ratio of their segments will be one, namely as .bd. is to .dz., so is .gd. to .dt. Again, I say that if from the remaining angle a straight line is drawn to the midpoint of the side subtending it, it will pass through the point of intersection of the other two lines 
 descending from the remaining angles to the midpoints of the remaining bases. For example: let triangle .abg. be drawn again, and upon the midpoints of its bases let points .t.ez. be marked, and let straight lines .ae. and .bz. be joined, cutting one another at point .d. 
 I say indeed that if a straight line is drawn from point .g. to point .t., it will pass through point .d.: and if it is not so, the straight line from .g. to .t. will pass over line .bz. between points .bd., or between points .dz.: 
 let it pass first over straight line .bd. through point .f.; and since the two straight lines .bz. and .gt. descend from angles .abg. and .bga. to the midpoints of sides .ab. and .ag., cutting one another at point .f., .bf. will be double .fz.: 
-but .ad. is double .dz.; therefore as .bf. is to .fz., so is .bd. to .dz.: therefore permuting, as the lesser .bf. is to the greater .bd., so is the greater .bd. to the lesser .dz.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0121
-   :page: 114
-
-.. picture:: 0121.g1.png
-   :alt: Archival folio 0121 g1
-
-.. picture:: 0121.g1.svg
-   :alt: Geometric diagram on folio 0121 (figure 1)
-
-which is absurd; for the straight line drawn from .g. to .t. will not pass through .bz. between points .bd. Similarly it will be shown that it cannot pass between points .dz.; for it will pass through point .d., as was said. 
+but .ad. is double .dz.; therefore as .bf. is to .fz., so is .bd. to .dz.: therefore permuting, as the lesser .bf. is to the greater .bd., so is the greater .bd. to the lesser .dz.; which is absurd; for the straight line drawn from .g. to .t. will not pass through .bz. between points .bd. Similarly it will be shown that it cannot pass between points .dz.; for it will pass through point .d., as was said. 
 From this, therefore, it is manifest that within triangles there is no point except one, through which from the angles straight lines pass dividing the sides of the triangle into two equal parts. Wherefore if we wish a straight line to pass through that point dividing the triangle into two equal parts, 
 each of the straight lines descending from the angles to the midpoints of its sides will indeed be one by which triangles are divided into equal portions. For example: in the above-written triangle .abg. let point .d. be given, through which pass the straight lines .ae. and .bz. and .gt. drawn from the angles 
 dividing the sides of the triangle itself into equal portions; for each of them divides triangle .abg. into two equal parts: for triangles .aeb. and .aeg. are upon equal bases, which are .be. and .eg., and under one altitude, which is the perpendicular drawn from .a. onto .bg.; 
@@ -184,11 +142,8 @@ Again, if from angle .dez. we draw through point .f. a straight line falling upo
 wherefore .zh. will be more, and .hd. will be less than half of side .zd.: wherefore about angle .edz. are two segments lesser than half the sides, which are .cd. and .dh.; 
 and angle .dze. remains contained by unequal segments, namely by one greater and the other lesser than half their sides; of which the greater segment is .hz., and the lesser segment is .zk. Similarly if the given
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0122
-   :page: 115
-
-.. picture:: 0122.g1.png
-   :alt: Archival folio 0122 g1
+.. picture:: 0121.g1.svg
+   :alt: Geometric diagram on folio 0121 (figure 1)
 
 .. picture:: 0122.g1.svg
    :alt: Geometric diagram on folio 0122 (figure 1)
@@ -211,18 +166,7 @@ and let it be distant from line .cg. according to the quantity of perpendicular 
 .lc. will be equal to .dk. and .dl. to straight line .kc.; therefore .lc. is 3, and .kc. is :math:`\frac{3}{16}`; there will remain 9 for .al.: and because in triangle .acg. line .le. is drawn parallel to line .cg., as .al. is to .ac., so will .le. be to .cg.; 
 wherefore .le. will be :math:`6\frac{3}{4}`; from which if .ld., namely :math:`\frac{3}{16}`, be taken away, there will remain :math:`6\frac{9}{16}`: into which number if we divide the product of .ag. by half of .bg., namely 105, there will come 16 for line .gz. 
 Likewise, because as .al. is to .ac., so is .ae. to .ag.; .ae. will therefore be :math:`11\frac{1}{4}`, and there will remain :math:`3\frac{3}{4}` for .eg., namely a fourth part of line .ga.: into which if we multiply line .gz., there will come 60: 
-therefore line .gz., namely 16, must be divided into two parts, one of which multiplied by the other will make 60. And that this may be done, subtract 60 from the square of half of line .gz., and there will remain 4; whose root, namely 2, must be added upon half of line
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0123
-   :page: 116
-
-.. picture:: 0123.g1.png
-   :alt: Archival folio 0123 g1
-
-.. picture:: 0123.g1.svg
-   :alt: Geometric diagram on folio 0123 (figure 1)
-
-.gz.; and thus 10 will be had for line .gi., and 6 will remain for line .iz.: then if we divide 105 by .gi., the aforesaid :math:`10\frac{1}{2}` will come for line .gt. 
+therefore line .gz., namely 16, must be divided into two parts, one of which multiplied by the other will make 60. And that this may be done, subtract 60 from the square of half of line .gz., and there will remain 4; whose root, namely 2, must be added upon half of line .gz.; and thus 10 will be had for line .gi., and 6 will remain for line .iz.: then if we divide 105 by .gi., the aforesaid :math:`10\frac{1}{2}` will come for line .gt. 
 I will show otherwise that line .gt. is :math:`10\frac{1}{2}`: I will draw from point .i. perpendicular .imn. upon line .gb.; and line .in. will be parallel to line .ac.; wherefore as .gi. is to .ga., that is as 10 is to 15, so is .in. to .ac.; 
 wherefore .in. will be 8; and because quadrilateral .mk. is a parallelogram, line .mn. will be equal to line .dk.; wherefore .mn. is 3, and .im. remains 5. Again, because straight line .in. is parallel to straight line .ac., as .gi. is to .ga., so is .gn. to .gc.; 
 wherefore .gn. is 6; therefore 3 remain for line .nc.; since straight line .ml. is equal to it, straight line .ml. will likewise be 3; from which if .dl., namely :math:`\frac{3}{16}`, be subtracted, there will remain :math:`2\frac{13}{16}` for line .md.: 
@@ -235,30 +179,16 @@ or as 17 is to 15, so is .ge., namely :math:`3\frac{3}{4}`, to .ep.; wherefore i
 And it should be noted that always through the line subtending the angle contained by the unequal segments there can pass a line dividing the triangle into two equal parts; and sometimes a line passing through the given point will be able to subtend the angle contained by the greater segments, which will also divide the triangle into two equal parts; 
 and never will a straight line pass through the given point dividing the triangle into two equal parts which subtends the angle contained by the lesser segments.
 
+.. picture:: 0123.g1.svg
+   :alt: Geometric diagram on folio 0123 (figure 1)
+
 Therefore triangle .abg. has been divided into two equal parts by line .it. passing through the given point .t., 
 and one of its portions is quadrilateral .abti.; and the other is triangle .itg.; which it was necessary to do.
 
 .. rubric:: *Demonstration of how a triangle is divided into two equal parts by a line going out from a given point outside it.*
 
 If you wish to divide triangle .abg. into two equal parts by a line going out from a given point .d. outside it, draw line .ad. cutting side .bg. at .e.; indeed if straight line .be. is equal to straight line .eg., what was proposed will be done; 
-because .abe. and .aeg. are upon equal bases and under the same altitude; whence triangle .abe. lies equal to triangle .aeg. But let .be. not be equal to straight line .eg.; one of them will indeed be greater; and let straight line .be. be greater; from point .d. let straight line .zd. be drawn parallel to .be.; and
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0124
-   :page: 117
-
-.. picture:: 0124.g1.png
-   :alt: Archival folio 0124 g1
-
-.. picture:: 0124.g1.svg
-   :alt: Geometric diagram on folio 0124 (figure 1)
-
-.. picture:: 0124.g2.png
-   :alt: Archival folio 0124 g2
-
-.. picture:: 0124.g2.svg
-   :alt: Geometric diagram on folio 0124 (figure 2)
-
-let straight line .ab. be produced to .z.. And because straight line .be. is greater than half of side .bg., the rectangular surface .ab. by .be. is more than half of the rectangular surface .ab. by .bg.; 
+because .abe. and .aeg. are upon equal bases and under the same altitude; whence triangle .abe. lies equal to triangle .aeg. But let .be. not be equal to straight line .eg.; one of them will indeed be greater; and let straight line .be. be greater; from point .d. let straight line .zd. be drawn parallel to .be.; and let straight line .ab. be produced to .z.. And because straight line .be. is greater than half of side .bg., the rectangular surface .ab. by .be. is more than half of the rectangular surface .ab. by .bg.; 
 much more is the rectangle .ab. by .zd. more than half of the rectangle .ab. by .bg., since .zd. is greater than .be. Let the rectangle .ib. by .zd. be laid down equal to half of the rectangle made from .ab. by .bg.; and since the rectangle .ab. by .be. is greater than the rectangle .ib. by .zd., 
 the ratio of .zd. to .be. will be less than the ratio of .ba. to .bi. But the ratio of .zd. to .be. is equal to the ratio of .za. to .ab. By division, indeed, the ratio of .zb. to .ba. will be less than the ratio of .ai. to .ib.; 
 wherefore the rectangle .zb. by .bi. is less than the rectangle .ba. by .ai.: let there be adjoined to straight line .bi. a parallelogram exceeding by a square figure equal to the rectangle .zb. by .bi.; that is, let some line be adjoined to straight line .bi., 
@@ -269,8 +199,13 @@ which is straight line .dkt., into two halves, one of which is triangle .tbk., a
 and I will divide half of the rectangle .ab. by .bg., namely 91, by .zd., that is by :math:`10\frac{2}{5}`; and there will come :math:`8\frac{3}{4}` for line .bi.: and I will multiply .zb. by .bi., namely :math:`1\frac{3}{7}` by :math:`8\frac{3}{4}`, and there will come :math:`12\frac{1}{2}`; 
 to which I will add the square of half of line .bi., namely the multiplication of :math:`4\frac{3}{8}` by itself; which multiplication is :math:`19\frac{11}{64}`, and there will be :math:`31\frac{41}{64}`; whose root, which is :math:`5\frac{5}{8}`, is line .lt.; to which if .lb. be added, which is :math:`4\frac{3}{8}`, 10 will be had for line .tb.: 
 and because as .zt. is to .bt., so is .zd. to .bk.; I will multiply .zd. by .bt., namely :math:`10\frac{2}{5}` by 10, and there will be 104; which I will divide by :math:`11\frac{3}{7}`, that is by line .zt., and there will come :math:`9\frac{1}{10}` for line .bk.; 
-or 91, which is half of the rectangle .ab. by .bg.; I will divide by .bt., that is by 10, and there will likewise issue forth :math:`9\frac{1}{10}` for line .bk.; and thus triangle .btk. will be half of triangle .abg., as is fitting. 
+or 91, which is half of the rectangle .ab. by .bg.; I will divide by .bt., that is by 10, and there will likewise issue forth :math:`9\frac{1}{10}` for line .bk.; and thus triangle .btk. will be half of triangle .abg., as is fitting.
 
+.. picture:: 0124.g1.svg
+   :alt: Geometric diagram on folio 0124 (figure 1)
+
+.. picture:: 0124.g2.svg
+   :alt: Geometric diagram on folio 0124 (figure 2)
 
 And if one of the sides of the triangle is produced outside the triangle, and upon that extension falls the point from which a straight line ought to go out dividing the triangle into two equal parts; as if in triangle .abg. side .ab. be drawn out beyond the triangle upon point .z.; 
 and let .z. be the given point from which a straight line ought to go out dividing triangle .abg. into two equal parts; in the same aforesaid way from point .z. I will produce straight line .ze. parallel to straight line .bg.; and I will draw out side .ag. to point .e.; 
@@ -293,12 +228,6 @@ Dividing a Triangle Parallel to Its Base
    :alt: Dividing a Triangle Parallel to Its Base via Semicircle Mean Proportional
    :caption: Triangle < A B G > (10, 14, 12) bisected parallel to base [ B G ]: adding / A D / = 1/2 BA = 5, erecting perpendicular / A K / to semicircle ( O1 B ) on BD (AK^2 = 50), and transferring arc ( A K ) to E gives / E Z / (EZ^2 = 98), dividing < A E Z > and < E B G Z > equally.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0125
-   :page: 118
-
-.. picture:: 0125.g1.png
-   :alt: Archival folio 0125 g1
-
 .. picture:: 0125.g1.svg
    :alt: Geometric diagram on folio 0125 (figure 1)
 
@@ -320,26 +249,14 @@ and likewise the binomial .gt. by approximation is :math:`8\frac{11}{18}`: which
 And it should be noted that if it were necessary to divide 105 by the apotome .it., the same way would have to be held; and from that division there would come out a binomial whose names would be the root of 686 and 14; and thus strive to work in similar cases. 
 But let two sides of the triangle be drawn out outside the triangle containing one of the angles of the triangle; and let the given point fall within the lines containing the exterior angle, which is equal to the interior angle; and we wish to draw a straight line from that point dividing the triangle into two equal parts. 
 As if of triangle .abg. the two sides .ab. and .bg. be produced at points .de.; and within angle .ebd. point .i. be given, from which a straight line goes out dividing triangle .abg. into two equal parts, first I will join .ib., and draw line .ib. to point .z. falling upon line .ag. 
-If, therefore, .az. is equal to .zg., triangle .abg. is divided into two equal parts by line .iz. But if they are unequal, one of them will be greater, which let be .az.; indeed I will draw out .za. outside triangle .abg. upon point .t.; and from point .i. I will draw line .it. parallel to line
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0126
-   :page: 119
-
-.. picture:: 0126.g1.png
-   :alt: Archival folio 0126 g1
+If, therefore, .az. is equal to .zg., triangle .abg. is divided into two equal parts by line .iz. But if they are unequal, one of them will be greater, which let be .az.; indeed I will draw out .za. outside triangle .abg. upon point .t.; and from point .i. I will draw line .it. parallel to line .ba.; and because .za. is greater than half of side .ag., the rectangle .ab. by .az. will be greater than half of the rectangle .ba. by .ag. Whence let .lt. by .ak. be laid down equal to half of the rectangle .ba. by .ag.; 
+and let the rectangle .al. by .kl. be taken equal to the rectangle .ta. by .ak., and let straight line .li. be joined; and it will be shown through those things which were said above that triangle .abg. is divided into two equal parts by line .il.; and one section of them is triangle .lac., and the other is quadrilateral .lcbg.
 
 .. picture:: 0126.g1.svg
    :alt: Geometric diagram on folio 0126 (figure 1)
 
-.. picture:: 0126.g2.png
-   :alt: Archival folio 0126 g2
-
 .. picture:: 0126.g2.svg
    :alt: Geometric diagram on folio 0126 (figure 2)
-
-.ba.; and because .za. is greater than half of side .ag., the rectangle .ab. by .az. will be greater than half of the rectangle .ba. by .ag. Whence let .lt. by .ak. be laid down equal to half of the rectangle .ba. by .ag.; 
-and let the rectangle .al. by .kl. be taken equal to the rectangle .ta. by .ak., and let straight line .li. be joined; and it will be shown through those things which were said above that triangle .abg. is divided into two equal parts by line .il.; and one section of them is triangle .lac., and the other is quadrilateral .lcbg. 
-
 
 And if you wish to divide any triangle by a line parallel to one of the sides of the triangle, how this ought to be done will be demonstrated in the following triangle .abg., which must be divided into two equal parts by a line parallel to base .bg. 
 Indeed let side .ba. be sent out outside the triangle to point .d.; and let .ad. be equal to half of side .ba.; and of lines .ba. and .ad. let the mean proportional .ae. be taken, that is, that as .ba. is to .ea., so is .ea. to .ad.; 
@@ -357,40 +274,23 @@ namely 60, which is half of .ba. by .ag., namely of 120: and if you wish to have
 
 .. rubric:: *Here begins the division of triangles into three parts.*
 
-If you wish to divide triangle .abg. into three equal parts upon one of its sides,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0127
-   :page: 120
-
-.. picture:: 0127.g1.png
-   :alt: Archival folio 0127 g1
-
-.. picture:: 0127.g1.svg
-   :alt: Geometric diagram on folio 0127 (figure 1)
-
-.. picture:: 0127.g2.png
-   :alt: Archival folio 0127 g2
-
-.. picture:: 0127.g2.svg
-   :alt: Geometric diagram on folio 0127 (figure 2)
-
-.. picture:: 0127.g3.png
-   :alt: Archival folio 0127 g3
-
-.. picture:: 0127.g3.svg
-   :alt: Geometric diagram on folio 0127 (figure 3)
-
-.. picture:: 0127.g4.png
-   :alt: Archival folio 0127 g4
-
-.. picture:: 0127.g4.svg
-   :alt: Geometric diagram on folio 0127 (figure 4)
-
-let us say upon side .bg., divide .bg. itself into three equal parts, which are .bd., .de., .eg.; and let straight lines .ad. and .ae. be joined. I say indeed that triangle .abg. is divided into three equal parts, which are triangles .abd. and .ade. and .aeg.: 
+If you wish to divide triangle .abg. into three equal parts upon one of its sides, let us say upon side .bg., divide .bg. itself into three equal parts, which are .bd., .de., .eg.; and let straight lines .ad. and .ae. be joined. I say indeed that triangle .abg. is divided into three equal parts, which are triangles .abd. and .ade. and .aeg.: 
 for they are upon equal bases and under one altitude; wherefore it is necessary that they be equal to one another. And if upon a given point .z. I wish a third part from triangle .bgd., I will join .bz.; and if .gz. is a third part of .gd., triangle .bgz. will indeed be a third part of triangle .bgd.; 
 but if .gz. is not a third part of .gd., it will then be more or less. First let it be less; wherefore I will take from .gd. a third part, which let be .ga.; and I will join straight line .ai. parallel to .zb.; and I will join straight line .iz., which takes away from triangle .bgd. quadrilateral .ibgz.; 
 which I will demonstrate to be a third of the whole triangle .bgd.; for example: because straight line .ga. is a third part of the whole .gd., triangle .bga. will be a third part of the whole triangle .bgd. And because triangles .bza. and .bzi. are between parallels .bz. and .ai., 
 and upon the same base .bz., they are equal to one another; let triangle .bgz. be added in common; quadrilateral .ibgz. will be equal to triangle .bga.; therefore quadrilateral .ibgz. is a third part of triangle .bgd.: and the remainder, namely triangle .izb., shall be divided into two equal parts by any of the ways said above.
+
+.. picture:: 0127.g1.svg
+   :alt: Geometric diagram on folio 0127 (figure 1)
+
+.. picture:: 0127.g2.svg
+   :alt: Geometric diagram on folio 0127 (figure 2)
+
+.. picture:: 0127.g3.svg
+   :alt: Geometric diagram on folio 0127 (figure 3)
+
+.. picture:: 0127.g4.svg
+   :alt: Geometric diagram on folio 0127 (figure 4)
 
 Again, let triangle .abg. be laid down divided into three equal parts, which let be triangles .abd. and .ade. and .aeg.; wherefore the segments .bd., .de., .eg. are equal to one another; in the figure above we placed point .z. between .bd.; 
 which would be the same if we had placed it between .eg., since it would have to be worked in the same way. Now let us place point .z. between .de. upon side .bg.; from which we wish to produce a line cutting off a third part of triangle .abg.: 
@@ -403,17 +303,8 @@ and I will lay off .dc. a third part of line .ad.; and I will join straight line
 which is proved thus: because straight line .dc. is a third part of straight line .da., .ac. will be double .cd.; wherefore triangle .abc. is double triangle .bcd.; on account of the same things, therefore, triangle .acg. is also double triangle .gcd. 
 Again, because line .bd. is equal to line .dg., triangles .cbd. and .cdg. are equal to one another; wherefore whole triangle .cbg. is double each of triangles .cbd. and .cdg.; and things double the same are equal to one another; wherefore triangles .acb., .acg., and .bcg. are equal to one another. Therefore triangle .abg. is divided, etc.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0128
-   :page: 121
-
-.. picture:: 0128.g1.png
-   :alt: Archival folio 0128 g1
-
 .. picture:: 0128.g1.svg
    :alt: Geometric diagram on folio 0128 (figure 1)
-
-.. picture:: 0128.g2.png
-   :alt: Archival folio 0128 g2
 
 .. picture:: 0128.g2.svg
    :alt: Geometric diagram on folio 0128 (figure 2)
@@ -438,32 +329,18 @@ and let it be the rectangle .ik. by .kg.; and through point .k. I will draw stra
 as .eg. is to .gk., so is .ki. to .ig.: by composition, therefore, as .ek. is to .gk., so is .gk. to .ki. But as .ek. is to .gk., so is .de. to .gm.; therefore as .ed. is to .gm., so is .gk. to .gi.: 
 therefore the rectangle .gk. by .gm. is equal to the rectangle .de. by .gi. But the rectangle .de. by .gi. is a third part of the rectangle .ag. by .gb.; wherefore the rectangle .gk. by .gm. is also a third part of the rectangle .ag. by .gb.: 
 and because as the rectangle .kg. by .gm. is to the rectangle .ag. by .gb., so is triangle .kgm. to triangle .agb.: therefore triangle .kgm. is a third part of triangle .abg., as I said before. 
-Similarly, and in the same way, we could cut off from any triangle whatever any given part whatever by a line going out from a given point upon the extension of its side outside it, or within the extension of two sides containing
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0129
-   :page: 122
-
-.. picture:: 0129.g1.png
-   :alt: Archival folio 0129 g1
+Similarly, and in the same way, we could cut off from any triangle whatever any given part whatever by a line going out from a given point upon the extension of its side outside it, or within the extension of two sides containing the angle from the sides of the triangle. Again, if within triangle .abg. two points .de. are given, and we wish to divide triangle .abg. into three equal parts by straight lines passing through points .de., first we shall cut off from triangle .abg. triangle .zig. 
+by line .zi. passing through point .d., containing two thirds of triangle .abg.; quadrilateral .zabi. will remain for a third part of triangle .abg.: then we shall divide triangle .izg. into two halves by line .tk. passing through point .e.; 
+and one portion of them will be quadrilateral .tzik., and the other will be triangle .tkg.: and in the same way you shall proceed if the given points are outside the triangle.
 
 .. picture:: 0129.g1.svg
    :alt: Geometric diagram on folio 0129 (figure 1)
 
-.. picture:: 0129.g2.png
-   :alt: Archival folio 0129 g2
-
 .. picture:: 0129.g2.svg
    :alt: Geometric diagram on folio 0129 (figure 2)
 
-.. picture:: 0129.g3.png
-   :alt: Archival folio 0129 g3
-
 .. picture:: 0129.g3.svg
    :alt: Geometric diagram on folio 0129 (figure 3)
-
-the angle from the sides of the triangle. Again, if within triangle .abg. two points .de. are given, and we wish to divide triangle .abg. into three equal parts by straight lines passing through points .de., first we shall cut off from triangle .abg. triangle .zig. 
-by line .zi. passing through point .d., containing two thirds of triangle .abg.; quadrilateral .zabi. will remain for a third part of triangle .abg.: then we shall divide triangle .izg. into two halves by line .tk. passing through point .e.; 
-and one portion of them will be quadrilateral .tzik., and the other will be triangle .tkg.: and in the same way you shall proceed if the given points are outside the triangle.
 
 And if we wish to divide triangle .abg. by straight lines parallel to base .bg., I will produce side .ba. according to the quantity of a third part of itself to point .d.; and in a straight line with it let straight line .de. lie equal to straight line .da., 
 and the whole .ae. will be the quantity of two thirds of line .ba.: and I will place line .az. as a mean between .ba. and .ad.: again, between .ba. and .ae. in mean proportion I will place straight line .ai.; and through points .zi. I will draw straight lines .zt., .ik. parallel to base .bg. 
@@ -483,27 +360,6 @@ Divisions of Quadrilaterals, Trapezoids, Polygons & Circles
 
 *Latin Locus*: :ref:`De Divisione Quadrilaterorum, Trapeziorum, Multilaterorum et Circulorum (pp. 122–148) <dist-04-trapezoid-la>` · *Commentary*: :ref:`Notes on the RMS Trapezoid Invariant <dist-04-s3-notes>`
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0129
-   :page: 122
-
-.. picture:: 0129.g1.png
-   :alt: Archival folio 0129 g1
-
-.. picture:: 0129.g1.svg
-   :alt: Geometric diagram on folio 0129 (figure 1)
-
-.. picture:: 0129.g2.png
-   :alt: Archival folio 0129 g2
-
-.. picture:: 0129.g2.svg
-   :alt: Geometric diagram on folio 0129 (figure 2)
-
-.. picture:: 0129.g3.png
-   :alt: Archival folio 0129 g3
-
-.. picture:: 0129.g3.svg
-   :alt: Geometric diagram on folio 0129 (figure 3)
-
 .. rubric:: *Here begins the division of quadrilaterals.*
 
 Now the kinds of quadrilaterals are three: namely parallelograms, truncated-head figures, and irregular quadrilaterals. Parallelograms are those whose opposite sides and opposite angles are equal to one another, of which there are four species:
@@ -512,29 +368,14 @@ In the fourth are rhomboids, which have only their opposite sides and opposite a
 Let there be set before us a square, a rectangle, a rhombus, and a rhomboid .abcd., each of which must be divided into two equal parts; since the quadrilaterals .abcd. are parallelograms, their diameters cut them equally;
 wherefore if we draw the diameter .ac. or .bd., as is seen in the first figure, they will indeed be divided into two equal parts by either of their diameters.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0130
-   :page: 123
-
-.. picture:: 0130.g1.png
-   :alt: Archival folio 0130 g1
-
 .. picture:: 0130.g1.svg
    :alt: Geometric diagram on folio 0130 (figure 1)
-
-.. picture:: 0130.g2.png
-   :alt: Archival folio 0130 g2
 
 .. picture:: 0130.g2.svg
    :alt: Geometric diagram on folio 0130 (figure 2)
 
-.. picture:: 0130.g3.png
-   :alt: Archival folio 0130 g3
-
 .. picture:: 0130.g3.svg
    :alt: Geometric diagram on folio 0130 (figure 3)
-
-.. picture:: 0130.g4.png
-   :alt: Archival folio 0130 g4
 
 .. picture:: 0130.g4.svg
    :alt: Geometric diagram on folio 0130 (figure 4)
@@ -555,39 +396,22 @@ And if you desire to cut some parallelogram into two equal parts by a line drawn
 through which we wish a line to pass dividing parallelogram .ag. into two equal parts, upon the midpoint of diameter .bd. place point .f., and join .cf., and draw it out in either direction to points .ez. I say that parallelogram .ag. is divided into two equal sections,
 of which one is quadrilateral .eabz., and the other quadrilateral .edgz.; which is proved thus: since two straight lines .ez. and .db. fall upon the parallels .ad. and .bg., angle .fde. will be equal to angle .fbz., and angle .fed. to angle .fzb., and also the angles at .f. are equal to one another;
 therefore triangles .fed. and .fbz. are equiangular: and since straight line .fb. is equal to straight line .fd., straight line .de. will also be equal to straight line .bz., and triangle .dfe. will be equal to triangle .bfz.;
-let quadrilateral .dfzg. be taken in common, and quadrilateral .ezgd. will be equal to triangle .bgd.; but triangle .bgd. is half of parallelogram .ag.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0131
-   :page: 124
-
-.. picture:: 0131.g1.png
-   :alt: Archival folio 0131 g1
+let quadrilateral .dfzg. be taken in common, and quadrilateral .ezgd. will be equal to triangle .bgd.; but triangle .bgd. is half of parallelogram .ag.; wherefore quadrilateral .ezgd. is half of parallelogram .ag., as I said before: in this same way are divided all parallelograms by a straight line drawn from a given point upon one of its sides: for example, if the given point were .e., it would indeed divide straight line .db. into two equal parts at point .f.;
+and through that point would be drawn line .ez., which would divide parallelogram .ag. into two equal parts, as was proved. And if you wish to cut some parallelogram into two equal parts by a line issuing from a given point outside it, such as parallelogram .ac., outside which point .e. is given,
+I shall again draw diameter .bd., and divide it at point .g., and join straight line .eg., and produce it to point .f.: parallelogram .ac. is divided into two equal parts by the line issuing from the given point .e.;
+which is proved by the figure written above; and one of its halves is quadrilateral .fabk., and the other is quadrilateral .fkcd., as is clear in the figure itself.
 
 .. picture:: 0131.g1.svg
    :alt: Geometric diagram on folio 0131 (figure 1)
 
-.. picture:: 0131.g2.png
-   :alt: Archival folio 0131 g2
-
 .. picture:: 0131.g2.svg
    :alt: Geometric diagram on folio 0131 (figure 2)
-
-.. picture:: 0131.g3.png
-   :alt: Archival folio 0131 g3
 
 .. picture:: 0131.g3.svg
    :alt: Geometric diagram on folio 0131 (figure 3)
 
-.. picture:: 0131.g4.png
-   :alt: Archival folio 0131 g4
-
 .. picture:: 0131.g4.svg
    :alt: Geometric diagram on folio 0131 (figure 4)
-
-wherefore quadrilateral .ezgd. is half of parallelogram .ag., as I said before: in this same way are divided all parallelograms by a straight line drawn from a given point upon one of its sides: for example, if the given point were .e., it would indeed divide straight line .db. into two equal parts at point .f.;
-and through that point would be drawn line .ez., which would divide parallelogram .ag. into two equal parts, as was proved. And if you wish to cut some parallelogram into two equal parts by a line issuing from a given point outside it, such as parallelogram .ac., outside which point .e. is given,
-I shall again draw diameter .bd., and divide it at point .g., and join straight line .eg., and produce it to point .f.: parallelogram .ac. is divided into two equal parts by the line issuing from the given point .e.;
-which is proved by the figure written above; and one of its halves is quadrilateral .fabk., and the other is quadrilateral .fkcd., as is clear in the figure itself.
 
 .. rubric:: *Here begins the division of parallelograms into several parts.*
 
@@ -601,33 +425,19 @@ if the given point be not upon .e., or upon .f., it will therefore be between .a
 first I shall mark point .f. upon a third part of side .ad., and from point .f. I shall draw .fh. parallel to sides .ab. and .dc.; and thus parallelogram .fc. will be a third part of parallelogram .ac.; wherefore parallelogram .ah. is double parallelogram .fc.:
 whence it is necessary to divide parallelogram .ha. itself into two equal parts by a line drawn from point .i.; whence as far as .i. is distant from .a., so far shall I make .k. distant from .h.: and I shall join .ik., and quadrilateral .iabk. will be half of parallelogram .ah.:
 therefore a third part of parallelogram .ac. is cut off by straight line .ik., and it is divided into equal parts, which are quadrilaterals .iabk. and .ikhf., and parallelogram .fc., as is clear in the second figure.
-And if the given point .i. be between .fd., one will work the same in the opposite direction, namely from parallelogram .ac. I shall cut off parallelogram .ag., which is its third part;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0132
-   :page: 125
-
-.. picture:: 0132.g1.png
-   :alt: Archival folio 0132 g1
+And if the given point .i. be between .fd., one will work the same in the opposite direction, namely from parallelogram .ac. I shall cut off parallelogram .ag., which is its third part; then I shall divide parallelogram .ec. into two equal parts by a line drawn from point .i., which is line .il., which cuts off from parallelogram .ac. its third part, namely quadrilateral .ilcd., as is clear in the third figure.
+And if point .i. be between .ef., I shall cut off from parallelogram .ac. parallelogram .fc., which is a third part of it; and the remainder I shall divide into two equal parts by a line drawn from point .i., which is straight line .im.; and by line .im. let quadrilateral .iabm. be cut off from parallelogram .ac.,
+which is a third part of it; the remaining two parts will be quadrilateral .imhf. and parallelogram .fc., as is demonstrated in the fourth figure, namely in rhomboid .abcd. In the same way every parallelogram can be divided into four or more equal parts. For example: if you wish to divide some parallelogram into four equal parts,
+first divide it into two equal parts, either by its diameter or by a straight line parallel to two of its sides; then you will cut each of those two portions into two equal parts, and the whole parallelogram will be divided into four parts.
 
 .. picture:: 0132.g1.svg
    :alt: Geometric diagram on folio 0132 (figure 1)
 
-.. picture:: 0132.g2.png
-   :alt: Archival folio 0132 g2
-
 .. picture:: 0132.g2.svg
    :alt: Geometric diagram on folio 0132 (figure 2)
 
-.. picture:: 0132.g3.png
-   :alt: Archival folio 0132 g3
-
 .. picture:: 0132.g3.svg
    :alt: Geometric diagram on folio 0132 (figure 3)
-
-then I shall divide parallelogram .ec. into two equal parts by a line drawn from point .i., which is line .il., which cuts off from parallelogram .ac. its third part, namely quadrilateral .ilcd., as is clear in the third figure.
-And if point .i. be between .ef., I shall cut off from parallelogram .ac. parallelogram .fc., which is a third part of it; and the remainder I shall divide into two equal parts by a line drawn from point .i., which is straight line .im.; and by line .im. let quadrilateral .iabm. be cut off from parallelogram .ac.,
-which is a third part of it; the remaining two parts will be quadrilateral .imhf. and parallelogram .fc., as is demonstrated in the fourth figure, namely in rhomboid .abcd. In the same way every parallelogram can be divided into four or more equal parts. For example: if you wish to divide some parallelogram into four equal parts,
-first divide it into two equal parts, either by its diameter or by a straight line parallel to two of its sides; then you will cut each of those two portions into two equal parts, and the whole parallelogram will be divided into four parts.
 
 .. rubric:: *On the division of parallelograms into unequal parts.*
 
@@ -644,12 +454,6 @@ which are the straight lines .bg.: and because of the parallels .ad. and .bg., .
 and through point .z. I shall draw straight line .zi. parallel to base .bg. I say that trapezium .abgd. is divided into two equal parts by line .zi. parallel to straight line .bg.; which is proved thus. Since the squares of lines .eb. and .ae. are double the square of line .ez.,
 triangles .ebg. and .ead. will also be double triangle .ezi., since they are similar to one another. But if from triangle .ebg. we leave aside triangle .ezi., which is equal to itself, there will remain quadrilateral .zbgi. and triangle .ead. equal to triangle .ezi.:
 if triangle .ead. be taken away in common, there will remain quadrilateral .zg. equal to quadrilateral .ai.: therefore quadrilateral .abgd. is divided into two equal parts by line .zi.; which it was necessary to do.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0133
-   :page: 126
-
-.. picture:: 0133.g1.png
-   :alt: Archival folio 0133 g1
 
 .. picture:: 0133.g1.svg
    :alt: Geometric diagram on folio 0133 (figure 1)
@@ -672,29 +476,14 @@ Again, because triangles .bat. and .gtd. are under one altitude, as .at. is to .
 Therefore triangle .tkb. is also demonstrated to be equal to triangle .tkg.; wherefore quadrilateral .ak. is equal to quadrilateral .tg. Therefore quadrilateral .abgd. is divided into two equal parts by line .tk.;
 and it is manifest from what we have said that in every quadrilateral having two parallel sides, if any straight line proportionally cuts those parallel sides, it will cut the figure itself in the same ratio.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0134
-   :page: 127
-
-.. picture:: 0134.g1.png
-   :alt: Archival folio 0134 g1
-
 .. picture:: 0134.g1.svg
    :alt: Geometric diagram on folio 0134 (figure 1)
-
-.. picture:: 0134.g2.png
-   :alt: Archival folio 0134 g2
 
 .. picture:: 0134.g2.svg
    :alt: Geometric diagram on folio 0134 (figure 2)
 
-.. picture:: 0134.g3.png
-   :alt: Archival folio 0134 g3
-
 .. picture:: 0134.g3.svg
    :alt: Geometric diagram on folio 0134 (figure 3)
-
-.. picture:: 0134.g4.png
-   :alt: Archival folio 0134 g4
 
 .. picture:: 0134.g4.svg
    :alt: Geometric diagram on folio 0134 (figure 4)
@@ -716,36 +505,7 @@ and it issues from the given point .g. Which is proved in the order and manner a
 now let us show how they may be divided by a line issuing from a given point upon the remaining sides.
 
 Again let quadrilateral .abgd. be set before us divided into two equal parts by line .zi. parallel to base .bg.,
-and let line .gf., found in the figure written above, also be drawn in it, and let a point be given upon line .ab. in whatever part of it you wish;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0135
-   :page: 128
-
-.. picture:: 0135.g1.png
-   :alt: Archival folio 0135 g1
-
-.. picture:: 0135.g1.svg
-   :alt: Geometric diagram on folio 0135 (figure 1)
-
-.. picture:: 0135.g2.png
-   :alt: Archival folio 0135 g2
-
-.. picture:: 0135.g2.svg
-   :alt: Geometric diagram on folio 0135 (figure 2)
-
-.. picture:: 0135.g3.png
-   :alt: Archival folio 0135 g3
-
-.. picture:: 0135.g3.svg
-   :alt: Geometric diagram on folio 0135 (figure 3)
-
-.. picture:: 0135.g4.png
-   :alt: Archival folio 0135 g4
-
-.. picture:: 0135.g4.svg
-   :alt: Geometric diagram on folio 0135 (figure 4)
-
-and it will be between .bz., or between .zf., or between .fa., or it will be one of them; whence if the given point be .b., quadrilateral .abgd. will indeed be divided into two equal parts by line .bc.: similarly if the given point be .z., straight line .zi. indeed divides quadrilateral .abgd., as has been said.
+and let line .gf., found in the figure written above, also be drawn in it, and let a point be given upon line .ab. in whatever part of it you wish; and it will be between .bz., or between .zf., or between .fa., or it will be one of them; whence if the given point be .b., quadrilateral .abgd. will indeed be divided into two equal parts by line .bc.: similarly if the given point be .z., straight line .zi. indeed divides quadrilateral .abgd., as has been said.
 And if .f. be the given point, surely straight line .fg. will cut quadrilateral .abgd. into two equal parts, as has been shown: and if it be .a., it will be cut by straight line .al. into two equal parts according to the things we premised. But let the given point .h. be between points .b. and .z.;
 I shall join line .hi.; and through point .z. I shall draw straight line .zc. parallel to straight line .ih., and I shall join straight line .hc. I say that quadrilateral .abgd. is cut into two equal parts by line .hc. drawn from point .h.; which is proved thus.
 Since between the parallels .hi. and .zc. and upon base .hi. are triangles .hic. and .hiz., those triangles are equal to one another; wherefore if we add to each of them in common quadrilateral .igbh., quadrilateral .cgbh. will be equal to quadrilateral .izbg., which is half of the whole quadrilateral .abgd., as has been shown.
@@ -754,6 +514,18 @@ which needs no proof, since by the things that have been said it becomes clearly
 for example: triangles .fsg. and .sfr. are equal to one another; to which when triangle .sbf. is added in common, triangle .rbs. will be equal to triangle .fbg. But triangle .fbg. is half of quadrilateral .abgd.; wherefore triangle .rbs. will also be half of the same quadrilateral.
 In like manner also one must work if the given point be upon side .dg.
 
+.. picture:: 0135.g1.svg
+   :alt: Geometric diagram on folio 0135 (figure 1)
+
+.. picture:: 0135.g2.svg
+   :alt: Geometric diagram on folio 0135 (figure 2)
+
+.. picture:: 0135.g3.svg
+   :alt: Geometric diagram on folio 0135 (figure 3)
+
+.. picture:: 0135.g4.svg
+   :alt: Geometric diagram on folio 0135 (figure 4)
+
 I shall demonstrate again in another way how quadrilaterals of two parallel sides ought to be divided from their angles. Let there be a truncated-head quadrilateral .abgd., whose sides .ad. and .bg. are parallel, and let the lesser of them be .ad.;
 and I shall draw in it diameters .ag. and .bd. cutting one another at point .m.; and because sides .ad. and .bg. are parallel, triangles .amd. and .bmg. will be similar: wherefore as .bg. is to .ad., so is .bm. to .md., and .gm. to .ma.: for .bg. is greater than .ad.;
 therefore .bm. is also greater than .md., and .gm. than .ma.: therefore let diameters .ag. and .db. be divided into two equal parts at points .e. and .z., and through point .e. let straight line .ec. be drawn parallel to diameter .bd., and let straight line .bc. be joined.
@@ -761,12 +533,6 @@ I say that quadrilateral .abcd. is divided from angle .b. by line .bc.; which is
 wherefore quadrilateral .edab. contains half of the whole quadrilateral .abgd.: and because triangles .bdc. and .bde. are between the parallels .bd. and .ec. and upon base .bd., they will be equal to one another: to which when triangle .abd. is added in common, quadrilateral .abcd. will be equal to quadrilateral .abed.
 But quadrilateral .abed. is half of quadrilateral .abgd.; wherefore quadrilateral .abgd. is also half of quadrilateral .abgd. Similarly if we draw line .zf. parallel to diameter .ag., and join straight line .gf., quadrilateral .abgd. will be divided into two equal parts by line .gf. drawn from angle .g.
 Next, so that the division may come from the remaining angles, I shall take straight lines .bl. and .gn. equal to half of sides .ad. and .bg.; or I shall produce lines .ce. and .fz., and they will necessarily fall upon points .l. and .n., because above .ne. was drawn parallel to diameter .bd.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0136
-   :page: 129
-
-.. picture:: 0136.g1.png
-   :alt: Archival folio 0136 g1
 
 .. picture:: 0136.g1.svg
    :alt: Geometric diagram on folio 0136 (figure 1)
@@ -784,12 +550,6 @@ whence straight line .nm. is equal to straight line .md., and .am. to straight l
 Therefore quadrilateral .abgd. is cut into two equal parts by line .rs., which issues from point .q. Similarly if a point were given below line .nl. between straight lines .nh. and .lk.,
 one must work in the same way, namely that point would be joined with .m., and that straight line would be produced onto side .ad.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0137
-   :page: 130
-
-.. picture:: 0137.g1.png
-   :alt: Archival folio 0137 g1
-
 .. picture:: 0137.g1.svg
    :alt: Geometric diagram on folio 0137 (figure 1)
 
@@ -804,17 +564,8 @@ And in the same way one must work if the point should fall between lines .gl. an
 until the intersections look toward the given point in one straight line. But if the given point be outside line .bf. and between lines .fp. and .ob., how one must work let it be demonstrated in this other figure,
 in which straight lines .oi. and .pt. are drawn dividing quadrilateral .abgd. from angles .b. and .g.; and let the given point be .z. falling between straight lines .fp. and .ob., from which we wish to draw a line dividing quadrilateral .abgd. into two equal parts.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0138
-   :page: 131
-
-.. picture:: 0138.g1.png
-   :alt: Archival folio 0138 g1
-
 .. picture:: 0138.g1.svg
    :alt: Geometric diagram on folio 0138 (figure 1)
-
-.. picture:: 0138.g2.png
-   :alt: Archival folio 0138 g2
 
 .. picture:: 0138.g2.svg
    :alt: Geometric diagram on folio 0138 (figure 2)
@@ -838,30 +589,7 @@ and then let a straight line be drawn through those intersections, and what is p
 now we take care to show how they ought to be divided unequally in a given ratio.
 
 Again let quadrilateral .abgd. be set before us, which must be divided by a straight line parallel to its base in the given ratio of .ez. to .zi.
-Indeed let sides .ba. and .gd. be drawn out from points .a. and .d. until they meet in .t.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0139
-   :page: 132
-
-.. picture:: 0139.g1.png
-   :alt: Archival folio 0139 g1
-
-.. picture:: 0139.g1.svg
-   :alt: Geometric diagram on folio 0139 (figure 1)
-
-.. picture:: 0139.g2.png
-   :alt: Archival folio 0139 g2
-
-.. picture:: 0139.g2.svg
-   :alt: Geometric diagram on folio 0139 (figure 2)
-
-.. picture:: 0139.g3.png
-   :alt: Archival folio 0139 g3
-
-.. picture:: 0139.g3.svg
-   :alt: Geometric diagram on folio 0139 (figure 3)
-
-and I shall set the square of line .tl. to the square of line .at. as .zi. to .ez.; and let the square of line .ht. be to the square of lines .bt. and .tl. as .ez. to .ei.;
+Indeed let sides .ba. and .gd. be drawn out from points .a. and .d. until they meet in .t.; and I shall set the square of line .tl. to the square of line .at. as .zi. to .ez.; and let the square of line .ht. be to the square of lines .bt. and .tl. as .ez. to .ei.;
 and through points .l. and .h. I shall draw straight lines .lm. and .hk. parallel to each of the straight lines .hg. and .ad. I say that quadrilateral .ag. is divided in the given ratio of the number .ez. to the number .zi. by line .hk.; which is proved thus.
 Since triangles .tlm. and .tad. are similar, as the square of line .tl. is to the square of line .ta., so will triangle .tlm. be to triangle .tad.: for as the number .zi. is to the number .ez., so is the square of line .tl. to the square of line .ta.:
 by equality therefore as .zi. is to .ez., so will triangle .tlm. be to triangle .tad.: by composition therefore as .ei. is to .ez., so will triangles .tlm. and .ead. be to triangle .tad.: by permutation therefore as .ez. is to .ei., so will triangle .tad. be to triangles .tad. and .tlm.:
@@ -878,23 +606,20 @@ since as the square of line .tb. is to the square of line .ta., so is triangle .
 Again, because as .ms. is to .sn., so is the square of line .tb. to the square of line .th.: for as the square of line .tb. is to the square of line .ht., so is triangle .tbg. to triangle .thk.: and therefore as .ms. is to .ns., so is triangle .tbg. to triangle .thk.:
 by conversion therefore as .sm. is to .nm., so is triangle .tbg. to quadrilateral .hg.;
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0140
-   :page: 133
+.. picture:: 0139.g1.svg
+   :alt: Geometric diagram on folio 0139 (figure 1)
 
-.. picture:: 0140.g1.png
-   :alt: Archival folio 0140 g1
+.. picture:: 0139.g2.svg
+   :alt: Geometric diagram on folio 0139 (figure 2)
+
+.. picture:: 0139.g3.svg
+   :alt: Geometric diagram on folio 0139 (figure 3)
 
 .. picture:: 0140.g1.svg
    :alt: Geometric diagram on folio 0140 (figure 1)
 
-.. picture:: 0140.g2.png
-   :alt: Archival folio 0140 g2
-
 .. picture:: 0140.g2.svg
    :alt: Geometric diagram on folio 0140 (figure 2)
-
-.. picture:: 0140.g3.png
-   :alt: Archival folio 0140 g3
 
 .. picture:: 0140.g3.svg
    :alt: Geometric diagram on folio 0140 (figure 3)
@@ -916,17 +641,8 @@ wherefore the remainder, namely quadrilateral .nbad., will be equal to quadrilat
 therefore quadrilateral .abgd. is divided from angles .a. and .d. in the given ratio .ez. to .zi.; which it was necessary to do.
 And if from either of the angles .b. and .g. you wish to draw a straight line dividing quadrilateral .abgd. in the ratio which .ez. has to .zi., you can do this in two ways:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0141
-   :page: 134
-
-.. picture:: 0141.g1.png
-   :alt: Archival folio 0141 g1
-
 .. picture:: 0141.g1.svg
    :alt: Geometric diagram on folio 0141 (figure 1)
-
-.. picture:: 0141.g2.png
-   :alt: Archival folio 0141 g2
 
 .. picture:: 0141.g2.svg
    :alt: Geometric diagram on folio 0141 (figure 2)
@@ -951,17 +667,8 @@ which being divided into three equal parts, there will be 7 in each of the parts
 or I shall extend the twenty-fifth part of the square of line .eb., which is 16, by 11, and there will come 176 for the square of line .em. Again I shall extend .il., namely 18, by 16, which is 1/25 of the square of line .eb., and there will come 288 for the square of line .en.:
 therefore .am. is the root of 176 minus 8, since .ea. is 8; and line .mn. is the root of 288 minus the root of 176: and line .nb. is 20 minus the root of 288:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0142
-   :page: 135
-
-.. picture:: 0142.g1.png
-   :alt: Archival folio 0142 g1
-
 .. picture:: 0142.g1.svg
    :alt: Geometric diagram on folio 0142 (figure 1)
-
-.. picture:: 0142.g2.png
-   :alt: Archival folio 0142 g2
 
 .. picture:: 0142.g2.svg
    :alt: Geometric diagram on folio 0142 (figure 2)
@@ -979,24 +686,7 @@ I say that quadrilateral .abgd. is cut into three equal sections, which are quad
 and if we join them, as .bi. is to .bg., so will quadrilateral .ai. be to quadrilateral .ag.: for .bi. is a third part of .bg., and therefore quadrilateral .ai. will also be a third of quadrilateral .ag.
 Again, because as .ae. is to .ez., so is .bi. to .it., and .ae. is equal to .ez., and .bi. to .it., wherefore quadrilateral .ai. is equal to quadrilateral .et.; therefore .ai. is a third part of quadrilateral .ag.; and quadrilateral .et. will also be a third of quadrilateral .ag.: and the remainder .zg. will be the remaining third part.
 And if we wish to cut a third part of quadrilateral .ag. from either of the angles .a. and .d., we shall divide straight lines .ei. and .zt. into two equal parts at points .k. and .m.; and we shall join straight lines .ak. and .dm.; and we shall lead them to points .l. and .n.;
-and each of the triangles .abl. and .dgn. will be a third part of quadrilateral .abgd. Which is proved thus. Because straight line .ek. is equal to straight line .ki., triangles .ake. and .ikl. will also be equal and similar to one another, since the bases .ae. and .il. are parallel: wherefore if in common
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0143
-   :page: 136
-
-.. picture:: 0143.g1.png
-   :alt: Archival folio 0143 g1
-
-.. picture:: 0143.g1.svg
-   :alt: Geometric diagram on folio 0143 (figure 1)
-
-.. picture:: 0143.g2.png
-   :alt: Archival folio 0143 g2
-
-.. picture:: 0143.g2.svg
-   :alt: Geometric diagram on folio 0143 (figure 2)
-
-quadrilateral .abik. be added, triangle .abl. will be equal to quadrilateral .eb. But quadrilateral .eb. is the third part of quadrilateral .ag.; wherefore triangle .abl. is the third part of quadrilateral .ag. Similarly it will be shown that triangle .dgn. is also equal to quadrilateral
+and each of the triangles .abl. and .dgn. will be a third part of quadrilateral .abgd. Which is proved thus. Because straight line .ek. is equal to straight line .ki., triangles .ake. and .ikl. will also be equal and similar to one another, since the bases .ae. and .il. are parallel: wherefore if in common quadrilateral .abik. be added, triangle .abl. will be equal to quadrilateral .eb. But quadrilateral .eb. is the third part of quadrilateral .ag.; wherefore triangle .abl. is the third part of quadrilateral .ag. Similarly it will be shown that triangle .dgn. is also equal to quadrilateral
 .zg., which is the third part of the whole .ag.: indeed, when triangle .abl. is cut off from quadrilateral .abgd., there will remain the truncated-head quadrilateral .algd.: which, if it be divided by any one of the ways aforesaid, will render quadrilateral .abgd.
 divided into three equal sections. Similarly, if triangle .dgn. is taken away from quadrilateral .abgd., there will remain quadrilateral .abnd. to be divided into two equal parts. And if through a line drawn from point .b.
 we wish to cut off a third part from quadrilateral .ag., I will first draw line .dn. cutting off from quadrilateral .ag. a third of it, which is triangle .agn.; and I will draw diagonal .bd., and parallel to it I will place line .ne.,
@@ -1005,6 +695,12 @@ therefore triangle .cgb. is a third of quadrilateral .ag. Otherwise, because tri
 wherefore as .bg. is to .ad., so is triangle .bgd. to triangle .abd.: compoundedly therefore, as .bg. is to the sum of .bgad., so is triangle .bgd. to quadrilateral .ag.:
 let straight line .ge. indeed lie equal to straight line .ad.; therefore as .bg. is to .be., so will triangle .dbg. be to quadrilateral .ag.: and let straight line .bz. be cut off from the whole .be., so that it be a third of .be.;
 and let straight line .gc. lie to straight line .gd. as .bz. to .bg., and let straight line .bc. be joined. I say that triangle .bcg. is the third part of quadrilateral .ag.
+
+.. picture:: 0143.g1.svg
+   :alt: Geometric diagram on folio 0143 (figure 1)
+
+.. picture:: 0143.g2.svg
+   :alt: Geometric diagram on folio 0143 (figure 2)
 
 For example: triangles .bgc. and .bgd. indeed
 are to one another as their bases; therefore as .gc. is to .gd., that is as .bz. is to .bg., so will triangle .bgc. be to triangle .bgd. For as .bg. is to .be.,
@@ -1015,20 +711,12 @@ which being taken from the whole line .dg., there will come :math:`6\frac{1}{4}`
 wherefore triangle .bgc. is :math:`\frac{5}{12}` of triangle .bgd.; which triangle is :math:`\frac{24}{30}`, that is :math:`\frac{4}{5}` of quadrilateral .ag. Therefore triangle .bgc. is :math:`\frac{5}{12}` of four fifths of the whole quadrilateral .ag.:
 therefore triangle .bgc. is a third of the whole quadrilateral .ag., since :math:`\frac{5}{12}` of :math:`\frac{4}{5}` of anything is a third of it. In a similar manner also, if we draw diagonal .ag., the ratio of triangle .abg. to quadrilateral .db. will be as .bg. to the sum of lines .bg. and .ad.;
 from which ratio if we take the ratio which a third of the whole has to that ratio itself, you will find that you ought to take :math:`\frac{5}{12}` from line .ba.; let which :math:`\frac{5}{12}` be line .bf.; and straight line .gf. will be joined,
-and triangle .fbg. will be the third part of quadrilateral .bd. Which things being thus shown, we shall demonstrate how the remainders of triangles .cgb. and .fbg. are divided into two equal parts,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0144
-   :page: 137
-
-.. picture:: 0144.g1.png
-   :alt: Archival folio 0144 g1
+and triangle .fbg. will be the third part of quadrilateral .bd. Which things being thus shown, we shall demonstrate how the remainders of triangles .cgb. and .fbg. are divided into two equal parts, namely quadrilaterals .abcd. and .afgd., when we treat of the division of quadrilaterals of diverse sides.
+And after we have brought the division of three equal portions upon the third parts of the sides and upon each of the angles, we shall be able, through the things that were said above, from similar quadrilaterals a third part,
+or whatever part we wish, to cut off by a line going forth from a given point outside or inside the figure, or upon one of its sides; whence we shall demonstrate how they ought to be divided proportionally into three diverse parts.
 
 .. picture:: 0144.g1.svg
    :alt: Geometric diagram on folio 0144 (figure 1)
-
-namely quadrilaterals .abcd. and .afgd., when we treat of the division of quadrilaterals of diverse sides.
-And after we have brought the division of three equal portions upon the third parts of the sides and upon each of the angles, we shall be able, through the things that were said above, from similar quadrilaterals a third part,
-or whatever part we wish, to cut off by a line going forth from a given point outside or inside the figure, or upon one of its sides; whence we shall demonstrate how they ought to be divided proportionally into three diverse parts.
 
 Again, let quadrilateral .abgd. with truncated head be laid down; and let the given ratio be .ez. it.; we wish therefore to divide quadrilateral .ag. into three parts by lines parallel to its base, of which the first to the second may be as .ez. to .zi.,
 and the second to the third as .zi. to .it. Let straight lines .ba. and .gd. first be produced to point .k.; and let the ratio of the square of line .bk. to the square of line .ak. be as .tl. to .el.
@@ -1048,29 +736,14 @@ whose double is the square of line .kr., namely 160. Whence if we multiply half 
 from which if triangle .kad., which is 12, is taken away, there will remain 48 for quadrilateral .ao. Again, if we multiply a fourth of the square of .kr., namely 40, by the square of line .np., namely by 360,
 there will come 14400, whose root, namely 120, is had for the area of triangle .knp.; from which if we take away triangle .kmo., which is 60, there will remain 60 for the area of quadrilateral .mp.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0145
-   :page: 138
-
-.. picture:: 0145.g1.png
-   :alt: Archival folio 0145 g1
-
 .. picture:: 0145.g1.svg
    :alt: Geometric diagram on folio 0145 (figure 1)
-
-.. picture:: 0145.g2.png
-   :alt: Archival folio 0145 g2
 
 .. picture:: 0145.g2.svg
    :alt: Geometric diagram on folio 0145 (figure 2)
 
-.. picture:: 0145.g3.png
-   :alt: Archival folio 0145 g3
-
 .. picture:: 0145.g3.svg
    :alt: Geometric diagram on folio 0145 (figure 3)
-
-.. picture:: 0145.g4.png
-   :alt: Archival folio 0145 g4
 
 .. picture:: 0145.g4.svg
    :alt: Geometric diagram on folio 0145 (figure 4)
@@ -1094,40 +767,23 @@ Which is proved thus. Because straight lines .et. and .cd. are parallel, triangl
 wherefore triangle .ecd. is also half of quadrilateral .ac.: therefore quadrilateral .ac. is divided into two equal parts from the given point .e.; which it was necessary to do. But let straight line .et. not be parallel to straight line .dc.
 
 I will place straight line .dz. parallel to straight line .et.; and I will join straight line .ez., as is demonstrated in the fourth figure; and quadrilateral .abcd. will be divided into two equal parts by line .ez.
-Which is proved thus. For triangles .dze. and .dzt. are equal to one another, since they are upon the same base and between the same parallels; to which if there be added in common
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0146
-   :page: 139
-
-.. picture:: 0146.g1.png
-   :alt: Archival folio 0146 g1
-
-.. picture:: 0146.g1.svg
-   :alt: Geometric diagram on folio 0146 (figure 1)
-
-.. picture:: 0146.g2.png
-   :alt: Archival folio 0146 g2
-
-.. picture:: 0146.g2.svg
-   :alt: Geometric diagram on folio 0146 (figure 2)
-
-.. picture:: 0146.g3.png
-   :alt: Archival folio 0146 g3
-
-.. picture:: 0146.g3.svg
-   :alt: Geometric diagram on folio 0146 (figure 3)
-
-.. picture:: 0146.g4.png
-   :alt: Archival folio 0146 g4
-
-.. picture:: 0146.g4.svg
-   :alt: Geometric diagram on folio 0146 (figure 4)
-
-triangle .dcz., quadrilateral .ezcd. will be equal to triangle .dct., namely half of the whole quadrilateral .ac. And it is to be noted that if diagonal .bd. divides quadrilateral .ac. into two equal parts, there will likewise come about the things we have said in these two figures.
+Which is proved thus. For triangles .dze. and .dzt. are equal to one another, since they are upon the same base and between the same parallels; to which if there be added in common triangle .dcz., quadrilateral .ezcd. will be equal to triangle .dct., namely half of the whole quadrilateral .ac. And it is to be noted that if diagonal .bd. divides quadrilateral .ac. into two equal parts, there will likewise come about the things we have said in these two figures.
 But if the division falls upon side .ab., as straight line .di., which divides quadrilateral .abcd. into two equal parts, it is necessary to operate otherwise. I will divide quadrilateral .ac. from angle .b. with straight line .bk.;
 and then if .k. be the given point upon side .ad., from which the straight line dividing quadrilateral .ac. into two equal parts ought to go forth, the straight line will be line .kb. itself.
 But if .k. be not the given point, then the given point will be between .k. and .d., or between .k. and .a.: first let the given point .e. be between .d. and .k.; and let straight line .be. be joined;
 and through point .k. I will draw straight line .kl. parallel to straight line .eb., and straight line .el. will be joined, which will divide quadrilateral .ac. into two equal parts; and it will be proved in the aforesaid order.
+
+.. picture:: 0146.g1.svg
+   :alt: Geometric diagram on folio 0146 (figure 1)
+
+.. picture:: 0146.g2.svg
+   :alt: Geometric diagram on folio 0146 (figure 2)
+
+.. picture:: 0146.g3.svg
+   :alt: Geometric diagram on folio 0146 (figure 3)
+
+.. picture:: 0146.g4.svg
+   :alt: Geometric diagram on folio 0146 (figure 4)
 
 Again, let the given point .e. be between .a. and .k., straight line .eb. will similarly be joined; and through point .k. let parallel straight line .km. be drawn, and straight line .em. will be joined, which will be dividing quadrilateral .ac. into two equal sections, which are quadrilaterals .am. and .ec., as is clear in the sixth figure:
 which will also be proved in the aforesaid order. I will indeed designate, by the method demonstrated above, how diverse-sided quadrilaterals are divided from a given point upon one of their sides.
@@ -1143,42 +799,7 @@ and if a given point be outside or within, through which a line can go forth tha
 
 Let there again be quadrilateral .abcd., from which I wish to cut off from angle .d. a given part, which let be a third.
 I will indeed subtend diagonal .ac. to angle .d., and I will cut it with diagonal .db. at point .e.; indeed straight line .ce. is either a third part of diagonal .ac., or not. First let .ec. be a third part of .ac.;
-diagonal .bd. will indeed cut off a third part from quadrilateral .ac., which is triangle .bcd. Which will be proved thus. Because triangles .dce. and .dca. are under one altitude, they will be to one another as bases .ce. to
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0147
-   :page: 140
-
-.. picture:: 0147.g1.png
-   :alt: Archival folio 0147 g1
-
-.. picture:: 0147.g1.svg
-   :alt: Geometric diagram on folio 0147 (figure 1)
-
-.. picture:: 0147.g2.png
-   :alt: Archival folio 0147 g2
-
-.. picture:: 0147.g2.svg
-   :alt: Geometric diagram on folio 0147 (figure 2)
-
-.. picture:: 0147.g3.png
-   :alt: Archival folio 0147 g3
-
-.. picture:: 0147.g3.svg
-   :alt: Geometric diagram on folio 0147 (figure 3)
-
-.. picture:: 0147.g4.png
-   :alt: Archival folio 0147 g4
-
-.. picture:: 0147.g4.svg
-   :alt: Geometric diagram on folio 0147 (figure 4)
-
-.. picture:: 0147.g5.png
-   :alt: Archival folio 0147 g5
-
-.. picture:: 0147.g5.svg
-   :alt: Geometric diagram on folio 0147 (figure 5)
-
-.ca.; for the same reasons triangles .bce. and .abc. are also in the same ratio; wherefore as .ce. is to .ac., so is triangle .bcd. to quadrilateral .ac.:
+diagonal .bd. will indeed cut off a third part from quadrilateral .ac., which is triangle .bcd. Which will be proved thus. Because triangles .dce. and .dca. are under one altitude, they will be to one another as bases .ce. to .ca.; for the same reasons triangles .bce. and .abc. are also in the same ratio; wherefore as .ce. is to .ac., so is triangle .bcd. to quadrilateral .ac.:
 for straight line .ce. is a third part of .ac.; wherefore triangle .bcd. is also a third part of quadrilateral .ac.: therefore the given part, namely a third, has been cut off from quadrilateral .ac. by a line going forth from the given angle .d.; which it was necessary to do.
 But let .ce. not be a third part of .ac.; I will indeed set .cg. as a third of .ac.; and from point .g. I will draw straight line .gf. parallel to diagonal .bd.; and I will join straight line .fd.,
 which will cut off quadrilateral .fbcd. from quadrilateral .ac.; which I will demonstrate to be a third of the whole quadrilateral .ac. Since .cg. is a third of .ca., triangles .bgc. and .cgd., that is quadrilateral .bcdg., will be a third part of triangles .abc. and .acd., namely of quadrilateral .abcd.
@@ -1194,40 +815,37 @@ and I will draw straight line .hi. parallel to straight line .fc., and I will jo
 Then I will divide quadrilateral .afid. into two equal parts by line .ek.; and thus quadrilateral .abcd. will be divided into three equal portions, which are quadrilaterals .ak., .ei., .fc.:
 all of which being known, we shall be able to permute the boundaries of the divisions from any given point, if you are not unmindful of the aforesaid demonstrations.
 
+.. picture:: 0147.g1.svg
+   :alt: Geometric diagram on folio 0147 (figure 1)
+
+.. picture:: 0147.g2.svg
+   :alt: Geometric diagram on folio 0147 (figure 2)
+
+.. picture:: 0147.g3.svg
+   :alt: Geometric diagram on folio 0147 (figure 3)
+
+.. picture:: 0147.g4.svg
+   :alt: Geometric diagram on folio 0147 (figure 4)
+
+.. picture:: 0147.g5.svg
+   :alt: Geometric diagram on folio 0147 (figure 5)
+
 And if you wish to divide any quadrilateral into two parts according to a given portion, and from a given point or angle, let us show how this ought to be done.
 Let there again be quadrilateral .abcd.; and let the given ratio be .ez. to .zi.: indeed I wish to cut quadrilateral .abcd. from the given angle .d. in the ratio which .ez. has to .zi.:
 I will first draw diagonal .ac.; and I will place .ct. to .at. as .ez. to .zi.; and I will draw diagonal .db., let which first pass through point .t.
 I say that straight line .bd. divides quadrilateral .ac. in that ratio which .ez. has to .zi. For example: triangles .dct. and .dta. are indeed to one another as bases .ct. to .ta.: in which ratio are also triangles .cbt.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0148
-   :page: 141
-
-.. picture:: 0148.g1.png
-   :alt: Archival folio 0148 g1
-
 .. picture:: 0148.g1.svg
    :alt: Geometric diagram on folio 0148 (figure 1)
-
-.. picture:: 0148.g2.png
-   :alt: Archival folio 0148 g2
 
 .. picture:: 0148.g2.svg
    :alt: Geometric diagram on folio 0148 (figure 2)
 
-.. picture:: 0148.g3.png
-   :alt: Archival folio 0148 g3
-
 .. picture:: 0148.g3.svg
    :alt: Geometric diagram on folio 0148 (figure 3)
 
-.. picture:: 0148.g4.png
-   :alt: Archival folio 0148 g4
-
 .. picture:: 0148.g4.svg
    :alt: Geometric diagram on folio 0148 (figure 4)
-
-.. picture:: 0148.g5.png
-   :alt: Archival folio 0148 g5
 
 .. picture:: 0148.g5.svg
    :alt: Geometric diagram on folio 0148 (figure 5)
@@ -1249,30 +867,7 @@ and let the given ratios be .ez. it.: in which ratios I will divide side .ba. at
 in which ratios also I will divide straight line .dg. at points .m. and .n.; and I will join straight lines .km., .ln., .cm., and .cn., and .ck., and .cl.; and through point .m. I will draw straight line .mo. parallel to straight line .kc.;
 and through point .n. I will draw straight line .np. parallel to straight line .cl.; and I will join straight lines .ko. and .lp., which divide the whole quadrilateral .ac. in the given ratios.
 Which is proved thus. Because as .bk. is to .kl., so is .gm. to .mn.; and as .kl. is to .la., so is .mn. to .nd.
-As .bk. is to .ka., so will .gm. be to .md.; wherefore as .gm. is
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0149
-   :page: 142
-
-.. picture:: 0149.g1.png
-   :alt: Archival folio 0149 g1
-
-.. picture:: 0149.g1.svg
-   :alt: Geometric diagram on folio 0149 (figure 1)
-
-.. picture:: 0149.g2.png
-   :alt: Archival folio 0149 g2
-
-.. picture:: 0149.g2.svg
-   :alt: Geometric diagram on folio 0149 (figure 2)
-
-.. picture:: 0149.g3.png
-   :alt: Archival folio 0149 g3
-
-.. picture:: 0149.g3.svg
-   :alt: Geometric diagram on folio 0149 (figure 3)
-
-to .md., so will quadrilateral .gk. be to quadrilateral .ma.:
+As .bk. is to .ka., so will .gm. be to .md.; wherefore as .gm. is to .md., so will quadrilateral .gk. be to quadrilateral .ma.:
 it is also as .gm. is to .md., so is triangle .gcm. to triangle .cmd.; wherefore compoundedly as .gm. is to .md., so will quadrilateral .kbcm. be to pentagon .akmcd.:
 but to quadrilateral .kbcm. quadrilateral .bo. is equal; wherefore as quadrilateral .kbcm. is to pentagon .akmcd., so is quadrilateral .bo. to quadrilateral .ao. But as .gm. is to .md., so is .ez. to .zt.
 Similarly it will be shown that quadrilateral .lo. is to quadrilateral .ld. as .mn. is to .nd., that is as .zi. to .it.;
@@ -1290,44 +885,36 @@ whose diagonals can by no means cut each other: I will first produce diagonal .d
 and if they be unequal, the area of one of them will be greater. Let that of triangle .cbd. indeed be greater according to the quantity of number .e.; I will draw indeed from point .d. upon side .cb. perpendicular .dz.;
 and I will make the rectangle of .dz. by .bi. equal to number .e.; and I will join straight line .di., which will divide quadrilateral .abcd. into two equal portions, which are triangle .cdi. and quadrilateral .abid.; which will be proved through the things we said in the preceding figure.
 
+.. picture:: 0149.g1.svg
+   :alt: Geometric diagram on folio 0149 (figure 1)
+
+.. picture:: 0149.g2.svg
+   :alt: Geometric diagram on folio 0149 (figure 2)
+
+.. picture:: 0149.g3.svg
+   :alt: Geometric diagram on folio 0149 (figure 3)
+
 But if we wish to operate geometrically, I will join straight line .ac., as is seen in this other figure; and I will divide it at point .e. into two equal parts, and I will join straight line .be. Now straight line .be. will either pass through point .d., or not: first let it pass through point .d.
 I say that quadrilateral .abcd. is divided into two equal parts by line .db.; which is proved thus: triangles .abe. and .ebc. are indeed equal to one another, and likewise triangle .aed. is equal to triangle .ced.
-Whence if from equals we take away equals, those things which remain
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0150
-   :page: 143
-
-.. picture:: 0150.g1.png
-   :alt: Archival folio 0150 g1
-
-.. picture:: 0150.g1.svg
-   :alt: Geometric diagram on folio 0150 (figure 1)
-
-.. picture:: 0150.g2.png
-   :alt: Archival folio 0150 g2
-
-.. picture:: 0150.g2.svg
-   :alt: Geometric diagram on folio 0150 (figure 2)
-
-.. picture:: 0150.g3.png
-   :alt: Archival folio 0150 g3
-
-.. picture:: 0150.g3.svg
-   :alt: Geometric diagram on folio 0150 (figure 3)
-
-.. picture:: 0150.g4.png
-   :alt: Archival folio 0150 g4
-
-.. picture:: 0150.g4.svg
-   :alt: Geometric diagram on folio 0150 (figure 4)
-
-will be equal; therefore, when triangle .aed. is subtracted from triangle .aeb., and triangle .ced. from triangle .ceb.,
+Whence if from equals we take away equals, those things which remain will be equal; therefore, when triangle .aed. is subtracted from triangle .aeb., and triangle .ced. from triangle .ceb.,
 triangles .abd. and .cdb. will remain equal to one another, as I said before. But let straight line .eb. not pass through point .d.; it will cut therefore one of the sides .ad. or .cd.: let it indeed cut side .cd. at point .z.;
 and let straight line .ed. be joined; and let .dz. lie to .zi. as .bz. to .ze.; and let straight line .bi. be joined. I say indeed that quadrilateral .abcd. is divided into two equal parts by line .bi.;
 which is proved thus. Since triangles .ezd. and .biz. around equal angles, namely those at .z., have reciprocal sides, that is, they are of mutual ratio, those triangles themselves are equal to one another.
 For as .bz. is to .ze., so is .dz. to .zi. Let triangle .cez. be adjoined in common, the two triangles .cez. and .biz. will be equal to triangle .ecd.; but to triangle .ecd. triangle .aed. is equal; therefore triangles .cez. and .izb. are equal to triangle .ead.:
 for triangles .eab. and .ebc. are also equal to one another: wherefore if from equals equals are taken away, those things which remain will be equal; let triangle .ead. indeed be taken away from triangle .eab., and from triangle .ebc. let triangles .cez. and .izb. be taken away,
 there will remain quadrilateral .abzd. and triangle .edz. equal to triangle .cib.: but to triangle .edz. triangle .biz. is equal; wherefore quadrilateral .abid. is equal to triangle .cbi., as I said before.
+
+.. picture:: 0150.g1.svg
+   :alt: Geometric diagram on folio 0150 (figure 1)
+
+.. picture:: 0150.g2.svg
+   :alt: Geometric diagram on folio 0150 (figure 2)
+
+.. picture:: 0150.g3.svg
+   :alt: Geometric diagram on folio 0150 (figure 3)
+
+.. picture:: 0150.g4.svg
+   :alt: Geometric diagram on folio 0150 (figure 4)
 
 .. rubric:: *Here begins the division of figures of many sides.*
 
@@ -1340,36 +927,7 @@ and straight line .gd. will be dividing pentagon .abcde. into two equal parts. A
 then I will divide the pentagon by line .af. into two equal parts, and I will join straight line .hf., to which I will draw parallel line .ai.; and I will join straight line .hi., which divides pentagon .abcde. into two equal parts; which is proved thus.
 Since triangles .hfa. and .hfi. are between two parallels and upon the same base .hf., therefore they are equal to one another: if quadrilateral .hbcf. be added in common, quadrilateral .hbci. will be equal to quadrilateral .abcf.:
 but quadrilateral .abcf. is half of pentagon .abcde.; wherefore quadrilateral .hbci. will also be half of pentagon .abcde. But let the given pentagon not be equilateral and equiangular, as pentagon .abgde.; and I wish to divide it into two equal parts;
-I will produce straight line .eg.; and upon the midpoint of it I will place point .z., from which I will divide quadrilateral .abge. into two equal parts by line .zi.; and I will join straight line .zd., which also divides triangle .egd. into two equal parts: straight line .zd. indeed is either
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0151
-   :page: 144
-
-.. picture:: 0151.g1.png
-   :alt: Archival folio 0151 g1
-
-.. picture:: 0151.g1.svg
-   :alt: Geometric diagram on folio 0151 (figure 1)
-
-.. picture:: 0151.g2.png
-   :alt: Archival folio 0151 g2
-
-.. picture:: 0151.g2.svg
-   :alt: Geometric diagram on folio 0151 (figure 2)
-
-.. picture:: 0151.g3.png
-   :alt: Archival folio 0151 g3
-
-.. picture:: 0151.g3.svg
-   :alt: Geometric diagram on folio 0151 (figure 3)
-
-.. picture:: 0151.g4.png
-   :alt: Archival folio 0151 g4
-
-.. picture:: 0151.g4.svg
-   :alt: Geometric diagram on folio 0151 (figure 4)
-
-in a straight line with straight line .zi., or not: first let one of them be in a straight line with the other, as is seen in this third figure: and it will be manifest that line .id. will divide pentagon .abgde. into two equal parts:
+I will produce straight line .eg.; and upon the midpoint of it I will place point .z., from which I will divide quadrilateral .abge. into two equal parts by line .zi.; and I will join straight line .zd., which also divides triangle .egd. into two equal parts: straight line .zd. indeed is either in a straight line with straight line .zi., or not: first let one of them be in a straight line with the other, as is seen in this third figure: and it will be manifest that line .id. will divide pentagon .abgde. into two equal parts:
 which also if you wish to divide the pentagon itself from a point .t. given upon straight line .ab., I will join straight line .td.; and I will place straight line .ik. parallel to it, and .tk. will be joined;
 which will also divide the same pentagon into two equal parts: the demonstration is the same as above. But let straight line .zd. not be in a straight line with .zi.; I will join indeed straight line .id.; and I will place straight line .zl. parallel to it;
 and I will join straight line .il.; which will also divide pentagon .abgde. into two equal parts. Proof. Straight lines .iz. and .zd. indeed divide pentagon .abgde. into two equal portions: and triangles .idz. and .idl. are equal to one another:
@@ -1383,33 +941,34 @@ which are .bczf. and .fzde.; and this is done according to the common method. Bu
 as is seen in this other figure: and we shall divide quadrilateral .bcde. into two equal parts by line .ik.; which if it passes through point .f., pentagon .bcdef. is divided into two equal parts by line .fk.;
 because if from quadrilateral .bcki. we take away triangle .bif.; and from quadrilateral .ikde. we take away triangle .ief., quadrilaterals .fc. and .fd. will remain equal to one another.
 
+.. picture:: 0151.g1.svg
+   :alt: Geometric diagram on folio 0151 (figure 1)
+
+.. picture:: 0151.g2.svg
+   :alt: Geometric diagram on folio 0151 (figure 2)
+
+.. picture:: 0151.g3.svg
+   :alt: Geometric diagram on folio 0151 (figure 3)
+
+.. picture:: 0151.g4.svg
+   :alt: Geometric diagram on folio 0151 (figure 4)
+
 And if straight line .ik. cuts side .ef. at point .l., as is seen in this last figure. I will place .ml. to .lf. as .il. to .lk.; and I will join straight line .km., which will divide pentagon .bcdef. into two equal sections,
 of which one will be quadrilateral .mkde., and the other pentagon .bckmf.: proof: I will join straight line .if., and triangles .ifl. and .kml. will be equal to one another, since the ratio .ml. to .fl. is as .il. to .lk.:
 wherefore triangle .ife. is equal to triangles .ile. and .klm.: for to triangle .ief. triangle .bif. is also equal; wherefore triangle .bif. is equal to triangles .iel. and .klm.:
 whence if from quadrilateral .bcki. we take away triangle .bfi., and from quadrilateral .ikde. we take away triangles .ile. and .klm., there will remain quadrilateral .bckl. and triangle .ifl. equal to quadrilateral .kdem.:
-for triangle .klm. is equal to triangle .ilf.; wherefore pentagon .bckmf. is equal to quadrilateral .mkde., as I said before: which division we shall also bring from point .f., if we join .fk., and place line .mn. parallel to it, and join .fn.; and thus there will be
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0152
-   :page: 145
-
-.. picture:: 0152.g1.png
-   :alt: Archival folio 0152 g1
-
-.. picture:: 0152.g1.svg
-   :alt: Geometric diagram on folio 0152 (figure 1)
-
-.. picture:: 0152.g2.png
-   :alt: Archival folio 0152 g2
-
-.. picture:: 0152.g2.svg
-   :alt: Geometric diagram on folio 0152 (figure 2)
-
-quadrilaterals .bcnf. and .fnde. equal to one another: which pentagon also if we wish to divide into three equal parts, we shall cut off from quadrilateral .bcnf. a third part with line .op.; and from quadrilateral .fnde. we shall likewise cut a third part with line .qd.;
+for triangle .klm. is equal to triangle .ilf.; wherefore pentagon .bckmf. is equal to quadrilateral .mkde., as I said before: which division we shall also bring from point .f., if we join .fk., and place line .mn. parallel to it, and join .fn.; and thus there will be quadrilaterals .bcnf. and .fnde. equal to one another: which pentagon also if we wish to divide into three equal parts, we shall cut off from quadrilateral .bcnf. a third part with line .op.; and from quadrilateral .fnde. we shall likewise cut a third part with line .qd.;
 and pentagon .bcdef. will be divided into three equal parts, of which one is quadrilateral .bcpo., the second pentagon .opdqf., the third triangle .qde.
 And it is to be noted that if we wish to divide a hexagon, we shall divide it into two quadrilaterals by a line drawn in it, which places three of its sides on one part, and the remaining three on the other;
 and upon the midpoint of that line we shall place a point, from which we shall divide each quadrilateral into two equal parts; as if in hexagon .abcdef. we draw line .ad., it will divide that hexagon into two quadrilaterals, which are .abcd. and .adef.:
 whence if upon the midpoint of line .ae. we have placed point .g.; and from it have drawn straight lines dividing both quadrilaterals into two equal parts; and thereafter have imitated the things that were said above, we shall be able to divide the hexagon itself into two equal parts with one line;
 and likewise we shall be able to permute the sections from any given point upon any of its sides; and also, if we proceed according to this in the remaining figures of many sides, we shall be able most sweetly to arrive at the knowledge of their division.
+
+.. picture:: 0152.g1.svg
+   :alt: Geometric diagram on folio 0152 (figure 1)
+
+.. picture:: 0152.g2.svg
+   :alt: Geometric diagram on folio 0152 (figure 2)
 
 .. rubric:: *Here begins the division of circles, and of their parts.*
 
@@ -1425,36 +984,7 @@ therefore circle .abg. is divided into three equal sections, as is fitting. And 
 and take care to join the points of those sections with the center, and you will arrive at what is desired.
 
 But if we wish to divide a circle into three by parallel lines, know that this cannot be done without the greatest labor;
-yet how this ought to be done by approximation, I will demonstrate. First I will place in circle .abg. straight line .ag., which let be the side of an equilateral triangle falling in it; wherefore circumference .ag. will be a third part of the circumference of the whole circle
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0153
-   :page: 146
-
-.. picture:: 0153.g1.png
-   :alt: Archival folio 0153 g1
-
-.. picture:: 0153.g1.svg
-   :alt: Geometric diagram on folio 0153 (figure 1)
-
-.. picture:: 0153.g2.png
-   :alt: Archival folio 0153 g2
-
-.. picture:: 0153.g2.svg
-   :alt: Geometric diagram on folio 0153 (figure 2)
-
-.. picture:: 0153.g3.png
-   :alt: Archival folio 0153 g3
-
-.. picture:: 0153.g3.svg
-   :alt: Geometric diagram on folio 0153 (figure 3)
-
-.. picture:: 0153.g4.png
-   :alt: Archival folio 0153 g4
-
-.. picture:: 0153.g4.svg
-   :alt: Geometric diagram on folio 0153 (figure 4)
-
-.abg.; and I will place from center .d. straight line .db. parallel to straight line .ag., and I will join straight lines .da., .dg., .ab., and .bg., and triangles .dag. and .bag. will be equal to one another:
+yet how this ought to be done by approximation, I will demonstrate. First I will place in circle .abg. straight line .ag., which let be the side of an equilateral triangle falling in it; wherefore circumference .ag. will be a third part of the circumference of the whole circle .abg.; and I will place from center .d. straight line .db. parallel to straight line .ag., and I will join straight lines .da., .dg., .ab., and .bg., and triangles .dag. and .bag. will be equal to one another:
 to which if the common addition be added, namely the portion of the circle contained under straight line .ag. and arc .ag., the figure contained under straight lines .ba. and .bg. and arc .ag. will be equal to sector .dag.,
 which is a third part of the circle; wherefore the figure contained under straight lines .ba. and .bg. and arc .ag. is a third part of circle .abg.:
 to which let the portion of the circle contained under straight line .bg. and arc .bg. be added; the portion of the circle contained under straight line .ab. and circumference .agb. will be greater than a third part of circle .abg. by the quantity of portion .bg.:
@@ -1475,11 +1005,17 @@ cutting diameter .az. at right angles, each of the semicircles will be divided b
 I will place straight line .ab., the side of an equilateral triangle falling in circle .abg.; and through center .d. I will place straight line .dg. parallel to it, and I will join straight line .bg.; and I will divide circumference .ab. into two equal parts at point .e., and I will draw straight line .ez. parallel to straight line .bg.
 I say that the figure contained under straight lines .bg. and .ez. and arcs .eb. and .gz. is a third part of circle .abg. Proof: I will draw straight lines .da. and .db. and .ag.; and triangles
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0154
-   :page: 147
+.. picture:: 0153.g1.svg
+   :alt: Geometric diagram on folio 0153 (figure 1)
 
-.. picture:: 0154.g1.png
-   :alt: Archival folio 0154 g1
+.. picture:: 0153.g2.svg
+   :alt: Geometric diagram on folio 0153 (figure 2)
+
+.. picture:: 0153.g3.svg
+   :alt: Geometric diagram on folio 0153 (figure 3)
+
+.. picture:: 0153.g4.svg
+   :alt: Geometric diagram on folio 0153 (figure 4)
 
 .. picture:: 0154.g1.svg
    :alt: Geometric diagram on folio 0154 (figure 1)
@@ -1508,29 +1044,14 @@ divide semidiameter .bd. at point .z.: and let .dz. be to .zb. as 611 to 1512: a
 which are had from these things that we have said in the division of a circle into four parts. And if you wish to divide a portion of a circle, whether it be less or greater than a semicircle, into two equal parts, in like manner
 upon the midpoint of its chord draw the sagitta: for example: let a portion greater than a semicircle .abg. be given; and upon the midpoint of its chord sagitta .da.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0155
-   :page: 148
-
-.. picture:: 0155.g1.png
-   :alt: Archival folio 0155 g1
-
 .. picture:: 0155.g1.svg
    :alt: Geometric diagram on folio 0155 (figure 1)
-
-.. picture:: 0155.g2.png
-   :alt: Archival folio 0155 g2
 
 .. picture:: 0155.g2.svg
    :alt: Geometric diagram on folio 0155 (figure 2)
 
-.. picture:: 0155.g3.png
-   :alt: Archival folio 0155 g3
-
 .. picture:: 0155.g3.svg
    :alt: Geometric diagram on folio 0155 (figure 3)
-
-.. picture:: 0155.g4.png
-   :alt: Archival folio 0155 g4
 
 .. picture:: 0155.g4.svg
    :alt: Geometric diagram on folio 0155 (figure 4)

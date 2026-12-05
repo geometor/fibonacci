@@ -1,8 +1,12 @@
 :type: notes
 :title: NOTES — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)
 :layout: book
+:canonical_id: Distinctio VIII (Notes)
+:breadcrumb_title: Notes
 :order: 8
 :folio: boncompagni_1862_vol2_practica_geometriae:0214
+:folios: pg:0214, pg:0215, pg:0216, pg:0217, pg:0218, pg:0219, pg:0220, pg:0221, pg:0222, pg:0223, pg:0224, pg:0225, pg:0226, pg:0227, pg:0228, pg:0229, pg:0230, pg:0231, pg:0234, pg:0235, pg:0236, pg:0237, pg:0238, pg:0239, pg:0240, pg:0241
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Philological commentary on Abu Kamil's algebra, Ptolemy's theorem, Euclid Book X irrationals, and the imperial court contest of 1225.
 
 .. _dist-08-notes:
@@ -66,3 +70,9 @@ Symbolic verification in ``geometor.fibonacci``:
    assert float(cubic.abs_root_error.evalf()) < 4e-11
 
 **Textual Witness Note**: Boncompagni Vol. II, pp. 207–224 (fol. 134r–146r) contains *Distinctio VIII*; p. 218 preserves the rubric noting the triangle problems belong after the equilateral-triangle problem in the preceding quire. Pages 227–234 contain the *Flos* prologue to Cardinal R., the congruum, and the cubic proof.
+
+----
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0214``–``0241`` (pp. 207–234) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/fibonacci/tree/main/resources/boncompagni_1862_vol2_practica_geometriae/folios>`_ · `Edit this unit <https://github.com/geometor/fibonacci/tree/main/docsrc/practica_geometriae/dist_08>`_.

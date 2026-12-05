@@ -1,8 +1,13 @@
 :type: la
 :title: DISTINCTIO III — IN MENSURATIONE OMNIUM CAMPORUM
 :layout: book
+:canonical_id: Distinctio III
+:breadcrumb_title: Distinctio III
 :order: 3
+:language: la
 :folio: boncompagni_1862_vol2_practica_geometriae:0037
+:folios: pg:0037, pg:0038, pg:0039, pg:0040, pg:0041, pg:0042, pg:0043, pg:0044, pg:0045, pg:0046, pg:0047, pg:0048, pg:0049, pg:0050, pg:0051, pg:0052, pg:0053, pg:0054, pg:0055, pg:0056, pg:0057, pg:0058, pg:0059, pg:0060, pg:0061, pg:0062, pg:0063, pg:0064, pg:0065, pg:0066, pg:0067, pg:0068, pg:0069, pg:0070, pg:0071, pg:0072, pg:0073, pg:0074, pg:0075, pg:0076, pg:0077, pg:0078, pg:0079, pg:0080, pg:0081, pg:0082, pg:0083, pg:0084, pg:0085, pg:0086, pg:0087, pg:0088, pg:0089, pg:0090, pg:0091, pg:0092, pg:0093, pg:0094, pg:0095, pg:0096, pg:0097, pg:0098, pg:0099, pg:0100, pg:0101, pg:0102, pg:0103, pg:0104, pg:0105, pg:0106, pg:0107, pg:0108, pg:0109, pg:0110, pg:0111, pg:0112, pg:0113, pg:0114, pg:0115, pg:0116, pg:0117
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Distinctio tertia: in mensuratione omnium camporum, demonstratio regulae Heronis per inscriptum circulum, et mensuratio circulorum.
 
 .. _dist-03-la:
@@ -25,9 +30,6 @@ De Mensuratione Trigonorum per Cathetum et Casum
 
 *Versio Anglica*: :ref:`Triangles by Cathetus & Casus (pp. 30–39) <dist-03-cathetus-en>` · *Commentarius*: :ref:`Notae ad Trigonometriam Rationalem <dist-03-s1-notes>`
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0037
-   :page: 30
-
 .. rubric:: *Incipit distinctio tertia in mensuratione omnium camporum.*
 
 **HANC** itaque distinctionem in quinque partes diuidere decreui. In prima quarum mensurabimus triangulos. In secunda quadrilateros. 
@@ -45,32 +47,18 @@ Ex quibus unaqueque cadit a quolibet angulorum super latus subtendens, uel recip
 
 In orthogonijs autem trigonis una perpendicularium cadit infra trigonum ; et est 
 illa que producitur ab angulo recto super latus subtendens ipsum angulum. Relique quidem perpendiculares sunt duo latera continentia angulum rectum. In oxigonijs autem trigonis omnes tres perpendiculares cadunt interius. 
-In ampligonijs namque due cadunt exterius, et alia interius. *Colligitur quippe embadum, scilicet area omnium triangulorum*
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0038
-   :page: 31
-
-.. picture:: 0038.g1.png
-   :alt: Archival folio 0038 g1
+In ampligonijs namque due cadunt exterius, et alia interius. *Colligitur quippe embadum, scilicet area omnium triangulorum* *ex multiplicatione dimidij cathetus in totam basem,* 
+*uel ex multiplicatione medietatis basis in totam perpendicularem;* que cum demonstrationibus ostendere procurabo. Si in trigono ab angulo, qui non sit minor alicui reliquorum angulorum, cathetus supra latus subtendens ipsum angulum 
+erigatur, infra trigonum cadet. SI in trigono .abg. sit angulus .bag. non minor angulo .abg. uel .bga.; dico, si a puncto .a. super rectam .bg. cathetus erigatur, infra trigonum .abg. cadet.
 
 .. picture:: 0038.g1.svg
    :alt: Geometric diagram on folio 0038 (figure 1)
 
-.. picture:: 0038.g2.png
-   :alt: Archival folio 0038 g2
-
 .. picture:: 0038.g2.svg
    :alt: Geometric diagram on folio 0038 (figure 2)
 
-.. picture:: 0038.g3.png
-   :alt: Archival folio 0038 g3
-
 .. picture:: 0038.g3.svg
    :alt: Geometric diagram on folio 0038 (figure 3)
-
-*ex multiplicatione dimidij cathetus in totam basem,* 
-*uel ex multiplicatione medietatis basis in totam perpendicularem;* que cum demonstrationibus ostendere procurabo. Si in trigono ab angulo, qui non sit minor alicui reliquorum angulorum, cathetus supra latus subtendens ipsum angulum 
-erigatur, infra trigonum cadet. SI in trigono .abg. sit angulus .bag. non minor angulo .abg. uel .bga.; dico, si a puncto .a. super rectam .bg. cathetus erigatur, infra trigonum .abg. cadet.
 
 Non enim; sed si possibile est, cadat extra trigonum a latere .b.; et ducatur itaque .gb. in directo in infinitum super punctum .e.; et protrahatur super .ge. recta cathetus .az.; 
 eritque trigonum .azb. orthogonium habens angulum, qui sub .azb. rectum: et quoniam in trigono .azb. unum latus eductum est extra trigonum, scilicet .zb. in .bg. Exterior quidem angulus, qui sub .abg. 
@@ -90,23 +78,11 @@ Non enim; sed si possibile est cadat exterius super .d. punctum. Et quoniam rect
 qui est extra trigonum .adb., maior est interiori sibi opposito, qui sub .adb. Sed qui sub .adb. est rectus; quare angulus, qui sub .abg. maior est recto; quod est inconueniens, 
 cum acutiangulum sit trigonum .abg.: non enim cadit cathetus ab .a. extra trigonum .abg.: intus enim cadit; quod oportebat ostendere.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0039
-   :page: 32
-
-.. picture:: 0039.g1.png
-   :alt: Archival folio 0039 g1
-
 .. picture:: 0039.g1.svg
    :alt: Geometric diagram on folio 0039 (figure 1)
 
-.. picture:: 0039.g2.png
-   :alt: Archival folio 0039 g2
-
 .. picture:: 0039.g2.svg
    :alt: Geometric diagram on folio 0039 (figure 2)
-
-.. picture:: 0039.g3.png
-   :alt: Archival folio 0039 g3
 
 .. picture:: 0039.g3.svg
    :alt: Geometric diagram on folio 0039 (figure 3)
@@ -131,26 +107,15 @@ ex trigono .dbg., ita .gb. ex trigono .bag. est ad lineam .ab. Quare multiplicat
 trigono .agb., circa comunem angulum ipsorum .a. latera habent proportionalia. Est ergo sicut recta .da. ad .ag. ex triangulo .gda., ita recta .ga. ex triangulo .agb. est ad rectam .ab. 
 Quare .ad. in .ab. equatur quadrato linee .ag. Demonstratum quidem est et .db. in .ba. equari quadrato linee .gb. Quare multiplicatio .db. in .ba. cum multiplicatione linee .ad. in .ab. equatur duobus quadratis 
 linearum .bg. et .ga. Sed multiplicatio .db. in .ab. cum .da. in .ab. equa est quadrato linee .ab.; ergo quadratus linee .ab. equatur duobus quadratis linearum .bg. et .ga.; quod oportebat ostendere. 
-Iis itaque demonstratis, qualiter trigona mensurentur, demonstramus. Sed notandum primum, quod ex trigonis orthogonijs ampligonijs alia
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0040
-   :page: 33
-
-.. picture:: 0040.g1.png
-   :alt: Archival folio 0040 g1
+Iis itaque demonstratis, qualiter trigona mensurentur, demonstramus. Sed notandum primum, quod ex trigonis orthogonijs ampligonijs alia sunt equicruria, alia diuersilatera. 
+Oxigoniorum quidem, alia sunt equilatera, alia equicruria, alia uero diuersilatera. Vnde, ut doctrinam mensurandi omnia genera trigonorum perfecte habeamus, hanc partem, scilicet primam huius tertie distinctionis, in tres differentias diuidimus. 
+In prima quarum mensurabimus trigona orthogonia : in secunda oxigonia : in tertia ampligonia.
 
 .. picture:: 0040.g1.svg
    :alt: Geometric diagram on folio 0040 (figure 1)
 
-.. picture:: 0040.g2.png
-   :alt: Archival folio 0040 g2
-
 .. picture:: 0040.g2.svg
    :alt: Geometric diagram on folio 0040 (figure 2)
-
-sunt equicruria, alia diuersilatera. 
-Oxigoniorum quidem, alia sunt equilatera, alia equicruria, alia uero diuersilatera. Vnde, ut doctrinam mensurandi omnia genera trigonorum perfecte habeamus, hanc partem, scilicet primam huius tertie distinctionis, in tres differentias diuidimus. 
-In prima quarum mensurabimus trigona orthogonia : in secunda oxigonia : in tertia ampligonia.
 
 .. rubric:: *Incipit differentia prima.*
 
@@ -171,36 +136,19 @@ SImiliter ostendetur, si a puncto .i., scilicet dimidio .cd., protrahatur linea 
 comuniter si addatur quadrilaterum .bcih., erit totum quadrilaterum .abci. equale triangulo .bcd.; cuius quadrilateri area habetur ex .ic. in .cb., hoc est de .3. in .8., ut supradiximus. 
 Nam si latus .bd. per reliqua latera inuenire uolueris, multiplica latus .bc. in se, scilicet per .8., erunt .64.; cui superadde multiplicationem lateris .cd. in se, scilicet .36., erunt .100.; 
 cuius radix, que est .10., est longitudo .bd. ypotenuse. Sit ypotenusa .bd. pertice .10., et basis .cd. pertice .6.; et queratur longitudo catheti .bc.; multiplicabis ypotenusam in se, 
-scilicet .10. per .10., erunt .100.; de quibus tolle multiplicationem basis in se, scilicet .36., remanent .64.; quorum radix, scilicet .8., est longitudo catheti .bc. Item ypotenusa sit .10., et cathetus sit .8.; 
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0041
-   :page: 34
-
-.. picture:: 0041.g1.png
-   :alt: Archival folio 0041 g1
+scilicet .10. per .10., erunt .100.; de quibus tolle multiplicationem basis in se, scilicet .36., remanent .64.; quorum radix, scilicet .8., est longitudo catheti .bc. Item ypotenusa sit .10., et cathetus sit .8.; et ignoraueris basem .cd. Ex tetragono quidem .bd., scilicet de .100., extrahe tetragonum .bc., scilicet .64., remanent .36.; quorum radix, scilicet .6., est latus .cd.
 
 .. picture:: 0041.g1.svg
    :alt: Geometric diagram on folio 0041 (figure 1)
 
-.. picture:: 0041.g2.png
-   :alt: Archival folio 0041 g2
-
 .. picture:: 0041.g2.svg
    :alt: Geometric diagram on folio 0041 (figure 2)
-
-.. picture:: 0041.g3.png
-   :alt: Archival folio 0041 g3
 
 .. picture:: 0041.g3.svg
    :alt: Geometric diagram on folio 0041 (figure 3)
 
-.. picture:: 0041.g4.png
-   :alt: Archival folio 0041 g4
-
 .. picture:: 0041.g4.svg
    :alt: Geometric diagram on folio 0041 (figure 4)
-
-et ignoraueris basem .cd. Ex tetragono quidem .bd., scilicet de .100., extrahe tetragonum .bc., scilicet .64., remanent .36.; quorum radix, scilicet .6., est latus .cd.
 
 .. rubric:: *Incipit Differentia secunda.*
 
@@ -221,21 +169,12 @@ inter equalia quidem crura ipsius, scilicet super basem .ef. cathetus protrahend
 uidelicet extrahere potentiam .eg. ex potentia lateris .de., scilicet .36. de .100., remanent .64.; qui numerus est potentia catheti .dg.: quare .dg. est perticarum .8., scilicet radix de .64.: 
 similiter .8. multiplicatis per dimidium basis .ef., scilicet in .6.; uel tota base in dimidio catheti, scilicet .12. per .4., ueniunt pertice .48. pro area totius trigoni .def. 
 Nam cum multiplicatur cathetus in dimidium basis, tunc constituitur ex ipso triangulo quadrilaterum longum, habens in longitudinem perticas .8., scilicet quantitatem catheti, et in latitudinem perticas .6., scilicet dimidium basis. 
-Verbi gratia : describatur iterum trigonum .def.; et a puncto .d. protrahatur linea .dh., equidistans et equalis linee .gf., hoc est equalis linee .ge.; et copuletur recta .hf., que erit equalis catheto .dg. 
+Verbi gratia : describatur iterum trigonum .def.; et a puncto .d. protrahatur linea .dh., equidistans et equalis linee .gf., hoc est equalis linee .ge.; et copuletur recta .hf., que erit equalis catheto .dg.
 
 Quare quadrilaterum .dgfh. equale est trigono .def. Nam quadrilaterum .dgfh.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0042
-   :page: 35
-
-.. picture:: 0042.g1.png
-   :alt: Archival folio 0042 g1
-
 .. picture:: 0042.g1.svg
    :alt: Geometric diagram on folio 0042 (figure 1)
-
-.. picture:: 0042.g2.png
-   :alt: Archival folio 0042 g2
 
 .. picture:: 0042.g2.svg
    :alt: Geometric diagram on folio 0042 (figure 2)
@@ -261,18 +200,7 @@ uel e conuerso, reddit perticas .84. pro area totius trigoni .abc. In suprascrip
 et in latitudine quantitatem dimidij sue basis. *In hoc uero uolumus demonstrare, qualiter trigona equiparantur ipsis quadrilateribus rectiangulis, qui habent in longitudine quantitatem totius basis trigonorum,* 
 *et in latitudine quantitatem dimidij catheti*: diuidatur cathetus .ad. in duo equalia supra punctum .e., ut in hac alia cernitur formula; et per punctum .e. linea trahatur .fg., que sit equalis, 
 et equidistans linee .bc.; et copulentur recte .fb. et .gc., que erunt equales et equidistantes sibi inuicem; propter quod recta .fg. est equidistans et equalis linee .bc.: et quoniam cathetus .ad. 
-in duo equalia diuisus est secundum punctum .e.; et per punctum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0043
-   :page: 36
-
-.. picture:: 0043.g1.png
-   :alt: Archival folio 0043 g1
-
-.. picture:: 0043.g1.svg
-   :alt: Geometric diagram on folio 0043 (figure 1)
-
-.e. protracta est basis .bc. equidistans recte .fg., que secat rectas .ab. et .ac. in duo equalia in punctis .h. et .I., 
+in duo equalia diuisus est secundum punctum .e.; et per punctum .e. protracta est basis .bc. equidistans recte .fg., que secat rectas .ab. et .ac. in duo equalia in punctis .h. et .I., 
 secundum quod in geometria declaratur; et anguli, ad .e. recti erunt, sicut sunt anguli, qui ad .d.: quare anguli .f. et .g. rectj sunt: ideo si scindatur recta .ae. ab .a. in .e., 
 et recta .eh. ab .e. in .h.; et ponatur trigonum .aeh. super trigonum .bfh., recta .ae. super rectam .fb. cadet: ideo quia recta .fb. equalis est recte .ed., que est equalis recte .ea.; 
 et recta .eh. super rectam .hf.; et recta .ah. super rectam .hb.; et angulus .f. equalis erit angulo .aef. Quare angulus .f. rectus est: propter eadem ergo rectus angulus qui ad .g., 
@@ -280,6 +208,9 @@ et trigonum .cig. equale est trigono .aei.: totum ergo .abc. trigonum quadrilate
 Nec pretermictendum est, quod in quadrilatero .fbcg. angulus, qui sub .bcg. equalis est angulo, qui ad .f.; ideo quia oppositi sunt: quare et angulus .fbc. equalis est angulo qui ad .g.; 
 que omnia in libro euclidis aperte declarantur, ubi ostenditur, quod omnes figure que habent latera opposita, equalia habebunt similiter et angulos equales: quare anguli .fbc. et .bcg. recti sunt: 
 orthogonium ergo est quadrilaterum .fbcg., ut oportet. In secundo quidem euclidis libro demonstratur, unde procedit prima inuentio casus perpendicularis in oxigonio trigono.
+
+.. picture:: 0043.g1.svg
+   :alt: Geometric diagram on folio 0043 (figure 1)
 
 Et nos unde procedit inuentio eiusdem casus, 
 per secundum et tertium modum uolumus figuris geometricis demonstrare. Describatur rursus trigonum suprascriptum .abc.; et protrahatur in eo cathetus .ad.; et per puncta .bc. ad rectos angulos protrahantur 
@@ -289,7 +220,7 @@ et equidistans .bc. protrahatur recta .fik.
 
 Rursus per punctum .g. rectis .cb. et .fik. equidistans protrahatur recta .gl.; et quoniam orthogonia sunt trigona .adc. et .adb. rectos habentia angulos, 
 qui sub .adc. et .adb.; potentia quidem lateris .ac. equatur duobus potentijs linearum .ad. et .dc.; et potentia linee .ab. equatur duobus potentijs linearum .ad. et .db. 
-Quare si comuniter aufferatur potentia linee .ad., poterit potentia maioris casus .dc. plus potentia minoris .db., quantum potest potentia linee .ac. plus potentia linee .ab. 
+Quare si comuniter aufferatur potentia linee .ad., poterit potentia maioris casus .dc. plus potentia minoris .db., quantum potest potentia linee .ac. plus potentia linee .ab.
 
 Quare potentie linearum .ab. et .dc. equantur potentijs linearum .ac. et .db. Sed recta .fc. equalis est recte .ab., et recta .eb. recte .ac. Quare potentia linearum .fc. et .cd. 
 equatur potentie linearum .eb. et .bd. Sed potentie linearum .fc. et .cd. equa est potentia linee .fd. cum angulus .fcd. sit rectus. Simili quoque modo potentia linee .de. equatur potentie 
@@ -297,12 +228,6 @@ linearum .eb. et .bd.: quare linee .fd. et .de. sibi inuicem sunt equales. Equic
 linea quidem .dg. cathetus est super lineam .ef.: quare rectus est uterque angulus, qui sub .dge. et .dgf. Rursus quoniam recta .gh. equidistans est recte .fc.; et in eis incidit recta .cb.; 
 anguli quoque qui sub .fch. et .ghc. duobus rectis sunt equales. Sed qui sub .fch. rectus est; quare qui sub .ghc. rectus erit; exterior angulus qui sub .ghd. est rectus; 
 quia equalis est interiori et opposito, qui sub .fch.: cathetus ergo est linea .gh. super rectam .bc. Item quoniam per punctum .f. protracta est linea .fik. equidistans linee .cb.; et linea .be.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0044
-   :page: 37
-
-.. picture:: 0044.g1.png
-   :alt: Archival folio 0044 g1
 
 .. picture:: 0044.g1.svg
    :alt: Geometric diagram on folio 0044 (figure 1)
@@ -332,22 +257,14 @@ Adiaceat iterum supradictum trigonum .abg.,
 cuius latus .ab. sit .13.; latus quoque .ag. sit .15.; basis quidem .bg. sit .14.; et protrahatur super .bg. cathetus .ac., et quoniam maior est latus .ag. quam .ab., 
 maior est casus .gc. quam .cb.: quare ex .cg. auferatur .cd., que sit equalis recte .cb., et erit recta .bd. diuisa in duo equa super punctum .c.; cui recte .bd. 
 in directo addita est .dg. Quare multiplicatio .dg. in .bg. cum quadrato linee .cd., uel .cb. equatur quadrato linee .cg. Quare quadratus linee .cg., scilicet maioris casus, superhabundat quadrato linee .bc., 
-scilicet minoris casus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0045
-   :page: 38
-
-.. picture:: 0045.g1.png
-   :alt: Archival folio 0045 g1
-
-.. picture:: 0045.g1.svg
-   :alt: Geometric diagram on folio 0045 (figure 1)
-
-in quantitate multiplicationis linee .dg. in lineam .bg. Sed ostensum est superius in alia figura, quod superhabundantia quadrati casus .cg. ad quadratum casus .cb. est 
+scilicet minoris casus in quantitate multiplicationis linee .dg. in lineam .bg. Sed ostensum est superius in alia figura, quod superhabundantia quadrati casus .cg. ad quadratum casus .cb. est 
 sicut superhabundantia quadrati lateris .ag. ad quadratum lateris .ab. Quare superhabundantia quadrati lateris .ag. ad quadratum lateris .ab. est sicut multiplicatio recte .dg. in rectam .bg. 
 Sed quadratum lateris .ag., scilicet .225., superhabundat potentiam lateris .ab., scilicet .169. in .56.; quare multiplicatio .dg. in .bg. surgit in .56. Sed .bg. est .14.; 
 in quibus diuisis, reddunt .4. pro quantitate linee .dg.; quibus .4. extractis ex base .bg., scilicet de .14., remanet linea .bd. 10.; quorum dimidium, scilicet .5., erunt in minori casu .bc.; 
 quod oportebat ostendere.
+
+.. picture:: 0045.g1.svg
+   :alt: Geometric diagram on folio 0045 (figure 1)
 
 .. rubric:: *Incipit differentia tertia.*
 
@@ -368,30 +285,7 @@ in dimidium basis .ba., eamdem habebis aream. Cathetum enim .ge. inuenies, si ex
 Et est cathetus .ge. perticarum 3 9/13; quorum dimidium, scilicet 1 11/13, si per basem .ab., scilicet per 13 multiplicauerimus, ad easdem perticas 24 pro embado trigonj .abg. ueniemus.
 
 Est enim in secundo Euclidis libro aperte demonstratum, unde procedit modus supradictus in reperiendis casibus perpendicularium, que cadent extra obtusum angulum in ampligonijs trigonis. Possumus quidem per alios duos modos ipsos casus 
-reperire
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0046
-   :page: 39
-
-.. picture:: 0046.g1.png
-   :alt: Archival folio 0046 g1
-
-.. picture:: 0046.g1.svg
-   :alt: Geometric diagram on folio 0046 (figure 1)
-
-.. picture:: 0046.g2.png
-   :alt: Archival folio 0046 g2
-
-.. picture:: 0046.g2.svg
-   :alt: Geometric diagram on folio 0046 (figure 2)
-
-.. picture:: 0046.g3.png
-   :alt: Archival folio 0046 g3
-
-.. picture:: 0046.g3.svg
-   :alt: Geometric diagram on folio 0046 (figure 3)
-
-uidelicet per eos, quos demonstrationibus superius demonstrauimus. Et est iste primus modus: adde .13. cum .15., scilicet latus .ab. cum latere .ag., erunt .28.; quorum dimidium, 
+reperire uidelicet per eos, quos demonstrationibus superius demonstrauimus. Et est iste primus modus: adde .13. cum .15., scilicet latus .ab. cum latere .ag., erunt .28.; quorum dimidium, 
 scilicet .14., multiplica per differentiam, que est ab ipsis .14. usque ad unum ex lateribus predictis, scilicet per .1., erunt .14.; que si diuiserimus per .2., scilicet per dimidium basis, 
 egredientur .7.; de quibus demptis .2., scilicet .bf., remanebunt .5. pro casu .bd.: super quibus namque .7., si addiderimus lineam .fg., habebimus .9. pro tota linea .dg. 
 Alius quidem modus est, ut potentiam linee .ab. ex potentia linee .ag. extrahas, scilicet .169. de .225.; residuumque, scilicet .56., per basem .bg. diuidas, scilicet per .4.; 
@@ -411,26 +305,24 @@ et sit .ac. .13., et .ab. .20., et .bc. .11.; et protrahatur extra ipsum cathetu
 quarum .bd. sit equa linee .ac. et .cf. linee .ab., erit .bd. 13, et .cf. 20; et copulentur .df. et .fg. et .dg.; et a puncto .e., scilicet a medio linee .df., 
 protrahatur cathetus .eh. super lineam .gb.; et copuletur recta .eg.; et per punctum .d. protrahatur .dk. equidistans linee .bh.: et quoniam orthogonia sunt trigona .agc., et .agb. equatur potentia linee .ac. 
 duobus potentijs linearum .ag. et .gc.; et potentia linee .ab. potentijs linearum .ag. et .gb. Quare potentia linearum .ac. et .gb. equatur potentie linearum .ab. et .gc., hoc est potentia linearum .fc. et .gc. 
-equatur quadratis linearum .db. et .bg.: quare recte .dg. et .gf. sibi inuicem sunt equales; et recta .ge. est cathetus super .df.; et per reliqua supradicta ostendetur, .hk. esse .13., scilicet 
+equatur quadratis linearum .db. et .bg.: quare recte .dg. et .gf. sibi inuicem sunt equales; et recta .ge. est cathetus super .df.; et per reliqua supradicta ostendetur, .hk. esse .13., scilicet equalem linee .db. et .ke. esse superhabundantiam linee .he. ad .bd.; et trigonum .ghe. esse simile trigono .ekd. Quare est sicut .dk. ad .ek., ita .eh. est ad .hg. 
+Quare si multiplicatio .ek. in .eh. diuidatur per .dk., scilicet per .bh., que est dimidium linee .bc., exibit linea .hg. 10 1/2: ex quibus extracta linea .ch., scilicet 5 1/2, 
+remanebit casus .cg. .5., ut oportebat ostendere. Quare cathetus .ag. erit .12.; cuius dimidium, si per basem .cg., scilicet .6. per .11. multiplicauerimus, nimirum perticas .66. reddet pro area trigoni .acb.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0047
-   :page: 40
+.. picture:: 0046.g1.svg
+   :alt: Geometric diagram on folio 0046 (figure 1)
 
-.. picture:: 0047.g1.png
-   :alt: Archival folio 0047 g1
+.. picture:: 0046.g2.svg
+   :alt: Geometric diagram on folio 0046 (figure 2)
+
+.. picture:: 0046.g3.svg
+   :alt: Geometric diagram on folio 0046 (figure 3)
 
 .. picture:: 0047.g1.svg
    :alt: Geometric diagram on folio 0047 (figure 1)
 
-.. picture:: 0047.g2.png
-   :alt: Archival folio 0047 g2
-
 .. picture:: 0047.g2.svg
    :alt: Geometric diagram on folio 0047 (figure 2)
-
-equalem linee .db. et .ke. esse superhabundantiam linee .he. ad .bd.; et trigonum .ghe. esse simile trigono .ekd. Quare est sicut .dk. ad .ek., ita .eh. est ad .hg. 
-Quare si multiplicatio .ek. in .eh. diuidatur per .dk., scilicet per .bh., que est dimidium linee .bc., exibit linea .hg. 10 1/2: ex quibus extracta linea .ch., scilicet 5 1/2, 
-remanebit casus .cg. .5., ut oportebat ostendere. Quare cathetus .ag. erit .12.; cuius dimidium, si per basem .cg., scilicet .6. per .11. multiplicauerimus, nimirum perticas .66. reddet pro area trigoni .acb. 
 
 ----
 
@@ -462,24 +354,7 @@ Et quoniam equalis est recta .az. recte .ae. Si comune adiaceat eis recta .eb., 
 Rursus quoniam recta .zg. equalis est recte .gh.; erunt quidem due recte, que sunt .ag. et .hb., equales duobus rectis .ab. et .gh.; ergo .ag. et .hb., scilicet .eb., sunt medietas laterum trigonj .abg. 
 Quare ostendetur, rectam .ae. esse illud, in quo medietas laterum trigonj .abg. superhabundat latus .ag. Similiter ostendetur, rectam .eb. esse id in quo medietas laterum trigonj .abg. superhabundat latus .bg.; 
 et .hg., uel .gz. esse superhabundantiam a latere .ab. Quare recte .ab. et .hg. sunt medietas laterum trigoni .abg. Similiter et recte .ag. et .hb. sunt medietas laterum eiusdem trigoni: 
-protrahantur ergo recte .ab. et .ag. in directo in punctis .L.M.; et sit .bl. equalis recte .hg., et .gm. equalis recte .hb.; erit ergo utraque rectarum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0048
-   :page: 41
-
-.. picture:: 0048.g1.png
-   :alt: Archival folio 0048 g1
-
-.. picture:: 0048.g1.svg
-   :alt: Geometric diagram on folio 0048 (figure 1)
-
-.. picture:: 0048.g2.png
-   :alt: Archival folio 0048 g2
-
-.. picture:: 0048.g2.svg
-   :alt: Geometric diagram on folio 0048 (figure 2)
-
-.al. et .am., 
+protrahantur ergo recte .ab. et .ag. in directo in punctis .L.M.; et sit .bl. equalis recte .hg., et .gm. equalis recte .hb.; erit ergo utraque rectarum .al. et .am., 
 sicut medietas laterum trigoni .abg. Deinde producatur .at. in puncto .k.; et copulentur recte .lk. et .km.; et sit rectus qui sub .alk. Quare rectus erit qui sub .amk.; 
 quia due recte .al. et .ak. equales sunt rectis .ak. et .am.; et angulus qui sub .lak. angulo, qui sub .kam. est equalis: quare et latus .lk. lateri .mk. equatur; 
 et reliqui anguli reliquis angulis, qui ab equalibus rectis subtenduntur, equabuntur: angulus quidem qui sub .akl. ei qui sub .akm., et qui sub .alk. ei qui sub .amk.; sed rectus qui sub .alk.; 
@@ -501,36 +376,13 @@ Quoniam trigonum .abg. in tribus trigonis resolutum est a puncto .t., que sunt .
 ergo ductus .et. in dimidio basis .ab. reddit aream trigoni .atb.: similiter ductus .th., scilicet .te., in dimidio .bg. reddit aream trigoni .btg.: propter eandem ergo et ductus .tz., hoc est .te., 
 in dimidio .ag., reddit aream trigoni .atg.
 
-Quare ductus .et. in .al., scilicet in dimidio laterum trigoni .abg., reddit aream trigoni .abg.: quare ductus tetragonj .et. ad tetragonum .al. est sicut tetragonum aree 
+.. picture:: 0048.g1.svg
+   :alt: Geometric diagram on folio 0048 (figure 1)
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0049
-   :page: 42
+.. picture:: 0048.g2.svg
+   :alt: Geometric diagram on folio 0048 (figure 2)
 
-.. picture:: 0049.g1.png
-   :alt: Archival folio 0049 g1
-
-.. picture:: 0049.g1.svg
-   :alt: Geometric diagram on folio 0049 (figure 1)
-
-.. picture:: 0049.g2.png
-   :alt: Archival folio 0049 g2
-
-.. picture:: 0049.g2.svg
-   :alt: Geometric diagram on folio 0049 (figure 2)
-
-.. picture:: 0049.g3.png
-   :alt: Archival folio 0049 g3
-
-.. picture:: 0049.g3.svg
-   :alt: Geometric diagram on folio 0049 (figure 3)
-
-.. picture:: 0049.g4.png
-   :alt: Archival folio 0049 g4
-
-.. picture:: 0049.g4.svg
-   :alt: Geometric diagram on folio 0049 (figure 4)
-
-trigoni .abg., ut oportebat ostendere. Et si in trigono aliquo duo tantum latera proponantur nota; et uolueris per ea habere embadi, et alterius lateris notitiam, ut in trigono .abg., 
+Quare ductus .et. in .al., scilicet in dimidio laterum trigoni .abg., reddit aream trigoni .abg.: quare ductus tetragonj .et. ad tetragonum .al. est sicut tetragonum aree trigoni .abg., ut oportebat ostendere. Et si in trigono aliquo duo tantum latera proponantur nota; et uolueris per ea habere embadi, et alterius lateris notitiam, ut in trigono .abg., 
 cuius latera .ab. et .bg. sint nota; considerandum est primum, utrum angulus contentus a notis lateribus, scilicet angulus .abg. sit rectus, uel minor, aut maior recto. Esto primum rectus; 
 quare recta .ab. super rectam .bg. cathetus est. Ex ductu ergo .ab. in .bg. dimidium prouenit area trigoni .abg.; et si acceperimus in unum quadrata linearum .ab. et .bg. notarum, 
 proueniet notum quadratum linee .ag., cuius radix habebitur pro linea .ag. Sed si angulus qui sub .abg. est minor recto, tunc accipies in lineam .ab. punctum aliquod, quod sit .d.; 
@@ -551,24 +403,7 @@ et copuletur .ah., qui erit cathetus, super lineam .hb. Verbi gratia: sit latus 
 quare .bh. erit .12.: que reperies si multiplicationem ex .be. in .ba. diuiserimus per .db.; cum sit .be. ad .bh. sicut .bd. ad .ba.: et erit iterum .ed. ad .ah., sicut .bd. ad .ba. 
 Quare diuisa multiplicatione .de. in .ba. per .db. prouenient .16. pro catheto .ah.: et si ex .bh., scilicet ex 12, auferatur .bg., scilicet 7, remanebunt 5 pro casu .gh.; 
 cuius quadratum, scilicet .25., si addatur quadrato linee .ah., habebuntur .281. pro quadrato linee .ag.: quare latus .ag. est radix de .281.; et ex ducto dimidio .ah. in .gb. proueniunt .56. pro embado 
-trigoni
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0050
-   :page: 43
-
-.. picture:: 0050.g1.png
-   :alt: Archival folio 0050 g1
-
-.. picture:: 0050.g1.svg
-   :alt: Geometric diagram on folio 0050 (figure 1)
-
-.. picture:: 0050.g2.png
-   :alt: Archival folio 0050 g2
-
-.. picture:: 0050.g2.svg
-   :alt: Geometric diagram on folio 0050 (figure 2)
-
-.abg. Et si unum tantum latus alicuius trigoni proponatur notum; et uolueris per ispum reliquorum laterum, et ipsius embadi habere notitiam. Vt trigoni .dez.; 
+trigoni .abg. Et si unum tantum latus alicuius trigoni proponatur notum; et uolueris per ispum reliquorum laterum, et ipsius embadi habere notitiam. Vt trigoni .dez.; 
 cuius latus .dz. sit notum, accipiam in rectam .dz. partem aliquam, que sit .az.; et a puncto .a. super rectam .az. protraham lineam .ab. equidistantem linee .de.; et mensurabo lineas .ab. et .bz., 
 ut sint nota latera trigoni .abz.: et quia recta .ab. equidistat recte .de., proportionaliter est sicut .za. ad .zd., ita recta .zb. ad .ze., nec non et recta .ab. ad .de. 
 Sed proportio .za. ad .zd. est nota; quare latera .de. et .ez. erunt nota. Verbi gratia : sit .dz. .18., et .az. .6., et .ab. sit .7., et .bz. sit .5.; 
@@ -576,6 +411,24 @@ et sic .zd. ex .za. est tripla; quare .de. erit tripla ex .ab., et .ez. ex .bz. 
 et cum latera trigoni .dez. sint nota, erit notum embadum ipsius per ea que dicta sunt superius. Vel habeatur embadum trigoni .abz. per modum predictum, 
 scilicet accipiatur dimidium laterum ipsius, quod est .9.; et accipiamus differentiam laterum, que est usque in .9., scilicet .2., et .3., et .4.; et multiplicemus .2. per .3.; 
 quod totum per .4.; quod totum per .9., erunt .216.; quorum radix est embadum trianguli .abz.
+
+.. picture:: 0049.g1.svg
+   :alt: Geometric diagram on folio 0049 (figure 1)
+
+.. picture:: 0049.g2.svg
+   :alt: Geometric diagram on folio 0049 (figure 2)
+
+.. picture:: 0049.g3.svg
+   :alt: Geometric diagram on folio 0049 (figure 3)
+
+.. picture:: 0049.g4.svg
+   :alt: Geometric diagram on folio 0049 (figure 4)
+
+.. picture:: 0050.g1.svg
+   :alt: Geometric diagram on folio 0050 (figure 1)
+
+.. picture:: 0050.g2.svg
+   :alt: Geometric diagram on folio 0050 (figure 2)
 
 Et quoniam simile est trigonum .abz. trigono .dez., erit embadum trigoni .abz. 
 ad trigonum .dez., sicut quadratum lateris .za. ad quadratum lateris .zd., ut euclides ostendit: et quia latus .dz. est triplum ex .az., erit quadratum linee .dz. nonuplum quadrati linee .az.; 
@@ -591,24 +444,7 @@ et si hoc ad oculum perfecte comprehendere nequiuerit, habeat lensam fili, et fi
 et tunc ducat eam lensam circiter, donec in utraque parte cum manu tanget ipsum maius latus; et signet utrumque contactum, et diuidat spatium quod fuerit inter utrumque in duo equalia, et ibi erit casus catheti :
 tunc mensuret cum pertica cathetum, et multiplicet eam per longitudinem dimidij basis, scilicet per medietatem maioris lateris; et habebit aream trigoni. Ad cuius euidentiam esto trigonum .abc. habens latus .bc. maius quam .ab., uel quam .ac. Quare ab angulo .a. cathetus dirigendus est super latus .bc.; et si latus .ab. equalis est lateri .ac.;
 cadet cathetus in medio lateris .bc.; si minus cadet uersus .b.; et si maius cadet uersus .c. Vnde stabit mensor super punctum .a.; et considerabit ubi ab ipso puncto .a.
-cadere debeat super lineam .bc.: quo facto figet lensam in puncto .a.; et extendet eam super lineam .bc. uersus .ab. latus, cum sit minor lateri .ac.: sitque lensa illa .ad.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0051
-   :page: 44
-
-.. picture:: 0051.g1.png
-   :alt: Archival folio 0051 g1
-
-.. picture:: 0051.g1.svg
-   :alt: Geometric diagram on folio 0051 (figure 1)
-
-.. picture:: 0051.g2.png
-   :alt: Archival folio 0051 g2
-
-.. picture:: 0051.g2.svg
-   :alt: Geometric diagram on folio 0051 (figure 2)
-
-tenebit cum manu lensam super punctum .d., scilicet aliquantulum extra trigonum ducet ipsam lensam uersus .c., donec .d. punctus tangat lineam .bc.;
+cadere debeat super lineam .bc.: quo facto figet lensam in puncto .a.; et extendet eam super lineam .bc. uersus .ab. latus, cum sit minor lateri .ac.: sitque lensa illa .ad.; tenebit cum manu lensam super punctum .d., scilicet aliquantulum extra trigonum ducet ipsam lensam uersus .c., donec .d. punctus tangat lineam .bc.;
 sitque contactus eius punctus .e.; quare lensa .ae. erit lensa .ad.: deinde ducet lensam uersus .b., donec punctus .d. tangat lineam .bc., ubi sors dederit; sitque contactus ipsius punctus .f.,
 hoc est cum lensa .af. sit lensa .ad.; et diuidat lineam .ef. in duo equalia supra punctum .h.; et a puncto .a. in punctum .h. protrahet lineam .ah.
 Dico quoniam .ah. cathetus est super lineam .bc.; ideo quia equalis est linea .af. linee .ae., et linea .fh. linee .he.; quare mensurabit cum pertica cathetum .ah., nec non et latus .bc.;
@@ -616,6 +452,12 @@ et multiplicabit dimidium catheti per totam basem .bc., uel econuerso, et habebi
 fiat minor catheto, aut area trigoni uineata, uel arborata fuerit, aut plena segetibus, ita quod cathetus ordine suprascripto habere non possit; tunc quot sunt pertice in latere .ab.,
 tot pedes sint in linea .ai.: similiter et quod pertice fuerint in latere .ac., tot pedes sint in linea .ak.; et copuletur linea .ik., et inueniat cathetum cum lensa, suprascripto modo,
 in trigono .aik.; sitque .al., et protrahet cathetum .al. in directo supra punctum .m.; linea uero .am. est cathetus trigoni .abc., ut in geometria aperte declaratur.
+
+.. picture:: 0051.g1.svg
+   :alt: Geometric diagram on folio 0051 (figure 1)
+
+.. picture:: 0051.g2.svg
+   :alt: Geometric diagram on folio 0051 (figure 2)
 
 .. rubric:: *De proportionibus et accidentijs, que fiunt in trigonis per protractionem linearum in ipsis.*
 
@@ -635,12 +477,6 @@ Quoniam est sicut .4. ad .9., ita 8/13 4. sunt ad .eg.: multiplicabis itaque .9.
 et si ignorauerimus lineam .ae. tantum, multiplicandum erit .4. per 5/13 10., et diuidendum per .9.; quia sicut .bd. ad .da., ita .ge. ad .ea. Similiter demonstrabimus, lineam .de. esse notam;
 cum ipsa sit equidistans linee .bg., erit simile trigonum .ade. ei quod est .abg. Quare circa equales angulos latera sunt proportionalia: est ergo sicut .ad. ad .de., ita .ab. ad .bg.
 Quare si multiplicatio ex .ad. in .bg., scilicet de .4. in .14., diuisa fuerit per .ab., egredientur 4/13 4. pro linea .de., que oportebat ostendere.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0052
-   :page: 45
-
-.. picture:: 0052.g1.png
-   :alt: Archival folio 0052 g1
 
 .. picture:: 0052.g1.svg
    :alt: Geometric diagram on folio 0052 (figure 1)
@@ -665,20 +501,12 @@ et .it. lateri .gd.; reliquum .zt. reliquo .bd. est simile: est ergo sicut .zi. 
 et .gz. est medietas ex .gb. Quare .iz. est sexta pars ex .gb., scilicet 1/6. Ergo .zt. est sexta ex .bd., scilicet .2.; et .it. est sexta ex .gd., scilicet 1/2 1.;
 quo extracto ex .ie., que est 1/3 9., remanet .te. 5/6 7, ut prediximus.
 
-Aliter protrahatur .ic. equidistans linee .bd.; et erit trigonum .icg. simile trigonis
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0053
-   :page: 46
-
-.. picture:: 0053.g1.png
-   :alt: Archival folio 0053 g1
+Aliter protrahatur .ic. equidistans linee .bd.; et erit trigonum .icg. simile trigonis .bdg. et .zti. : est ergo sicut .gi. ad .gb., ita .gc. ad .gd., et .ic. ad .bd. Est enim .gi. tertia pars ex .gb.;
+et .gc. est tertia ex .gd.; et .ic. est tertia similiter ex .bd.: ergo .gi. est 5, et .gc. 3, et .ic. 4. Et quoniam trigonum .zti. simile est trigono .icg.,
+est sicut .zi. ad .ig., ita .ti. ad .cg.: est enim .gi. medietas ex .ig.; quare .it. est medietas ex .gc. et .zt. est medietas ex .ic.; que oportebat ostendere.
 
 .. picture:: 0053.g1.svg
    :alt: Geometric diagram on folio 0053 (figure 1)
-
-.bdg. et .zti. : est ergo sicut .gi. ad .gb., ita .gc. ad .gd., et .ic. ad .bd. Est enim .gi. tertia pars ex .gb.;
-et .gc. est tertia ex .gd.; et .ic. est tertia similiter ex .bd.: ergo .gi. est 5, et .gc. 3, et .ic. 4. Et quoniam trigonum .zti. simile est trigono .icg.,
-est sicut .zi. ad .ig., ita .ti. ad .cg.: est enim .gi. medietas ex .ig.; quare .it. est medietas ex .gc. et .zt. est medietas ex .ic.; que oportebat ostendere.
 
 Verum si lineas .ze. et .ga. extra trigonum in puncto .h. protraherimus; et uoluerimus scire quantitatem linearum .ah. et .eh.; ducemus lineam .te. in .ef.; et diuidemus summam in .zt.,
 et habebimus lineam .fh.; et hoc faciemus, quia trigonum .zte. simile est trigono .efh.: est enim .te. equidistans recte .gh.; et in eis incidit recta .zh.
@@ -695,27 +523,16 @@ est enim .gz. equalis .zb.; et .hg. equatur .bl. Rursus quia similia sunt trigon
 est enim .ae. ex .ab. tertia pars. Quare .ae. est medietas ex .eb.; et .ha. erit medietas ex .bl., hoc est ex .hg.; remanet .ag. medietas ex .hg.
 Quare .ha. equatur .ag. Sed .ag. est .14.; quare .ah. erit similiter .14.; et quelibet rectarum .hg. et .bl. erit .28. Nam si coniunctionem linearum .ze. et .eh. habere uolumus;
 quia est sicut .zt. ad .ef., ita .ze. ad .eh. Sed .zt. est ad .ef. sicut medietas .zt. ad medietatem ex .ef., hoc est sicut .1. est ad .2.
-Adiaceat quidem quidam recta .mno.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0054
-   :page: 47
-
-.. picture:: 0054.g1.png
-   :alt: Archival folio 0054 g1
+Adiaceat quidem quidam recta .mno.; et sit .mni., et non sit .2. Et quia est sicut .mn. ad .no., ita .ze. ad .eh.; et coniuncte proportionales erunt;
+eruntque sicut .mn. ad .mo., ita .ez. ad .zh. Quare est sicut quadratum linee .mn. ad quadratum linee .mo., hoc est sicut .1. est ad .9.,
+ita quadratum linee .ze. est ad quadratum linee .zh. Quare quadratum linee .zh. erit nonuplum ex quadrato linee .ze. Quare si per .9. multiplicauerimus 13/36 65., que sunt quadratum linee .ze.,
+habebimus 1/4 588. pro quadrato linee .zh.
 
 .. picture:: 0054.g1.svg
    :alt: Geometric diagram on folio 0054 (figure 1)
 
-.. picture:: 0054.g2.png
-   :alt: Archival folio 0054 g2
-
 .. picture:: 0054.g2.svg
    :alt: Geometric diagram on folio 0054 (figure 2)
-
-et sit .mni., et non sit .2. Et quia est sicut .mn. ad .no., ita .ze. ad .eh.; et coniuncte proportionales erunt;
-eruntque sicut .mn. ad .mo., ita .ez. ad .zh. Quare est sicut quadratum linee .mn. ad quadratum linee .mo., hoc est sicut .1. est ad .9.,
-ita quadratum linee .ze. est ad quadratum linee .zh. Quare quadratum linee .zh. erit nonuplum ex quadrato linee .ze. Quare si per .9. multiplicauerimus 13/36 65., que sunt quadratum linee .ze.,
-habebimus 1/4 588. pro quadrato linee .zh.
 
 Aliter quia trigonum .zkh. orthogonium est habens angulum qui ad .k.; iungantur quidem quadrata linearum .zk. et .kh.; et habebimus quadratum linee .zh.
 Nam .kd. inuenta est superius esse 1/2 4., et .da. 5., et .ah. 14.: quare tota .kh. est 1/2 23.; cuius quadratum est 1/4 552.; et quadratum linee .zk. est .36.;
@@ -734,29 +551,14 @@ Quare extractis 5/8. ex 12/8., remanet .gd. 7/8. ex .bi. Ergo est sicut .7. ad .
 Vel septimam de .14., scilicet .2., multiplica per .8., egredientur .16. pro linea .bi.; ex quibus .16. acceptis 5/8., egredientur .10. pro linea .ag.
 Item sit idem trigonum .abg.; et extra ipsum summatur .d. punctus, qui non sit indirecto linee .bg.; et per .d. punctum protrahatur linea .de.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0055
-   :page: 48
-
-.. picture:: 0055.g1.png
-   :alt: Archival folio 0055 g1
-
 .. picture:: 0055.g1.svg
    :alt: Geometric diagram on folio 0055 (figure 1)
-
-.. picture:: 0055.g2.png
-   :alt: Archival folio 0055 g2
 
 .. picture:: 0055.g2.svg
    :alt: Geometric diagram on folio 0055 (figure 2)
 
-.. picture:: 0055.g3.png
-   :alt: Archival folio 0055 g3
-
 .. picture:: 0055.g3.svg
    :alt: Geometric diagram on folio 0055 (figure 3)
-
-.. picture:: 0055.g4.png
-   :alt: Archival folio 0055 g4
 
 .. picture:: 0055.g4.svg
    :alt: Geometric diagram on folio 0055 (figure 4)
@@ -786,30 +588,7 @@ et per punctum .e. equidistans catheto .ad. protrahatur .hi.; et sit nota propor
 et quoniam nota sunt latera trigoni .abg., notus erit et casus .bd.; de quo si extrahatur .bh. nota, reliqua .hd. nota erit. Quare et .ia. nota est,
 cum sit equalis .hd. propter .id. paralilogramum; et quia trigona .beh. et .eit. similia sunt, est sicut .he. ad .ei., ita .bh. ad .it.; ergo nota erit .it.;
 de qua si auferatur .ia., remanebit .at. nota. Et quoniam est sicut .bg. ad .at., ita .gz. ad .za. Ergo sectiones .gz. ad .za. note erunt, ut prediximus.
-Similiter si per punctum datum infra trigonum a puncto dato in uno laterum trigoni linea protrahatur usque ad unum. Ex
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0056
-   :page: 49
-
-.. picture:: 0056.g1.png
-   :alt: Archival folio 0056 g1
-
-.. picture:: 0056.g1.svg
-   :alt: Geometric diagram on folio 0056 (figure 1)
-
-.. picture:: 0056.g2.png
-   :alt: Archival folio 0056 g2
-
-.. picture:: 0056.g2.svg
-   :alt: Geometric diagram on folio 0056 (figure 2)
-
-.. picture:: 0056.g3.png
-   :alt: Archival folio 0056 g3
-
-.. picture:: 0056.g3.svg
-   :alt: Geometric diagram on folio 0056 (figure 3)
-
-lateribus trigoni inuenietur proportio sectionis illius lateris.
+Similiter si per punctum datum infra trigonum a puncto dato in uno laterum trigoni linea protrahatur usque ad unum. Ex lateribus trigoni inuenietur proportio sectionis illius lateris.
 Exempli causa: in trigono .bdg. sit datus punctus, punctus notus .e. in base .gd.; et infra trigonum sit datus punctus .a. Similiter notus in linea .zk.,
 que est equidistans catheto .bi.; et per puncta .ea. linea protrahatur .et. Dico, proportionem .dt. ad .tb. notam esse: compleatur figura. Et quoniam linea .zk. equidistans est catheto .bi.,
 et .bk. est equidistans .iz.; ergo equalis est .bk. recte .iz. et .zk. catheto .bi.: que cum sit nota, eritque nota .zk. et .za. nota est, remanet .ak. nota:
@@ -830,34 +609,32 @@ ita .gk. est ad .ga., scilicet ad .15.: quare est sicut .47. ad tertiam de .153.
 Quare si multiplicauerimus .5. per .47., et summam diuiserimus per .51., exibunt 1/3 10/17 4. pro linea .gk. Reliquum quidem est usque in .15., scilicet 2/3 6/17 10. remanebit pro .ka.
 Aliter emictantur linee .em. et .ag. in .o., erit sicut .eo. ad .al., ita .ek. ad .ka.: per hanc quidem proportionem inueniemus .ak., et tunc habebimus .kg.; quod oportebat ostendere.
 
+.. picture:: 0056.g1.svg
+   :alt: Geometric diagram on folio 0056 (figure 1)
+
+.. picture:: 0056.g2.svg
+   :alt: Geometric diagram on folio 0056 (figure 2)
+
+.. picture:: 0056.g3.svg
+   :alt: Geometric diagram on folio 0056 (figure 3)
+
 Nam notitiam ex .go. et ex .oe. habebitur pro premissa; quia trigonum .agd. simile est trigono .afo. Item si notitiam puncti .c., per quem linea .el. secat, cathetum .ad. habere uolumus;
 quia trigonum .ncd. est simile trigono .lca., est sicut .nd. ad .al., scilicet sicut due quinte sunt ad se, et ad quintas .106., scilicet sicut 2 sunt ad .106.,
 ita .dc. est ad .da. Quare .dc. est 2/9. unius integri, remanet .ca. 7/9 11. Vel si protraxerimus cathetum .nx., erit sicut .ex. ad .xn., ita .nd. ad .dc.:
 est enim .ef. equalis .dz., et .dn. equalis .fx. Quare .ex. nota est.
 
 Rursus sit .ge. uice .ez. in hac alia figura, et sit 2; Latera uero trigonj et cathetus,
-nec non et linea .ti. sint ubi prediximus; et sit angulus .egt. rectus. Quare equidistans erit rectis .it. et .ad.: et protrahatur per puncta .ei. linea .ef. Volumus ergo
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0057
-   :page: 50
-
-.. picture:: 0057.g1.png
-   :alt: Archival folio 0057 g1
-
-.. picture:: 0057.g1.svg
-   :alt: Geometric diagram on folio 0057 (figure 1)
-
-.. picture:: 0057.g2.png
-   :alt: Archival folio 0057 g2
-
-.. picture:: 0057.g2.svg
-   :alt: Geometric diagram on folio 0057 (figure 2)
-
-scire sectiones linearum .gb. et .ad., nec non et .ab. Emictatur quidem linea .ef. in puncto .c., et linea .ti. in puncto .l.; et copuletur .cal.;
+nec non et linea .ti. sint ubi prediximus; et sit angulus .egt. rectus. Quare equidistans erit rectis .it. et .ad.: et protrahatur per puncta .ei. linea .ef. Volumus ergo scire sectiones linearum .gb. et .ad., nec non et .ab. Emictatur quidem linea .ef. in puncto .c., et linea .ti. in puncto .l.; et copuletur .cal.;
 et sit equidistans linee .bg.; eritque ut .eg. ad .ti., ita .gz. ad .zt. Quare erit sicut .eg. et .ti. ad .ti., hoc est sicut .5. ad .3., ita .gt. ad .zt.:
 ergo .zt. erit 2/5 2., cum .gt. sit .4. Item est sicut .ti. ad .il., ita .zt. ad .tc. Quare .lc. est 1/5 7; de qua dempta .la., remanet .ac. 1/5 2.
 Item est sicut .td. ad se et ad .ac., ita .dh. ad .da. Quare .dh. est 1/4 9, remanet .ha. 3/4 2. Rursus quia est sicut .zb. ad se et ad .ac.,
 ita .bf. ad .ba.; erit ergo .bf. 3/73 11; reliqua .fa. 70/73 1.
+
+.. picture:: 0057.g1.svg
+   :alt: Geometric diagram on folio 0057 (figure 1)
+
+.. picture:: 0057.g2.svg
+   :alt: Geometric diagram on folio 0057 (figure 2)
 
 **In** trigono orthogonio notorum laterum protrahatur extra trigonum latus subtendens angulum rectum per longitudinem notam;
 et a termino ipsius linee ad angulum rectum recta producatur, erit etiam ipsa linea nota. Exempli causa: sit trigonum orthogonium .abc. notorum laterum, habens angulum .abc. rectum;
@@ -878,18 +655,7 @@ punctum pedis ipsius. Vnde cum uellem hanc questionem soluere, intellexi figuram
 et quia erat sicut .ad. ad .ac., ita .ed. ad .bc., fuit sicut quadratum linee .ad. ad quadratum linee .ac., hoc est sicut .900. ad .125., ita quadratum
 linee .ed. ad quadratum linee .bc., quod est .25. Sed proportio de .900. ad .125. est in minimis numeris sicut .36. ad .5.; ergo est sicut .36. ad .5.,
 ita quadratum linee .ed. ad .25.: permutatim ergo fuit .36. ad quadratum linee .ed., sicut .5. ad .25. Sed .5. de .25. est quinta pars; quare .36. fuit 1/5. quadrati linee .ed.
-Quare multiplicaui .36. per .5., et habui .180. pro quadrato linee .ed.: quod quadratum extraxi ex quadrato linee .ad., scilicet de
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0058
-   :page: 51
-
-.. picture:: 0058.g1.png
-   :alt: Archival folio 0058 g1
-
-.. picture:: 0058.g1.svg
-   :alt: Geometric diagram on folio 0058 (figure 1)
-
-.900., remanserunt .720. pro quadrato linee .ae.:
+Quare multiplicaui .36. per .5., et habui .180. pro quadrato linee .ed.: quod quadratum extraxi ex quadrato linee .ad., scilicet de .900., remanserunt .720. pro quadrato linee .ae.:
 uel aliter quia est sicut .ad. ad .ac., ita .ae. ad .ab.: fuit ergo sicut .36. ad .5., ita quadratum linee .ea. ad quadratum linee .ba., hoc est ad .100.:
 quare permutatim est sicut .5. ad .100., ita .36. ad quadratum linee .ae. Quare multiplicanda sunt .36. per .20.; quia .5. sunt 1/20. de .100.; et habentur similiter .720.
 pro quadrato linee .ae.; ergo .ae. fuit radix de .720.: de qua extraxi lineam .ab., que est .10., remansit mihi radix de .720. minus .10. pro linea .eb.:
@@ -911,22 +677,17 @@ quam habent .16. ad .35. Et est intellectus talis compositionis, quod inter .16.
 et sicut .4. ad .5., ita .24. ad .30.; et sicut .6. ad .7., ita .30. ad .35. Ex his enim procedit compositio proportionis duarum quantitatum, uel duorum numerorum:
 cum inter ipsas quantitates eiciatur quantitas aliqua, erit tunc proportio prime quantitatis ad secundam composita ex proportione, quam habet prima quantitas ad eiectam,
 et ex ea quam habet quantitas eiecta ad secundam. Cuius exemplum ponamus in numeris: sint .7. eiecta inter .3. et .10.
-Dico quod proportio de .3. ad .10. componitur ex ea quam habet .3. ad .7., et ea quam
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0059
-   :page: 52
-
-.. picture:: 0059.g1.png
-   :alt: Archival folio 0059 g1
-
-.. picture:: 0059.g1.svg
-   :alt: Geometric diagram on folio 0059 (figure 1)
-
-habent .7. ad .10. Nam multiplicatio ex antecedentibus ad multiplicatum ex consequentibus
+Dico quod proportio de .3. ad .10. componitur ex ea quam habet .3. ad .7., et ea quam habent .7. ad .10. Nam multiplicatio ex antecedentibus ad multiplicatum ex consequentibus
 fit sicut .3. ad .10.; quam si multiplicauerimus insimul antecedentes, scilicet .3. per .7., prouenient .21.: et si multiplicauerimus insimul consequentes, scilicet .7. per .10., prouenient .70.:
 proportio quidem de .21. ad .70. est proportio septime partis de .21. ad septimam partem de .70.; et est illa quam habent .3 ad .10., ut diximus.
 Similiter inter duas quantitates possunt eici due, uel plures quantitates; et erit proportio ipsarum duarum quantitatum composita ex ipsis proportionibus: ut si inter .3. et .10. eiciantur .5. et .6. et .7.,
 erit proportio de .3. ad .10. composita ex proportione, quam habent .3. ad .5., et ex eis quam habent .5. ad .6., et .6. ad .7., et .7. ad .10.
+
+.. picture:: 0058.g1.svg
+   :alt: Geometric diagram on folio 0058 (figure 1)
+
+.. picture:: 0059.g1.svg
+   :alt: Geometric diagram on folio 0059 (figure 1)
 
 His optime intellectis, oportet nos etiam demonstrare, quomodo et ex proportione data extrahatur proportio aliqua: ut si uolueris ex proportione quam habent .7. ad .8.,
 extrahere proportionem quam habent .6. ad .5.; multiplicabis antecedens proportionis, de qua extrahenda est proportio, per consequens proportionis extrahende, scilicet .7. per .5., prouenient .35. pro antecedente proportionis residue:
@@ -946,24 +707,7 @@ ergo proportio .ga. ad .ae. componitur ex proportione .gd. ad .be., et ex .bz. a
 
 Nam semper contingit, cum aliqua proportio composita fuerit ex duabus proportionibus,
 erit etiam ipsa eadem proportio composita ex proportione antecedentium ad permutatos consequentes. Verbi gratia: proportio de .8. ad .15. est composita ex proportione quam habet .2. ad .3., et .4. ad .5.;
-erit etiam proportio de .8. ad .15. composita ex permutatis proportionibus, sicut ex ea quam habet .2. ad .5., et ex ea quam habet
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0060
-   :page: 53
-
-.. picture:: 0060.g1.png
-   :alt: Archival folio 0060 g1
-
-.. picture:: 0060.g1.svg
-   :alt: Geometric diagram on folio 0060 (figure 1)
-
-.. picture:: 0060.g2.png
-   :alt: Archival folio 0060 g2
-
-.. picture:: 0060.g2.svg
-   :alt: Geometric diagram on folio 0060 (figure 2)
-
-.4. ad .3.; quia multiplicatio de .3. in .5.
+erit etiam proportio de .8. ad .15. composita ex permutatis proportionibus, sicut ex ea quam habet .2. ad .5., et ex ea quam habet .4. ad .3.; quia multiplicatio de .3. in .5.
 equa est multiplicationi de .5. in .3.; et sunt .3. et .5. in utraque compositione consequentes; et .2. et .4. sunt antecedentes. Simili quoque modo ostendetur, quod proportio .ba. ad .ad.
 componitur ex proportione .be. ad .ez.; et ex ea quam habet .gz. ad .gd.: si protraxerimus infra trigonum a puncto .d. lineam equidistantem linee .be.;
 et sic ex proportione quam habet .ga. ad .ae. ostensa est una concubinatio compositarum proportionum. Rursus dico, quod proportio .bd. ad .da. componitur ex proportione .bz. ad .ze.,
@@ -985,18 +729,7 @@ que omnia ut clarius uideantur, ponamus lineam .ag. esse 16, et lineam .ab. esse
 erit ergo proportio .ge. ad .ea. sicut 1 ad 3: de qua si extrahatur proportio .bd. ad .ba., scilicet ea quam habet 1 ad 3, remanebit proportio .gz. ad .zd.,
 sicut .3. ad .3.; quare equalis est recta .gz. recte .zd.; et sic proportio .gz. .zd. inuenta est nota. Similiter si ex proportione quam habet .1. ad .2.,
 scilicet .bd. ad .da., extraxerimus proportionem quam habet .1. ad .4., scilicet .ge. ad .ga., remanebit proportio, quam habet .2. ad .1., proportione .bz. ad .ze.
-Et quamuis proportiones sectionum reflexarum sint note, tamen longitudines ipsarum reflexarum habere non possumus nisi per basis notitiam; quam ponamus esse radicem de .97.; et studeamus super latus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0061
-   :page: 54
-
-.. picture:: 0061.g1.png
-   :alt: Archival folio 0061 g1
-
-.. picture:: 0061.g1.svg
-   :alt: Geometric diagram on folio 0061 (figure 1)
-
-.ag. inuenire casum perpendicularis cadentis super eam ab angulo .b.; et inueniemus ipsum esse, per ea que demonstrata sunt inuentione casuum, punctum .e.; quare recta .be. cathetus est super rectam .ag.
+Et quamuis proportiones sectionum reflexarum sint note, tamen longitudines ipsarum reflexarum habere non possumus nisi per basis notitiam; quam ponamus esse radicem de .97.; et studeamus super latus .ag. inuenire casum perpendicularis cadentis super eam ab angulo .b.; et inueniemus ipsum esse, per ea que demonstrata sunt inuentione casuum, punctum .e.; quare recta .be. cathetus est super rectam .ag.
 Orthogonia ergo sunt trigona .beg. et .eba.: quare si quadratum lateris .eg., quod est .16., auferatur ex quadrato linee .bg., scilicet de .97., remanebunt .81. pro quadrato linee .be.;
 quare recta .be. est .9.: et quia .bz. ad .ze. est sicut .2. ad .1.; si coniungerimus proportionem .bz. ad .ze., inueniemus ipsam sicut .3. ad .1. Quare recta .be. tripla est recte .ze.:
 quare cum .be. sit .9., erit .ze. 3, et .zb. erit .6. Item ut inueniamus longitudinem recte .gd., faciemus cadere cathetum a puncto .g. super lineam .ab.,
@@ -1016,12 +749,7 @@ est enim sicut .gd. ad .dz., ita .ga. ad .zi.: adiaceat quidem recta .zb. inter 
 composita ex .ga. ad .zb., et ex .zb. ad .zi.: si proportio .bz. ad .zi. est sicut proportio .be. ad .ea.; ergo proportio .ga. ad .zi., scilicet proportio .gd. ad .dz.
 componitur ex proportione .ga. ad .bz., et ex proportione .be. ad .ea., ut prediximus: et sic in hac figura ostensa est alia combinatio proportionum. Sunt enim decem et octo combinationes proportionum,
 que ostendi possunt in hac figura cata, et quas etiam in libro meo in regula baracti demonstraui. Sed quia ex his colligitur tantum
-scientia habendi notitiam alicuius ignote quantitatis per notitiam quinque quantitatum notarum; ex quibus sex quantitatibus proportio unius ad aliam componatur ex duabus proportionibus reliquarum quatuor quantitatum, non curo reliquas combinationes
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0062
-   :page: 55
-
-ostendere. Sed qualiter ad notitiam quantitatis ignote per quinque quantitates notas uenire debeamus, ex ordine cum suprascriptis numeris demonstrare curaui. Sit itaque proportio prime quantitatis .a. ad secundam .b.
+scientia habendi notitiam alicuius ignote quantitatis per notitiam quinque quantitatum notarum; ex quibus sex quantitatibus proportio unius ad aliam componatur ex duabus proportionibus reliquarum quatuor quantitatum, non curo reliquas combinationes ostendere. Sed qualiter ad notitiam quantitatis ignote per quinque quantitates notas uenire debeamus, ex ordine cum suprascriptis numeris demonstrare curaui. Sit itaque proportio prime quantitatis .a. ad secundam .b.
 composita ex proportione tertie quantitatis .g. ad quartam .d., et ex proportione quinte .e. ad sextam .z.; et sit ignota quantitas .a.: et quia proportio .a. ad .b. prouenit ex proportione
 multiplicati antecedentium duarum reliquarum proportionum ad multiplicatum duarum consequentium earumdem, erit multiplicatio multiplicati ipsarum antecedentium in quantitatem .b. equalis multiplicationi ipsarum consequentium in quantitatem .a.
 Quare si multiplicauerimus multiplicationem ex .e. in .g., que sunt quantitates antecedentes, per quantitatem .b.; et diuiserimus summam per factum ex multiplicatione .d. in .z.,
@@ -1033,6 +761,15 @@ diuiserimus .720., que proueniunt ex .9. multiplicatis in .5.; quod totum in .16
 Sed sit ignota quantitas .g.; diuidemus iterum .720., que proueniunt ex .a. in .d. et in .z. per factum ex .b. in .e., scilicet per .72., prouenient .10. pro quantitate .g.
 Sed sit ignota tantum quantitas .d.; diuidemus iterum .720., que proueniunt ex .e. ducta in .g.; quod totum in .b. per factum ex .a. in .z., scilicet .144., prouenient .5. pro quantitate .d.
 
+.. picture:: 0060.g1.svg
+   :alt: Geometric diagram on folio 0060 (figure 1)
+
+.. picture:: 0060.g2.svg
+   :alt: Geometric diagram on folio 0060 (figure 2)
+
+.. picture:: 0061.g1.svg
+   :alt: Geometric diagram on folio 0061 (figure 1)
+
 Rursus sit tantum ignota quantitas .e.; diuidemus iterum .720. que proueniunt ex .z. in .d. et in .a. per factum ex quantitatibus .bg., scilicet per .120., prouenient .b. pro quantitate .e.
 Ad ultimum sit ignota quantitas .z.; et relique quantitates sint note; diuidentur iterum .720., que proueniunt ex .e. in .g. ducta in .b. per factum ex .a. in .d.,
 scilicet per .80., prouenient .9. pro quantitate .z. Et notandum, quod quantitates .adz. uocantur societates prime. Relique uero tres quantitates, scilicet .bge., uocantur societates secunde.
@@ -1041,12 +778,7 @@ que est ex societate quantitatis prime ad quantitatem .b., que est ex societate 
 et ex ea quam habet .e. ad .z., secundum quod demonstratum est: uel componitur proportio .a. ad .b. ex proportione quam habet .g. ad .z., et .e. ad .d.
 Item componitur proportio quantitatis .a. ad quantitatem .g. ex proportionibus .b. ad .d. et .e. ad .z. Vel ex proportione quam habet .b. ad .z. et .e. ad .d.
 Componitur etiam proportio quantitatis .a. ad quantitatem .e. ex proportionibus .b. ad .z. et .g. ad .d., uel ex proportionibus .b. ad .d. et .g. ad .z.
-Simili quoque modo componitur proportio quantitatum .dz., que sunt ex societate prime ad tres quantitates reliquas ex proportionibus quatuor reliquarum quantitatum; et sic sunt nouem
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0063
-   :page: 56
-
-proportiones composite ex tribus quantitatibus societatis prime ad tres quantitates societatis secunde: eodemque modo egredientur alie nouem compositiones proportionis ex quantitatibus societatis secunde ad tres societates quantitatis prime;
+Simili quoque modo componitur proportio quantitatum .dz., que sunt ex societate prime ad tres quantitates reliquas ex proportionibus quatuor reliquarum quantitatum; et sic sunt nouem proportiones composite ex tribus quantitatibus societatis prime ad tres quantitates societatis secunde: eodemque modo egredientur alie nouem compositiones proportionis ex quantitatibus societatis secunde ad tres societates quantitatis prime;
 et quelibet ipsarum compositionum proueniet combinata; et sic erunt inter omnes decem et octo combinationes proportionum in ipsis sex quantitatibus: et quanuis mutentur proportiones, tantum non uocantur societates predicte:
 quare multiplicatum unius cuiusque societatis erit 720, ut superius inuenimus; et est illud quod procedit ex antecedente composite proportionis in consequentes compositionum.
 Non enim aliqua ex sex quantitatibus predictis proportionem compositam habere poterit ad aliquam ex sua societate ex proportione reliquarum quatuor quantitatum, uidelicet proportio quantitatis .a. ad quantitatem .d.,
@@ -1075,18 +807,7 @@ animum introducunt, proposui demonstrare. Que pertinent ad solutionem sex regula
 Quando numeri in se multiplicantur radices dicuntur facti ex multiplicatione quadrati, seu census appellantur. Cum autem numeri non habent respectum ad radices uel ad quadratos numeros, tunc simpliciter numeri uocantur.
 Quare secundum hanc distinctionem omnis numerus est quandoque radix, uel quadratus, uel simplex. Nam ex hiis tribus essentijs tres regule simplices, totidemque composite proueniunt. Simplices enim sunt quando in questionibus arithmeticis uel geometricis
 inueniuntur, radices equari quadratis, uel numero quadrati, uel partes unius quadrati equari radicibus, uel numero. Vel cum numerus equatur radicibus, uel quadratis et econuerso. Composite quidem sunt quando inueniuntur, radices equari quadratis
-et numero, uel quadrati radicibus et numero, aut numerus radicibus et censibus. Quadratum autem quod radicibus equatur est ac si dicas. Quadratum equatur quatuor radicibus; radix ergo
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0064
-   :page: 57
-
-.. picture:: 0064.g1.png
-   :alt: Archival folio 0064 g1
-
-.. picture:: 0064.g1.svg
-   :alt: Geometric diagram on folio 0064 (figure 1)
-
-quadrati est .4.; et quadratum est .16., hoc est latus superficiei quadrate et equilatere et equiangule est .4.; et eius embadum est .16. Nam quot unitates sunt in unoquoque laterum ipsius, tot radices
+et numero, uel quadrati radicibus et numero, aut numerus radicibus et censibus. Quadratum autem quod radicibus equatur est ac si dicas. Quadratum equatur quatuor radicibus; radix ergo quadrati est .4.; et quadratum est .16., hoc est latus superficiei quadrate et equilatere et equiangule est .4.; et eius embadum est .16. Nam quot unitates sunt in unoquoque laterum ipsius, tot radices
 in eius embado continentur, ut in hoc quadrilatero .abcd. ostenditur, quod habet in unoquoque laterum perticas .4. Quare embadum eius equatur quatuor radicibus, quarum una est quadrilaterum .ae.; secunda .zt.; tertia .ik.; quarta
 quadrilaterum .lk.cd.: et si latus quadrati fuerit .5., equabitur radicibus; et erit quadratum .25. Et cum dicitur: quatuor quadrati equantur .24. radicibus, tunc unum quadratum equatur sex radicibus; et unaqueque radix est .6.,
 et quadratus est .36.: et cum dicitur: medietas quadrati, siue census equatur quatuor radicibus, tunc census equabitur .8. radicibus; et erit census .64., et radix eius erit .8. Item quinta pars quadrati equatur
@@ -1095,35 +816,27 @@ Et eodem modo fit quando radices equantur censibus, inueniende sunt radices, que
 et cum quinque quadrata equentur .125., tunc quadratum est .25., et eius radix est .5.: uel cum quarta pars quadrati equetur secundum arthmetricam dragmis .16.; tunc census, scilicet quadratum, erit .64., et eius radix
 est .8.
 
+.. picture:: 0064.g1.svg
+   :alt: Geometric diagram on folio 0064 (figure 1)
+
 Similiter omnis census augmentatus et diminutus ad unum reducendus est censum. Et eodem modo fit quando numerus equatur censibus. Radices uero que numeris equantur, est sicut si dicas: radix equatur quatuor;
 ergo radix est .4.; et census qui est ex ea est .16.: et sicut si dicas: sex radices equantur .30.; una igitur radix equatur .5.: et similiter si dicas: medietas radicis equatur .9.;
 ergo radix est .18.; et census qui est ex ea est .324. Radices siquidem, que equantur quadratis et numero sunt ac si dicas: .36. radices equantur tribus censibus et .105. dragmis; hoc
 .12. radices equantur uni censui, et dragmis .35.: et si dicas: .5. radices equantur dimidio censui, et dragmis .12.; hoc radices .10. equantur uni censui et .24. dragmis. Quadrata autem que equantur radicibus
 et numero sunt ac si dicas: tria quadrata equantur .12. radicibus et dragmis .36.; hoc unus census equatur .4. radicibus et .12. dragmis: et si dicas: quarta census equatur duabus radicibus et .12.
 dragmis; hoc est quadratus equatur octo radicibus et dragmis .48. Numerus quoque qui equatur quadratis et radicibus est ac si dicas: .78. dragme equantur duobus quadratis et .10. radicibus; hoc est unum quadratum
-et .5. radices equantur 39. Et si dicas: .32 equantur dimidio quadrati et sex radicibus; hoc est unum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0065
-   :page: 58
-
-.. picture:: 0065.g1.png
-   :alt: Archival folio 0065 g1
-
-.. picture:: 0065.g1.svg
-   :alt: Geometric diagram on folio 0065 (figure 1)
-
-.. picture:: 0065.g2.png
-   :alt: Archival folio 0065 g2
-
-.. picture:: 0065.g2.svg
-   :alt: Geometric diagram on folio 0065 (figure 2)
-
-quadratum, et duodecim radices equantur .64. dragmis: et sic semper debemus questiones redigere ad unum censum; et secundum illud quod proportionaliter ceciderit reductio plurium quadratorum, uel partes unius quadratj ad unum quadratum in eadem
+et .5. radices equantur 39. Et si dicas: .32 equantur dimidio quadrati et sex radicibus; hoc est unum quadratum, et duodecim radices equantur .64. dragmis: et sic semper debemus questiones redigere ad unum censum; et secundum illud quod proportionaliter ceciderit reductio plurium quadratorum, uel partes unius quadratj ad unum quadratum in eadem
 proportione reducende sunt radices et numeri, qui cum quadratis, uel contra eos proponentur, ut ueniamus ad notitiam quadratorum et radicum eorum, ut in sequentibus ostendemus. Si in quadrato quidem .abgd., quod in singulis
 lateribus habet perticas .10., dyametrum eius .ag., uel .bd. habere desideras, ipsius embadum, scilicet .100., duplica, erunt .200.; quorum radicem accipe, et habebis longitudinem unius dyametrorum. Verbi gratia: quoniam rectus est angulus, qui
 sub .abg. orthogonium est est, trigonum .abg.; quare multiplicatio lateris .ag. in se, quod recto subtenditur angulo, equatur duobus quadratis linearum .ab. et .bg. Sed quadratum lateris .bg. est embadum tetragoni .abgd.;
 et quadratum lateris .ab. equatur quadrato lateris .bg.; quare duo quadrata linearum .ab. et .bg. dupla sunt quadrato lateris .bg. Sed quadratum dyametri .ag. equum est quadratis linearum .ab. et .bg.;
 ergo quadratum dyametri .ag. duplum est quadrati lateris .bg.; sed quadratum lateris .bg. est area tetragoni .abgd.; ergo quadratum lateris .ag. duplum est embado tetragoni .abgd.; quod oportebat ostendere.
+
+.. picture:: 0065.g1.svg
+   :alt: Geometric diagram on folio 0065 (figure 1)
+
+.. picture:: 0065.g2.svg
+   :alt: Geometric diagram on folio 0065 (figure 2)
 
 Et est id in
 quo census equatur numero, scilicet embadum equatur 100. Quare duplum embadi, scilicet quadratum dyametri, erit 200. Dico iterum, dyametrum .ag. equum esse dyametro .bd.; quoniam recta .bg. equa est recte .ad. Si comuniter
@@ -1132,24 +845,7 @@ dyamitri .ag. et .bd. se se inuicem secant per equalia super punctum .e. Quoniam
 que sibi inuicem equantur; erunt siquidem equidistantes recte .ad. et .bg.: et quoniam in eis recte incidunt .bd. et .ag., equatur quidem angulus .adb. angulo .dbg.; et angulus .dag. angulo .agb.; reliquus
 .aed. reliquo .beg. est equalis. Quare trigonum .aed. trigono .beg. equatur; et recta .be. recte .ed. est equalis. Similiter et recta .ge. recte .ae. est equalis; ergo per equalia sese secant dyametri
 .ag. et .bd.; que oportebant ostendere. Nam si dyameter tetragoni dati fuerit radix ducentorum; et ignoraueris embadum, nec non et eius latus, accipe dimidium de .200., erunt .100., que habeas pro embado;
-et earum radicem, scilicet .10., habebis pro
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0066
-   :page: 59
-
-.. picture:: 0066.g1.png
-   :alt: Archival folio 0066 g1
-
-.. picture:: 0066.g1.svg
-   :alt: Geometric diagram on folio 0066 (figure 1)
-
-.. picture:: 0066.g2.png
-   :alt: Archival folio 0066 g2
-
-.. picture:: 0066.g2.svg
-   :alt: Geometric diagram on folio 0066 (figure 2)
-
-latere; hoc est duo quadrati equantur .200.: quare unum quadratum, scilicet embadum tetragonj, erit .100. Et si quadratum dyametri cum embado tetragonj fiant .300.; ergo tres
+et earum radicem, scilicet .10., habebis pro latere; hoc est duo quadrati equantur .200.: quare unum quadratum, scilicet embadum tetragonj, erit .100. Et si quadratum dyametri cum embado tetragonj fiant .300.; ergo tres
 quadrati equantur .300.; quare tertia pars eorum, scilicet .100., erit embadum. Relique quidem .cc. habebuntur pro quadrato dyametri; et radix embadi erit latus tetragoni. Et si embadum et quatuor eius latera faciunt .cxl.;
 et uis separare latera ab embado. Adiaceat tetragonum .ezit., et addatur ei superficies .ae. rectiangula; et sit .ai. in directu recte .it., et .be. in directu .ez.; et sit unaqueque rectarum .be.
 et .ai. .4. propter numerum laterum tetragonj; quare superficies .ae. equatur quatuor lateribus tetragonj .et., cum latus ipsius .ei. sit unum ex lateribus superficiei .ae.; et superficies quidem .et. continet embadum tetragonj .zi.,
@@ -1162,6 +858,12 @@ sic fiat in omnibus questionibus, in quibus numerus equatur quadrato et radicibu
 quesiti census; que in se multiplicata faciet censum. Verbi gratia: dragme .133. equantur uni censui et duodecim radicibus. Quare si quadratum medietatis radicum, scilicet .36., addiderimus super .133., facient .169.; de quorum
 radice, scilicet de .13., extractis .6., scilicet medietas radicum, remanebunt .7. pro radice quesiti census; et census erit .49.
 
+.. picture:: 0066.g1.svg
+   :alt: Geometric diagram on folio 0066 (figure 1)
+
+.. picture:: 0066.g2.svg
+   :alt: Geometric diagram on folio 0066 (figure 2)
+
 Item est tetragonum, ex cuius embado si tollantur quatuor eius latera, remanent .77.
 Adiaceat tetragonum .bd., et sumatur punctus .a. in .gd. rectam; et sit .ga. .4. perticarum; et per punctum .a. producatur recta .az. equidistans ubilibet rectarum .gb. et .de.: et quoniam .ga. est .4.
 superficies .ba.; quatuor latera, scilicet .4. radices ex tetragono .bd. continere necesse est. Quare si de tetraguno .bd. extrahatur quadrilaterum .ba., scilicet quatuor eius latera, remanebit superficies .zd. 77. Et quoniam due
@@ -1169,24 +871,7 @@ superficies .ba. et .zd. equantur tetragono .bd.; ergo census equatur radicibus 
 diuisa est in duo equa super punctum .i., et ei adiuncta est in directu recta .ad., erit multiplicatio .ad. in .gd. cum quadrato linee .ai. equalis quadrato linee .di. Sed multiplicatio .ad.
 in .dg. est sicut multiplicatio .da. in .de.; cum .de. equa sit linee .dg. Sed .da. in .de. est superficies .zd., que est .77.; ergo .da. in .de. facit .77.: quibus si
 addatur quadratum linee .ai., quod est .4., erunt .81. pro quadratu linee .di., cuius radix, scilicet .9., est linea .di.: cui si addatur linea .ig., habebitur .11. pro latere .dg.
-Quare embadum quadrati .bd. est undecies undecim,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0067
-   :page: 60
-
-.. picture:: 0067.g1.png
-   :alt: Archival folio 0067 g1
-
-.. picture:: 0067.g1.svg
-   :alt: Geometric diagram on folio 0067 (figure 1)
-
-.. picture:: 0067.g2.png
-   :alt: Archival folio 0067 g2
-
-.. picture:: 0067.g2.svg
-   :alt: Geometric diagram on folio 0067 (figure 2)
-
-scilicet .121.; et quatuor eius latera, scilicet superficies .ba., est ba. est .44., remanet superficies .zd. 7., ut oportebat.
+Quare embadum quadrati .bd. est undecies undecim, scilicet .121.; et quatuor eius latera, scilicet superficies .ba., est ba. est .44., remanet superficies .zd. 7., ut oportebat.
 Et sic faciendum est in omnibus questionibus, in quibus quadratum equabitur radicibus et numero; uidelicet super numerum addatur quadratum medietatis radicum; et de summa collecta accipiatur radix, eique addatur medietas radicum;
 et sic habebitur radix quadrati, que in se multiplicata faciet quesitum quadratum: ut si proponatur quod census equatur decem radicibus et .39. dragmis, addatur quadratum quinque radicum, scilicet .25. super .39., erunt .64.;
 super quorum radice, scilicet super .8., addatur medietas radicum, scilicet .5., et habebis .13. pro radice census; et census erit .169.; et eius decem radices sunt .130., que procreantur ex multiplicatione de .10.
@@ -1204,18 +889,7 @@ in qua proponitur, duodecim radices equari uni quadrato et .27. dragmis: medieta
 ex medietate radicum, remanebunt .3. pro radice quesita; et census erit .9.: uel si .3. addantur super .6., habebis pro radice quesita .9.; et quadratum erit 81: et sic semper, cum radices
 equantur censui et numero, soluuntur questiones dupliciter. Vnde in quibusdam questionibus quando cadet una solutio, quandoque alia. Item quadratus dyametri et embadum, nec non et quatuor dati tetragoni latera equantur perticis 279;
 et queritur quantitas lateris tetragoni. Quoniam quadratus dyametri est duplum tetragoni; ergo quadratus dyametri cum tetragono tripla erunt tetragoni; et tria quadrata et quatuor radices equantur 279.
-Quare ut reducas hec ad censum unum, accipe tertiam
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0068
-   :page: 61
-
-.. picture:: 0068.g1.png
-   :alt: Archival folio 0068 g1
-
-.. picture:: 0068.g1.svg
-   :alt: Geometric diagram on folio 0068 (figure 1)
-
-ex omnibus predictis, et inuenies,
+Quare ut reducas hec ad censum unum, accipe tertiam ex omnibus predictis, et inuenies,
 censum et radicem
 1 1/3 equari perticis 93. Accipe ergo medietatem radicum, scilicet 2/3, et multiplica eas in se, erunt 4/9; que adde cum 93, erunt 93 4/9; de quorum radice tolle 2/3, scilicet
 medietatem radicum, remanent 9 pro latere tetragoni; ergo embadum est 81, et quadratus dyametri est 162. Rursus quatuor tetragoni latera equantur 2/9 totius tetragoni. Adiaceat tetragonum .abgd.; et in .bg.
@@ -1237,23 +911,20 @@ embadi equatur quadrato dyametri; ergo ex multiplicatione dyametri in .20. proue
 est dimidium eius, scilicet .200.: latus quoque est radis de .200., que est parum minus de 14 1/7. Item demptis quatuor lateribus ex area remaneant .4.; quantum est ergo eius latus.
 Adiaceat tetragonum .abgd.; et sumantur puncta .ez.; et sit unaqueque rectarum .az. et .de. 4.; et copuletur .ze.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0069
-   :page: 62
+.. picture:: 0067.g1.svg
+   :alt: Geometric diagram on folio 0067 (figure 1)
 
-.. picture:: 0069.g1.png
-   :alt: Archival folio 0069 g1
+.. picture:: 0067.g2.svg
+   :alt: Geometric diagram on folio 0067 (figure 2)
+
+.. picture:: 0068.g1.svg
+   :alt: Geometric diagram on folio 0068 (figure 1)
 
 .. picture:: 0069.g1.svg
    :alt: Geometric diagram on folio 0069 (figure 1)
 
-.. picture:: 0069.g2.png
-   :alt: Archival folio 0069 g2
-
 .. picture:: 0069.g2.svg
    :alt: Geometric diagram on folio 0069 (figure 2)
-
-.. picture:: 0069.g3.png
-   :alt: Archival folio 0069 g3
 
 .. picture:: 0069.g3.svg
    :alt: Geometric diagram on folio 0069 (figure 3)
@@ -1279,17 +950,8 @@ est latus tetragoni, cuius dyameter est equalis linee .ab., erit propter hoc qua
 radices quadrati .gk.; et quadratum .tz. est .36.: quare totum gnomon .q.r.s. est .36. et .12. radices tetragoni .gk. Et est gnomon .q.r.s. equale tetragono .gk., ut ostensum est. Vnde si ponamus
 rectam .bg. rem, erit tetragonum .gk. census, qui equatur .12. suis radicibus et .36. dragmis: operare ergo in hoc secundum quod dictum est quando census equatur radicibus et numero.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0070
-   :page: 63
-
-.. picture:: 0070.g1.png
-   :alt: Archival folio 0070 g1
-
 .. picture:: 0070.g1.svg
    :alt: Geometric diagram on folio 0070 (figure 1)
-
-.. picture:: 0070.g2.png
-   :alt: Archival folio 0070 g2
 
 .. picture:: 0070.g2.svg
    :alt: Geometric diagram on folio 0070 (figure 2)
@@ -1315,24 +977,7 @@ tolle aream, remanet .1.; cuius radicem adde super .7., erunt .8. pro latere lon
 et sit .bg. breuius latus, et .gd. sit longius; et protrahatur recta .bg. in puncto .a.; et sit recta .ga. equalis recte .gd.; et diuidatur recta .ab. in duo equa super punctum
 .c.; erit ergo tota linea .ba. 14.; quare .bc., uel .ac. est .7.: et quoniam recta .ba. diuisa est in duo equalia et totidem inequalia super punctis .gc., erit .bg. in .ga.
 cum quadrato linee .gc. equalis quadrato linee .ca. Sed .bg. in .ga. est sicut .bg. in .gd.; et ex .bg. in .gd. prouenit area; ergo .bg. in .ga. est .48.:
-cui si addatur quadratum linee .ge.,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0071
-   :page: 64
-
-.. picture:: 0071.g1.png
-   :alt: Archival folio 0071 g1
-
-.. picture:: 0071.g1.svg
-   :alt: Geometric diagram on folio 0071 (figure 1)
-
-.. picture:: 0071.g2.png
-   :alt: Archival folio 0071 g2
-
-.. picture:: 0071.g2.svg
-   :alt: Geometric diagram on folio 0071 (figure 2)
-
-faciet .49.: ergo quadratus linee .gc. est .1.; cuius radix, scilicet .1., est linea .gc. quadrata super .ac., erit tota .ag., scilicet .gd. 8, quod est
+cui si addatur quadratum linee .ge., faciet .49.: ergo quadratus linee .gc. est .1.; cuius radix, scilicet .1., est linea .gc. quadrata super .ac., erit tota .ag., scilicet .gd. 8, quod est
 maius latus; remanet ergo .gb. 6., ut prediximus. Item sit area 48 et latus longius addat super breuius secundum quantitatem duorum. Accipe medietatem ipsorum duorum, erit .1.; cuius quadratum adde super .48.,
 erunt .49.; de quibus accipe radicem, que est .7., et adde super eam .1., quod fuit medietas duorum supradictorum, erunt .8., quod est latus longius; de quo tolle .2., in quo longius
 latus superhabundat breuius, remanent .6.; quod etiam possumus comprehendere in figura suprascripta. Sit longius latus ut prediximus .gd., cui iacet equalis recta .ga.; et auferatur a recta .ga. recta .gf., que sit
@@ -1351,18 +996,7 @@ ex .bc., scilicet ex .bg., procedas, ut superius dictum est ubi diximus, embadum
 uolo scire embadum, nec non et unumquodque latus: multiplica igitur .14. in se, erunt .196.; de quo tolle quadratum dyametri, scilicet .100., remanet .96.; quorum dimidium, scilicet .48., est embadum: post hec
 per supradicta studeas latera segregare. Que inueniuntur in supradicta figura hoc ordine: quadratum dyametri .ag. equatur duobus quadratis laterum .ab. et .bg., hoc est quadratis portionum .ab. et .be.
 Sed quadrata portionum .ab. et .be. cum duplo .ab. in .be. equantur quadrato linee .ae.; ergo quadratum dyametri .ag. cum duplo .ab. in .be. equatur quadrato linee .ae.
-Quare si auferatur quadratum dyametri, scilicet .100., ex quadrato linee .ae., scilicet de .196.,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0072
-   :page: 65
-
-.. picture:: 0072.g1.png
-   :alt: Archival folio 0072 g1
-
-.. picture:: 0072.g1.svg
-   :alt: Geometric diagram on folio 0072 (figure 1)
-
-remanebunt .96. pro duplo .ab. in .be., hoc est pro duplo .ab. in .bg.: ergo .ab. in .bg.
+Quare si auferatur quadratum dyametri, scilicet .100., ex quadrato linee .ae., scilicet de .196., remanebunt .96. pro duplo .ab. in .be., hoc est pro duplo .ab. in .bg.: ergo .ab. in .bg.
 facit 48., scilicet dimidium de .96. Sed .ab. in .bg. facit embadum; ergo embadum est .48., ut prediximus: cum quo predicto modo separabis latera; et erit breuius latus .6., longius uero .8.
 Iterum coniunxi dyametrum cum uno latere, et prouenerunt inde .16.; et aliud latus est .8. Quanta est ergo dyameter, et quantum est latus ei coniunctum. Multiplica .16. in se, erunt .256.; de
 quibus tolle quadratum dati lateris, scilicet .64., remanent .192.; que diuide per duplum de .16., exibunt .6., que sunt latus coniunctum dyametro; quod latus tolle de .16., remanent .10. pro dyametro.
@@ -1380,16 +1014,20 @@ remanebit quadratum dyametri et .80., que equantur quadrato dyametrj et .8. radi
 .10. pro dyametro, ut predixi. Et Si ex multiplicatione longioris lateris in area proueniet 384.; et breuius latus sit .6.; et uis scire quanta sit area. Quia ex multiplicatione breuioris lateris in
 longius prouenit area; et ex multiplicatione aree in latus longius prouenit .384.; ergo ex multiplicatione breuioris lateris in quadratum longioris idem prouenit. Quare si diuiserimus 384. per .6., scilicet per breuius latus,
 prouenient .64. pro quadrato longioris. Quorum radix, scilicet .8., est latus longius. Et Si proponatur, embadum esse .48.; et diuiso latere maiore per minus proueniat 1 1/3.; et uis scire unum quodque
-latus, pone breuius latus .3. propter 1/3., quod denominatur ab ipso; et multiplica .3. per 1 1/3., erunt .4., quod pone pro maiori
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0073
-   :page: 66
-
-latere. Ergo in qua proportione est .3. ad .4.,
+latus, pone breuius latus .3. propter 1/3., quod denominatur ab ipso; et multiplica .3. per 1 1/3., erunt .4., quod pone pro maiori latere. Ergo in qua proportione est .3. ad .4.,
 in eadem est breuius latus ad maius: multiplica itaque .3. per .4., erunt .12.; in quibus diuide 48., uenient .4.; de quibus accipe radicem, que est .2.; et multiplica in eam posita
 .3. et 4, et habebis .6. pro breuiori latere, et .8. pro maiori. uel aliter: multiplica 3 per 48, et diuide per 4, exibunt .36.; quorum radix est breuius latus. Item multiplica
 .4. per 48, et diuide per .3., exibunt .64., quorum radix est latus longius. Et si latus minus diuidatur per maius, et prouenient 3/4.; pone pro maiori latere .4. propter 3/4., que
 denominantur ab ipso; et accipe 3/4. de .4., erunt .3.; que pone pro minore, et fac ut supra, et habebis .6. pro minori latere, et .6. pro maiori.
+
+.. picture:: 0071.g1.svg
+   :alt: Geometric diagram on folio 0071 (figure 1)
+
+.. picture:: 0071.g2.svg
+   :alt: Geometric diagram on folio 0071 (figure 2)
+
+.. picture:: 0072.g1.svg
+   :alt: Geometric diagram on folio 0072 (figure 1)
 
 Item latus breuius cum
 dyametro sit .16.; et latus maius addat .2. super latus minus; et uis scire quantum sit dyameter et unum quodque latus. Quoniam maius latus excidit minus latus in .2.; Ergo si addiderimus
@@ -1407,12 +1045,7 @@ uis breuius, minue .2. ex .8., remanebunt 6, quod est latus breuius. Exempli cau
 minus latus, in rem et in duas dragmas, et babebis censum et duas radices pro embado: quibus si addantur duo latera, scilicet 2 radices et .2. dragme, erunt census et 4 radices
 et 2 dragme, que equantur dragmis .62.: tolle ergo ab utraque parte dragmas .2., et remanent census et 4 radices, que equantur 60 et cetera.
 
-Et si multiplicatio maioris lateris in dyametrum sit 80., et latus breuius .6., multiplica 80 in se et 6 in se, erunt .6400 et 36: accipe ergo quadratum medietatis de
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0074
-   :page: 67
-
-.36., scilicet .324.;
+Et si multiplicatio maioris lateris in dyametrum sit 80., et latus breuius .6., multiplica 80 in se et 6 in se, erunt .6400 et 36: accipe ergo quadratum medietatis de .36., scilicet .324.;
 et adde cum .6400., erunt .6724.; super quorum radicem, que est .82., adde medietatem de 36., erunt .100.; quorum radix, scilicet .10., est dyameter; in quo diuide 80., uenient .8., que sunt
 latus longius: uel de .80. deme .18., remanent .64., quorum radix est latus longius. Quod si hec ad computationem algebre reducere uis; quia ex multiplicatione longioris lateris in dyametrum proueniunt 80; ergo
 ex multiplicatione quadratorum ipsorum prouenit quadratum de 80., scilicet .6400. Sed quadratus dyametri equatur duobus quadratis, longioris uidelicet et breuioris lateris; et est quadratum breuioris lateris .36. Ergo ex multiplicatione quadrati
@@ -1431,19 +1064,11 @@ ab utraque parte, remanebit census et sex radices, que equantur .72.: pone itaqu
 breuiori latere. Si uero ex area diminuatur latus breuius, et remaneant .42.; et latus maius addat super minus .2.; pone ergo latus minus rem, quam multiplica per rem et duo, scilicet per
 latus longius, egredietur census et due radices, que equantur areg; de quibus tolle unam radicem, scilicet breuius latus, remanet census et radix, que equantur 42.: pone ergo super 42 quadratum medie
 radicis, scilicet 1/4., erunt 42 1/4.; de quorum radice, scilicet de 6 1/2., tolle 1/2., remanebunt .6., quod est latus breuius. Et si ex area tollatur maius latus, et remanent .40.;
-et maius sit duo plus minore. tunc erit manifestum: quod si minus latus tollatur ex
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0075
-   :page: 68
-
-.. picture:: 0075.g1.png
-   :alt: Archival folio 0075 g1
+et maius sit duo plus minore. tunc erit manifestum: quod si minus latus tollatur ex area, remanebunt duo plus ex eo quod remanet, cum ex area tollitur maius latus; ergo dempto
+minore latere ex area, remanent 42: fac ergo ut supra, et habebis propositum, si deus uoluerit.
 
 .. picture:: 0075.g1.svg
    :alt: Geometric diagram on folio 0075 (figure 1)
-
-area, remanebunt duo plus ex eo quod remanet, cum ex area tollitur maius latus; ergo dempto
-minore latere ex area, remanent 42: fac ergo ut supra, et habebis propositum, si deus uoluerit.
 
 Vel aliter: pone maius latus rem, et multiplica eam per latus breuius, scilicet per
 rem, exceptis duobus, erit census, minus duabus radicibus, que equantur aree: deme ergo inde unam radicem, scilicet latus maius, remanebit census, exceptis tribus radicibus, que equantur quadraginta. Restaura ergo radices, et oppone
@@ -1458,18 +1083,7 @@ que extrahe de .24., remanent .20.; quorum dimidium habeas pro dyametro; quibus 
 et area est .48.: fac ergo ut superius dictum est: et habebis propositum. Nam si unde ista procedant noscere uis; adiaceat quedam recta .ab. .24. ulnarum, in qua continetur summa coniunctionis
 duorum laterum et dyametrj; et sit .ac. equalis maiori lateri dati quadrilateri parte altera longioris, et .cd. minori; remanebit ergo .bd. equalis dyametro. Constituatur siquidem super rectam .ab. tetragonum .ae.; et protrahatur
 dyametrum .fb.; et per puncta .cd. protrahantur recte .cpig. et .dkmh. equidistantes ut libet rectarum .af. et .be.; et per puncta quidem .ik. protrahantur recte .lim. et .nko. Quoniam tetragonum est .ae.,
-tetragona sunt que describuntur circa dyametrum ipsius; ergo tetragonum est .kdbc. et .knfh. Rursus quia
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0076
-   :page: 69
-
-.. picture:: 0076.g1.png
-   :alt: Archival folio 0076 g1
-
-.. picture:: 0076.g1.svg
-   :alt: Geometric diagram on folio 0076 (figure 1)
-
-tetragonum est quadrilaterum .nh., tetragona quidem sunt .pimk. et .ilfg.; et est latus tetragoni .do. recta .db.
+tetragona sunt que describuntur circa dyametrum ipsius; ergo tetragonum est .kdbc. et .knfh. Rursus quia tetragonum est quadrilaterum .nh., tetragona quidem sunt .pimk. et .ilfg.; et est latus tetragoni .do. recta .db.
 Quare .do. tetragonum equale est quadrato dyametri; et tetragonum quidem .pm. est latus; recta .pk., que est equalis recte .cd., et .cd. est equalis minori lateri. Ergo tetragonum .pm. equale est tetragono
 minoris lateris. Similiter ostendetur, tetragonum .lg. equale esse quadrato maioris lateris propter rectas .fg. et .li., que sunt equales recte .ac.; et .ac. iacet equalis maiori lateri dati parte altera longioris. Et
 quoniam tetragonum est .pm., equalis est recta .kp. recte .pi.; ergo .pi. est equalis minori lateri, et .il. est equalis maiori. ergo supplementum .ni. est equale aree dati quadrilateri; et suplementum .ih.,
@@ -1489,8 +1103,8 @@ superaddit minus, remanebit .ml. equalis .lg., scilicet maiori lateri: et educat
 .bd. et .pn., et sunt circa unum angulum, qui ad .a. circa eumdem dyametrum sunt; ergo si protrahatur dyameter .ac. in punctum .o., ueniet ergo recta .ao. dyameter. Protrahatur quidem recta .dc.
 in .q., et recta .bc. in .r.; tetragonum ergo est .qr. continens in se quadratum dyametri dati parte altera longioris: totum igitur tetragonum .pn. equatur tetragono .bd. et ignomini .stu.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0077
-   :page: 70
+.. picture:: 0076.g1.svg
+   :alt: Geometric diagram on folio 0076 (figure 1)
 
 Demonstrabo siquidem, ignomon .stu. equale esse tetragono .bd., et tetragono linee .im., que est superhabundantia, in qua maius latus superhabundat minus. Sunt enim suplementa .pc. et .cn. equalia superficiebus .bk. et .fd.
 Sed due superficies .bk. et .fd. equantur ignomonj .xyz. et tetragono .fk. Quibus superaddatur equale tetragono .qr., quod est equale tetragono .fk., erit duplum tetragoni .fk. cum ignomone .xyz. equale ignomoni .stu.
@@ -1510,18 +1124,7 @@ breuius. Verbi gratia: superhabundantia quidem laterum est .2.; quibus multiplic
 hec contingunt propter quadrilaterum parte altera longius; cuius latus longius est .4., breuius .3., dyameter quoque .5.: horum quidem laterum superhabundantia est unum. Quare sicut .1. erit ad quam uolueris superhabundantiam,
 ita hec tria latera erunt ad latera illius parte altera longioris, de quo superhabundantia aliqua data fuerit. Verbi gratia: si superhabundantia erit .3.; quia 3 tripla sunt de uno, ideo tripla erunt
 latera ex lateribus predictis, scilicet dyameter erit .15.; latus quoque maius .12., minus autem .9. Vnde si proponatur, dyametrum esse .20.; et uis scire superhabundantiam laterum, diuide .20. per .5., exibunt .4.,
-que sunt superhabundantia laterum: quam multiplica per
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0078
-   :page: 71
-
-.. picture:: 0078.g1.png
-   :alt: Archival folio 0078 g1
-
-.. picture:: 0078.g1.svg
-   :alt: Geometric diagram on folio 0078 (figure 1)
-
-4, et per .3., erunt .16. et 12, que sunt latera. Item latus longius sit .20.; diuide ergo ipsum per .4., quia quaternarius est similis lateribus longioribus et 3 breuioribus et 5 dyametris.
+que sunt superhabundantia laterum: quam multiplica per 4, et per .3., erunt .16. et 12, que sunt latera. Item latus longius sit .20.; diuide ergo ipsum per .4., quia quaternarius est similis lateribus longioribus et 3 breuioribus et 5 dyametris.
 Diuisis ergo .20. per .4., ueniunt .5. pro superhabundantia; quam multiplica per .3. et per .5., uenient .15. pro latere breuiori et 25 pro dyametro. Rursus latus breuius sit .18.:
 diuide ergo ipsum per .3., exibunt .6. pro superhabundantia laterum; quam multiplica per 4. et per 5., uenient 24 pro latere longiori, et 30 pro dyametro.
 Nam si superhabundantie inequales fuerint ut in quadrato, in quo proponitur, dyametrum addere .1. super latus maius, et maius supra minus .7.; tunc operabimus per algebram:
@@ -1544,8 +1147,8 @@ quod est equale dati quadrilateri. ergo area dati quadrilateri est .60. ut predi
 fac ergo ut supra docuimus. Aliter pone latus minus rem; eritque latus maius res et .7.: multiplica ergo rem in re, et rem et 7 in se; et adde ea,
 et erunt duo census et 14 radices et 49 dragmas; que oppone quadrato dyametri, et habebis quod queris.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0079
-   :page: 72
+.. picture:: 0078.g1.svg
+   :alt: Geometric diagram on folio 0078 (figure 1)
 
 ITEM est pars altera longior, cuius dyameter est .20.; et id quod addit dyameter super latus maius non est equale ei quod addit maius super minus. Quantum est ergo quodque latus.
 Inuenias quidem aliquod quadrilaterum, cuius latera et dyameter sit rationabilia; et augmentum ipsius non sit equale. Sitque supradictum quadrilaterum, cui latus minus est .5.; maius quoque est .12.;
@@ -1568,12 +1171,6 @@ Sit itaque .fd. 4., remanebit .de. 64: et quoniam .fd. et .de. habent proportion
 reliquum erit .dg., quod est .30.; dyameter autem .gf., scilicet .34. Item si dictum fuerit: augmentum dyametri super latus longius est equale augmento longioris super breuius;
 et multiplicatio augmenti in dyametrum faciat .20. Supradicta ratione diuide .20 per 5, egrediuntur .4., quorum radix, scilicet .2., est augmentum; multiplica ergo augmentum in .5. et in .4 et in .3.,
 et habebis dyametrum .10.; latus quoque maius .8., minus uero .6.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0080
-   :page: 73
-
-.. picture:: 0080.g1.png
-   :alt: Archival folio 0080 g1
 
 .. picture:: 0080.g1.svg
    :alt: Geometric diagram on folio 0080 (figure 1)
@@ -1605,24 +1202,7 @@ In quarta uero sunt diuersilateri campi, qui nullam equidistantiam in eorum late
 cumque hunc mensurare uolumus, oportet nos habere notitiam unius dyametrorum. Esto itaque dyameter eius breuius .bd. perticarum .10. Erit itaque rumbus .a.b.c.d. ab ipso dyametro
 in duo trigona equalia diuisus, quorum unumquodque est equicrurium. Nam duo latera, que sunt .ab. et .ad., duobus lateribus .cb. et .cd. equantur; et comunis eorum est .bd.
 Quare angulus, qui sub .bad., angulo, qui sub .bcd. est equalis; et totum trigonum .abd. toti trigono .cbd. equatur. Ergo si aream huius rumbi habere uolumus,
-duplicabimus aream trigoni .abd. uel .bcd.; et sic habebimus propositum. Nam area trigoni .abd. colligitur ex ducto catheto .ae. in dimidium basis .bd., ut in trigonis
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0081
-   :page: 74
-
-.. picture:: 0081.g1.png
-   :alt: Archival folio 0081 g1
-
-.. picture:: 0081.g1.svg
-   :alt: Geometric diagram on folio 0081 (figure 1)
-
-.. picture:: 0081.g2.png
-   :alt: Archival folio 0081 g2
-
-.. picture:: 0081.g2.svg
-   :alt: Geometric diagram on folio 0081 (figure 2)
-
-demonstratum est. Quare si multiplicauerimus cathetum .ae. in totam .bd., ueniet duplum aree trigoni .abd., hoc est area rumbi .abcd.: cadit itaque cathetus .ae. in medio .bd., cum equicrurium
+duplicabimus aream trigoni .abd. uel .bcd.; et sic habebimus propositum. Nam area trigoni .abd. colligitur ex ducto catheto .ae. in dimidium basis .bd., ut in trigonis demonstratum est. Quare si multiplicauerimus cathetum .ae. in totam .bd., ueniet duplum aree trigoni .abd., hoc est area rumbi .abcd.: cadit itaque cathetus .ae. in medio .bd., cum equicrurium
 sit trigonum .abd. Quare si notitiam eius habere uis, extrahe quadratum linee .eb. ex quadrato linee .ab., scilicet .25. de 169, remanebunt 144.; quorum radix, scilicet .12., est cathetus .ae.:
 propter eadem ergo et cathetus .ce. est similiter .12.; et est .c.e. recta in directo recte .ea. Cum anguli .aed. et .dec. sint recti. Quare dyameter est recta .ac., et est .24.
 Ergo area rumbi .abcd. colligitur ex multiplicatione dimidij dyametri .ac. in toto dyametro .bd.; que multiplicatio est .120.: similiter si data fuerit dyameter .ac. 24 perticarum,
@@ -1631,6 +1211,12 @@ Quare si ex potentia lateris .ba. extraxerimus potentiam linee .ae., scilicet .1
 Quare tota dyameter .bd. est .10. Et quoniam si multiplicauerimus cathetum .be. per dimidium basis .ac., egredietur nobis area trigoni .abc. Quare si multiplicauerimus cathetum .be., scilicet dimidium dyametri .bd.,
 in totum dyametrum .ac., reddetur nobis area totius rumbi .abcd. Nam multiplicatio .be. in .ac., scilicet .5. in .24., facit .120., quod est area rumbi .abcd.
 Ergo area omnium rumborum colligitur ex multiplicatione unius dyametrj in dimidio alterius; et hec est regula uniuersalis in ipsis.
+
+.. picture:: 0081.g1.svg
+   :alt: Geometric diagram on folio 0081 (figure 1)
+
+.. picture:: 0081.g2.svg
+   :alt: Geometric diagram on folio 0081 (figure 2)
 
 NAM si proponatur quod maior dyameter sit 24., minor quoque .10.;
 et uis scire latera rumbi. Quadrata medietatis dyametrorum, scilicet linearum .ae. et .eb. in unum coniunge; quorum radicem, scilicet .13., habeas pro uno quoque latere.
@@ -1645,12 +1231,6 @@ ad eam uidelicet, in qua proponitur aream esse .60., et aggregationem laterum .1
 quorum radicem tolle ex medietate .17., remanebunt 5. pro linea .be.: reliquum quod est usque in .17., est linea .ae.; ergo duplum eorum, scilicet .24. et .10., sunt dyametri.
 Item aggregatio dyametrorum sunt .24.; et maius addit super minus .14. Quantum est ergo area: tolle .14 et 34., remanebunt .20.; quorum dimidium, scilicet .10., est dyamiter breuior.
 Reliquum, scilicet .24., est longior; multiplica quidem dimidium unius dyametrorum per alium, et habebis aream.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0082
-   :page: 75
-
-.. picture:: 0082.g1.png
-   :alt: Archival folio 0082 g1
 
 .. picture:: 0082.g1.svg
    :alt: Geometric diagram on folio 0082 (figure 1)
@@ -1678,18 +1258,7 @@ in quibus maior dyameter superhabundat minorem, et cetera.
 Rursus aggregaui dyametros, et quod prouenit fuit .34.; et ex multiplicatione unius dyametri per aliam prouenerunt .240.
 Quanta est ergo queque dyameter. Ad hec quidem ostendenda, adiaceat recta .ab. 34. perticarum; et sit diuisa in duo equa, et totidem inequalia super puncta .g.d.;
 et sit .ad. equalis dyametro breuiori; remanet ergo .db. equalis maiori. Ex multiplicatione quidem .ad. in .db. cum quadrato linee .dg. egreditur quadratum linee .gb., scilicet de .17., quod est .289.:
-ex quibus si extraxeris
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0083
-   :page: 76
-
-.. picture:: 0083.g1.png
-   :alt: Archival folio 0083 g1
-
-.. picture:: 0083.g1.svg
-   :alt: Geometric diagram on folio 0083 (figure 1)
-
-multiplicationem ex .ad. in .db., remanebunt .49. pro quadrato .dg.; ergo .dg. est .7.; quibus additis cum .bg., erit tota .bd., scilicet maior dyameter .24.; remanet .da. 10., que est minor dyameter.
+ex quibus si extraxeris multiplicationem ex .ad. in .db., remanebunt .49. pro quadrato .dg.; ergo .dg. est .7.; quibus additis cum .bg., erit tota .bd., scilicet maior dyameter .24.; remanet .da. 10., que est minor dyameter.
 Iterum diuisi maiorem dyametrum per minorem, et egredietur ex diuisione 2/5 2., et area rumbi est .120.; quanta est ergo queque dyameter. Quoniam est sicut totum ad totum,
 ita quelibet pars est ad eandem partem. Erit itaque sicut maior dyameter est ad minorem, ita medietas maioris ad medietatem minoris; et medietas maioris est maius latus quadrilateri .ef.,
 scilicet linea .ae.; et medietas minoris est linea .eb., scilicet minus latus. Nam omnes numeri, qui habeat unam et eandem proportionem, si diuidantur maiores per minores, semper ueniet idem ex diuisione.
@@ -1711,21 +1280,16 @@ scilicet minus latus, quod fuit .5. Nam si area, scilicet .f., esset .100, tunc 
 Sed 240. non habet radicem; unde cum non possumus diuidere .h. per .a. et per .b., accipiemus quadratos eorum, et in ipsis diuidemus numerum .t.
 Vel aliter accipiemus proportionem in sanis numeris, quam habet unitas .a. ad .b., eruntque .5. et 12. Sit ergo .a. 5., et .b. 12., et .g. 60. Quare .k. uel t erit .6000.;
 que diuidemus per quadrata numerorum .a et b., scilicet per 25, et per 144., egredietur per maiore latere radix ducentorum quadraginta; minus uero erit radix de 2/3 41.
-Vel aliter: pone latus minus rem, eritque latus maius due res et due quinte rei: multiplica ergo rem in duabus rebus et duabus quintis, erunt
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0084
-   :page: 77
-
-.. picture:: 0084.g1.png
-   :alt: Archival folio 0084 g1
-
-.. picture:: 0084.g1.svg
-   :alt: Geometric diagram on folio 0084 (figure 1)
-
-duo census et due quinte census, que equantur aree date. Sit ergo area data .100.; que diuide per 2/5 2., proueniet 2/3 41; quorum radix est .d., scilicet latus minus.
+Vel aliter: pone latus minus rem, eritque latus maius due res et due quinte rei: multiplica ergo rem in duabus rebus et duabus quintis, erunt duo census et due quinte census, que equantur aree date. Sit ergo area data .100.; que diuide per 2/5 2., proueniet 2/3 41; quorum radix est .d., scilicet latus minus.
 Et quoniam est sicut .a. ad .b., ita d. ad .e.; erit itaque sicut quadratus numeri .a. ad quadratum numeri .b., ita quadratus quantitatis .d. ad quadratum quantitatis .e.
 Quare multiplica quadratum numeri .b. per quadratum quantitatis .d., scilicet .144 per 2/3 41.; et multiplicationis summam diuide per quadratum numeri .a., scilicet per 25,
 egredientur .250., quorum radix est latus maius.
+
+.. picture:: 0083.g1.svg
+   :alt: Geometric diagram on folio 0083 (figure 1)
+
+.. picture:: 0084.g1.svg
+   :alt: Geometric diagram on folio 0084 (figure 1)
 
 .. rubric:: *Incipit de rumboide differentia secunda.*
 
@@ -1741,30 +1305,7 @@ facit duplum aree trigoni .bdc.; ergo facit aream totius rumboidis, qui est dupl
 Quibus 27/37 9. multiplicabis per dyametrum .bc., scilicet per 37, addunt perticas 360 pro area totius rumboidis .abcd. Similiter si extra trigonum .bcd. cathetum .bg. protraxeris supra basem .cg.;
 et multiplicauerimus ipsum cathetum .bg. per basem trigoni, scilicet per lineam .cd., habebis embadum totius rumboidis .abcd. Item multiplicato catheto .ch. per basem .ab., reddet eiusdem rumboidis embadum.
 Reperitur autem utraque cathetus per regulam, quam superius in trigono ampligonio demonstrauimus. Verbi gratia: extractis potentijs laterum ca et ab, uel bd et dc., scilicet 169 et 900.
-de potentia lateris .bc., scilicet ex 1369., remanent 300;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0085
-   :page: 78
-
-.. picture:: 0085.g1.png
-   :alt: Archival folio 0085 g1
-
-.. picture:: 0085.g1.svg
-   :alt: Geometric diagram on folio 0085 (figure 1)
-
-.. picture:: 0085.g2.png
-   :alt: Archival folio 0085 g2
-
-.. picture:: 0085.g2.svg
-   :alt: Geometric diagram on folio 0085 (figure 2)
-
-.. picture:: 0085.g3.png
-   :alt: Archival folio 0085 g3
-
-.. picture:: 0085.g3.svg
-   :alt: Geometric diagram on folio 0085 (figure 3)
-
-cuius dimidium si diuisum fuerit per basem .cd., scilicet per 30, reddit .5. pro quantitate .dg. uel .ah.; cuius potentia, scilicet .25., extracta ex potentia .bd., scilicet de .169.,
+de potentia lateris .bc., scilicet ex 1369., remanent 300; cuius dimidium si diuisum fuerit per basem .cd., scilicet per 30, reddit .5. pro quantitate .dg. uel .ah.; cuius potentia, scilicet .25., extracta ex potentia .bd., scilicet de .169.,
 remanet .144.; cuius radix, scilicet .12., est cathetus .bg. Quo multiplicato per basem .cd., scilicet 12 per 30, reddunt perticas .360 pro embado dicti rumboidis, ut superius docuimus.
 Inuestigatur siquidem huius rumboidis area per duos alios cathetos, qui sunt .di. et .ak., qui reperiuntur per dyametrum .ad. et per latera rumboidis.
 Quia protracto ipso dyametro resoluitur ipse rumboides in duobus trigonis oxigonijs, ut in hac alia figura depingitur, quorum unum est trigonum .acd., aliud .abd.; et est cathetus .id.,
@@ -1775,6 +1316,15 @@ reliqua uero duo latera .bd et .ce. perticarum .37.; dyameter quoque .be. breuio
 propter potentiam linee .ec., que equatur potentijs linearum .cb et .be. Quare rectus est angulus qui sub .cbe. Similiter reperitur rectus qui sub .bed.
 Et est equale trigonum .cbe. trigono .bed. Et quoniam ex multiplicatione catheti .be. in basem .ed. dimidium colligitur area trigoni .bed.
 Sed si multiplicauerimus itaque .be. dyametrum in .ed. latus, habebimus perticas .420. pro embado totius rumboidis .bc.de.: similiter fit rumboides, qui per unamquamque dyametrum diuiditur in duobus trigonis ampligonijs.
+
+.. picture:: 0085.g1.svg
+   :alt: Geometric diagram on folio 0085 (figure 1)
+
+.. picture:: 0085.g2.svg
+   :alt: Geometric diagram on folio 0085 (figure 2)
+
+.. picture:: 0085.g3.svg
+   :alt: Geometric diagram on folio 0085 (figure 3)
 
 .. rubric:: *Incipit de figuris que habent capita abscisa de quibus IIIIor sunt genera in differentia prima.*
 
@@ -1788,9 +1338,6 @@ remanebunt .144.; cuius radix, que est .12., est perpendicularis .ae. uel .bf.: 
 reddent .156. pro embado ipsius quadrilateri .abcd. Verbi gratia: protractis cathetis .ae. et .bf. efficitur quadrilaterum parte altera longius .aefb.; cuius area colligitur ex multiplicatione catheti .ae. in .ef.,
 equalis est lineę .ab.; ergo .ef. est pertice .8. In quibus multiplicatis perticis .12. catheti .ae. reddunt perticas .96. pro embado quadrilateri .aefb.:
 quo quadrilatero extracto ex quadrilatero .abcd., remanent duo trigona orthogonia et equalia, que sunt .aec. et .bfd.:
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0086
-   :page: 79
 
 multiplicatio enim catheti .ae. in dimidium .ec. reddit aream trigoni .aec. Quare multiplicatio linee .ae. in totam .ec. reddit embadum duorum trigonorum .aec. et .bfd., que multiplicatio est .60.;
 qua addita cum 96., scilicet cum embado quadrilateri .aefb., reddit .156., ut prediximus pro area quadrilateri .abcd. Nam si dyametrum .da. uel .cb. inuenire uolueris,
@@ -1817,17 +1364,8 @@ Quare multiplicauimus superius 81 per 313, et diuisimus per 169, et habuimus qua
 
 NAM si linea .ca et .db. in partes .ab. protrahantur, donec ad punctum .h.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0087
-   :page: 80
-
-.. picture:: 0087.g1.png
-   :alt: Archival folio 0087 g1
-
 .. picture:: 0087.g1.svg
    :alt: Geometric diagram on folio 0087 (figure 1)
-
-.. picture:: 0087.g2.png
-   :alt: Archival folio 0087 g2
 
 .. picture:: 0087.g2.svg
    :alt: Geometric diagram on folio 0087 (figure 2)
@@ -1854,19 +1392,11 @@ basis .bc. perticarum 30.; cathetus .ab. 16.; latus quoque .dc. 20. Ad habendam 
 quorum medietas, scilicet .24., multiplica per lineam .ab., scilicet per .16.: ideo quia ipse erigitur orthogonaliter, erunt pertice 484 in embado quadrilateri .abcd.
 Verbi gratia: super rectam .bc. a puncto .d. cathetus .de. protrahatur; erit quidem quadrilaterum .abcd. in duo diuisum, scilicet in quadrilaterum .abcd. parte altera longius,
 et in trigono .dec. ortogonium; et est .be. equalis .ad., et .ad. est 18., et .be. est similiter .18.; et .de. cathetus catheto .ab. est equalis:
-est enim uterque illorum 16.; area ergo quadrilateri .abed. est .288., que colligitur
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0088
-   :page: 81
-
-.. picture:: 0088.g1.png
-   :alt: Archival folio 0088 g1
+est enim uterque illorum 16.; area ergo quadrilateri .abed. est .288., que colligitur ex multiplicatione .de. in .eb., hoc est de 16. in .18.: area quidem trigonj .dec. colligitur ex multiplicatione catheti .de. in dimidium .ec., scilicet .16. in 6. faciunt .96.;
+quibus additis cum 288., scilicet cum embado quadrilateri .abed., reddunt 384. pro embado quadrilateri .abcd., ut predixi.
 
 .. picture:: 0088.g1.svg
    :alt: Geometric diagram on folio 0088 (figure 1)
-
-ex multiplicatione .de. in .eb., hoc est de 16. in .18.: area quidem trigonj .dec. colligitur ex multiplicatione catheti .de. in dimidium .ec., scilicet .16. in 6. faciunt .96.;
-quibus additis cum 288., scilicet cum embado quadrilateri .abed., reddunt 384. pro embado quadrilateri .abcd., ut predixi.
 
 ET si dyametrum .ac. habere uis;
 quia orthogonium est trigonum .abc., adde potentias linearum .ab. et .bc., scilicet .259 cum .900., erunt .1156.; cuius radix, scilicet 34., est longitudo dyametri .ac.
@@ -1892,28 +1422,17 @@ TERTIVM uero genus ex hac tertia differentia est figura, que diuersecaput abscis
 cuius caput et basis sunt equidistantia et inequalia sunt. Reliqua uero latera eleuantur supra basem secundum acutum angulum; et sunt inequalia, ut quadrilaterum .abcd.,
 cuius caput .ab. est perticarum .10.; et est equidistans basi .cd., que est perticarum .24.; latus quoque .ac. est .13.; latus uero .bd. pertice .15.:
 huius enim figure embadum colligitur ex multiplicatione catheti, qui deducitur a capite in basem in dimidium capitis et basis. Nam si ipsam cathetum a puncto .a., uel a puncto .b.
-supra basem .cd. protrahere uolueris, oportet primum inuenire casus ipsorum cathetorum; quorum inueniendj modus est, ut extrahas caput a base, scilicet .10. de 24, remanent .14.: de
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0089
-   :page: 82
-
-.. picture:: 0089.g1.png
-   :alt: Archival folio 0089 g1
-
-.. picture:: 0089.g1.svg
-   :alt: Geometric diagram on folio 0089 (figure 1)
-
-.. picture:: 0089.g2.png
-   :alt: Archival folio 0089 g2
-
-.. picture:: 0089.g2.svg
-   :alt: Geometric diagram on folio 0089 (figure 2)
-
-inde extrahe potentiam lateris .ac., scilicet .169., ex potentia lateris .bd., scilicet de 225, remanent .56.; que diuide per .14. suprascripta, exibunt .4.; que adde cum .14., erunt 18.;
+supra basem .cd. protrahere uolueris, oportet primum inuenire casus ipsorum cathetorum; quorum inueniendj modus est, ut extrahas caput a base, scilicet .10. de 24, remanent .14.: de inde extrahe potentiam lateris .ac., scilicet .169., ex potentia lateris .bd., scilicet de 225, remanent .56.; que diuide per .14. suprascripta, exibunt .4.; que adde cum .14., erunt 18.;
 cuius dimidium, scilicet .9., est casus longior .de. a parte lateris .bd.: a quibus .9. usque in 14. desunt .5., que sunt casus breuior .fc. a latere .ac., ut in trigonis acutiangulis diximus.
 Extracta quidem potentia minoris casus, scilicet ex .cf., que est .25., ex potentia lateris .ac., scilicet .169., remanent .144.; cuius radix, scilicet .12., est cathetus .af.
 Similiter extracta potentia .ed. ex potentia .bd., remanebit potentia .be. 144.; quare .be. est .12., sicut .af.: addictio quidem capitis et basis, scilicet .10. et .24., faciunt .34.;
 quorum dimidio, scilicet .17., multiplicato per cathetum .af., uel .be., scilicet per 12., reddunt .204. pro embado quadrilateri .abcd.
+
+.. picture:: 0089.g1.svg
+   :alt: Geometric diagram on folio 0089 (figure 1)
+
+.. picture:: 0089.g2.svg
+   :alt: Geometric diagram on folio 0089 (figure 2)
 
 QVADRATVM quoque dyametri .cb. colliges
 si quadratum linee .ce. cum quadrato catheti .eb. coadunaueris, et est .369., quorum radix est dyameter .cb. Nam si ubi intersecat cathetum .af. scire desideras, hoc dupliciter facere potueris:
@@ -1933,30 +1452,7 @@ Ex reliquis duobus lateribus unum supra basem eleuatur secundum acutum angulum. 
 cuius caput .ad. est pertice .12.; basis uero .bc. pertice .16.; latus quoque .ab. pertice .15.; latus quoque .dc. pertice .13.:
 hec etiam figura colligitur ex multiplicatione catheti in dimidium capitis et basis ipsius. Nam a puncto .a. supra basem .bc. cathetus cadit infra quadrilaterum .abcd.;
 a puncto uero .d. cathetus cadet extra. Quare ut inueniamus quantitatem catheti interioris uel exterioris, oportet ut inueniatur primum casus ipsius. Cuius inueniendi modus est, ut extrahatur caput a base,
-scilicet .12. de .16., remanent .4.; quorum potentia, scilicet 16, addatur cum potentia lateris .cd., scilicet cum .169., erunt 185.; que extrahantur ex potentia .ab., scilicet de .225., remanent
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0090
-   :page: 83
-
-.. picture:: 0090.g1.png
-   :alt: Archival folio 0090 g1
-
-.. picture:: 0090.g1.svg
-   :alt: Geometric diagram on folio 0090 (figure 1)
-
-.. picture:: 0090.g2.png
-   :alt: Archival folio 0090 g2
-
-.. picture:: 0090.g2.svg
-   :alt: Geometric diagram on folio 0090 (figure 2)
-
-.. picture:: 0090.g3.png
-   :alt: Archival folio 0090 g3
-
-.. picture:: 0090.g3.svg
-   :alt: Geometric diagram on folio 0090 (figure 3)
-
-.40.; quorum dimidium, scilicet 20, diuidenda sunt per suprascripta .4., exibunt .5. pro exteriori casu .ce., ut in trigono ampligonio demonstrauimus: quibus .5. additis cum base .cb.,
+scilicet .12. de .16., remanent .4.; quorum potentia, scilicet 16, addatur cum potentia lateris .cd., scilicet cum .169., erunt 185.; que extrahantur ex potentia .ab., scilicet de .225., remanent .40.; quorum dimidium, scilicet 20, diuidenda sunt per suprascripta .4., exibunt .5. pro exteriori casu .ce., ut in trigono ampligonio demonstrauimus: quibus .5. additis cum base .cb.,
 scilicet cum .16., reddunt .21. pro tota linea .eb.; ex qua extractis .12., que sunt quantitas capitis, remanent .9. pro quantitate casus .fb. interioris.
 Quare extracta potentia ex .fb., scilicet .81., ex potentia lateris .ba., scilicet .225.; uel extracta potentia .ce., scilicet .25., ex potentia .cd., scilicet ex 169, remanebunt .144.;
 quorum radix, scilicet .12., est cathetus .af. uel .de.: quibus scilicet 12 multiplicatis per dimidium capitis et basis, scilicet per 14., reddunt perticas .168. pro area totius quadrilateri .abcd.
@@ -1966,6 +1462,15 @@ quarum figurarum catheti inueniuntur, secundum quod superius demonstrauimus. QVA
 Item quadrato linee .cf., scilicet .49., addito cum quadrato catheti .fa., scilicet cum .144., egredientur .193. pro quadrato dyametrj .ac. Secationem uero dyametrorum per ea que superius dicta sunt habere potes.
 Verum si in partes .a.d. latera .ba. et .cd. in puncto .k. protraxerimus, erit quidem ka. ad kb., et kb et kd. ad kc., sicut .ad. est ad .bc., hoc est 3/4.
 Quare .ab. ex kb., et dc ex kc. sunt quarta pars. ergo .ka. est triplum ex .ab., et kd. ex .dc. Quare ka. est .45., et kd est .29.
+
+.. picture:: 0090.g1.svg
+   :alt: Geometric diagram on folio 0090 (figure 1)
+
+.. picture:: 0090.g2.svg
+   :alt: Geometric diagram on folio 0090 (figure 2)
+
+.. picture:: 0090.g3.svg
+   :alt: Geometric diagram on folio 0090 (figure 3)
 
 SI QVADRILATERI
 latera nequaquam equidistantia fuerint, ut in quadrilatero .abcd., cuius latus .ab. est pertice .13.; latus quoque bc sit pertice .15.; latus quoque .dc. pertice .17.; latus quoque da pertice .16.;
@@ -1979,18 +1484,7 @@ huius itaque figure aream habebis, si aream trigonj .deg. cum area trigonj .feg.
 .. rubric:: *Incipit pars tertia in dimensione camporum plura latera quam quatuor habentium.*
 
 **MODVS** itaque metiendi multilateras figuras est, ut diuidas ipsas in trigonos, et areas omnium trigonorum in unum colligas, et sic habebis aream cuiuslibet multilaterę figurę.
-Et notandum quia multilatera figura, que constat ex quinque lateribus, soluitur adminus in tria trigona. Que uero constant ex sex lateribus in quatuor; et sic semper omnis multilatera figura soluitur in duo trigona minus laterum ipsius. et quamuis
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0091
-   :page: 84
-
-.. picture:: 0091.g1.png
-   :alt: Archival folio 0091 g1
-
-.. picture:: 0091.g1.svg
-   :alt: Geometric diagram on folio 0091 (figure 1)
-
-per resolutionem ipsarum in trigona multilatere figure mensurare possint, tamen quandoque subtilius in quibusdam procedere possumus, scilicet cum figura fuerit penthagona, hoc est ex quinque lateribus; et poteris ex ea facere
+Et notandum quia multilatera figura, que constat ex quinque lateribus, soluitur adminus in tria trigona. Que uero constant ex sex lateribus in quatuor; et sic semper omnis multilatera figura soluitur in duo trigona minus laterum ipsius. et quamuis per resolutionem ipsarum in trigona multilatere figure mensurare possint, tamen quandoque subtilius in quibusdam procedere possumus, scilicet cum figura fuerit penthagona, hoc est ex quinque lateribus; et poteris ex ea facere
 duo petia, quorum unum erit trigonum, et alterum fit quadrilaterum, in quo latera ipsius erunt equidistantia, ut in penthagono .abcde., ex quo absciso trigono .abe., remanet quadrilaterum .ebcd.
 caput abscisum, cuius .be. latus equidistans est lateri .cd.; tunc colliges aream trigoni .abe., et addes eam cum area quadrilateri .bcde., et habebis aream penthagoni .abcde.
 Similiter cum possibile fuerit de exagono, scilicet ex figura que habent sex latera, facies duo quadrilatera, quorum unumquodque habeat duo latera equidistantia. Vel faciat inde unum quadrilaterum, quod
@@ -2002,24 +1496,7 @@ fi. fk. fl.; quas demonstrabo esse sibi inuicem equales. Quoniam equiangulum est
 habens latera equales angulos subtendentia sibi inuicem equalia. Quare equalis est recta .fa. recte .fb. et .fg., que est cathetus super lineam .ab., cum cadat in medio ipsius:
 est enim .la., cum sit medietas recte .ae., equalis recte .ag.: comuniter adiaceat recta .fa., erunt due recte .ga. et .af. equales duobus rectis fa et al.; et angulus qui sub .gaf.
 equalis est angulo qui sub .fal.: quare et basis .fl. equalis est basi .fg.; et angulus .afl. equalis est .afg. angulo
-.agf., rectus qui sub .agf., et qui sub .alf. erit rectus: quare recta .fl. cathetus est
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0092
-   :page: 85
-
-.. picture:: 0092.g1.png
-   :alt: Archival folio 0092 g1
-
-.. picture:: 0092.g1.svg
-   :alt: Geometric diagram on folio 0092 (figure 1)
-
-.. picture:: 0092.g2.png
-   :alt: Archival folio 0092 g2
-
-.. picture:: 0092.g2.svg
-   :alt: Geometric diagram on folio 0092 (figure 2)
-
-super rectam .ae.; et quia .al. equalis est recte .el.,
+.agf., rectus qui sub .agf., et qui sub .alf. erit rectus: quare recta .fl. cathetus est super rectam .ae.; et quia .al. equalis est recte .el.,
 si comuniter adiaceat recta .fl., erunt duo recte .fl. et .la. equales duabus rectis .fl. et .le.; et anguli qui ad .l. sunt equales; cum rectus sit uterque eorum:
 quare recta .fe. equalis est recte .fa.; et trigonum .afl. equale est trigono .lfe.; et totum trigonum .bfa. est equale toti trigono .afe. Similiter ostendetur, quamlibet rectarum .fh. fi. fk.
 equalem esse cuilibet rectarum .fg. fl. Quare centro .f. spatio unius rectarum .fg. fh. describetur circulus .ghikl., et erit penthagonum .abcde. diuisum in quinque trigona equalia,
@@ -2041,17 +1518,17 @@ et corda anguli penthagonicj erit linea maior, scilicet radix binomij quartj; qu
 sunt eorundem nominum latus penthagonicum et corda angulj penthagonicj: ut si latus penthagonicum .ab. fuerit radix de .40. minus radice de .320.;
 et corda .be. erit radix de .40., et radicis de 320.; et hoc est cum dyametrum .az. ponimus esse .8., ut in suo demonstrabitur loco.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0093
-   :page: 86
+.. picture:: 0091.g1.svg
+   :alt: Geometric diagram on folio 0091 (figure 1)
 
-.. picture:: 0093.g1.png
-   :alt: Archival folio 0093 g1
+.. picture:: 0092.g1.svg
+   :alt: Geometric diagram on folio 0092 (figure 1)
+
+.. picture:: 0092.g2.svg
+   :alt: Geometric diagram on folio 0092 (figure 2)
 
 .. picture:: 0093.g1.svg
    :alt: Geometric diagram on folio 0093 (figure 1)
-
-.. picture:: 0093.g2.png
-   :alt: Archival folio 0093 g2
 
 .. picture:: 0093.g2.svg
    :alt: Geometric diagram on folio 0093 (figure 2)
@@ -2089,18 +1566,7 @@ superius inuente; cum unumquodque panorum contineat perticas 1/2 5.
 **ET** si per notitiam circumferentis linee dyametrum circulj habere desideras, ipsam in 1/7 3 diuide, hoc est septuplum eius diuide per 22.
 Verbi gratia : sit linea circumferens 44.; quorum septuplum si diuiserimus per 22; uel si uigeximamsecundam partem de 44 multiplicauerimus per .7., nimirum .14. pro eius dyametro prouenient:
 et si embadum circulj ex linea circumferente tantum habere desideras, quadratum medietatis ipsius per 7 multiplica; et quod proueniet diuide per 22.
-Verbi gratia : medietas curuę .abgd. est 22, quorum quadratum est .484.; quod per 7 multiplicatum facient 3388.; quibus per
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0094
-   :page: 87
-
-.. picture:: 0094.g1.png
-   :alt: Archival folio 0094 g1
-
-.. picture:: 0094.g1.svg
-   :alt: Geometric diagram on folio 0094 (figure 1)
-
-22 diuisis, ueniunt 154., ut superius inuenimus: uel si 484 diuiserimus per 22, uenient .22; quibus multiplicatis per 7 faciunt similiter 154. **ET** si dyameter circulj fuerit .10.,
+Verbi gratia : medietas curuę .abgd. est 22, quorum quadratum est .484.; quod per 7 multiplicatum facient 3388.; quibus per 22 diuisis, ueniunt 154., ut superius inuenimus: uel si 484 diuiserimus per 22, uenient .22; quibus multiplicatis per 7 faciunt similiter 154. **ET** si dyameter circulj fuerit .10.,
 erit utique circumferens linea 2/7 31., que proueniunt ex multiplicatione .10. in 1/7 3. Quare si dimidium dyametrj, scilicet .5., multiplicauerimus per dimidium circumferentis lineę,
 scilicet per 5/7 15, uenient 4/7 78. Vel si quadratum dyametrj, scilicet 100., multiplicauerimus per 11, et summam diuiserimus per 14.; uel si .11. multiplicauerimus per dimidium de 100,
 et summam diuiserimus per dimidium de 14, scilicet per 7, proueniunt utique 4/7 78 pro area suprascripti circulj. Vel si 100 diuiserimus per 7, prouenient panora 2/7 14.,
@@ -2118,12 +1584,7 @@ hoc est si multiplicauerimus .el., scilicet semidyametrum in dimidium laterum qu
 est minor embado circulj. Ergo ex multiplicatione semidyametrj circulj in dimidium rectarum .ab. bg. gd. da. proueniet minus embado circulj. Sed dimidium linearum .abgd. minus est medietate circumferentię .abgd.
 Ergo ex multiplicatione semidyametrj circulj in minus dimidio circumferentię ipsius circulj facit minus embado circulj : demonstrauimus itaque in preterita parte in dimensione multilaterum figurarum continentium circulum,
 quod ex multiplicatione semidyametrj circulj in plus medietate circumferentię ipsius prouenit plus embado circulj. Quare concluditur, quod ex multiplicatione semidyametrj circulj in dimidium lineę circumferentis prouenit embadum ipsius.
-Sed querendum rursus est vnde procedat inuentio embadj circulj per
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0095
-   :page: 88
-
-adsumptionem undecim quartarum decimarum quadrati sui dyametrj.
+Sed querendum rursus est vnde procedat inuentio embadj circulj per adsumptionem undecim quartarum decimarum quadrati sui dyametrj.
 Quoniam embadum alicuius circulj ad embadum alterius est sicut quadratum dyametrj unius ad quadratum dyametrj alterius, ut Euclides in secundo theoremate duodecimj sui libri demonstrauit.
 Erit permutatim sicut quadratum dyametrj alicuius circulj ad embadum ipsius, ita omnia quadrata dyametrorum omnium circulorum erunt ad embada ipsorum circulorum. Quare cum inuenta fuit proportio quadrati dyametri unius circulj
 ad suum embadum, tunc fuit inuenta proportio quadrati dyametrj unius cuiuslibet circulj ad suum embadum. fuit enim quadratum dyametrj suprascripti circulj 196., et embadum ipsius .154., quorum proportio est
@@ -2141,6 +1602,9 @@ permutatim ergo erit sicut quadratum semicircunferentię antecedentis circulj ad
 ita quadratum semicircunferentis lineę cuius uis circulj erit ad suum embadum. Quare cum multiplicantur .7 per quadratum semicircunferentis linee alicuius circulj; et summa diuiditur
 per 22, prouenit utique embadum ipsius circulj.
 
+.. picture:: 0094.g1.svg
+   :alt: Geometric diagram on folio 0094 (figure 1)
+
 .. picture:: /_static/figures/circle_96gon_bounds.svg
    :alt: Demonstratio Circuli per Figuram 96 Laterum
    :caption: Circulus ( C A ) super dyametrum [ C G ] cum contingente / E Z / ad A, bisectrice [ C F ] et chorda / Y A / trianguli semicircularis GYA.
@@ -2149,12 +1613,7 @@ per 22, prouenit utique embadum ipsius circulj.
 et fuit illa inuentio pulcra et subtilis ualde: quam etiam reiterabo non cum suis numeris, quibus ipse usus fuit demonstrare; cum possibile sit cum paruis numeris
 ea que ipse cum magnis ostendit plenissime demonstrare. Adiaceat quidem circulus .abgd., cuius dyameter sit linea .ag.; et centrum eius sit .c.;
 et protraham lineam .ez. contingentem circulum super punctum .a. Quare dyameter .a.g. cathetus est super rectam .ez.:
-deinde super rectam .ac.; et in ipso puncto .c. protraham angulum .ace., qui
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0096
-   :page: 89
-
-sit tertia pars recti; quare angulus .aec. erit 2/3 unius anguli recti, cum angulus .eac. sit rectus. Sunt enim omnis trigonj tres anguli duobus rectis equales:
+deinde super rectam .ac.; et in ipso puncto .c. protraham angulum .ace., qui sit tertia pars recti; quare angulus .aec. erit 2/3 unius anguli recti, cum angulus .eac. sit rectus. Sunt enim omnis trigonj tres anguli duobus rectis equales:
 et iaceat .az. equalis recte .ae.; et copuletur recta .cz., et erit trigonum .caz. equale trigono .cae.; et angulus .cza. equalis est angulo .cea.:
 est enim unus quisque eorum 2/3 angulj recti. Similiter cum angulus .ecz. duplus sit angulo .eca., erit similiter angulus .ecz. 2/3 angulj recti:
 equiangulum ergo est et equilaterum trigonum .cez.; quare recta .ez. erit latus exagonj equilaterj et equiangulj continentis circulum .abgd. Quibus ita per ordinem
@@ -2178,18 +1637,7 @@ inuenire radices numerorum surdorum, eorum uidelicet qui radicem non habent in n
 et .ai. ponam esse .15.; et diuidam iterum angulum .ica. in duo equa á linea .ck., et erit .ak. semilatus figure descriptę circa circulum
 .abgd., habentis latera .96. continentia ipsum circulum. Addam iterum quadrata linearum .ca. et .ai.; et habebo quadratum lateris .ci., cuius radix est 229,
 et uncie 1/32 7 aliquantulum minus; sed proportio .ca. ad .ak. est sicut proportio coniuncti ex .ic. et .ca. ad .ai.;
-ergo proportio .ca. ad .ak. est quasi 4/5 458 ad 15. Sed proportio .ca. ad .ak. est sicut proportio dyametrj .ga. ad duplum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0097
-   :page: 90
-
-.. picture:: 0097.g1.png
-   :alt: Archival folio 0097 g1
-
-.. picture:: 0097.g1.svg
-   :alt: Geometric diagram on folio 0097 (figure 1)
-
-.ai. Sed duplum .ai. est latus equilaterę figure descriptę circa circulum .abgd., habentis latera 96; quare est sicut 4/5 458 ad 15.,
+ergo proportio .ca. ad .ak. est quasi 4/5 458 ad 15. Sed proportio .ca. ad .ak. est sicut proportio dyametrj .ga. ad duplum .ai. Sed duplum .ai. est latus equilaterę figure descriptę circa circulum .abgd., habentis latera 96; quare est sicut 4/5 458 ad 15.,
 ita dyametrum .ga. ad unum ex lateribus figurę supradictę habentis latera .96. Quare si multiplicauerimus 15 per 96, prouenient .1440. pro summa laterum ipsius figurę:
 ergo proportio omnium laterum figurę supradicte ad dyametrum circulj cadentis in ipsa est sicut 1440 ad 4/5 458. Inueniam rursus proportionem circulj ad dyametrum ipsius
 per latus figurę cadentis in ipso habentis latera .96. in hunc modum: ponam in eodem circulo .abgd. latus exagonici .ad., quod est equale semidyametro .ca.;
@@ -2198,12 +1646,7 @@ et quia linea .ad. est latus exagonicum, erit periferia .ad. tertia pars perifer
 et sunt ambo simul equales uni angulo recto; quare angulus .agd. est tertia pars recti. Ponam ordine suprascripto, dyametrum .ag. esse 30;
 quare recta .ad. erit .15, et recta .gd. erit 26, minus unceis 1/13 2 per ea que superius demonstrauj : et diuidam angulum .agd. in duo equa á linea .gm.;
 et copulabo rectam .am., et erit proportio recte .al. ad .ld. sicut .ag. ad rectam .gd.:
-et cum coniunxerimus, erit proportio recte .ad. ad .ld. sicut coniuncti ex .ag. et .gd. rectis ad rectam .gd.; et cum permutauerimus, erit sicut
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0098
-   :page: 91
-
-recte ad rectam .ad., hoc est sicut 56 minus unceis 1/13 2. ad 15., ita .gd. ad .dl.:
+et cum coniunxerimus, erit proportio recte .ad. ad .ld. sicut coniuncti ex .ag. et .gd. rectis ad rectam .gd.; et cum permutauerimus, erit sicut recte ad rectam .ad., hoc est sicut 56 minus unceis 1/13 2. ad 15., ita .gd. ad .dl.:
 et quia angulus .agd. in duo equa diuisus est a linea .gm., equalis est angulus .agm. angulo .dgm.,
 et angulus .gdl. equalis est angulo .gma.: est enim uterque eorum rectus, cum sit in semicirculo .gdma.;
 reliquus ergo angulus, qui sub .gld., reliquo, qui sub .gam. est equalis; equiangulum ergo est trigonum .gdl. trigono .gma.: quare est sicut recta .gd. ad .dl.,
@@ -2233,17 +1676,11 @@ et quia parua est differentia inter proportionem, quam habet circulus ad suum dy
 ideo posuerunt sapientes antiqui, circulum esse triplum et septimam sui dyametrj; et hoc uolui ostendere.
 **SI** autem campum semicircularem metirj desideras, embadum ipsius circulj per unum ex demonstratis modis quere; et dimidium eius habeas pro embado ipsius semicirculj.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0099
-   :page: 92
-
-.. picture:: 0099.g1.png
-   :alt: Archival folio 0099 g1
+.. picture:: 0097.g1.svg
+   :alt: Geometric diagram on folio 0097 (figure 1)
 
 .. picture:: 0099.g1.svg
    :alt: Geometric diagram on folio 0099 (figure 1)
-
-.. picture:: 0099.g2.png
-   :alt: Archival folio 0099 g2
 
 .. picture:: 0099.g2.svg
    :alt: Geometric diagram on folio 0099 (figure 2)
@@ -2271,12 +1708,7 @@ et uocatur binomia, cum non possit exprimi ipsa in numeris. Vnde si extraxerimus
 et uocatur ipsa linea .cf. abscisio, uel recisum, aut apotamj, cum constet ex numero minus radice: deinde accipiemus quadrata linearum .fc. et .cb.,
 et habebis quadratum cordę .bf. uel .fg.: nam qualiter accipiamus quadratum abscisionis .cf., uolo presentialiter demonstrare: pones nomina ipsius, scilicet 12 et 72,
 ut in margine cernitur; et multiplicabis 12 per 12, erunt 144; et radicem de 72 per radicem de 72, erunt 72; quibus iunctis insimul,
-erunt .216.; de quibus extrahes duplum de 12 multiplicatum in radicem de 72,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0100
-   :page: 93
-
-uenient 24 radices de 72; et sic habentur pro quadrato lineę .cf. 216, minus 24 radicibus de 72, que sunt una radix de 41472.
+erunt .216.; de quibus extrahes duplum de 12 multiplicatum in radicem de 72, uenient 24 radices de 72; et sic habentur pro quadrato lineę .cf. 216, minus 24 radicibus de 72, que sunt una radix de 41472.
 Vel quia linea .ef. diuisa ut libet super punctum .c., erunt duo quadrata linearum .ef. et .ec. equalia quadrato .cf.,
 et duplo rectiangulę superficiei .ec. in .ef. Nam quadrata linearum .ef et ec. sunt 216; de quibus si auferamus duplum multiplicationis .ef. in .ec.,
 scilicet 24. in radicem de .72., prouenient utique 216 minus radice de 41472; et uocatur recisum primum, ut in suo demonstrabitur loco:
@@ -2302,24 +1734,7 @@ et in eo data sit corda nota .bd., que sit .8.; et uolumus arcum .bad per notiti
 inuenire per notitiam cordę longitudinem utriusque sagiptę; et per notitiam sagiptę inuenire etiam longitudinem cordę; et est ista demonstratio super hoc;
 quia linea .ac. diuisa est in duo equalia super punctum .f., et in duo inequalia super punctum .e.;
 erit utique multiplicatio .ae. in .ec. cum quadrato lineę .ef. equalis quadrato lineę .fa.
-Sed .fa. equalis est .fb., cum utraque ipsarum producantur á centro .f., et terminentur in periferia circulj: quare multiplicatio .ae. in .ec. cum quadrato
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0101
-   :page: 94
-
-.. picture:: 0101.g1.png
-   :alt: Archival folio 0101 g1
-
-.. picture:: 0101.g1.svg
-   :alt: Geometric diagram on folio 0101 (figure 1)
-
-.. picture:: 0101.g2.png
-   :alt: Archival folio 0101 g2
-
-.. picture:: 0101.g2.svg
-   :alt: Geometric diagram on folio 0101 (figure 2)
-
-lineę .ef. equatur quadrato lineę .fb. Sed quadratum lineę .fb. equale est duobus quadratis linearum .be. et .ef.; ergo multiplicatio .ae. in .ec.
+Sed .fa. equalis est .fb., cum utraque ipsarum producantur á centro .f., et terminentur in periferia circulj: quare multiplicatio .ae. in .ec. cum quadrato lineę .ef. equatur quadrato lineę .fb. Sed quadratum lineę .fb. equale est duobus quadratis linearum .be. et .ef.; ergo multiplicatio .ae. in .ec.
 cum quadrato lineę .ef. equalis est duobus quadratis linearum .be. et .ef.: quare si comuniter auferantur quadrata lineę .ef., remanebit multiplicatio .ae. in .ec.
 equalis quadrato lineę .be.: quare si extraxerimus quadratum lineę .be. ex quadrato lineę .bf., scilicet .16 de 25., remanebunt .9 pro quadrato lineę .ef.:
 quare .ef. est .3.; quibus additis cum .cf., erunt 8. pro sagipta .ce.: similiter extracta .fe. ex .af., remanebunt .2. pro linea .ae.:
@@ -2345,12 +1760,7 @@ equatur quadratis duarum cordarum .da et ab.; et adiaceat recta .be. equalis rec
 equalis est recta .ab. recte .be.: si comuniter adiaceat recta .bz., erunt due recte .ab. et .bz duabus rectis .zb. et .be. equales;
 et angulus qui sub .abz. angulo qui sub .zbe. est equalis; quare basis .az. basi .ze. est equalis. Sed recta .az. recte .zd. est equalis,
 cum equales sint sibi inuicem periferie .az. et .zd.; quia equales angulj super equales periferias consistunt, siue ad centrum, siue ad periferiam fuerint anguli constitutj:
-sunt enim anguli qui ad .b. sibi inuicem
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0102
-   :page: 95
-
-equales, et consistunt super periferias .az. zd.; quare recta .ze. equalis est recte .zd.;
+sunt enim anguli qui ad .b. sibi inuicem equales, et consistunt super periferias .az. zd.; quare recta .ze. equalis est recte .zd.;
 equicrurium est ergo trigonum .zed.; quare punctus .i., qui sunt casus catheti .zi., cadit in medio .ed.: et quia orthogonium est trigonum .bzd., cum sit in semicirculo;
 et in eo super basem ab angulo recto protracta est cathetus, utique trigonum .bzd. in duo trigona diuisum sibi inuicem similiter;
 habent enim unumquodque ipsorum trigonorum unum angulum rectum, et unum comunem cum toto trigono .bzd., ut Euclides in octauo theoremate sexti libri ostendit.
@@ -2377,8 +1787,11 @@ et suprascripte corde .66. intelliguntur esse protracte in semicirculo uno, cuiu
 et quia quelibet corda, que in circulo protracta est, est corda duorum arcuum equalium; si ipsa corda fuerit dyameter, uel inequalium, si non fuerit dyameter;
 ideo duos arcus ante ipsas cordas ordinaui, ut in sequentibus tabulis ostenditur :
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0103
-   :page: 96
+.. picture:: 0101.g1.svg
+   :alt: Geometric diagram on folio 0101 (figure 1)
+
+.. picture:: 0101.g2.svg
+   :alt: Geometric diagram on folio 0101 (figure 2)
 
 .. list-table::
    :header-rows: 1
@@ -2786,12 +2199,6 @@ ideo duos arcus ante ipsas cordas ordinaui, ut in sequentibus tabulis ostenditur
      - 0
      - 0
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0104
-   :page: 97
-
-.. picture:: 0104.g1.png
-   :alt: Archival folio 0104 g1
-
 .. picture:: 0104.g1.svg
    :alt: Geometric diagram on folio 0104 (figure 1)
 
@@ -2815,18 +2222,7 @@ Sed proportio trigoni .hde. ad trigonum .ade. est sicut recta .he. ad .ea., cum 
 perpendicularis est trigonis .hde. et .ade.; ergo proportio anguli .ide. ad angulum .eda. est maior proportione recte .he. ad rectam .ea.: et si composuerimus, erit proportio anguli
 .ida. ad angulum .eda. maior proportione .ah. recte ad rectam .ae. Sed angulus .gdi. equalis est angulo .adh.; et recta .gh. equalis est recte .ah.; quare proportio anguli
 .gdi. ad angulum .eda. maior est proportione recte .gh. ad rectam .ae. Sed proportio anguli .i.d.e. ad angulum .ade. inuenta est maior proportione .he. recte ad rectam .ea.
-Quare proportio totius anguli .gde. ad angulum .eda. maior est proportione recte
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0105
-   :page: 98
-
-.. picture:: 0105.g1.png
-   :alt: Archival folio 0105 g1
-
-.. picture:: 0105.g1.svg
-   :alt: Geometric diagram on folio 0105 (figure 1)
-
-.ge. ad rectam .ea. Sed proportio anguli .gde. ad angulum .ade. est sicut proportio
+Quare proportio totius anguli .gde. ad angulum .eda. maior est proportione recte .ge. ad rectam .ea. Sed proportio anguli .gde. ad angulum .ade. est sicut proportio
 arcus .gb. ad arcum .ba.; et proportio .ge. ad .ea. est sicut proportio corde .gb. ad cordam .ba. Ergo proportio arcus .gb. ad arcum .ba. est maior proportione corde .gb. ad
 cordam .ba.: permutatim ergo erit proportio arcus .gb. ad cordam .gb. maior proportione arcus .ba. ad cordam .ba.; quod oportebat ostendere. His itaque intellectis, si per cordam
 datam alicuius circulj; cuius dyameter sit nota, arcum ipsius corde inuenire desideras; ipsam cordam per dyametrum tabularum, scilicet per 42, multiplica, et quod prouenerit,
@@ -2848,24 +2244,7 @@ et uncias 2, et puncta .16. Vnde ut habeamus arcum inuente corde, uolumus per fi
 sit perticarum .42, scilicet dyameter tabularum; et ex ipso accipiatur arcus .ez. et .et., quorum .ez. sit .22, et .et. sit .23; et protrahantur corde .ez. et .et., erit corda .ez. perticarum
 .21.; et corda .et. perticarum 21, et pedum .5., et unciarum .2., et punctorum .16., ut superius in tabulis continetur;
 inter quas cordas cadit corda inuenta, cuius arcum querimus in tabulis. Vnde scimus, ipsum arcum cadere inter arcum .ez., et arcum .et.: cadat itaque in puncto .i.; et protrahatur corda .ei.,
-que erit perticarum .21, et pedum 3, et
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0106
-   :page: 99
-
-.. picture:: 0106.g1.png
-   :alt: Archival folio 0106 g1
-
-.. picture:: 0106.g1.svg
-   :alt: Geometric diagram on folio 0106 (figure 1)
-
-.. picture:: 0106.g2.png
-   :alt: Archival folio 0106 g2
-
-.. picture:: 0106.g2.svg
-   :alt: Geometric diagram on folio 0106 (figure 2)
-
-unciarum .9., ut superius inuentum est. Et ex his omnibus uolumus inuenire quantitatem arcus .ei.
+que erit perticarum .21, et pedum 3, et unciarum .9., ut superius inuentum est. Et ex his omnibus uolumus inuenire quantitatem arcus .ei.
 Sed nos scimus ex premissis, quod proportio arcus .ez. ad cordam .ez. est minor proportione arcus .ei. ad cordam .ei.: sed si ponamus proportiones arcus .ei. ad cordam
 .ei. eam quam habet arcus .ez. ad cordam .ez., erit arcus .ei. perticarum .22, et pedum .3, et unciarum .12., que proueniunt ex diuisa multiplicatione corde .ez. in cordam .ei.
 per arcum .ez. Sed proportio arcus .ei. ad cordam .ei. est maior proportione arcus .ez. ad cordam .ez.; ergo arcus .ei. est plus inuentarum perticarum 22, et pedum 3,
@@ -2886,22 +2265,23 @@ diuide per .nt., scilicet per .1856., extrahe puncta .596, que sunt pes .1., et 
 corda est linea .et.; et ipse arcus est .109. perticarum, habebimus perticas .109, et pedem .1., et uncias .16., et puncta .14. pro arcu tabularum: que si multiplicauerimus per 12,
 et diuides per 42.; aut si multiplicaueris ipsum per sextam de .12., et diuiseris summam per sextam de .42, habebis perticas .31, et pedem .1., et uncias .7., et puncta 6/7 6 pro arcu
 .abd. ET si per arcum .afd notum cordam .ad. ignotam habere uis, multiplica arcum .afd. per dyametrum tabularum, et sumam diuide per dyametrum .ag., et habebis
-perticas .22, et pedes .4., et unciam .1., et puncta .6. pro arcu suprascripto .ezi., qui est arcus cadens in tabulis inter arcum .ez., et arcum .ezt. Vnde ut inueniamus cordam ipsius
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0107
-   :page: 100
-
-.. picture:: 0107.g1.png
-   :alt: Archival folio 0107 g1
-
-.. picture:: 0107.g1.svg
-   :alt: Geometric diagram on folio 0107 (figure 1)
-
-.ei., que erit similis corde .ad. dati circulj .abgd. ex inuento arcu .ezi.; et extrahes arcum .ez., remanebunt pedes .4., et uncie .1., et puncta .6., que sunt in summa puncta
+perticas .22, et pedes .4., et unciam .1., et puncta .6. pro arcu suprascripto .ezi., qui est arcus cadens in tabulis inter arcum .ez., et arcum .ezt. Vnde ut inueniamus cordam ipsius .ei., que erit similis corde .ad. dati circulj .abgd. ex inuento arcu .ezi.; et extrahes arcum .ez., remanebunt pedes .4., et uncie .1., et puncta .6., que sunt in summa puncta
 1466.; que multiplica per differentiam, que est inter cordam .ez., et cordam .et., que sunt note ex tabulis; et est illa differentia linea .nt., que est punctorum 1856; et diuides
 summam per puncta unius pertice, scilicet per arcum .t.i.z., exibunt pedes 1/2 3. pro linea .oi.; quibus superadde lineam .eo., que est equalis corde .ez., habebis perticas
 22, et pedes 1/2 3. pro corda .ei., que est similis corde tue .ad.: quare multiplicabis eam per sextam de 12, et diuides eam per sextam de 42., exibunt pertice .6, et pes
 unus pro corda .ad.; et sic secundum ea que diximus, cum dyametri circulorum erunt noti, poterimus per datas cordas notas in ipsis arcus eorum ignotos reperire, et cetera.
+
+.. picture:: 0105.g1.svg
+   :alt: Geometric diagram on folio 0105 (figure 1)
+
+.. picture:: 0106.g1.svg
+   :alt: Geometric diagram on folio 0106 (figure 1)
+
+.. picture:: 0106.g2.svg
+   :alt: Geometric diagram on folio 0106 (figure 2)
+
+.. picture:: 0107.g1.svg
+   :alt: Geometric diagram on folio 0107 (figure 1)
 
 **CVM** itaque arcus per cordas: et cordas per arcus, per ea que diximus, inuenire sciueris; et uolueris aream alicuius sectoris circulj inuenire, arcum eius inuenire studeas,
 et dimidium ipsius per semidyametrum circulj multiplica; et quod prouenerit, erit area ipsius sectionis. Verbi gratia: sit sector .abgd. contentus sub rectis .ab. et .ad.
@@ -2920,41 +2300,24 @@ ad embadum circulj; ergo aree sectorum omnium colliguntur ex multiplicationis (s
 Et ut hoc in numeris declarescat; sit quelibet rectarum .ab. et .ad. perticarum .5.; et arcus .bgd. sit perticarum .8; erit ergo dyameter tota perticarum .10.; multiplicabis itaque
 semidyametrum .ad. per dimidium arcus .bgd., scilicet .5 per 4, uenient 20 pro area sectoris .abgd.: et si aream sectoris .abez. habere uis, multiplicabis semidyametrum
 .ae. in dimidium arcus .bez., uenient 40. pro area sectoris .abez. ET si aream tantum alicuius sectoris minoris semicirculo habere uis, ut aream sectoris .abg., cuius corda
-.ag. sit perticarum 16; et sagitta .bd. sit perticarum 4; dyametrum circulj, unde ipsa sectio est, inuenire studeas hoc modo: protrahes lineam .bd. in directo usque ad
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0108
-   :page: 101
-
-.. picture:: 0108.g1.png
-   :alt: Archival folio 0108 g1
-
-.. picture:: 0108.g1.svg
-   :alt: Geometric diagram on folio 0108 (figure 1)
-
-.. picture:: 0108.g2.png
-   :alt: Archival folio 0108 g2
-
-.. picture:: 0108.g2.svg
-   :alt: Geometric diagram on folio 0108 (figure 2)
-
-.. picture:: 0108.g3.png
-   :alt: Archival folio 0108 g3
-
-.. picture:: 0108.g3.svg
-   :alt: Geometric diagram on folio 0108 (figure 3)
-
-.. picture:: 0108.g4.png
-   :alt: Archival folio 0108 g4
-
-.. picture:: 0108.g4.svg
-   :alt: Geometric diagram on folio 0108 (figure 4)
-
-punctum .e.; et sit proportio recte .de. ad rectam .da. sicut .da. ad .db.; quare .ed. erit .16, scilicet duplum linee .da.; cum .da. sit duplum linee .db.
+.ag. sit perticarum 16; et sagitta .bd. sit perticarum 4; dyametrum circulj, unde ipsa sectio est, inuenire studeas hoc modo: protrahes lineam .bd. in directo usque ad punctum .e.; et sit proportio recte .de. ad rectam .da. sicut .da. ad .db.; quare .ed. erit .16, scilicet duplum linee .da.; cum .da. sit duplum linee .db.
 Vel aliter multiplicetur .ad. in .dg., scilicet .8 per 8., erunt 64; que diuidantur per rectam .bd., scilicet per .4., uenient .16 pro linea .de., ut diximus; erit ergo tota dyameter .be. 20.;
 et sumatur centrum circulj punctus .f.; et copulentur .fa. fg., et erit sector .fabg.: quare si multiplicauerimus .fb. in dimidium arcus .abg., scilicet in arcu .bg., ueniet area sectoris
 .fabg.; de qua si abstulerimus aream trigoni rectilinei .fag., que colligitur ex .fd. in .dg., remanebit utique area sectionis contente sub .ag. recta, et arcu .abd.
 Et si aream relique portionis circulj, que continetur sub recta .ag., et arcu .aeg., habere desideras, semidyametrum, scilicet .fe., in medietatem arcus .aeg. multiplica, et
 prouenienti sume aream trigoni .fag. superadde, et habebis embadum sectionis .aeg.; et sic studeas operari in similibus.
+
+.. picture:: 0108.g1.svg
+   :alt: Geometric diagram on folio 0108 (figure 1)
+
+.. picture:: 0108.g2.svg
+   :alt: Geometric diagram on folio 0108 (figure 2)
+
+.. picture:: 0108.g3.svg
+   :alt: Geometric diagram on folio 0108 (figure 3)
+
+.. picture:: 0108.g4.svg
+   :alt: Geometric diagram on folio 0108 (figure 4)
 
 ET si occurreret tibi metiendi campum habentem figuram sectoris, uidelicet quod sit composita ex triangulo, et circulj portione, ut campum .abgd., qui componitur
 ex triangulo .abd., et sectione circulj .bgd., que cognoscitur, sectorem non esse si linee .ab. et .ad. inequales sibi inuicem sint; uel si protracta recta infra figuram,
@@ -2965,29 +2328,18 @@ est campus, cui figura elana, uel obliqua dicitur, que circundatur ab una tantum
 secantes sibi inuicem sunt inequales: hanc itaque poteris mensurare, si eam in figuris rectilineis soluere procuraueris; ex quibus prima, et maior erit quadrilaterum rectilineum
 contentum sub rectis .ba. et .bg. et .da. et .dg., et remanebunt ex ipsa figura pectora quatuor, quorum unum continetur sub recta .ab., et curua .aeb. Aliud namque est contentum
 á recta .bg., et curua .bzg. Tertium uero est sub recta .gd., et curua .gid. Quartum quidem continetur sub rectis .da. et curua .dta.; in quibus quatuor pectoribus
-si protraxerimus triangulos .eab. et .zbg. et .igd. et .tad. rectilineos, non remanebit ex tota figura nisi parum quod continetur sub pectoribus .8.: et si in quolibet ipsorum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0109
-   :page: 102
-
-.. picture:: 0109.g1.png
-   :alt: Archival folio 0109 g1
-
-.. picture:: 0109.g1.svg
-   :alt: Geometric diagram on folio 0109 (figure 1)
-
-.. picture:: 0109.g2.png
-   :alt: Archival folio 0109 g2
-
-.. picture:: 0109.g2.svg
-   :alt: Geometric diagram on folio 0109 (figure 2)
-
-protrahatur triangulus; et in residuis pectoribus illud idem operari studueris, resoluetur tota figura elana suprascripta dicta in figuris rectilineis; et non remanebit ex
+si protraxerimus triangulos .eab. et .zbg. et .igd. et .tad. rectilineos, non remanebit ex tota figura nisi parum quod continetur sub pectoribus .8.: et si in quolibet ipsorum protrahatur triangulus; et in residuis pectoribus illud idem operari studueris, resoluetur tota figura elana suprascripta dicta in figuris rectilineis; et non remanebit ex
 ea aliquid sensibile; quarum rectilinearum figurarum omnium, si embada in unum reduxerimus, nimirum embadum totius figurę incontanter habebimus. Aliter dyametros
 .ag. et .bd. in unum coniunge, et ipsorum dimidium per 1/7 3 multiplica; et quod prouenerit erit quantitas curue linee .a.b.g.d.; cuius dimidium si per dimidium medietatis
 duorum dyametrorum multiplicaueris, embadum suprascripte figurę prouenerit. Et ut hec in numeris habeantur, sit dyameter .bd. 16., et dyameter .ag. 12; quibus insimul
 iunctis faciunt .28.; quorum dimidium si per 1/7 3 diuiseris, uenient .44. pro curua linea .abgd.; cuius dimidium, scilicet .22., si per medietatem medietatis dyametrorum,
 scilicet per .7., multiplicaueris, reddent .154 pro embado ipsius.
+
+.. picture:: 0109.g1.svg
+   :alt: Geometric diagram on folio 0109 (figure 1)
+
+.. picture:: 0109.g2.svg
+   :alt: Geometric diagram on folio 0109 (figure 2)
 
 SI in circulo trigonum describatur, cuius tres anguli periferiam circulj contingant, possibile est per notitiam ipsius trigoni laterum dyametrum inuenire.
 Ad cuius rei euidentiam adiaceat trigonum .a.b.g. descriptum in circulo .abdg., cuius tres anguli contingunt cingulum in punctis .a.b.g.: á puncto quidem .a. protrahatur dyameter
@@ -3005,24 +2357,7 @@ rectos ad rectam .ae.; quare multiplicatio .ad. in cathetum .ae. equatur unicuiq
 Quare si multiplicauerimus .ab. in .ag., uel acceperimus quadratum lineę .ab., uel linee .ag., et summam diuiserimus per cathetum .ae., proueniet quantitas dyametri
 .ad.; et est nota cathetus .ae., cum sint nota latera trigoni .abg.; quare et dyameter .ad. erit nota. Que ut demonstrentur in numeris, sit quelibet rectarum .ab. et .ag.
 perticarum 10, et recta .bg. sit 12. Quare cathetus .ae. erit 8: ex ductu quidem .ab. in .ag., uel ex quadrato lineę .ab. uel .ag. proueniunt 100; quibus diuisis per .ae.,
-scilicet per .8., uenient 1/2 12 pro dyametro .ad.: uel aliter quia due recte .ad. et .bg. se se inuicem secant in circulu .abdg., erit multiplicatio .ae. in .ed. sicut
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0110
-   :page: 103
-
-.. picture:: 0110.g1.png
-   :alt: Archival folio 0110 g1
-
-.. picture:: 0110.g1.svg
-   :alt: Geometric diagram on folio 0110 (figure 1)
-
-.. picture:: 0110.g2.png
-   :alt: Archival folio 0110 g2
-
-.. picture:: 0110.g2.svg
-   :alt: Geometric diagram on folio 0110 (figure 2)
-
-multiplicatio .be. in .eg.; quare si multiplicauerimus .be. in .eg., et diuiserimus per .ae., scilicet 36 per 8, uenient 1/2 4 pro linea .ed. Quare tota .ad. dyameter erit 1/2 12, ut prediximus.
+scilicet per .8., uenient 1/2 12 pro dyametro .ad.: uel aliter quia due recte .ad. et .bg. se se inuicem secant in circulu .abdg., erit multiplicatio .ae. in .ed. sicut multiplicatio .be. in .eg.; quare si multiplicauerimus .be. in .eg., et diuiserimus per .ae., scilicet 36 per 8, uenient 1/2 4 pro linea .ed. Quare tota .ad. dyameter erit 1/2 12, ut prediximus.
 Sed sit unaqueque rectarum .ab et .ag. cum dyametro .ad. nota; et recta .bg. sit ignota; quoniam orthogonium est trigonum .abd.; et ab angulo ipsius recto
 super basem .ad. ad rectos angulos protracta est recta .be., erunt trigona .abe. et .bed. sibi inuicem similia, nec non et toti trigono .abd.; quare est sicut .da. ad .ab.,
 ita .ab. ad .ae.; quare si diuiserimus quadratum lineę .ab., quod est 100, per dyametrum .ad., uenient .8. pro catheto .ae.; quorum quadratum si auferatur ex quadratu
@@ -3043,89 +2378,51 @@ in .zg. Sed multiplicatio .ab. in .gd. fuit equa multiplicationi .ad. in .bz.; e
 que sunt ex .ad. in .bz., et ex .ad. in .zg.; que due multiplicationes equantur facto ex .ad. in .bg.; ergo multiplicatio .ab. in .dg. cum .ag. in .db. equatur facto
 ex .ad. in .bg.; ergo si multiplicationem ex .ab. in .dg. coniunxerimus cum facto ex .ag. in .bd., et summam diuiserimus per .ad., ueniet nota corda .bg., ut prediximus.
 Que demonstrentur in numeris: ex quadrato quidem dyametri .ad. auferatur quadrata (sic) linearum .ab et .ag., et remanebunt nota quadrata linearum .bd. et .dg.,
-cum orthogonia sint trigona .abd. et .agd.; et erit .bd. 3/4 9; et recta .gd. erit 1/4 6. Vnde si mul-
+cum orthogonia sint trigona .abd. et .agd.; et erit .bd. 3/4 9; et recta .gd. erit 1/4 6. Vnde si multiplicauerimus 1/4 6. per .13., hoc est gd. per .ab., et 3/4 9 per 15, hoc est .bd. per ag., habebimus 1/2 227; quibus diuisis per dyametrum .ad., hoc est per 1/4 16, reddunt .14. pro corda .bg.; et quibus diuisis per 1/4 16, scilicet per dyametrum .ad., uenient 14 pro corda .bg.: et hoc est ualde utile in reperiendo corda cuilibet arcui agregato ex duabus arcubus, quorum corde sint note. Fuerunt quidem note corde arcuum .ba. et .ag., scilicet recte .ab. et .ag.; per quarum notitiam inuenimus cordam .bg. arcui .abg., qui fuit agregatus ex arcu .ba. et .ag.; et hoc demonstrauit TAOLOMEVS in compositione tabule arcuum, et cordarum in almagesti per alium modum. Demonstrauit quidem TAOLOMEVS per consimilem figuram, quod omnis quadrilateri qualitercumque cadentis in circulo, si duo dyametri protrahantur in ipso, multiplicatio unius dyametri in alium equatur duabus multiplicationibus oppositorum laterum; quod sic probatur. In circulo quidem .abcd. sit quadrilaterum .abcd.; et in ipso sint dyametri ipsius quadrilateri .ac. et .bd se inuicem secantes super punctum .e. Dico quod multiplicatio .ac. in .bd. equatur duabus multiplicationibus, que fiunt ex ab. in .cd., et ex .ad. in .bc. Anguli quidem .bae. et .ead. aut sunt equales, aut inequales: sint prius equales; et ostendetur, trigonum .aed. simile esse trigono .abc., cum anguli qui sub .adb. et .acb. sint sibi inuicem equales. Sunt enim in eadem sectione reliquus qui sub .aed. reliquo qui sub .abc. similiter est equalis; quare est sicut .ac ad cb., ita ad. ad .de.: erit ergo multiplicatio .ad. in .cb. equalis .ac. in de.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0111
-   :page: 104
+.. picture:: 0110.g1.svg
+   :alt: Geometric diagram on folio 0110 (figure 1)
 
-.. picture:: 0111.g1.png
-   :alt: Archival folio 0111 g1
+.. picture:: 0110.g2.svg
+   :alt: Geometric diagram on folio 0110 (figure 2)
 
 .. picture:: 0111.g1.svg
    :alt: Geometric diagram on folio 0111 (figure 1)
 
-.. picture:: 0111.g2.png
-   :alt: Archival folio 0111 g2
-
 .. picture:: 0111.g2.svg
    :alt: Geometric diagram on folio 0111 (figure 2)
 
-.. picture:: 0111.g3.png
-   :alt: Archival folio 0111 g3
-
 .. picture:: 0111.g3.svg
    :alt: Geometric diagram on folio 0111 (figure 3)
-
-tiplicauerimus 1/4 6. per .13., hoc est gd. per .ab., et 3/4 9 per 15, hoc est .bd. per ag., habebimus 1/2 227; quibus diuisis per dyametrum .ad., hoc est per 1/4 16, reddunt .14. pro corda .bg.; et quibus diuisis per 1/4 16, scilicet per dyametrum .ad., uenient 14 pro corda .bg.: et hoc est ualde utile in reperiendo corda cuilibet arcui agregato ex duabus arcubus, quorum corde sint note. Fuerunt quidem note corde arcuum .ba. et .ag., scilicet recte .ab. et .ag.; per quarum notitiam inuenimus cordam .bg. arcui .abg., qui fuit agregatus ex arcu .ba. et .ag.; et hoc demonstrauit TAOLOMEVS in compositione tabule arcuum, et cordarum in almagesti per alium modum. Demonstrauit quidem TAOLOMEVS per consimilem figuram, quod omnis quadrilateri qualitercumque cadentis in circulo, si duo dyametri protrahantur in ipso, multiplicatio unius dyametri in alium equatur duabus multiplicationibus oppositorum laterum; quod sic probatur. In circulo quidem .abcd. sit quadrilaterum .abcd.; et in ipso sint dyametri ipsius quadrilateri .ac. et .bd se inuicem secantes super punctum .e. Dico quod multiplicatio .ac. in .bd. equatur duabus multiplicationibus, que fiunt ex ab. in .cd., et ex .ad. in .bc. Anguli quidem .bae. et .ead. aut sunt equales, aut inequales: sint prius equales; et ostendetur, trigonum .aed. simile esse trigono .abc., cum anguli qui sub .adb. et .acb. sint sibi inuicem equales. Sunt enim in eadem sectione reliquus qui sub .aed. reliquo qui sub .abc. similiter est equalis; quare est sicut .ac ad cb., ita ad. ad .de.: erit ergo multiplicatio .ad. in .cb. equalis .ac. in de.
 
 Similiter ostendetur, trigonum .aeb. simile esse trigono .adc.; quare erit sicut .ac. ad .cd., ita .ab. ad .be.: multiplicatio ergo .ac. in .eb. est equalis multiplicationj .ab. in cd.; ergo multiplicatio .ad. in .bc. cum .ab. in .cd. equatur multiplicationi .ac. in .bd., ut predixi. Sed sit angulus .bae. maior angulo .ead.; et iaceat angulus .bai. equalis angulo .ead.; comunis accipiatur angulus .iae., erit angulus .bae. equalis angulo .iad.; quare ostendetur, trigonum .iad. simile esse trigono .abc.; et trigonum .aib. simile esse trigono .adc., et prouenient de inceps que diximus superius; et ostendetur, multiplicatio dyametri .ac. in dyametrum .bd. equari duabus multiplicationibus oppositorum laterum. Vnde si una ex ipsis cordis fuerit ignota, per notitiam reliquorum poteris ipsam inuenire. Verbi gratia: sit ignotus unus ex dyametris, reliquus uero cum lateribus quadrilateri sit notus.
 
 Multiplicabo quidem .ab. in .cd.; et addam id quod prouenerit cum facto ex .ad. in .bc.; et summam que prouenerit diuidam per dyametrum notum. Et si fuerit ignotum latus .ab., ex multiplicatione .ac. in .bd. extraham factum ex .ad. in .bc.; residuumque diuidam per .cd., et ueniet .ab.; et sic intelligas in reliquis.
 
-Si in circulo, cuius dyameter sit 8, latus trigoni equilateri cadentis in circulo inuenire desideras, ex quadrato totius dyametri quartam partem remoue, uel quadratum semidyametri triplica, et habebis .48. pro quadrato unius cuiusque laterum trigoni cadentis in ipso circulo: quod si in dimidium sui catheti multiplicaueris, scilicet per .3, uenient tres radices de .48., hoc est una radix de .432. pro embado ipsius trigonj, quod est perticarum .20., et pedum .4., et unciarum 3/4 12. Vnde habetur quod proportio areę unius cuiusque trigonj cadentis in ipso circulo ad quadratum sui dyametri est sicut .20, et pedes .4, et uncie 3/4 12 ad 64.: quare si multiplicauerimus ea per quadratum, cuius uolueris dyametri, et diuiserimus per 64, habebimus aream trigonis (sic) cadentis in ipso circulo. Et quia trigonum cadens in circulo est medietas exagoni cadentis in
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0112
-   :page: 105
-
-.. picture:: 0112.g1.png
-   :alt: Archival folio 0112 g1
+Si in circulo, cuius dyameter sit 8, latus trigoni equilateri cadentis in circulo inuenire desideras, ex quadrato totius dyametri quartam partem remoue, uel quadratum semidyametri triplica, et habebis .48. pro quadrato unius cuiusque laterum trigoni cadentis in ipso circulo: quod si in dimidium sui catheti multiplicaueris, scilicet per .3, uenient tres radices de .48., hoc est una radix de .432. pro embado ipsius trigonj, quod est perticarum .20., et pedum .4., et unciarum 3/4 12. Vnde habetur quod proportio areę unius cuiusque trigonj cadentis in ipso circulo ad quadratum sui dyametri est sicut .20, et pedes .4, et uncie 3/4 12 ad 64.: quare si multiplicauerimus ea per quadratum, cuius uolueris dyametri, et diuiserimus per 64, habebimus aream trigonis (sic) cadentis in ipso circulo. Et quia trigonum cadens in circulo est medietas exagoni cadentis in ipso circulo, erit proportio areę exagoni ad quadratum dyametri sui circulj sicut .41, et pedes 3, et uncie 1/2 7 ad 64.; quibus multiplicatis per quadratum dyametrj cuius uis circulj, si summa diuidatur per 64, ueniet utique embadum exagoni cadentis in ipso circulo. Et si in circulo .abgd. eius dyameter .bd. sit .8.; et uis latus penthagonicum, seu decagonicum cadens in ipso circulo reperire, super dyametrum .b.d. á centro .e. cathetus erigatur .ea.; et diuidatur .ed. in duo equa super punctum .z.; et copuletur recta .az.; et iaceat recta .z. equalis recte .az., et copuletur recta .ai. Dico quidem quod recta .ai. latus est penthagonicum: et recta .ie. latus est decagonicum; quod sic probatur: quia linea .ed. diuisa est in duo equa super .z.; et indirecto ipsius adiuncta est linea .ei., erit multiplicatio .ei. in .id. cum quadrato linee .ez. est equalis quadrato lineę .zi. Sed .zi. recta iacet equalis recte .az.; ergo factum ex .ie. in .di. cum quadrato linee .ez. equatur quadrato linee .az. Sed quadrato linee .az. equantur quadrata linearum .ae. et .ez.; ergo factum ex .ie. in .id. cum quadrato lineę .ze. equatur duobus quadratis linearum .ae. et .ez.: comuniter auferatur quadratum linee .ez., remanebit multiplicatio .ei. in .id. equalis quadrato semidyametri .ae., hoc est quadrato semidyametri .de., cum .de. sit equalis linee .ae.; ergo linea .d.i. diuisa est media, et extrema proportione.
 
 .. picture:: 0112.g1.svg
    :alt: Geometric diagram on folio 0112 (figure 1)
 
-.. picture:: 0112.g2.png
-   :alt: Archival folio 0112 g2
-
 .. picture:: 0112.g2.svg
    :alt: Geometric diagram on folio 0112 (figure 2)
 
-ipso circulo, erit proportio areę exagoni ad quadratum dyametri sui circulj sicut .41, et pedes 3, et uncie 1/2 7 ad 64.; quibus multiplicatis per quadratum dyametrj cuius uis circulj, si summa diuidatur per 64, ueniet utique embadum exagoni cadentis in ipso circulo. Et si in circulo .abgd. eius dyameter .bd. sit .8.; et uis latus penthagonicum, seu decagonicum cadens in ipso circulo reperire, super dyametrum .b.d. á centro .e. cathetus erigatur .ea.; et diuidatur .ed. in duo equa super punctum .z.; et copuletur recta .az.; et iaceat recta .z. equalis recte .az., et copuletur recta .ai. Dico quidem quod recta .ai. latus est penthagonicum: et recta .ie. latus est decagonicum; quod sic probatur: quia linea .ed. diuisa est in duo equa super .z.; et indirecto ipsius adiuncta est linea .ei., erit multiplicatio .ei. in .id. cum quadrato linee .ez. est equalis quadrato lineę .zi. Sed .zi. recta iacet equalis recte .az.; ergo factum ex .ie. in .di. cum quadrato linee .ez. equatur quadrato linee .az. Sed quadrato linee .az. equantur quadrata linearum .ae. et .ez.; ergo factum ex .ie. in .id. cum quadrato lineę .ze. equatur duobus quadratis linearum .ae. et .ez.: comuniter auferatur quadratum linee .ez., remanebit multiplicatio .ei. in .id. equalis quadrato semidyametri .ae., hoc est quadrato semidyametri .de., cum .de. sit equalis linee .ae.; ergo linea .d.i. diuisa est media, et extrema proportione.
-
 Est enim ut .id. ad .de., ita .de. ad .ei.; et est latus exagonicum linea .de.: cum itaque lateri exagonici adiungatur recta, que cum tota diuisa sit secundum mediam, et extremam proportionem in puncto coniunctionis ipsarum, ipsa recta, que coniungitur lateri exagonico, est latus decagonicum, ut EVCLIDES in tertio decimo libro demonstrat. Quare recta .ei. est latus decagonicum. Et quia, ut idem EVCLIDES in eodem libro ostendit, latus penthagonicum posse super latus exagonicum et decagonicum, erit siquidem recta .ai. latus penthagonicum, cum possit equale quadratorum linearum .ae. et .ei., scilicet quadratis lateris exagonici, et decagonici, quod .ai. latus. Monstrabo cum numeris, esse lineam minorem, scilicet radicem abscisionis quartę.
 
-Verbi gratia: dyameter .bd. est .8.; quare utraque rectarum .ae. et .ed. est .4.; quorum dimidium, scilicet .ze., est .2. Vnde si adiunxerimus quadrata linearum .ae. et .ez., habebimus .20. pro quadrato uniuscuiusque linearum .az. .zi.; ergo recta .ei. constat ex radice minus numero: est enim ipsa radix de .20. duobus inde demtis: quam si in se multiplicauerimus, uenient 24., minus IIIIor radicibus de .20.; que IIIIor radices sunt una radix sexdecupli de 20., scilicet de .320.; que si addiderimus cum quadrato linee .ae., scilicet cum .16., habebuntur .40, minus radice de 320. pro quadrato lineę .ai.; quorum radix est linea .ai.: et quia ipsa est radix numeri, minus radice, dicimus, ipsam esse lineam minorem, cum differentia, que est inter quadratum de 40, scilicet inter .1600. et .320. non sit quadratus numerus, cuius recisi radix secundum propinquitatem sic accipitur: radix de 320., que est circa 18, minus nona, extrahitur de .40., remanent 1/9 22., quorum radix, que est .4., et pedes 4, et uncie 3., et puncta .17., secundum maximam propinquitatem est linea .ai., scilicet latus penthagonicum cadens in circulo suprascripto. Ex hoc enim facile possunt haberi omnia latera penthagonica quorumlibet circulorum; quia est sicut 4, et pedes 2., et uncie .3, et puncta 17 ad 8., ita erit latus penthagonicum cuius uis circulj ad suum dyametrum. Vnde si multiplicauerimus dyametrum cuiuslibet circulj per 4, et pedes 2, et uncias 3, et puncta 17,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0113
-   :page: 106
-
-.. picture:: 0113.g1.png
-   :alt: Archival folio 0113 g1
+Verbi gratia: dyameter .bd. est .8.; quare utraque rectarum .ae. et .ed. est .4.; quorum dimidium, scilicet .ze., est .2. Vnde si adiunxerimus quadrata linearum .ae. et .ez., habebimus .20. pro quadrato uniuscuiusque linearum .az. .zi.; ergo recta .ei. constat ex radice minus numero: est enim ipsa radix de .20. duobus inde demtis: quam si in se multiplicauerimus, uenient 24., minus IIIIor radicibus de .20.; que IIIIor radices sunt una radix sexdecupli de 20., scilicet de .320.; que si addiderimus cum quadrato linee .ae., scilicet cum .16., habebuntur .40, minus radice de 320. pro quadrato lineę .ai.; quorum radix est linea .ai.: et quia ipsa est radix numeri, minus radice, dicimus, ipsam esse lineam minorem, cum differentia, que est inter quadratum de 40, scilicet inter .1600. et .320. non sit quadratus numerus, cuius recisi radix secundum propinquitatem sic accipitur: radix de 320., que est circa 18, minus nona, extrahitur de .40., remanent 1/9 22., quorum radix, que est .4., et pedes 4, et uncie 3., et puncta .17., secundum maximam propinquitatem est linea .ai., scilicet latus penthagonicum cadens in circulo suprascripto. Ex hoc enim facile possunt haberi omnia latera penthagonica quorumlibet circulorum; quia est sicut 4, et pedes 2., et uncie .3, et puncta 17 ad 8., ita erit latus penthagonicum cuius uis circulj ad suum dyametrum. Vnde si multiplicauerimus dyametrum cuiuslibet circulj per 4, et pedes 2, et uncias 3, et puncta 17, et diuiserimus per 8., habebimus latus decagonicum ipsius circulj. Si vero cordam anguli penthagonici .be. in penthagono .abcde., circa quod penthagonum sit circulus .abgde. descriptus, inuenire desideras. Dyametrum ipsius circulj .bz. protrahe, que sit .8.; et copulabis .ze., que erit latus decagonicum: et quia angulus .zeb. est in semicirculo .zeb.; ideo est rectus. Quare si ex quadrato dyametri .bz., quod est .64., auferatur quadratum lateris decagonici .ze., quod inuenimus esse superius .24., minus radice de 320.; quorum radix dicitur linea maior, cum sit radix binomij quarti, remanebunt 40, et radix de 320., que est longitudo corde .be. Vnde potest haberi, quod quorumcumque nominum fuerit quadratum penthagonici, eorumdem nominum erit corda anguli penthagonici. Sed latus penthagonicum est radix recisi quarti, scilicet numeri, minus radice; et quadratum cordę est binomium quartum; et quia minus est reciso suo binomio; idcirco radix quarti recisi dicitur linea minor: et radix quarti binomij dicitur maior.
 
 .. picture:: 0113.g1.svg
    :alt: Geometric diagram on folio 0113 (figure 1)
 
-et diuiserimus per 8., habebimus latus decagonicum ipsius circulj. Si vero cordam anguli penthagonici .be. in penthagono .abcde., circa quod penthagonum sit circulus .abgde. descriptus, inuenire desideras. Dyametrum ipsius circulj .bz. protrahe, que sit .8.; et copulabis .ze., que erit latus decagonicum: et quia angulus .zeb. est in semicirculo .zeb.; ideo est rectus. Quare si ex quadrato dyametri .bz., quod est .64., auferatur quadratum lateris decagonici .ze., quod inuenimus esse superius .24., minus radice de 320.; quorum radix dicitur linea maior, cum sit radix binomij quarti, remanebunt 40, et radix de 320., que est longitudo corde .be. Vnde potest haberi, quod quorumcumque nominum fuerit quadratum penthagonici, eorumdem nominum erit corda anguli penthagonici. Sed latus penthagonicum est radix recisi quarti, scilicet numeri, minus radice; et quadratum cordę est binomium quartum; et quia minus est reciso suo binomio; idcirco radix quarti recisi dicitur linea minor: et radix quarti binomij dicitur maior.
-
 Aliter protrahatur dyameter .ati. secans cordam .be. super punctum .t.; et copulabo rectam .ib., et erit trigonum .iba. orthogonium; et est diuisum á catheto .bt. in duo trigona sibi inuicem similia et toti; quare est sicut .ia. ad .ab., ita .ab. ad .at.: quare si diuiserimus quadratum lineę .ab., quod est .40, minus radice de .320., per dyametrum .ai., scilicet per .8., habebuntur .5, minus radice de .5. pro linea .at.: quibus extractis ex tota .ai., remanebunt .3, et radix de .5. pro linea .ti.: unde si multiplicauerimus .ti. in .ta., et quadruplicauerimus illud quod prouenerit, habebuntur similiter .40, et radix de .320 pro quadrato linee .be.: est enim radix de 320. 18 minus 1/9; quibus additis cum .40, faciunt 58, minus nona, pro quadrato linee .be., quorum radix est .7, et pedes .3, et uncie .11, et puncta .14. Per quam etiam cordam poteris habere notitiam similium cordarum cadentium in quolibet circulo, si ipsam per dyametrum ipsius circulj duxeris, et summam diuiseris per .8. Et ut habeamus embadum suprascripti penthagoni, multiplicabimus 3/4 dyametri, scilicet .6 per 5/6 corde .be.; uel 5/6 de .6, que sunt .5., multiplica per totam cordam .be., et uenient circa perticas .38, et denarios 1/2 1. mensurę pro embado penthagoni .abgde.: per quod etiam possumus habere notitiam embadorum omnium penthagonorum cadentium in quibuslibet circulis: si multiplicauerimus perticas 38, et denarios 1/2 1. per quadrata dyametrorum ipsorum circulorum, et diuiserimus per quadratum prepositi circulj, scilicet per 64.; quia et EVCLIDES in principio duodecimi libri ostendit similia rectilinea in circulis ad se inuicem sunt sicuti ad dyametrorum tetragona: permutatim ergo est sicut quadratum dyametri unius circulj ad multilaterum cadens in ipsum, ita quadratum alterius circulj ad simile multilaterum cadens in ipsum: possumus etiam aliter habere notitiam corde .be.; et habebitur ex ea que probantur in quarto decimo libro EVCLIDIS, quod corda anguli penthagonici cum latere penthagonico possunt quincuplum tetragoni semidyametri circulj: quare si acceperimus quincuplum quadrati medietatis dyametri, habebimus .80.; de quibus si extraxerimus quadratum lateris penthagonici, scilicet 40, minus radice de 320, remanebunt 40, et radix de 320. pro quadrato corde .be., ut prediximus: uel si multiplicauerimus dyametrum per 5/64, habebimus .40. pro maiori nomine: et si ex quadrato quadrati dyametri acceperimus 5/64, hoc est de 4096, habebimus 320; quorum radix est minus nomen; et sic poteris facere in alijs circulis.
 
-Embadum quidem trigoni equilateri et equianguli cadentis in circulo, cuius
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0114
-   :page: 107
-
-.. picture:: 0114.g1.png
-   :alt: Archival folio 0114 g1
+Embadum quidem trigoni equilateri et equianguli cadentis in circulo, cuius dyameter est .8.; inuenimus esse superius perticas quadratas .20, et pedes .4., et uncias 3/4 12. Embadum quidem tetragonj est 32, scilicet dimidium de 64., scilicet ex tetragono dyametri. Penthagoni uero 1/24 38. Exagoni quoque .41, et pedes .3, et uncie 1/2 7. Octagoni embadum quidem est perticarum 45, et pedis .1, et uncie 4/9 9, que habentur ex multiplicatione dupli dyametri in medietatem lateris tetragoni, scilicet ex 16 in radice de .8. Embadum quoque decagonj est perticarum 47, et unciarum 1/2 2, que habentur ex multiplicatione quincuplationis quarte partis dyametrj in latus penthagonicum, scilicet ex .10., in perticas .4, et pedes .4., et uncias .3, et puncta .17. Embadum namque dodecagonj est .48 perticarum, que proueniunt ex multiplicatione medietatis dyametrj in medietate omnium laterum exagoni cadentis in ipso circulo. Cvmque omnium harum notitiam habueris: poteris embadum similium figurarum cadentium in alijs circulis de facilj habere: si in memor non fueris ex predictis. Explicatis itaque que ad circulorum demonstrationes pertinent; nunc ad diminutionem camporum, qui in ascensione montium iacent, accedamus.
 
 .. picture:: 0114.g1.svg
    :alt: Geometric diagram on folio 0114 (figure 1)
 
-.. picture:: 0114.g2.png
-   :alt: Archival folio 0114 g2
-
 .. picture:: 0114.g2.svg
    :alt: Geometric diagram on folio 0114 (figure 2)
-
-dyameter est .8.; inuenimus esse superius perticas quadratas .20, et pedes .4., et uncias 3/4 12. Embadum quidem tetragonj est 32, scilicet dimidium de 64., scilicet ex tetragono dyametri. Penthagoni uero 1/24 38. Exagoni quoque .41, et pedes .3, et uncie 1/2 7. Octagoni embadum quidem est perticarum 45, et pedis .1, et uncie 4/9 9, que habentur ex multiplicatione dupli dyametri in medietatem lateris tetragoni, scilicet ex 16 in radice de .8. Embadum quoque decagonj est perticarum 47, et unciarum 1/2 2, que habentur ex multiplicatione quincuplationis quarte partis dyametrj in latus penthagonicum, scilicet ex .10., in perticas .4, et pedes .4., et uncias .3, et puncta .17. Embadum namque dodecagonj est .48 perticarum, que proueniunt ex multiplicatione medietatis dyametrj in medietate omnium laterum exagoni cadentis in ipso circulo. Cvmque omnium harum notitiam habueris: poteris embadum similium figurarum cadentium in alijs circulis de facilj habere: si in memor non fueris ex predictis. Explicatis itaque que ad circulorum demonstrationes pertinent; nunc ad diminutionem camporum, qui in ascensione montium iacent, accedamus.
 
 .. rubric:: *Incipit pars quinta in dimensione camporum qui in montibus iacent.*
 
@@ -3133,58 +2430,28 @@ dyameter est .8.; inuenimus esse superius perticas quadratas .20, et pedes .4., 
 
 Nam ipsum erit embadum quarti campi. Non enim mensurantur montes secundum superficies apparentes in eis; cum domus, et edificia, arbores, nec non et semina non secundum rectum angulum super ipsas superficies eleuentur. Vnde queruntur embada ipsorum planorum, super que apparentes superficies montium iacent: et super que plana predicta omnia secundum rectum angulum eleuantur. Nam qualiter per latera decliuarum superficierum habeas notitiam laterum planarum superficierum existentium sub ipsis, uolo presentialiter demonstrare. Adiaceat quidem linea .ab. pro latere alicuius decliuis superficiei iacentis in monte; et sit linea .bg. latus plani existentis sub latere .ab.; et cadat super .bg. perpendiculariter recta .ag. faciens angulum qui ad .g. rectum: oportet quidem per notitiam apparentis lateris .ab. occultum latus .bg., nec non et notitiam perpendicularis .ag. uerissime reperire. Quod dupliciter fit. Primus enim modus: et quo sapientes agrimensores utuntur: ut in puncto .a. caput metientis perticę ponas, extendens eam uersus .b. super lineam .ab., et caput perticę, quod est super .a. immobiliter tene: aliud uero sursum erige donec ipsa pertica iaceat equidistanter linee .gb.; quod scitur per quoddam instrumentum, quod uocatur archipendulum, ut inferius demonstrabo: et tunc per inferius caput perticę lapillum cadere relinquas super lineam .ab.; et ubi lapillus ceciderit, ibi cum eadem pertica incipias eodem ordine cum pertica mensurare; et sic facies donec expleueris mensurando totam lineam .ab.
 
-Verbi gratia: sit pertica primo posita .ae., que equidistet lateri .gb.; et per .e. punctum cadat lapillus super punctum .c.; super quem punctum ponat iterum caput perticę, tenendo eam cum archipendulo equidistantem cum linea .gb., que sit .cf.; et à puncto .f. cadat lapillus super punctum .h., et à puncto .h. uersus .b.; et ponas iterum perticam equidistantem linee .bg., que sit .hi.; et per .i. cadat lapillus super punctum .b. Nam quotiens pertica sit posita cadens super lineam .ab., totiens pertica
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0115
-   :page: 108
-
-.. picture:: 0115.g1.png
-   :alt: Archival folio 0115 g1
+Verbi gratia: sit pertica primo posita .ae., que equidistet lateri .gb.; et per .e. punctum cadat lapillus super punctum .c.; super quem punctum ponat iterum caput perticę, tenendo eam cum archipendulo equidistantem cum linea .gb., que sit .cf.; et à puncto .f. cadat lapillus super punctum .h., et à puncto .h. uersus .b.; et ponas iterum perticam equidistantem linee .bg., que sit .hi.; et per .i. cadat lapillus super punctum .b. Nam quotiens pertica sit posita cadens super lineam .ab., totiens pertica una erit in latere .gb. Verbi gratia: quia pertica .ae. equidistat lateri .gb., erit angulus .eag. rectus, cum sit rectus angulus, qui ad .g.: et quia .ec. est casus lapillj, si emiserimus lineam per .c. á puncto .e. super lineam .gb., que sit linea .ek., erit recta .ek. cathetus super rectam .gb.: quare recta .ek. equidistans est: et equalis recte .ag.; quare .gk. equalis est longitudini perticę .ae. Similiter si per .h. protraxerimus lineam .f.l., inuenies, eisdem dispositis, lineam .kl. equari pertice .ef. Rursus si per casum lapillj cadentis ab .i. in .b. punctum protraxerimus lineam .ib., erit ipsa equidistans, et equalis linee .hl.; quare et .lb. equalis est .hi., scilicet pertice; ergo quotiens pertica accepta fuit equidistanter lineę .gb. super lineam .ab., totiens unius perticę longitudo erit linea .gb., ut prediximus. Est enim archipendulus instrumentum ligneum habens formam trianguli equicrurij; et ab uno angulorum pendit filum cum plumbo: cumque posueris basem ipsius archipendulj super perticam, et ab angulo superiori plumbum cum filo ceciderit super dimidium basis ipsius: tunc pertica stabit equidistanter illj plano, quod mensurare uolueris; quod potueris ad oculum deprehendere in subiecta figura, in qua ponitur pro pertica linea .po., super quam erectus est archipendulus .abg.; et á puncto .a. cadit filum cum plumbo .ad. per punctum .e., qui est in medio .bg. Et si in antecedente figura apparens latus .ab. recte descenderit, non oportebit ponere perticam cum archipendulo nisi semel; quia cum posueris perticam .ae. equidistantem lateri .gb.; et super casum .ec. erecxeris arundinem equalem lineę .ec., erit triangulus .aec. similis triangulo .abg.; quia cum in equidistantibus .ae. et .bg. recta incidit .ab., erit angulus .aec. equalis angulo .abg: similiter quia in equidistantibus .ag. et .ec. recta incidit .ab., erit angulus .gab. equalis angulo .eca.; quare reliquus qui sub .aec. reliquo qui sub .agb. remanet equalis: quare proportionaliter erit sicut .ac. ad totam .ab., ita pertica .ae. ad totam .gb. Vnde si multiplicauerimus .ab. in .ae., et diuiserimus per .ac., proueniet utique linea .gb.; hoc est si feceris perticam equalem lineę .ac., et cum ipsa mensurabis totam lineam .ab., habebis similiter lineam .gb.; quia quot equales linee .ac. sunt in linea .ab., tot equales pertice .ae. sunt in latere .gb.: similiter quot equales linee .ac. sunt in linea .ab., tot equales linee .ec. sunt in altitudine .ag. Vnde si multiplicauerimus .ab. per .ec., et diuiserimus per .ac., proueniet utique altitudo catheti .ag.: et hec inuestigatio catheti est multum utilis in reperiendis altitudinibus pyramidum.
 
 .. picture:: 0115.g1.svg
    :alt: Geometric diagram on folio 0115 (figure 1)
 
-.. picture:: 0115.g2.png
-   :alt: Archival folio 0115 g2
-
 .. picture:: 0115.g2.svg
    :alt: Geometric diagram on folio 0115 (figure 2)
-
-.. picture:: 0115.g3.png
-   :alt: Archival folio 0115 g3
 
 .. picture:: 0115.g3.svg
    :alt: Geometric diagram on folio 0115 (figure 3)
 
-una erit in latere .gb. Verbi gratia: quia pertica .ae. equidistat lateri .gb., erit angulus .eag. rectus, cum sit rectus angulus, qui ad .g.: et quia .ec. est casus lapillj, si emiserimus lineam per .c. á puncto .e. super lineam .gb., que sit linea .ek., erit recta .ek. cathetus super rectam .gb.: quare recta .ek. equidistans est: et equalis recte .ag.; quare .gk. equalis est longitudini perticę .ae. Similiter si per .h. protraxerimus lineam .f.l., inuenies, eisdem dispositis, lineam .kl. equari pertice .ef. Rursus si per casum lapillj cadentis ab .i. in .b. punctum protraxerimus lineam .ib., erit ipsa equidistans, et equalis linee .hl.; quare et .lb. equalis est .hi., scilicet pertice; ergo quotiens pertica accepta fuit equidistanter lineę .gb. super lineam .ab., totiens unius perticę longitudo erit linea .gb., ut prediximus. Est enim archipendulus instrumentum ligneum habens formam trianguli equicrurij; et ab uno angulorum pendit filum cum plumbo: cumque posueris basem ipsius archipendulj super perticam, et ab angulo superiori plumbum cum filo ceciderit super dimidium basis ipsius: tunc pertica stabit equidistanter illj plano, quod mensurare uolueris; quod potueris ad oculum deprehendere in subiecta figura, in qua ponitur pro pertica linea .po., super quam erectus est archipendulus .abg.; et á puncto .a. cadit filum cum plumbo .ad. per punctum .e., qui est in medio .bg. Et si in antecedente figura apparens latus .ab. recte descenderit, non oportebit ponere perticam cum archipendulo nisi semel; quia cum posueris perticam .ae. equidistantem lateri .gb.; et super casum .ec. erecxeris arundinem equalem lineę .ec., erit triangulus .aec. similis triangulo .abg.; quia cum in equidistantibus .ae. et .bg. recta incidit .ab., erit angulus .aec. equalis angulo .abg: similiter quia in equidistantibus .ag. et .ec. recta incidit .ab., erit angulus .gab. equalis angulo .eca.; quare reliquus qui sub .aec. reliquo qui sub .agb. remanet equalis: quare proportionaliter erit sicut .ac. ad totam .ab., ita pertica .ae. ad totam .gb. Vnde si multiplicauerimus .ab. in .ae., et diuiserimus per .ac., proueniet utique linea .gb.; hoc est si feceris perticam equalem lineę .ac., et cum ipsa mensurabis totam lineam .ab., habebis similiter lineam .gb.; quia quot equales linee .ac. sunt in linea .ab., tot equales pertice .ae. sunt in latere .gb.: similiter quot equales linee .ac. sunt in linea .ab., tot equales linee .ec. sunt in altitudine .ag. Vnde si multiplicauerimus .ab. per .ec., et diuiserimus per .ac., proueniet utique altitudo catheti .ag.: et hec inuestigatio catheti est multum utilis in reperiendis altitudinibus pyramidum.
-
-SAPIENTES uero antiqui ordinabant cum arundinibus triangulum similem in hunc modum. Descripta itaque figura suprascripta .agb., cuius latus .ab. iaceat in apparentia montis, per quod uolebant habere longitudinem plani .bg., nec non et altitudinem .ag.; erigebant itaque super radicem montis arundinem .bc. orthogonaliter cuiuscumque magnitudinis, super quam ponebant aliam arundinem facientem angulum .c. rectum, cuius caput alter iacebat super lineam .ab.; que arundo sit linea .ce.; et sic triangulus .cbe. erat similis triangulo .abg.; quare erat sicut .be. ad .ba., ita .ec. ad .bg.: multiplicabant igitur .ab. per .ce., et diuidebant per .be.; et sic habebant notitiam lateris .bg. Similiter quia erat sicut .be. ad .ba., ita .cb. ad .ag.; multiplicabant .ab. per .bc., et diuidebant per .be.; et sic habebant altitudinem .ag. Et si campus in monte positus habuerit formam superficiei alicuius portionum colupne, ita quod apparens superficies sit gimbosa, ut superficies .abde., cuius latera .ab. et .de. sint arcus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0116
-   :page: 109
-
-.. picture:: 0116.g1.png
-   :alt: Archival folio 0116 g1
+SAPIENTES uero antiqui ordinabant cum arundinibus triangulum similem in hunc modum. Descripta itaque figura suprascripta .agb., cuius latus .ab. iaceat in apparentia montis, per quod uolebant habere longitudinem plani .bg., nec non et altitudinem .ag.; erigebant itaque super radicem montis arundinem .bc. orthogonaliter cuiuscumque magnitudinis, super quam ponebant aliam arundinem facientem angulum .c. rectum, cuius caput alter iacebat super lineam .ab.; que arundo sit linea .ce.; et sic triangulus .cbe. erat similis triangulo .abg.; quare erat sicut .be. ad .ba., ita .ec. ad .bg.: multiplicabant igitur .ab. per .ce., et diuidebant per .be.; et sic habebant notitiam lateris .bg. Similiter quia erat sicut .be. ad .ba., ita .cb. ad .ag.; multiplicabant .ab. per .bc., et diuidebant per .be.; et sic habebant altitudinem .ag. Et si campus in monte positus habuerit formam superficiei alicuius portionum colupne, ita quod apparens superficies sit gimbosa, ut superficies .abde., cuius latera .ab. et .de. sint arcus circulj; reliqua uero latera .ad. et .be. sint recta; et sit latus .be. in uertice montis; latus quoque .ad. sit inuersus radicem. Intelligam primum latera plani existentis sub ipsa superficie .agdz. et .gz., nec non et altitudines .bg. et .ez. cadentes orthogonaliter super planum .adzg., et in puncta .g.z.; quare anguli .agb. et .dze. sunt recti: mensurabo siquidem super arcus .ba. et .ed. cum pertica et archipendulo, prohiciendo lapillos super ipsos arcus, incipiendo á punctis .be., que sunt in eminentia campi, et descendendo usque ad puncta .ad.; et sic habebo quantitates .ag. et dz.: et quia latus .ad. est rectus, nec non et in plano superficiei .gadz., mensurabo ipsum sicuti mensurantur latera planorum.
 
 .. picture:: 0116.g1.svg
    :alt: Geometric diagram on folio 0116 (figure 1)
 
-.. picture:: 0116.g2.png
-   :alt: Archival folio 0116 g2
-
 .. picture:: 0116.g2.svg
    :alt: Geometric diagram on folio 0116 (figure 2)
 
-circulj; reliqua uero latera .ad. et .be. sint recta; et sit latus .be. in uertice montis; latus quoque .ad. sit inuersus radicem. Intelligam primum latera plani existentis sub ipsa superficie .agdz. et .gz., nec non et altitudines .bg. et .ez. cadentes orthogonaliter super planum .adzg., et in puncta .g.z.; quare anguli .agb. et .dze. sunt recti: mensurabo siquidem super arcus .ba. et .ed. cum pertica et archipendulo, prohiciendo lapillos super ipsos arcus, incipiendo á punctis .be., que sunt in eminentia campi, et descendendo usque ad puncta .ad.; et sic habebo quantitates .ag. et dz.: et quia latus .ad. est rectus, nec non et in plano superficiei .gadz., mensurabo ipsum sicuti mensurantur latera planorum.
-
 Deinde mensurabo latus latus (sic) .be. si fuerit equidistans et equale lateri .gz.; quod cognoscitur si catheti .bg. et .ez. fuerint equales; et sic habebo notitiam lateris .gz. Nam qualiter cognoscatur utrum catheti .bg. et .ez. sibi inuicem sint equales uel non, in subscripta figura demonstrabitur: uel poterit ad oculum deprehendi, si puncta .b.e. fuerint in eodem plano: si autem aliquis eorum fuerit altior, erit linea .be. in puncto .e. ascendens, uel descendens. Esto .e. punctus altior puncto .b.; quare super latus .eb. mensurabo cum pertica et archipendulo ordine suprascripto; et sic habebo notitiam lateris .zg.: et si planum .adzg. fuerit orthogonium, multiplicabo .ga. in .ad., et habebo aream quadrilateri .az., quod erit area apparentis gibosę superficiei: et si planum .az. orthogonium non fuerit: studebo inuenire dyametrum .gd., cuius notitiam habebo, si super arcum .bd. mensurabo cum pertica et archipendulo: deinde aream trigonorum .gad. et .dzg. in unum coniungam, et habebo quesitum.
 
-Et si gibositas campi fuerit declinans ad utramque partem, ut arcus .cfh., cuius altior pars sit punctus .f. Intelligam rursus latus plani .ca. orthogonaliter coniungi cum altitudine .af.: et si arcus .fc. equalis fuerit arcui .fh., duplum linee .ca. erit corda arcus .cfh., scilicet longitudo lateris totius plani cadentis sub arcu .cfh., dum tamen arcus .cfh. non sit maior semicirculo: quia si esset maiur semicirculo, tunc dyameter circulj esset longitudo superficiei apparentis. Sed sit arcus .fh. minor arcu .fc.; et intelligam lineam .hi. coniungi orthogonaliter cum linea .fi.; et intelligam, lineam .cak. equidistantem esse linee .ih., et equalem .ak. linee .ih.: quare si protrahatur .hk., erit equalis et equidistans lineę .ia. et .hk.; quare angulus qui ad .k. est rectus; quare tota linea .ck. erit latus plani cadentis sub arcu .cfh.; et .hk. est altitudo, que est ab .a. in .i.: his itaque intellectis mensurabo cum pertica et archipendulo .abf. in .c., et ab .f. in .h., et habebo longitudinem lateris .ck.: uel aliter erigam arundinem super punctum .c. orthogonaliter, que sit .cb.; et aptabo cum ipsa aliam arundinem tantę magnitudinis, que cum fecerit in .b. punctum angulum rectum, aliud latus tangat arcum .fc.; que arundo sit linea .bg. Inuestigabo igitur quam subtilius potero longitudines arundinum .cb. et .bg., et coniungam quadrata earum: et coniuncto radicem inueniam, que erit longitudo cordę .cg.; quam diuida (sic) in duo equa super punctum .d.; et á puncto .d. intelligam, cathetum .de. eleuatum esse super cordam .cg.: quare .e. punctus diuidet arcum .cg. in duo media. Et quia ut in undecimo habetur libro, esse omnem triangulum in superficie una; si rectam .de. protraham á parte .e. per superficiem .bcg., cadet super unum ex lateribus .cb. et .bg., uel in angulum .b. contenptum ab ipsis. Quando .cb. et .bg. fuerint equales, tunc cadet
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0117
-   :page: 110
-
-super punctum .b.. et si una ipsarum fuerit maior, tunc cadet super maiorem ipsarum. Esto siquidem maior .cb. quam .bg.; et protrahatur in intellectu linea .de. donec concurrat cum linea .cb. in puncto .l.; erunt siquidem trigona .cbg. et .edl. orthogonia et similia, cum habeant angulum .lcd. comunem: quare erit sicut .bc. ad .bg., ita .cd. ad .dl.: quare multiplicabo .bg. per .cd., et diuidam per .bc., et habebo notam .dl. Item est sicut .bc. ad .cg., ita .cd. ad .cl.: quare multiplicabo .cg. per .cd., et diuidam per .bc., et habebo quantitatem lineę .cl.; quam accipiam subtiliter, et ibo; et accipiam arundinem rectam, que cadat ab .l. in .e., cuius longitudinem tollam ex inuenta .ld., et remanebit sagitta .ed. nota: quare si multiplicauero .cd. in .dg., et diuidam per .de.; et quod prouenerit addam cum .ed., habebo dyametrum circulj, cuius est arcus .cfh.: cumque per inuentum dyametrum cordam dupli arcus .gf. inueneris per ea que in tabulis diximus; et ipsius cordę dimidium acceperis, habebis sane notitiam lineę .gam.: cui si addideris longitudinem arundinis .bg., habebis notitiam totius lineę .bm., hoc est lineę .ce. Similiter si per eundem dyametrum inueneris cordam duplj arcus .fh., dimidium eius erit linea .hi., que est equalis lineę .ak.; et sic habebis notitiam totius rectę .ck., scilicet longitudinem plani existentis sub gibosa superficie. Cumque latera planorum, super que apparentes superficies montium eleuantur, inuenire sciueris, poteris eorum embada per ipsa latera subtiliter inuenire: cum ipsa plana sunt ex tribus lateribus, uel ex IIIIor, uel ex pluribus: uel rotunda: uel ex aliqua parte circulj: uel quod etiam habeat formam obliquam deuiantiam a uera rotunditate. Cumque formam ipsius plani habueris per ea que in hac tertia distinctione dicta sunt, embadum ipsius inuenire poteris: quare huic distinctioni finem imponens, ad quartam distinctionem accedamus, in qua docebimus diuidere campos cuiuscumque sint formę.
+Et si gibositas campi fuerit declinans ad utramque partem, ut arcus .cfh., cuius altior pars sit punctus .f. Intelligam rursus latus plani .ca. orthogonaliter coniungi cum altitudine .af.: et si arcus .fc. equalis fuerit arcui .fh., duplum linee .ca. erit corda arcus .cfh., scilicet longitudo lateris totius plani cadentis sub arcu .cfh., dum tamen arcus .cfh. non sit maior semicirculo: quia si esset maiur semicirculo, tunc dyameter circulj esset longitudo superficiei apparentis. Sed sit arcus .fh. minor arcu .fc.; et intelligam lineam .hi. coniungi orthogonaliter cum linea .fi.; et intelligam, lineam .cak. equidistantem esse linee .ih., et equalem .ak. linee .ih.: quare si protrahatur .hk., erit equalis et equidistans lineę .ia. et .hk.; quare angulus qui ad .k. est rectus; quare tota linea .ck. erit latus plani cadentis sub arcu .cfh.; et .hk. est altitudo, que est ab .a. in .i.: his itaque intellectis mensurabo cum pertica et archipendulo .abf. in .c., et ab .f. in .h., et habebo longitudinem lateris .ck.: uel aliter erigam arundinem super punctum .c. orthogonaliter, que sit .cb.; et aptabo cum ipsa aliam arundinem tantę magnitudinis, que cum fecerit in .b. punctum angulum rectum, aliud latus tangat arcum .fc.; que arundo sit linea .bg. Inuestigabo igitur quam subtilius potero longitudines arundinum .cb. et .bg., et coniungam quadrata earum: et coniuncto radicem inueniam, que erit longitudo cordę .cg.; quam diuida (sic) in duo equa super punctum .d.; et á puncto .d. intelligam, cathetum .de. eleuatum esse super cordam .cg.: quare .e. punctus diuidet arcum .cg. in duo media. Et quia ut in undecimo habetur libro, esse omnem triangulum in superficie una; si rectam .de. protraham á parte .e. per superficiem .bcg., cadet super unum ex lateribus .cb. et .bg., uel in angulum .b. contenptum ab ipsis. Quando .cb. et .bg. fuerint equales, tunc cadet super punctum .b.. et si una ipsarum fuerit maior, tunc cadet super maiorem ipsarum. Esto siquidem maior .cb. quam .bg.; et protrahatur in intellectu linea .de. donec concurrat cum linea .cb. in puncto .l.; erunt siquidem trigona .cbg. et .edl. orthogonia et similia, cum habeant angulum .lcd. comunem: quare erit sicut .bc. ad .bg., ita .cd. ad .dl.: quare multiplicabo .bg. per .cd., et diuidam per .bc., et habebo notam .dl. Item est sicut .bc. ad .cg., ita .cd. ad .cl.: quare multiplicabo .cg. per .cd., et diuidam per .bc., et habebo quantitatem lineę .cl.; quam accipiam subtiliter, et ibo; et accipiam arundinem rectam, que cadat ab .l. in .e., cuius longitudinem tollam ex inuenta .ld., et remanebit sagitta .ed. nota: quare si multiplicauero .cd. in .dg., et diuidam per .de.; et quod prouenerit addam cum .ed., habebo dyametrum circulj, cuius est arcus .cfh.: cumque per inuentum dyametrum cordam dupli arcus .gf. inueneris per ea que in tabulis diximus; et ipsius cordę dimidium acceperis, habebis sane notitiam lineę .gam.: cui si addideris longitudinem arundinis .bg., habebis notitiam totius lineę .bm., hoc est lineę .ce. Similiter si per eundem dyametrum inueneris cordam duplj arcus .fh., dimidium eius erit linea .hi., que est equalis lineę .ak.; et sic habebis notitiam totius rectę .ck., scilicet longitudinem plani existentis sub gibosa superficie. Cumque latera planorum, super que apparentes superficies montium eleuantur, inuenire sciueris, poteris eorum embada per ipsa latera subtiliter inuenire: cum ipsa plana sunt ex tribus lateribus, uel ex IIIIor, uel ex pluribus: uel rotunda: uel ex aliqua parte circulj: uel quod etiam habeat formam obliquam deuiantiam a uera rotunditate. Cumque formam ipsius plani habueris per ea que in hac tertia distinctione dicta sunt, embadum ipsius inuenire poteris: quare huic distinctioni finem imponens, ad quartam distinctionem accedamus, in qua docebimus diuidere campos cuiuscumque sint formę.
 
 .. qed::
 

@@ -19,6 +19,7 @@ Submodules
    :maxdepth: 1
 
    /modules/api/src/geometor/fibonacci/__main__/index
+   /modules/api/src/geometor/fibonacci/assemble/index
    /modules/api/src/geometor/fibonacci/divisions/index
    /modules/api/src/geometor/fibonacci/mensuration/index
    /modules/api/src/geometor/fibonacci/polyhedra_golden/index
@@ -38,6 +39,6 @@ Package Contents
 ----------------
 
 .. py:data:: __version__
-   :value: '0.1.5'
+   :value: '0.2.0'
 
 

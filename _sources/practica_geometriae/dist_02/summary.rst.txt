@@ -1,8 +1,12 @@
 :type: summary
 :title: SUMMARY — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS
 :layout: book
+:canonical_id: Distinctio II (Summary)
+:breadcrumb_title: Summary
 :order: 2
 :folio: boncompagni_1862_vol2_practica_geometriae:0025
+:folios: pg:0025, pg:0026, pg:0027, pg:0028, pg:0029, pg:0030, pg:0031, pg:0032, pg:0033, pg:0034, pg:0035, pg:0036, pg:0037
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Mathematical decomposition of Hindu-Arabic square-root extraction, rational convergents, and agrarian root calculations.
 
 .. _dist-02-summary:

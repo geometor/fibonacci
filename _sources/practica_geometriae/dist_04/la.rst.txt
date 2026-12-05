@@ -1,8 +1,13 @@
 :type: la
 :title: DISTINCTIO IV — DE DIVISIONE CAMPORUM INTER CONSORTES
 :layout: book
+:canonical_id: Distinctio IV
+:breadcrumb_title: Distinctio IV
 :order: 4
+:language: la
 :folio: boncompagni_1862_vol2_practica_geometriae:0117
+:folios: pg:0117, pg:0118, pg:0119, pg:0120, pg:0121, pg:0122, pg:0123, pg:0124, pg:0125, pg:0126, pg:0127, pg:0128, pg:0129, pg:0130, pg:0131, pg:0132, pg:0133, pg:0134, pg:0135, pg:0136, pg:0137, pg:0138, pg:0139, pg:0140, pg:0141, pg:0142, pg:0143, pg:0144, pg:0145, pg:0146, pg:0147, pg:0148, pg:0149, pg:0150, pg:0151, pg:0152, pg:0153, pg:0154, pg:0155
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Liber Divisionum Euclidis Latinitate donatus et ampliatus: trigoni, quadrilatera, trapezia et circuli.
 
 .. _dist-04-la:
@@ -29,12 +34,6 @@ De Divisione Trigonorum ab Angulo vel a Puncto Dato in Latere
    :alt: Divisio Trigoni ABG in Duo Equalia a Puncto D in Latere
    :caption: Trigonus < A B G > (13, 14, 15) divisus a puncto D (BD = 5, DG = 9) per punctum medium E et equidistantem [ E Z ] ad [ A D ], efficiens lineam divisionis / D Z / (GZ = 11 2/3).
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0117
-   :page: 110
-
-.. picture:: 0117.g1.png
-   :alt: Archival folio 0117 g1
-
 .. picture:: 0117.g1.svg
    :alt: Geometric diagram on folio 0117 (figure 1)
 
@@ -50,23 +49,11 @@ sunt enim trigona .abd. et .adg. sibi inuicem equalia, cum sint super equales ba
 quare est sicut .bd. ad .dg., ita trigonum .abd. ad trigonum .adg.: est enim basis .bd. equalis basi .dg.; quare trigona .abd. et .adg. sibi inuicem sunt equalia, ut prediximus; 
 uel si protraxerimus cathetum ab .a. super lineam .bg., erunt utique cathetus ipse utriusque trigoni .abd. et .adg., equabitur multiplicationi dimidij eiusdem catheti in basem .bg.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0118
-   :page: 111
-
-.. picture:: 0118.g1.png
-   :alt: Archival folio 0118 g1
-
 .. picture:: 0118.g1.svg
    :alt: Geometric diagram on folio 0118 (figure 1)
 
-.. picture:: 0118.g2.png
-   :alt: Archival folio 0118 g2
-
 .. picture:: 0118.g2.svg
    :alt: Geometric diagram on folio 0118 (figure 2)
-
-.. picture:: 0118.g3.png
-   :alt: Archival folio 0118 g3
 
 .. picture:: 0118.g3.svg
    :alt: Geometric diagram on folio 0118 (figure 3)
@@ -110,12 +97,6 @@ Preparatoria de Concursu Mediarum et Divisio Inter Tres Consortes
    :alt: Concursus Trium Linearum Mediarum in Puncto D et Divisio Inter Tres Consortes
    :caption: Trigonus < A B G > divisus per lineas / A D /, / B D /, / G D / concurrentes in puncto D in tres trigonos equales < D A B >, < D B G > et < D G A >.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0119
-   :page: 112
-
-.. picture:: 0119.g1.png
-   :alt: Archival folio 0119 g1
-
 .. picture:: 0119.g1.svg
    :alt: Geometric diagram on folio 0119 (figure 1)
 
@@ -143,24 +124,7 @@ Vnde si multiplicauerimus .ag. per dimidium .gb., scilicet .15. per .7., et summ
 ita quod quelibet portio, que est inter angulum et sectionem sui residui est dupla: et si a reliquo angulo super reliquum latus per punctum sectionis recta trahatur: 
 diuidet utique ipsum latus in duo equa. In trigono quidem .abg. ab angulis .abg. et .bag. super dimidium laterum .ag. et .bg. recte protrahantur .ae. et .bz. se inuicem secantes super punctum .d. 
 Dico quod proportio .ad. ad .de. est sicut proportio .bd. ad .dz.; et quelibet ipsarum sui residui est dupla; quod sic probatur: 
-a puncto quidem .a. equidistantem recte .bg. ducam rectam .ai.; et protraham rectam .bz. donec concurrat cum .ai. in puncto .i.,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0120
-   :page: 113
-
-.. picture:: 0120.g1.png
-   :alt: Archival folio 0120 g1
-
-.. picture:: 0120.g1.svg
-   :alt: Geometric diagram on folio 0120 (figure 1)
-
-.. picture:: 0120.g2.png
-   :alt: Archival folio 0120 g2
-
-.. picture:: 0120.g2.svg
-   :alt: Geometric diagram on folio 0120 (figure 2)
-
-et erunt trigona .azi. et .gzb. sibi inuicem similia; quare est sicut recta .az. ad .zg., ita .iz. ad .zb., et .ia. ad .bg. equalis est enim .az. ex .zg.; 
+a puncto quidem .a. equidistantem recte .bg. ducam rectam .ai.; et protraham rectam .bz. donec concurrat cum .ai. in puncto .i., et erunt trigona .azi. et .gzb. sibi inuicem similia; quare est sicut recta .az. ad .zg., ita .iz. ad .zb., et .ia. ad .bg. equalis est enim .az. ex .zg.; 
 equales ergo erunt .zi. ex .zb., et .ia. ex .bg. Rursus quia similia sunt trigona .adi. et .bde., est sicut .ia. ad .be., ita .ad. ad .de., et .id. ad .db. 
 Sed .ia. recte equalis est recta .bg.; quare est sicut .bg. ad .be., ita recta .ad. ad .de., et .id. ad .db.: dupla est enim .bg. ex .be.; 
 quare dupla est .ad. ex .de., et .id. ex .db.: et quoniam equalis est .iz. ex .zb., comuniter si adiungatur recta .zd., erit tota recta .id. equalis duabus .bz. et .zd. 
@@ -172,6 +136,12 @@ quare recta .ak. est dupla recte .ge., cui etiam dupla est recta .bg., cum equal
 quare equalis est recta .ak. recte .bg. Rursus quia similia sunt trigona .atk. et .btg., est sicut .ak. ad .bg., ita .at. ad .tb.; 
 est enim .ak. equalis recte .bg., et .at. quidem equalis est recte .tb.: diuisum est ergo latus .ab. in duo equa a linea .gt.; quod oportebat ostendere.
 
+.. picture:: 0120.g1.svg
+   :alt: Geometric diagram on folio 0120 (figure 1)
+
+.. picture:: 0120.g2.svg
+   :alt: Geometric diagram on folio 0120 (figure 2)
+
 **ET** quia in trigono .abg. ab angulis .abg. et .agb. due recte concurrunt super dimidium laterum subtendentium ipsos, que sunt recte .bz. et .gt. se inuicem secantes super punctum .d., 
 erit proportio sectionum ipsarum, una uidelicet est sicut .bd. ad .dz., ita .gd. ad .dt. Dico Rursus quod si a reliquo angulo super dimidium lateris subtendentis ipsum recta trahatur, 
 transibit per punctum sectionum reliquarum duarum linearum a reliquis angulis descendentium super dimidium reliquarum basium. Verbi gratia: describatur rursus trigonum .abg.; 
@@ -179,18 +149,7 @@ et super dimidium basium ipsius signentur puncta .t.ez.; et copulentur recte .ae
 Dico siquidem si a puncto .g. in punctum .t. recta trahatur, per punctum .d. transibit: quod si ita non est, transibit recta ex .g. in .t. super lineam .bz. inter puncta .bd., 
 uel inter puncta .dz.: transeat primum super rectam .bd. per punctum .f.; et quoniam due recte .bz. et .gt. ab angulis .abg. et .bga. 
 descendunt super dimidium laterum .ab. et .ag. sese inuicem secantes super punctum .f., erit .bf. dupla ex .fz.: sed .ad. ex .dz. est dupla; 
-ergo est sicut .bf. ad .fz., ita .bd. ad .dz.: permutatim ergo est sicut .bf. minor ad .bd. maiorem, ita .bd. maior ad .dz. minorem;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0121
-   :page: 114
-
-.. picture:: 0121.g1.png
-   :alt: Archival folio 0121 g1
-
-.. picture:: 0121.g1.svg
-   :alt: Geometric diagram on folio 0121 (figure 1)
-
-quod est inconueniens; non enim recta protracta ex .g. in .t. transiet per .bz. inter puncta .bd. Similiter ostendetur, ipsam transire non posse inter puncta .dz.; per punctum enim .d. transiet ut dictum est. 
+ergo est sicut .bf. ad .fz., ita .bd. ad .dz.: permutatim ergo est sicut .bf. minor ad .bd. maiorem, ita .bd. maior ad .dz. minorem; quod est inconueniens; non enim recta protracta ex .g. in .t. transiet per .bz. inter puncta .bd. Similiter ostendetur, ipsam transire non posse inter puncta .dz.; per punctum enim .d. transiet ut dictum est. 
 Ex hoc ergo manifestum est, quod infra trigona non est punctus preter unum, per quem ab angulis transeant recte diuidentes latera trigonj in duo equa. 
 Quare si per punctum ipsum rectam transire uolumus, que diuidat triangulum in duas equas partes, erit utique unaqueque ex descendentibus rectis ab angulis super dimidium laterum ipsius, 
 per quam trianguli in equas portiones diuidentur. Verbi gratia: in trigono suprascripto .abg. datus sit punctus .d., per quem transeant protracte ab angulis recte .ae. et .bz. et .gt. 
@@ -210,18 +169,13 @@ cadet utique inter .dg. super rectam .de. cum punctus .f. sit infra triangulum .
 Ergo circa angulum .e. sunt due sectiones maiores, que sunt .ke. et .ec. Rursus si ab angulo .dez. protraxerimus per .f. punctum, rectam cadentem super latus .zd., nimirum inter .db. cadet, 
 cum punctus .f. sit infra triangulum .deb.: cadat ergo recta ducta ab .e. per .f. super punctum .h.; quare .zh. erit plus, et .hd. erit minus medietate lateris .zd.: 
 quare et circa angulum .edz. sunt due sectiones minores medietate laterum, que sunt .cd. et .dh.; et angulus quidem .dze. remanet contentus ab inequalibus sectionibus, 
-scilicet ab una maiore, et ab altera minori medietate suorum laterum; quarum maior est sectio .hz., minor est sectio .zk. Similiter si datus
+scilicet ab una maiore, et ab altera minori medietate suorum laterum; quarum maior est sectio .hz., minor est sectio .zk. Similiter si datus punctus .f. fuerit infra quodlibet ex quinque trigonis residuis, inuenies hec eadem euenire.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0122
-   :page: 115
-
-.. picture:: 0122.g1.png
-   :alt: Archival folio 0122 g1
+.. picture:: 0121.g1.svg
+   :alt: Geometric diagram on folio 0121 (figure 1)
 
 .. picture:: 0122.g1.svg
    :alt: Geometric diagram on folio 0122 (figure 1)
-
-punctus .f. fuerit infra quodlibet ex quinque trigonis residuis, inuenies hec eadem euenire.
 
 **ET** si fuerit punctus aliquis datus infra trigonum, qui non sit in lineis descendentibus 
 ab angulis super dimidium laterum ipsius; et uolueris ipsum diuidere in duo equa cum linea transeunte per ipsum punctum; studebis per ea que dicta sunt inuenire angulum contentum ab inequalibus sectionibus; 
@@ -244,18 +198,7 @@ et quia in trigono .acg. protracta est linea .le. equidistans linee .cg., erunt 
 de quibus si auferatur .ld., scilicet 3/16, remanebunt 9/16 6: in quem numerum si diuiserimus factum ex .ag. in dimidium .bg., scilicet .105., uenient 16 pro linea .gz. 
 Item quia est sicut .al. ad .ac., ita .ae. ad .ag.; erit ergo .ae. 1/4 11, remanebunt pro .eg. 3/4 3, scilicet quarta pars linee .ga.: in quibus si multiplicauerimus lineam .gz., uenient 60: 
 diuidenda est ergo linea .gz., scilicet .16. in duas partes; quarum una multiplicata per aliam faciet 60. Et ut hoc fiat, extrahe 60. 
-ex quadrato medietatis linee .gz., remanebunt 4; quorum radix, scilicet 2, addenda est super medietatem linee
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0123
-   :page: 116
-
-.. picture:: 0123.g1.png
-   :alt: Archival folio 0123 g1
-
-.. picture:: 0123.g1.svg
-   :alt: Geometric diagram on folio 0123 (figure 1)
-
-.gz.; et sic habebuntur .10. pro linea .gi., remanebunt pro linea .iz. 6.: deinde si per .gi. diuiserimus .105., uenient predicta 1/2 10 pro linea .gt. 
+ex quadrato medietatis linee .gz., remanebunt 4; quorum radix, scilicet 2, addenda est super medietatem linee .gz.; et sic habebuntur .10. pro linea .gi., remanebunt pro linea .iz. 6.: deinde si per .gi. diuiserimus .105., uenient predicta 1/2 10 pro linea .gt. 
 Demonstrabo aliter lineam .gt. esse 1/2 10: protraham a puncto .i. cathetum .imn. super lineam .gb.; et erit linea .in. equidistans linee .ac.; 
 quare erit sicut .gi. ad .ga., hoc est sicut 10. ad .15., ita .in. ad .ac.; quare .in. erit .8.; et quia paralilogramum est .mk. quadrilaterum, erit linea .mn. equalis linee .dk.; 
 quare .mn. est .3., remanet .im. 5. Rursus quia recta .in. equidistans est recte .ac., erit sicut .gi. ad .ga., ita .gn. ad .gc.; quare .gn. est .6.; 
@@ -273,6 +216,9 @@ Et notandum, quod semper per subtendentem angulum contentum ab inequalibus secti
 subtendenti angulo contento a maioribus sectionibus, que etiam diuidet triangulum in duo equa; et nunquam transibit recta per datum punctum, qui diuidat triangulum in duas equas partes, 
 que subtendat angulum contentum a minoribus sectionibus.
 
+.. picture:: 0123.g1.svg
+   :alt: Geometric diagram on folio 0123 (figure 1)
+
 Diuisum est ergo trigonum .abg. in duas equas partes a linea .it. transeunte per punctum datum .t., 
 et est una ipsarum portionum quadrilaterum .abti.; et alia est trigonum .itg.; quod oportebat facere.
 
@@ -280,24 +226,7 @@ et est una ipsarum portionum quadrilaterum .abti.; et alia est trigonum .itg.; q
 
 **SI** trigonum .abg. per lineam egredientem a puncto dato .d. extra ipsum in duas equas partes diuidere uis, lineam .ad. secans latus .bg. super .e. protrahe; 
 siquidem si recta .be. equalis est recte .eg., factum utique erit propositum; quia .abe. et .aeg. super equas bases sunt, et sub eadem altitudine; unde trigonum .abe. trigono .aeg. iacet equale. 
-Sed non sit .be. equalis recte .eg., erit utique una earum maior; sitque recta .be. maior; a puncto quidem .d. recta protrahatur .zd. equidistans recte .be.; et
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0124
-   :page: 117
-
-.. picture:: 0124.g1.png
-   :alt: Archival folio 0124 g1
-
-.. picture:: 0124.g1.svg
-   :alt: Geometric diagram on folio 0124 (figure 1)
-
-.. picture:: 0124.g2.png
-   :alt: Archival folio 0124 g2
-
-.. picture:: 0124.g2.svg
-   :alt: Geometric diagram on folio 0124 (figure 2)
-
-perducatur recta .ab. in .z.. Et quia recta .be. maior est medietate lateris .bg., rectiangula superficies .ab. in .be. est plus medietate rectiangule superficiei .ab. in .bg.; 
+Sed non sit .be. equalis recte .eg., erit utique una earum maior; sitque recta .be. maior; a puncto quidem .d. recta protrahatur .zd. equidistans recte .be.; et perducatur recta .ab. in .z.. Et quia recta .be. maior est medietate lateris .bg., rectiangula superficies .ab. in .be. est plus medietate rectiangule superficiei .ab. in .bg.; 
 multo plus superficies .ab. in .zd. est plus medietate superficiei .ab. in .bg., cum maior sit .zd. quam .be. Adiaceat siquidem superficies .ib. in .zd. 
 equalis dimidio superficiei, que fit ex .ab. in .bg.; et quoniam maior est superficies .ab. in .be. superficiei .ib. in .zd.; erit proportio .zd. ad .be. minor proportione .ba. ad .bi. 
 Sed proportio .zd. ad .be. equalis est proportioni .za. ad .ab. Disiunctim quidem erit proportio .zb. ad .ba. minor proportione .ai. ad .ib.; 
@@ -314,6 +243,12 @@ que multiplicatio est 11/64 19, erunt 41/64 31.; quorum radix, que est 5/8 5, es
 et quia est sicut .zt. ad .bt., ita .zd. ad .bk.; multiplicabo .zd. in .bt., scilicet 2/5 10, per 10., erunt .104.; 
 que diuidam per 3/7 11., hoc est per lineam .zt., et uenient 1/10 9 pro linea .bk.; uel 91, que sunt medietas superficiei .ab. in .bg.; diuidam per .bt., hoc est per .10., 
 exibunt similiter 1/10 9 pro linea .bk.; et sic erit trigonum .btk. dimidium trigoni .abg., ut oportet.
+
+.. picture:: 0124.g1.svg
+   :alt: Geometric diagram on folio 0124 (figure 1)
+
+.. picture:: 0124.g2.svg
+   :alt: Geometric diagram on folio 0124 (figure 2)
 
 Et si unum ex lateribus trigoni extra trigonum protractum fuerit; 
 et in ipso protractu punctus ille ceciderit, a quo recta egredi oporteat, que diuidat triangulum in duo equa; ut si in trigono .abg. extra trigonum educatur latus .ab. super punctum .z.; 
@@ -338,12 +273,6 @@ Divisio Trigoni per Lineam Equidistantem Basi
 .. picture:: /_static/figures/division_parallel_base.svg
    :alt: Divisio Trigoni ABG per Lineam EZ Equidistantem Basi BG
    :caption: Trigonus < A B G > (10, 14, 12) divisus per lineam / E Z / equidistantem basi [ B G ] mediante semicirculo ( O1 B ) et catheto mediae proportionalis / A K /.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0125
-   :page: 118
-
-.. picture:: 0125.g1.png
-   :alt: Archival folio 0125 g1
 
 .. picture:: 0125.g1.svg
    :alt: Geometric diagram on folio 0125 (figure 1)
@@ -373,26 +302,15 @@ et punctus datus cadat infra lineas continentes angulum exteriorem, qui est equa
 Vt si trigoni .abg. duo latera .ab. et .bg. producantur in punctis .de.; et infra angulum .ebd. datus sit punctus .i. 
 a quo egrediatur recta diuidens triangulum .abg. in duo equa, copulabo primum .ib., et ducam lineam .ib. in puncto .z. cadens super lineam .ag. 
 Si ergo .az. equalis est .zg., diuisum est trigonum .abg. in duo equa, a linea .iz. Sed si inequales sunt, erit maior una earum, que sit .az.; 
-educam siquidem .za. extra trigonum .abg. super punctum .t.; et a puncto .i. ducam lineam .it. equidistantem linee
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0126
-   :page: 119
-
-.. picture:: 0126.g1.png
-   :alt: Archival folio 0126 g1
+educam siquidem .za. extra trigonum .abg. super punctum .t.; et a puncto .i. ducam lineam .it. equidistantem linee .ba.; et quia maior est .za. medietate lateris .ag., erit maior superficies .ab. in .az. medietate superficiei .ba. in .ag. Vnde adiaceat .lt. in .ak. equalis medietati superficiei .ba. in .ag.; 
+et accipiatur superficies .al. in .kl. equalis superficiei .ta. in .ak., et copuletur recta .li.; et ostendetur per ea, que supra dicta sunt, trigonum .abg. diuisum esse in duo equa a linea .il.; 
+et una sectio earum trigonum est .lac., et alia est quadrilaterum .lcbg.
 
 .. picture:: 0126.g1.svg
    :alt: Geometric diagram on folio 0126 (figure 1)
 
-.. picture:: 0126.g2.png
-   :alt: Archival folio 0126 g2
-
 .. picture:: 0126.g2.svg
    :alt: Geometric diagram on folio 0126 (figure 2)
-
-.ba.; et quia maior est .za. medietate lateris .ag., erit maior superficies .ab. in .az. medietate superficiei .ba. in .ag. Vnde adiaceat .lt. in .ak. equalis medietati superficiei .ba. in .ag.; 
-et accipiatur superficies .al. in .kl. equalis superficiei .ta. in .ak., et copuletur recta .li.; et ostendetur per ea, que supra dicta sunt, trigonum .abg. diuisum esse in duo equa a linea .il.; 
-et una sectio earum trigonum est .lac., et alia est quadrilaterum .lcbg.
 
 Et si per equidistantem uni laterum trigoni trigonum aliquod diuidere uis, qualiter hoc fieri debeat in sequenti trigono .abg. demonstrabitur, 
 quod in duas equales partes per equidistantem basi .bg. diuidi oporteat. Latus quidem .ba. emictatur extra trigonum in puncto .d.; et sit .ad. equalis medietati lateris .ba.; 
@@ -416,36 +334,7 @@ et uenient .98. pro quadrato linee .ez.; et sic studeas facere in similibus.
 
 .. rubric:: *Incipit de diuisione trigonorum in tres partes.*
 
-**SI TRIGONVM** .abg. in tres equas partes diuidere uis super unum ex lateribus suis,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0127
-   :page: 120
-
-.. picture:: 0127.g1.png
-   :alt: Archival folio 0127 g1
-
-.. picture:: 0127.g1.svg
-   :alt: Geometric diagram on folio 0127 (figure 1)
-
-.. picture:: 0127.g2.png
-   :alt: Archival folio 0127 g2
-
-.. picture:: 0127.g2.svg
-   :alt: Geometric diagram on folio 0127 (figure 2)
-
-.. picture:: 0127.g3.png
-   :alt: Archival folio 0127 g3
-
-.. picture:: 0127.g3.svg
-   :alt: Geometric diagram on folio 0127 (figure 3)
-
-.. picture:: 0127.g4.png
-   :alt: Archival folio 0127 g4
-
-.. picture:: 0127.g4.svg
-   :alt: Geometric diagram on folio 0127 (figure 4)
-
-ut dicamus super latus .bg., ipsum .bg. in tres partes equas diuide, que sunt .bd. de. eg.; et copulentur recte .ad. et .ae. 
+**SI TRIGONVM** .abg. in tres equas partes diuidere uis super unum ex lateribus suis, ut dicamus super latus .bg., ipsum .bg. in tres partes equas diuide, que sunt .bd. de. eg.; et copulentur recte .ad. et .ae. 
 Dico quidem trigonum .abg. diuisum esse in tres partes equales, que sunt trigona .abd. et .ade. et .aeg.: sunt enim super equas bases, et sub altitudine una; 
 quare sibi inuicem equalia esse necesse est. Et si super datum punctum .z. ex trigono .bgd. tertiam partem uoluero, copulabo .bz.; 
 et si .gz. fuerit tertia pars ex .gd., utique trigonum .bgz. erit tertia pars trigonj .bgd.; si uero .gz. non fuerit tertia pars ex .gd., erit tunc plus uel minus. 
@@ -453,6 +342,18 @@ Esto primum minus; quare accipiam ex .gd. tertiam partem, que sit .ga.; et copul
 quod demonstrabo tertiam esse ex toto trigono .bgd.; uerbi gratia: quia recta .ga. est tertia pars totius .gd., erit trigonum .bga. tertia pars totius trigoni .bgd. 
 Et quia trigona .bza. et .bzi. sunt inter equidistantes .bz. et .ai.; et super eandem basim .bz. equalia sibi inuicem sunt, comuniter addatur trigonum .bgz., erit quadrilaterum .ibgz. equale trigono .bga., 
 tertia ergo pars est quadrilaterum .ibgz. trigoni .bgd.: residuum uero, scilicet trigonum .izb., diuidetur in duas partes equales per qualem uolueris ex modis supradictis.
+
+.. picture:: 0127.g1.svg
+   :alt: Geometric diagram on folio 0127 (figure 1)
+
+.. picture:: 0127.g2.svg
+   :alt: Geometric diagram on folio 0127 (figure 2)
+
+.. picture:: 0127.g3.svg
+   :alt: Geometric diagram on folio 0127 (figure 3)
+
+.. picture:: 0127.g4.svg
+   :alt: Geometric diagram on folio 0127 (figure 4)
 
 **RVRSVS** adiaceat trigonum .abg. in tres equas partes diuisum, que sint trigona .abd. et .ade. et .aeg.; quare sectiones .bd. de. eg. sibi inuicem sunt equales; 
 in superiori quidem figura posuimus punctum .z. inter .bd.; quod idem esset si posuissemus ipsum inter .eg., cum eodem modo esset operandum. 
@@ -471,17 +372,8 @@ propter eadem ergo et trigonum .acg. duplum est trigonj .gcd. Rursus quia equali
 quare totum .cbg. trigonum duplum est uniuscuiusque trigonorum .cbd. et .cdg.; et que eidem sunt dupla, sibi inuicem sunt equalia; 
 quare trigona .acb. et .acg. et .bcg. sibi inuicem sunt equalia. Diuisum est ergo trigonum .abg. etc.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0128
-   :page: 121
-
-.. picture:: 0128.g1.png
-   :alt: Archival folio 0128 g1
-
 .. picture:: 0128.g1.svg
    :alt: Geometric diagram on folio 0128 (figure 1)
-
-.. picture:: 0128.g2.png
-   :alt: Archival folio 0128 g2
 
 .. picture:: 0128.g2.svg
    :alt: Geometric diagram on folio 0128 (figure 2)
@@ -512,33 +404,19 @@ est sicut .eg. ad .gk., ita .ki. ad .ig.: coniunctim ergo est sicut .ek. ad .gk.
 ergo est sicut .ed. ad .gm., ita .gk. ad .gi.: superficies ergo .gk. in .gm. equalis est superficiei .de. in .gi. 
 Sed superficies .de. in .gi. est tertia pars superficiei .ag. in .gb.; quare et superficies .gk. in .gm. est tertia pars superficiei .ag. in .gb.: 
 et quia est sicut superficies .kg. in .gm. ad superficiem .ag. in .gb., ita trigonum .kgm. ad trigonum .agb.: est ergo trigonum .kgm. tertia pars trigoni .abg., ut predixi. 
-Similiter eodemque modo possemus abscidere a quolibet triangulo partem quamlibet datam per lineam egredientem a puncto dato in protractu lateris ipsius extra ipsum, uel infra protractionem duorum laterum continentium
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0129
-   :page: 122
-
-.. picture:: 0129.g1.png
-   :alt: Archival folio 0129 g1
+Similiter eodemque modo possemus abscidere a quolibet triangulo partem quamlibet datam per lineam egredientem a puncto dato in protractu lateris ipsius extra ipsum, uel infra protractionem duorum laterum continentium ex lateribus trigonj. Rursus si infra trigonum .abg. duo puncta data fuerint .de.; et uolumus triangulum .abg. in tres equas partes diuidere per rectas transeuntes per puncta .de., 
+abscidemus primum a trigono .abg. triangulum .zig. per lineam .zi. transeuntem per punctum .d. continentem duas tertias trigonj .abg., remanebit quadrilaterum .zabi. pro tertia parte trianguli .abg.: 
+de inde triangulum .izg. diuidemus in duo media a linea .tk. transeunte per punctum .e.; et erit una portio earum quadrilaterum .tzik., et alia erit trigonum .tkg.: 
+eodemque modo procedas, si puncta data fuerint extra triangulum.
 
 .. picture:: 0129.g1.svg
    :alt: Geometric diagram on folio 0129 (figure 1)
 
-.. picture:: 0129.g2.png
-   :alt: Archival folio 0129 g2
-
 .. picture:: 0129.g2.svg
    :alt: Geometric diagram on folio 0129 (figure 2)
 
-.. picture:: 0129.g3.png
-   :alt: Archival folio 0129 g3
-
 .. picture:: 0129.g3.svg
    :alt: Geometric diagram on folio 0129 (figure 3)
-
-ex lateribus trigonj. Rursus si infra trigonum .abg. duo puncta data fuerint .de.; et uolumus triangulum .abg. in tres equas partes diuidere per rectas transeuntes per puncta .de., 
-abscidemus primum a trigono .abg. triangulum .zig. per lineam .zi. transeuntem per punctum .d. continentem duas tertias trigonj .abg., remanebit quadrilaterum .zabi. pro tertia parte trianguli .abg.: 
-de inde triangulum .izg. diuidemus in duo media a linea .tk. transeunte per punctum .e.; et erit una portio earum quadrilaterum .tzik., et alia erit trigonum .tkg.: 
-eodemque modo procedas, si puncta data fuerint extra triangulum.
 
 **ET** si triangulum .abg. per equidistantes rectas basi .bg. diuidere uolumus, protraham latus .ba. secundum quantitatem tertie partis ipsius in puncto .d.; 
 et iaceat in directo ipsius recta .de. equalis recte .da., et erit tota .ae. quantitas duarum tertiarum linee .ba.: et ponam lineam .az. mediam inter .ba. et .ad.: 
@@ -563,27 +441,6 @@ De Divisione Quadrilaterorum, Trapeziorum, Multilaterorum et Circulorum
 
 *Versio Anglica*: :ref:`Divisions of Quadrilaterals, Trapezoids & Circles (pp. 122–148) <dist-04-trapezoid-en>` · *Commentarius*: :ref:`Notae ad Divisionem Trapezij <dist-04-s3-notes>`
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0129
-   :page: 122
-
-.. picture:: 0129.g1.png
-   :alt: Archival folio 0129 g1
-
-.. picture:: 0129.g1.svg
-   :alt: Geometric diagram on folio 0129 (figure 1)
-
-.. picture:: 0129.g2.png
-   :alt: Archival folio 0129 g2
-
-.. picture:: 0129.g2.svg
-   :alt: Geometric diagram on folio 0129 (figure 2)
-
-.. picture:: 0129.g3.png
-   :alt: Archival folio 0129 g3
-
-.. picture:: 0129.g3.svg
-   :alt: Geometric diagram on folio 0129 (figure 3)
-
 .. rubric:: *Incipit de diuisione quadrilaterorum.*
 
 **GENERA** quidem quadrilaterorum sunt tria, paralilogramina uidelicet, et caput ascisa: atque diuersilatera: paralilogramina quoque sunt, quorum latera et anguli oppositi sibi inuicem equantur: quorum speties sunt quatuor:
@@ -593,29 +450,14 @@ et quia unus est modus diuidendj has quatuor speties paralilogramorum; omnes fig
 Adiaceat quidem tetragonum: et parte altera longius: rumbus: et rumboides .abcd., quorum unumquodque in duo equa diuidi oporteat; quoniam paralilogramina sunt quadrilatera .abcd., dyametri ipsorum ipsos per equalia secant;
 quare si protraxerimus dyametrum .ac., uel .bd., ut in prima cernitur figura, erunt utique in duas equales partes ab unoquoque dyametrorum ipsorum diuisa.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0130
-   :page: 123
-
-.. picture:: 0130.g1.png
-   :alt: Archival folio 0130 g1
-
 .. picture:: 0130.g1.svg
    :alt: Geometric diagram on folio 0130 (figure 1)
-
-.. picture:: 0130.g2.png
-   :alt: Archival folio 0130 g2
 
 .. picture:: 0130.g2.svg
    :alt: Geometric diagram on folio 0130 (figure 2)
 
-.. picture:: 0130.g3.png
-   :alt: Archival folio 0130 g3
-
 .. picture:: 0130.g3.svg
    :alt: Geometric diagram on folio 0130 (figure 3)
-
-.. picture:: 0130.g4.png
-   :alt: Archival folio 0130 g4
 
 .. picture:: 0130.g4.svg
    :alt: Geometric diagram on folio 0130 (figure 4)
@@ -642,40 +484,23 @@ ponas punctum .f., et copulabis .cf., et protrahes eam in utramque partem in pun
 quarum una est quadrilaterum .eabz., et alia quadrilaterum .edgz.; quod sic probatur: quoniam in equidistantibus .ad. et .bg. due recte .ez. et .db. incidunt, erit angulus .fde. equalis angulo .fbz.,
 et angulus .fed. angulo .fzb., nec non et anguli qui ad .f. sibi inuicem sunt equales; equiangula ergo sunt trigona .fed. et .fbz.:
 et quoniam equalis est recta .fb. recte .fd., equalis erit et recta .de. recte .bz., et trigonum .dfe. trigono .bfz. erit equale; comune accipiatur quadrilaterum .dfzg.,
-erit quadrilaterum .ezgd. equale trigono .bgd.; sed trigonum .bgd. est medietas paralilogramj .ag.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0131
-   :page: 124
-
-.. picture:: 0131.g1.png
-   :alt: Archival folio 0131 g1
-
-.. picture:: 0131.g1.svg
-   :alt: Geometric diagram on folio 0131 (figure 1)
-
-.. picture:: 0131.g2.png
-   :alt: Archival folio 0131 g2
-
-.. picture:: 0131.g2.svg
-   :alt: Geometric diagram on folio 0131 (figure 2)
-
-.. picture:: 0131.g3.png
-   :alt: Archival folio 0131 g3
-
-.. picture:: 0131.g3.svg
-   :alt: Geometric diagram on folio 0131 (figure 3)
-
-.. picture:: 0131.g4.png
-   :alt: Archival folio 0131 g4
-
-.. picture:: 0131.g4.svg
-   :alt: Geometric diagram on folio 0131 (figure 4)
-
-quare quadrilaterum .ezgd. est medietas paralilogramj .ag., ut predixi: hoc eodem modo diuiduntur omnia paralilogramina erecta protracta a puncto dato super unum ex lateribus ipsius:
+erit quadrilaterum .ezgd. equale trigono .bgd.; sed trigonum .bgd. est medietas paralilogramj .ag.; quare quadrilaterum .ezgd. est medietas paralilogramj .ag., ut predixi: hoc eodem modo diuiduntur omnia paralilogramina erecta protracta a puncto dato super unum ex lateribus ipsius:
 uerbi gratia; ut si datus punctus esset .e., diuideret quidem rectam .db. in duo equa super punctum .f.; et per ipsum punctum protraheretur linea .ez.,
 que diuideret paralilogramum .ag. in duo equa, ut probatum est. Et si paralilogramum aliquod in duo equa secare uis per lineam egredientem a puncto dato extra ipsum, ut paralilogramum .ac.,
 extra quod datus sit punctus .e., protraham rursus dyametrum .bd., et diuidam ipsum super punctum .g., et copulabo rectam .eg., et protraham eam in puncto .f.: diuisum est paralilogramum .ac.
 in duo equa per lineam egredientem a puncto dato .e.; quod probatur per suprascriptam figuram; et est una medietatum ipsius quadrilaterum .fabk., et alia est quadrilaterum .fkcd., ut in ipsa figura patet.
+
+.. picture:: 0131.g1.svg
+   :alt: Geometric diagram on folio 0131 (figure 1)
+
+.. picture:: 0131.g2.svg
+   :alt: Geometric diagram on folio 0131 (figure 2)
+
+.. picture:: 0131.g3.svg
+   :alt: Geometric diagram on folio 0131 (figure 3)
+
+.. picture:: 0131.g4.svg
+   :alt: Geometric diagram on folio 0131 (figure 4)
 
 .. rubric:: *Incipit de diuisione paralilogramorum in plures partes.*
 
@@ -693,35 +518,21 @@ signabo primum punctum .f. super tertiam partem lateris .ad., et ab ipso puncto 
 quare paralilogramum .ah. duplum est paralilogrami .fc.: unde oportet ipsum paralilogramum .ha. diuidere in duo equa per lineam protractam a puncto .i.;
 unde quantum distat .i. ab .a., tantum distare faciam .k. ab .h.: et copulabo .ik., et erit quadrilaterum .iabk. medietas paralilogrami .ah.: secta est ergo tertia pars paralilogrami .ac. per rectam .ik.,
 et est diuisum inter equas partes, que sunt quadrilatera .iabk. et .ikhf., et paralilogramum .fc., ut in secunda patet figura.
-Et si datus punctus .i. fuerit inter .fd., operabitur idem in aduersam partem, uidelicet a paralilogramo .ac. abscidam paralilogramum .ag., quod sit tertia eius;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0132
-   :page: 125
-
-.. picture:: 0132.g1.png
-   :alt: Archival folio 0132 g1
-
-.. picture:: 0132.g1.svg
-   :alt: Geometric diagram on folio 0132 (figure 1)
-
-.. picture:: 0132.g2.png
-   :alt: Archival folio 0132 g2
-
-.. picture:: 0132.g2.svg
-   :alt: Geometric diagram on folio 0132 (figure 2)
-
-.. picture:: 0132.g3.png
-   :alt: Archival folio 0132 g3
-
-.. picture:: 0132.g3.svg
-   :alt: Geometric diagram on folio 0132 (figure 3)
-
-deinde paralilogramum .ec. diuidam in duo equa per lineam protractam a puncto .i., que sit linea .il., que abscidit a paralilogramo .ac. tertiam partem eius,
+Et si datus punctus .i. fuerit inter .fd., operabitur idem in aduersam partem, uidelicet a paralilogramo .ac. abscidam paralilogramum .ag., quod sit tertia eius; deinde paralilogramum .ec. diuidam in duo equa per lineam protractam a puncto .i., que sit linea .il., que abscidit a paralilogramo .ac. tertiam partem eius,
 scilicet quadrilaterum .ilcd., ut in tertia patet figura. Et si punctus .i. erit inter .ef., abscidam a paralilogramo .ac. paralilogramum .fc., quod est tertia pars eius;
 et residuum diuidam in duo equa per lineam protractam a puncto .i., que sit recta .im.; et abscidatur per lineam .im. quadrilaterum .iabm. a paralilogramo .ac.,
 quod est tertia pars eius; relique due partes erunt quadrilaterum .imhf., et paralilogramum .fc., ut in quarta figura, scilicet in rumboide .abcd., demonstratur.
 Eodem modo potest omnem paralilogramum diuidi in quatuor uel plures partes equales. Verbi gratia: si uis paralilogramum aliquod diuidere in quatuor partes equales, diuide primo ipsum in duo equa:
 aut per dyametrum ipsius: aut per rectam equidistantem duobus lateribus eius; deinde unamquamque ipsarum duarum portionum in duo equa secabis; et erit totum paralilogramum in .IIIIor. partes diuisum.
+
+.. picture:: 0132.g1.svg
+   :alt: Geometric diagram on folio 0132 (figure 1)
+
+.. picture:: 0132.g2.svg
+   :alt: Geometric diagram on folio 0132 (figure 2)
+
+.. picture:: 0132.g3.svg
+   :alt: Geometric diagram on folio 0132 (figure 3)
 
 .. rubric:: *De diuisione paralilogramorum in partes inequales.*
 
@@ -743,12 +554,6 @@ protraham .zi. rectam equidistantem basi .bg. Dico, trapeziem .abgd. in duo equa
 dupla sunt quadrato linee .ez. Dupla erunt et trigona .ebg. et .ead. trigono .ezi., cum sint sibi inuicem similia. Sed si de trigono .ebg. relinquamus trigono .ezi., qui est equalis sibi idem,
 remanebunt quadrilaterum .zbgi., et trigonum .ead. equalia trigono .ezi.: comuniter si auferatur trigonum .ead., remanebit quadrilaterum .zg. equale quadrilatero .ai.:
 diuisum est ergo quadrilaterum .abgd. in duo equa a linea .zi.; quod oportebat facere.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0133
-   :page: 126
-
-.. picture:: 0133.g1.png
-   :alt: Archival folio 0133 g1
 
 .. picture:: 0133.g1.svg
    :alt: Geometric diagram on folio 0133 (figure 1)
@@ -779,29 +584,14 @@ est enim .at. equalis recte .td.; quare trigonum .bat. equale est trigono .gtd. 
 Diuisum est ergo quadrilaterum .abgd. in duo equa a linea .tk.; et est manifestum ex his que diximus, quod in omni quadrilatero habente duo latera equidistantia,
 si recta aliqua proportionaliter secauerit ipsa latera equidistantia, in eadem proportione secabit ipsam figuram.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0134
-   :page: 127
-
-.. picture:: 0134.g1.png
-   :alt: Archival folio 0134 g1
-
 .. picture:: 0134.g1.svg
    :alt: Geometric diagram on folio 0134 (figure 1)
-
-.. picture:: 0134.g2.png
-   :alt: Archival folio 0134 g2
 
 .. picture:: 0134.g2.svg
    :alt: Geometric diagram on folio 0134 (figure 2)
 
-.. picture:: 0134.g3.png
-   :alt: Archival folio 0134 g3
-
 .. picture:: 0134.g3.svg
    :alt: Geometric diagram on folio 0134 (figure 3)
-
-.. picture:: 0134.g4.png
-   :alt: Archival folio 0134 g4
 
 .. picture:: 0134.g4.svg
    :alt: Geometric diagram on folio 0134 (figure 4)
@@ -829,36 +619,7 @@ et egreditur a puncto dato .g. Quod probatur ordine et modo supradicto. Iam oste
 dato puncto super lineas equidistantes ipsius; nunc uero ostendamus quomodo diuidantur a linea egrediente a dato puncto super reliqua latera.
 
 **ADIACEAT** rursus quadrilaterum .abgd. diuisum in duo equa a linea .zi. equidistante basi .bg., et protrahatur etiam in eo linea .gf. inuencta in suprascripta figura,
-et sit punctus datus super lineam .ab. in quacumque uis parte ipsius;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0135
-   :page: 128
-
-.. picture:: 0135.g1.png
-   :alt: Archival folio 0135 g1
-
-.. picture:: 0135.g1.svg
-   :alt: Geometric diagram on folio 0135 (figure 1)
-
-.. picture:: 0135.g2.png
-   :alt: Archival folio 0135 g2
-
-.. picture:: 0135.g2.svg
-   :alt: Geometric diagram on folio 0135 (figure 2)
-
-.. picture:: 0135.g3.png
-   :alt: Archival folio 0135 g3
-
-.. picture:: 0135.g3.svg
-   :alt: Geometric diagram on folio 0135 (figure 3)
-
-.. picture:: 0135.g4.png
-   :alt: Archival folio 0135 g4
-
-.. picture:: 0135.g4.svg
-   :alt: Geometric diagram on folio 0135 (figure 4)
-
-eritque inter .bz., uel inter .zf., siue inter .fa., uel erit unus ex ipsis; unde si datus punctus fuerit .b., diuidetur utique quadrilaterum .abgd. in duo equa a linea .bc.:
+et sit punctus datus super lineam .ab. in quacumque uis parte ipsius; eritque inter .bz., uel inter .zf., siue inter .fa., uel erit unus ex ipsis; unde si datus punctus fuerit .b., diuidetur utique quadrilaterum .abgd. in duo equa a linea .bc.:
 similiter si datus punctus fuerit .z., recta quidem .zi. diuidit quadrilaterum .abgd., ut dictum est. Et si .f. fuerit punctus datus, nimirum recta .fg. secabit quadrilaterum .abgd. in duo equa,
 ut ostensum est: et si .a. fuerit, secabitur a recta .al. in duo eque secundum ea que premisimus. Sed sit datus punctus .h. inter .b.z. puncta, copulabo lineam .hi.;
 et per punctum .z. protraham rectam .zc. equidistantem recte .ih., et copulabo rectam .hc. Dico, quadrilaterum .abgd. sectum esse in duo equa a linea .hc. protracta a puncto .h.;
@@ -868,6 +629,18 @@ copulabitur recta .pi., et ei equidistans erit recta .zq.; et copulabitur recta 
 et si punctus datus fuerit inter .a. et .f., sit .r., copulabo rectam .rg., et ei equidistantem ponam rectam .fs., et copulabo rectam .rs., que diuidet quadrilaterum .abgd. in duo equa:
 uerbi gratia: trigona .fsg. et .sfr. sibi inuicem equalia sunt; quibus addito in comune trigono .sbf., erit trigonum .rbs. equale trigono .fbg.
 Sed trigonum .fbg. est dimidium quadrilateri .abgd.; quare et trigonum .rbs. erit dimidium eiusdem quadrilateri. Simili quoque modo operandum est, si punctus datus fuerit super latus .dg.
+
+.. picture:: 0135.g1.svg
+   :alt: Geometric diagram on folio 0135 (figure 1)
+
+.. picture:: 0135.g2.svg
+   :alt: Geometric diagram on folio 0135 (figure 2)
+
+.. picture:: 0135.g3.svg
+   :alt: Geometric diagram on folio 0135 (figure 3)
+
+.. picture:: 0135.g4.svg
+   :alt: Geometric diagram on folio 0135 (figure 4)
 
 **DEMONSTRABO** rursus alio modo qualiter quadrilatera duorum laterum equidistantium diuidi debeant ab angulis ipsius. Sit quadrilaterum .abgd. caputascisum, cuius .ad. et .bg. latera sint equidistantia,
 et minus eorum sit .ad.; et protraham in eo dyametros .ag. et .bd. sese inuicem secantes super punctum .m.;
@@ -880,12 +653,6 @@ et super basim .bd., erunt sibi inuicem equalia: quibus addito in comune trigono
 quare et quadrilaterum .abgd. dimidium est quadrilateri .abgd. Similiter si protraxerimus lineam .zf. equidistantem dyametro .ag., et copulauerimus rectam .gf., erit quadrilaterum .abgd. diuisum in duo equa
 a linea .gf. protracta ab angulo .g. Deinde ut diuisio proueniat a reliquis angulis, accipiam rectas .bl. et .gn. equales dimidio laterum .ad. et .bg.;
 uel lineas .ce. et .fz. producam, et cadent necessario super puncta .l.n.; quia superius protracta fuit .ne. equidistans dyametro .bd.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0136
-   :page: 129
-
-.. picture:: 0136.g1.png
-   :alt: Archival folio 0136 g1
 
 .. picture:: 0136.g1.svg
    :alt: Geometric diagram on folio 0136 (figure 1)
@@ -907,12 +674,6 @@ et equiangula atque equilatera sunt; quibus si in comune addatur quadrilaterum .
 Sectum est ergo quadrilaterum .abgd. in duo equa a linea .rs., que egreditur a puncto .q. Similiter si datus esset punctus sub linea .nl. inter rectas .nh. et .lk.,
 eodemque modo esset operandum, uidelicet copularetur ille punctus cum .m., et produceretur ipsa recta super latus .ad.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0137
-   :page: 130
-
-.. picture:: 0137.g1.png
-   :alt: Archival folio 0137 g1
-
 .. picture:: 0137.g1.svg
    :alt: Geometric diagram on folio 0137 (figure 1)
 
@@ -932,17 +693,8 @@ donec sectiones aspicerent punctum datum in rectitudine una. Verum si punctus da
 in qua protracte sint recte .oi. et .pt. diuidentes ab angulis .b. et .g. quadrilaterum .abgd.; et punctus datus sit .z. cadens inter rectas .fp. et .ob.,
 a quo uolumus protrahere lineam diuidentem quadrilaterum .abgd. in duo equa.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0138
-   :page: 131
-
-.. picture:: 0138.g1.png
-   :alt: Archival folio 0138 g1
-
 .. picture:: 0138.g1.svg
    :alt: Geometric diagram on folio 0138 (figure 1)
-
-.. picture:: 0138.g2.png
-   :alt: Archival folio 0138 g2
 
 .. picture:: 0138.g2.svg
    :alt: Geometric diagram on folio 0138 (figure 2)
@@ -972,30 +724,7 @@ et tunc protrahatur recta per sectiones illas, et habebitur propositum: quod pro
 modo qualiter diuidi debeant per inequalia in data proportione ostendere procuramus.
 
 **ADIACEAT** rursus quadrilaterum .abgd., quod diuidi oporteat per rectam equidistantem basi sue in data proportione .ez. ad .zi.
-Latera quidem .ba. et .gd. a punctis .a. et .d. protrahantur: donec concurrant in .t.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0139
-   :page: 132
-
-.. picture:: 0139.g1.png
-   :alt: Archival folio 0139 g1
-
-.. picture:: 0139.g1.svg
-   :alt: Geometric diagram on folio 0139 (figure 1)
-
-.. picture:: 0139.g2.png
-   :alt: Archival folio 0139 g2
-
-.. picture:: 0139.g2.svg
-   :alt: Geometric diagram on folio 0139 (figure 2)
-
-.. picture:: 0139.g3.png
-   :alt: Archival folio 0139 g3
-
-.. picture:: 0139.g3.svg
-   :alt: Geometric diagram on folio 0139 (figure 3)
-
-et ponam quadratum linee .tl. ad quadratum linee .at. sicut .zi. ad .ez.; et sit quadratum linee .ht. ad quadratum linearum .bt. et .tl., sicut .ez. ad .ei.;
+Latera quidem .ba. et .gd. a punctis .a. et .d. protrahantur: donec concurrant in .t.; et ponam quadratum linee .tl. ad quadratum linee .at. sicut .zi. ad .ez.; et sit quadratum linee .ht. ad quadratum linearum .bt. et .tl., sicut .ez. ad .ei.;
 et per puncta .l.h. equidistantes utrique rectarum .hg. et .ad. protraham rectas .lm. et .hk.
 Dico, quadrilaterum .ag. diuisum esse in proportione data numeri .ez. ad numerum .zi. a linea .hk.; quod sic probatur. Quoniam trigona .tlm. et .tad. similia sunt,
 erit sicut quadratum linee .tl. ad quadratum linee .ta., ita trigonum .tlm. ad trigonum .tad.: est enim sicut .zi. numerus ad numerum .ez., ita quadratum linee .tl. ad quadratum linee .ta.:
@@ -1018,30 +747,7 @@ et accipiatur quadratum linee .th. ad quadratum linee .tb. sicut .ns. ad .sm.; e
 quoniam est sicut quadratum linee .tb. ad quadratum linee .ta., ita trigonum .tbg. ad trigonum .tad.; et est proportio .ms. ad .ls. sicut quadratum linee .tb. ad quadratum linee .ta.:
 quare erit sicut .ms. ad .ls., ita trigonum .tbg. ad trigonum .tag. Rursus quia est sicut .ms. ad .sn., ita quadratum linee .tb. ad quadratum linee .th.:
 est enim sicut quadratum linee .tb. ad quadratum linee .ht., ita trigonum .tbg. ad trigonum .thk.: erit etiam et sicut .ms. ad .ns., ita trigonum .tbg. ad trigonum .thk.:
-conuersim ergo sicut .sm. ad .nm.; ita trigonum .tbg. ad quadrilaterum .hg.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0140
-   :page: 133
-
-.. picture:: 0140.g1.png
-   :alt: Archival folio 0140 g1
-
-.. picture:: 0140.g1.svg
-   :alt: Geometric diagram on folio 0140 (figure 1)
-
-.. picture:: 0140.g2.png
-   :alt: Archival folio 0140 g2
-
-.. picture:: 0140.g2.svg
-   :alt: Geometric diagram on folio 0140 (figure 2)
-
-.. picture:: 0140.g3.png
-   :alt: Archival folio 0140 g3
-
-.. picture:: 0140.g3.svg
-   :alt: Geometric diagram on folio 0140 (figure 3)
-
-fuit sicut .ms. ad .ls., ita trigonum .tbg. ad trigonum .tad. Vnde si permutauerimus, erit sicut numerus .ms. ad trigonum .tbg., ita numerus .ls. ad trigonum .tad.,
+conuersim ergo sicut .sm. ad .nm.; ita trigonum .tbg. ad quadrilaterum .hg.; fuit sicut .ms. ad .ls., ita trigonum .tbg. ad trigonum .tad. Vnde si permutauerimus, erit sicut numerus .ms. ad trigonum .tbg., ita numerus .ls. ad trigonum .tad.,
 et numerus .ns. ad trigonum .thk.: ergo numeri .ls., et .ns. ad trigonum .tad., et .thk. sunt in una proportione; in ea uidelicet quam habet numerus .ms. ad superficiem .tbg.,
 in qua etiam est numerus .nm. ad quadrilaterum .hg.: quare disiunctim erit sicut .sl. ad .ln., ita trigonum .tad. ad quadrilaterum .ak.; et erit etiam sicut .sn. ad .nm.,
 ita quadrilaterum .ak. ad quadrilaterum .hg.: ergo diuisum est quadrilaterum .ag. datum per lineam .hk. equidistantem basi .bg. in proportione etiam data numeri .ln. ad numerum .nm.;
@@ -1063,17 +769,26 @@ quare residuum, scilicet quadrilaterum .nbad., equale erit quadrilatero .tkgd. V
 diuisum est ergo quadrilaterum .abgd. ab angulis .a. et .d. in data proportione .ez. ad .zi.; quod oportebat facere.
 Et si ab aliquo angulorum .b. et .g. rectam protrahere uis diuidentem quadrilaterum .abgd. in ea proportione quam habet .ez. ad .zi., hoc dupliciter facere potes:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0141
-   :page: 134
+.. picture:: 0139.g1.svg
+   :alt: Geometric diagram on folio 0139 (figure 1)
 
-.. picture:: 0141.g1.png
-   :alt: Archival folio 0141 g1
+.. picture:: 0139.g2.svg
+   :alt: Geometric diagram on folio 0139 (figure 2)
+
+.. picture:: 0139.g3.svg
+   :alt: Geometric diagram on folio 0139 (figure 3)
+
+.. picture:: 0140.g1.svg
+   :alt: Geometric diagram on folio 0140 (figure 1)
+
+.. picture:: 0140.g2.svg
+   :alt: Geometric diagram on folio 0140 (figure 2)
+
+.. picture:: 0140.g3.svg
+   :alt: Geometric diagram on folio 0140 (figure 3)
 
 .. picture:: 0141.g1.svg
    :alt: Geometric diagram on folio 0141 (figure 1)
-
-.. picture:: 0141.g2.png
-   :alt: Archival folio 0141 g2
 
 .. picture:: 0141.g2.svg
    :alt: Geometric diagram on folio 0141 (figure 2)
@@ -1105,17 +820,8 @@ uel uigesimam quinctam partem quadrati linee .eb., que est .16., extendam per .1
 uenient .288. pro quadrato linee .en.: ergo .am. est radix de .176., minus .8., cum .ea. sit .8.; et linea .mn. est radix de .288., minus radice de .176.:
 linea uero .nb. est .20, minus radice de .288.:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0142
-   :page: 135
-
-.. picture:: 0142.g1.png
-   :alt: Archival folio 0142 g1
-
 .. picture:: 0142.g1.svg
    :alt: Geometric diagram on folio 0142 (figure 1)
-
-.. picture:: 0142.g2.png
-   :alt: Archival folio 0142 g2
 
 .. picture:: 0142.g2.svg
    :alt: Geometric diagram on folio 0142 (figure 2)
@@ -1141,24 +847,7 @@ Rursus quia est sicut .ae. ad .ez., ita .bi. ad .it.; et est equalis .ae. ex .ez
 tertia ergo pars est .ai. ex .ag. quadrilatero; tertia quoque erit et .et. quadrilaterum ex quadrilatero .ag.: residuum uero .zg. erit reliqua tertia pars.
 Et si tertiam partem quadrilateri .ag. ab aliquo angulorum .a. et .d. secare uolumus, diuidemus rectas .ei. et .zt. in duo equa super puncta .km.;
 et copulabimus rectas .ak. et dm.; et perducemus eas in puncta .l.n.; et erit unumquodque trigonorum .abl. et .dgn. tertia pars quadrilateri .abgd.
-Quod sic probatur. Quia recta .ek. equalis est recte .ki., erunt et trigona .ake. et .ikl. sibi inuicem equalia et similia, cum equidistantes sint bases .ae. et .il.: quare si in co-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0143
-   :page: 136
-
-.. picture:: 0143.g1.png
-   :alt: Archival folio 0143 g1
-
-.. picture:: 0143.g1.svg
-   :alt: Geometric diagram on folio 0143 (figure 1)
-
-.. picture:: 0143.g2.png
-   :alt: Archival folio 0143 g2
-
-.. picture:: 0143.g2.svg
-   :alt: Geometric diagram on folio 0143 (figure 2)
-
-mune addatur quadrilaterum .abik., erit triangulus .abl. equalis quadrilatero .eb. Sed quadrilaterum .eb. est tertia pars quadrilateri .ag.; quare trigonum .abl. est tertia pars quadrilateri .ag. Similiter ostendetur, et trigonum .dgn. equale esse quadrilatero
+Quod sic probatur. Quia recta .ek. equalis est recte .ki., erunt et trigona .ake. et .ikl. sibi inuicem equalia et similia, cum equidistantes sint bases .ae. et .il.: quare si in comune addatur quadrilaterum .abik., erit triangulus .abl. equalis quadrilatero .eb. Sed quadrilaterum .eb. est tertia pars quadrilateri .ag.; quare trigonum .abl. est tertia pars quadrilateri .ag. Similiter ostendetur, et trigonum .dgn. equale esse quadrilatero
 .zg., quod est tertia pars totius .ag.: resecato quidem trigono .abl. ex quadrilatero .abgd., remanebit quadrilatero .algd. capudascisum: quod si diuisum fuerit per quemcumque modum ex supradictis, reddet quadrilaterum .abgd.
 diuisum in tres equas sectiones. Similiter si auferatur trigonum .dgn. ex quadrilatero .abgd., remanebit quadrilaterum .abnd. ad diuidendum in duo equa. Et si per lineam protractam á puncto .b.
 tertiam ex quadrilatero .ag. abscidere uolumus, protraham primum lineam .dn. abscidentem á quadrilatero .ag. tertiam eius, que est trigonum .agn.; et protraham dyametrum .bd., et ei equidistantem ponam lineam .ne.,
@@ -1167,6 +856,12 @@ ergo trigonum .cgb. est tertia quadrilateri .ag. Aliter quia trigona .abd. et .g
 quare est sicut .bg. ad .ad., ita trigonum .bgd. ad trigonum .abd.: coniunctim ergo sicut .bg. ad coniunctum ex .bgad., ita trigonum .bgd. ad quadrilaterum .ag.:
 adiaceat quidem recta .ge. equalis recte .ad.; erunt ergo sicut .bg. ad .be., ita trigonum .dbg. ad quadrilaterum .ag.: et abscidatur ex tota .be. recta .bz., que sit tertia ex .be.;
 et iaceat recta .gc. ad rectam .gd. sicut .bz. ad .bg., et copuletur recta .bc. Dico, trigonum .bcg. esse tertiam quadrilateri .ag.
+
+.. picture:: 0143.g1.svg
+   :alt: Geometric diagram on folio 0143 (figure 1)
+
+.. picture:: 0143.g2.svg
+   :alt: Geometric diagram on folio 0143 (figure 2)
 
 Verbi gratia: trigona quidem .bgc. et .bgd.
 ad se inuicem sunt sicut bases; erit ergo sicut .gc. ad .gd., hoc est sicut .bz. ad .bg., ita trigonum .bgc. ad trigonum .bgd. Est enim et sicut .bg. ad .be.,
@@ -1177,20 +872,12 @@ quibus acceptis ex tota linea .dg. uenient 1/4 s pro linea .gc.: quare si copula
 quare trigonum .bgc. est 5/12 ex trigono .bgd.; quod trigonum est 24/30, hoc est 4/5 ex quadrilatero .ag. Ergo trigonum .bgc. est 5/12 ex quatuor punctis ex toto quadrilatero .ag.:
 ergo trigonum .bgc. est tertia totius quadrilateri .ag., cum 5/12 ex 4/5 cuiusque rei sint tertia ipsius. Simili quoque modo si protraxerimus dyametrum .ag., erit proportio trigoni .abg. ad quadrilaterum .db., sicut .bg. ad coniunctum ex .bg. et .ad. rectis;
 de qua proportione si acceperimus proportionem quam habet tertia integri ad ipsam proportionem, inuenies accipere debere 5/12 ex linea .ba.; que 5/12 sit linea .bf.; et copulabitur recta .gf.,
-et erit trigonum .fbg. tertia pars quadrilateri .bd. Quibus ita ostensis demonstrabimus qualiter diuidantur in duo equa residua trigonorum .cgb. et .fbg.,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0144
-   :page: 137
-
-.. picture:: 0144.g1.png
-   :alt: Archival folio 0144 g1
+et erit trigonum .fbg. tertia pars quadrilateri .bd. Quibus ita ostensis demonstrabimus qualiter diuidantur in duo equa residua trigonorum .cgb. et .fbg., scilicet quadrilatera .abcd. et .afgd., cum tractabimus de diuisione quadrilaterorum diuersorum laterum.
+Et postquam perduximus diuisionem trium equalium portionum super tertias partes laterum, et super unumquemque angulorum poterimus, per ea que dicta sunt superius, a similibus quadrilateribus tertiam partem,
+uel quamcumque partem uoluerimus abscidere per lineam egredientem á puncto dato extra uel infra figuram: uel super unum ex lateribus eius; unde qualiter proportionaliter in tres diuersas partes diuidi debeant, demonstremus.
 
 .. picture:: 0144.g1.svg
    :alt: Geometric diagram on folio 0144 (figure 1)
-
-scilicet quadrilatera .abcd. et .afgd., cum tractabimus de diuisione quadrilaterorum diuersorum laterum.
-Et postquam perduximus diuisionem trium equalium portionum super tertias partes laterum, et super unumquemque angulorum poterimus, per ea que dicta sunt superius, a similibus quadrilateribus tertiam partem,
-uel quamcumque partem uoluerimus abscidere per lineam egredientem á puncto dato extra uel infra figuram: uel super unum ex lateribus eius; unde qualiter proportionaliter in tres diuersas partes diuidi debeant, demonstremus.
 
 **ADIACEAT** Rursus quadrilaterum .abgd. caput abscisum; et data proportio sit .ez. it.; uolumus ergo quadrilaterum .ag. diuidere in tres partes á lineis equidistantibus sue basi, quarum prima ad secundam sit sicut .ez. ad .zi.,
 et secunda ad tertiam sicut .zi. ad .it. Perducantur primum recte .ba. et .gd. in puncto .k.; et sit proportio quadrati linee .bk. ad quadratum linee .ak. sicut .tl. ad .el.
@@ -1210,29 +897,14 @@ cuius duplum est quadratum linee .kr., scilicet 160. Vnde si multiplicauerimus .
 de quibus si auferatur trigonum .kad., quod est 12, remanebunt .48. pro quadrilatero .ao. Rursus si multiplicauerimus quartam quadrati .kr., scilicet 40., per quadratum linee .np., scilicet per 360.,
 uenient .14400., quorum radix, scilicet .120., habentur pro embado trianguli .knp.; de quo si auferamus triangulum .kmo., qui est .60., remanebunt .60. pro embado quadrilateri .mp.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0145
-   :page: 138
-
-.. picture:: 0145.g1.png
-   :alt: Archival folio 0145 g1
-
 .. picture:: 0145.g1.svg
    :alt: Geometric diagram on folio 0145 (figure 1)
-
-.. picture:: 0145.g2.png
-   :alt: Archival folio 0145 g2
 
 .. picture:: 0145.g2.svg
    :alt: Geometric diagram on folio 0145 (figure 2)
 
-.. picture:: 0145.g3.png
-   :alt: Archival folio 0145 g3
-
 .. picture:: 0145.g3.svg
    :alt: Geometric diagram on folio 0145 (figure 3)
-
-.. picture:: 0145.g4.png
-   :alt: Archival folio 0145 g4
 
 .. picture:: 0145.g4.svg
    :alt: Geometric diagram on folio 0145 (figure 4)
@@ -1256,40 +928,23 @@ Quod sic probatur. Quia equidistantes sunt recte .et. et .cd., erunt et trigona 
 quare et trigonum .ecd. dimidium est quadrilateri .ac.: diuisum est ergo quadrilaterum .ac. in duo equa á dato puncto .e.; quod oportebat facere. Sed non sit equidistans recta .et. recte .dc.
 
 Ponam rectam .dz. equidistantem recte .et.; et copulabo rectam .ez., ut in quarta figura demonstratur; et erit quadrilaterum .abcd. diuisum in duo equa á linea .ez.
-Quod sic probatur. Sunt enim trigona .dze. et .dzt. sibi inuicem equalia, cum sint super eandem basim, et in eisdem equidistantibus; quibus si addatur in comune
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0146
-   :page: 139
-
-.. picture:: 0146.g1.png
-   :alt: Archival folio 0146 g1
-
-.. picture:: 0146.g1.svg
-   :alt: Geometric diagram on folio 0146 (figure 1)
-
-.. picture:: 0146.g2.png
-   :alt: Archival folio 0146 g2
-
-.. picture:: 0146.g2.svg
-   :alt: Geometric diagram on folio 0146 (figure 2)
-
-.. picture:: 0146.g3.png
-   :alt: Archival folio 0146 g3
-
-.. picture:: 0146.g3.svg
-   :alt: Geometric diagram on folio 0146 (figure 3)
-
-.. picture:: 0146.g4.png
-   :alt: Archival folio 0146 g4
-
-.. picture:: 0146.g4.svg
-   :alt: Geometric diagram on folio 0146 (figure 4)
-
-trigonum .dcz., erunt quadrilaterum .ezcd. equale triangulo .dct., scilicet dimidio totius quadrilateri .ac. Et notandum, quod si dyameter .bd. diuidat quadrilaterum .ac. in duo equa, peruenient similiter ea que diximus in his duabus figuris.
+Quod sic probatur. Sunt enim trigona .dze. et .dzt. sibi inuicem equalia, cum sint super eandem basim, et in eisdem equidistantibus; quibus si addatur in comune trigonum .dcz., erunt quadrilaterum .ezcd. equale triangulo .dct., scilicet dimidio totius quadrilateri .ac. Et notandum, quod si dyameter .bd. diuidat quadrilaterum .ac. in duo equa, peruenient similiter ea que diximus in his duabus figuris.
 Sed si diuisio ceciderit super latus .ab., ut recta .di., que sit diuidens quadrilaterum .abcd. in duo equa, aliter operari oportet. Diuidam quadrilaterum .ac. ab angulo .b. cum recta .bk.;
 et tunc si .k. fuerit datus punctus super latus .ad., á quo egredi oporteat recta diuidens quadrilaterum .ac. in duo equa, recta erit ipsa linea .kb.
 Sed si .k. non fuerit datus punctus, erit tunc datus punctus inter .k. et .d., aut inter .k. et .a.: sit primum datus punctus .e. inter .d.k.; et copuletur recta .be.;
 et per punctum .k. protraham rectam .kl. equidistantem recte .eb., et copulabitur recta .el., que diuidet quadrilaterum .ac. in duo equa; et probabitur ordine supradicto.
+
+.. picture:: 0146.g1.svg
+   :alt: Geometric diagram on folio 0146 (figure 1)
+
+.. picture:: 0146.g2.svg
+   :alt: Geometric diagram on folio 0146 (figure 2)
+
+.. picture:: 0146.g3.svg
+   :alt: Geometric diagram on folio 0146 (figure 3)
+
+.. picture:: 0146.g4.svg
+   :alt: Geometric diagram on folio 0146 (figure 4)
 
 Rvrsvs sit datus punctus .e. inter .a. et .k., copulabitur similiter recta .eb.; et per punctum .k. ducatur equidistans recta .km., et copulabitur recta .em., que erit diuidens quadrilaterum .ac. in duas sectiones equales, que sunt quadrilatera .am. et .ec., ut in sexta patet figura:
 quod etiam probabitur ordine supradicto. Adsignabo quidem per modum superius demonstratum quomodo diuidantur diuersilatera quadrilatera á puncto dato super unum ex lateribus ipsius.
@@ -1305,42 +960,7 @@ et si punctus datus fuerit extra uel intus, per quod linea egredi ualeat, que di
 
 **ESTO** rursus quadrilaterum .abcd., de quo uolo ab angulo .d. abscidere datam partem, que sit tertia.
 Subtendam quidem angulo .d. dyametrum .ac., et secabo ipsum cum dyametro .db. super punctum .e.; recta quidem .ce. aut tertia pars est dyametri .ac., aut non. Sit primum .ec. tertia pars ex .ac.;
-abscidet utique dyameter .bd. tertiam partem ex quadrilatero .ac., que est trigonum .bcd. Quod sic probabitur. Quia trigona .dce. et .dca. sunt sub una altitudine, erunt adinuicem sicut bases .ce. ad
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0147
-   :page: 140
-
-.. picture:: 0147.g1.png
-   :alt: Archival folio 0147 g1
-
-.. picture:: 0147.g1.svg
-   :alt: Geometric diagram on folio 0147 (figure 1)
-
-.. picture:: 0147.g2.png
-   :alt: Archival folio 0147 g2
-
-.. picture:: 0147.g2.svg
-   :alt: Geometric diagram on folio 0147 (figure 2)
-
-.. picture:: 0147.g3.png
-   :alt: Archival folio 0147 g3
-
-.. picture:: 0147.g3.svg
-   :alt: Geometric diagram on folio 0147 (figure 3)
-
-.. picture:: 0147.g4.png
-   :alt: Archival folio 0147 g4
-
-.. picture:: 0147.g4.svg
-   :alt: Geometric diagram on folio 0147 (figure 4)
-
-.. picture:: 0147.g5.png
-   :alt: Archival folio 0147 g5
-
-.. picture:: 0147.g5.svg
-   :alt: Geometric diagram on folio 0147 (figure 5)
-
-.ca.; propter eadem et trigona .bce. et .abc. sunt in proportione eadem; quare est sicut .ce. ad .ac., ita trigonum .bcd. ad quadrilaterum .ac.:
+abscidet utique dyameter .bd. tertiam partem ex quadrilatero .ac., que est trigonum .bcd. Quod sic probabitur. Quia trigona .dce. et .dca. sunt sub una altitudine, erunt adinuicem sicut bases .ce. ad .ca.; propter eadem et trigona .bce. et .abc. sunt in proportione eadem; quare est sicut .ce. ad .ac., ita trigonum .bcd. ad quadrilaterum .ac.:
 est enim recta .ce. ex .ac. tertia pars; quare et trigonum .bcd. ex quadrilatero .ac. est tertia pars: abscisa est ergo pars data, scilicet tertia, á quadrilatero .ac. egredientem ab angulo .d. dato; quod oportebat facere.
 Sed non sit .ce. tertia pars ex .ac.; ponam quidem .cg. tertiam ex .ac.; et á puncto .g. dyametro .bd. equidistantem protraham rectam .gf.; et copulabo rectam .fd.,
 que abscidet á quadrilatero .ac. quadrilaterum .fbcd.; quod demonstrabo, tertiam esse ex toto quadrilatero .ac. Quoniam .cg. tertia est ex .ca., erunt trigona .bgc. et .cgd., hoc est quadrilaterum .bcdg., tertia pars trigonorum .abc. et .acd., scilicet quadrilateri .abcd.
@@ -1356,40 +976,37 @@ et protraham rectam .hi. equidistantem recte .fc., et copulabo rectam .fi.; et e
 Deinde diuidam quadrilaterum .afid. in duo equa á linea .ek.; et sic erit quadrilaterum .abcd. diuisum in tres equas portiones, que sunt quadrilatera .ak. ei. fc.:
 quibus omnibus notis poterimus permutare terminos diuisionum á quocumque puncto dato, si supradictarum demonstrationum immemor non extiteris.
 
+.. picture:: 0147.g1.svg
+   :alt: Geometric diagram on folio 0147 (figure 1)
+
+.. picture:: 0147.g2.svg
+   :alt: Geometric diagram on folio 0147 (figure 2)
+
+.. picture:: 0147.g3.svg
+   :alt: Geometric diagram on folio 0147 (figure 3)
+
+.. picture:: 0147.g4.svg
+   :alt: Geometric diagram on folio 0147 (figure 4)
+
+.. picture:: 0147.g5.svg
+   :alt: Geometric diagram on folio 0147 (figure 5)
+
 **ET** si quadratum aliquod in duas partes secundum datam portionem, et á dato puncto uel angulo diuidere uis, qualiter hoc fieri debeat, ostendamus.
 Esto rursus quadrilaterum .abcd.; et data proportio sit .ez. ad .zi.: uolo quidem quadrilaterum .abcd. ab angulo dato .d. secare in proportione quam habet .ez. ad .zi.:
 protraham primum dyametrum .ac.; et ponam .ct. ad .at. sicut .ez. ad .zi.; et protraham dyametrum .db., qui transeat primum per punctum .t.
 Dico quod recta .bd. diuidit quadrilaterum .ac. in ea proportione quam habet .ez. ad .zi. Verbi gratia: trigona quidem .dct. et .dta. ad se inuicem sunt sicut bases .ct. ad .ta.: in qua etiam proportione sunt trigona .cbt.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0148
-   :page: 141
-
-.. picture:: 0148.g1.png
-   :alt: Archival folio 0148 g1
-
 .. picture:: 0148.g1.svg
    :alt: Geometric diagram on folio 0148 (figure 1)
-
-.. picture:: 0148.g2.png
-   :alt: Archival folio 0148 g2
 
 .. picture:: 0148.g2.svg
    :alt: Geometric diagram on folio 0148 (figure 2)
 
-.. picture:: 0148.g3.png
-   :alt: Archival folio 0148 g3
-
 .. picture:: 0148.g3.svg
    :alt: Geometric diagram on folio 0148 (figure 3)
 
-.. picture:: 0148.g4.png
-   :alt: Archival folio 0148 g4
-
 .. picture:: 0148.g4.svg
    :alt: Geometric diagram on folio 0148 (figure 4)
-
-.. picture:: 0148.g5.png
-   :alt: Archival folio 0148 g5
 
 .. picture:: 0148.g5.svg
    :alt: Geometric diagram on folio 0148 (figure 5)
@@ -1413,23 +1030,11 @@ et per punctum .n. ducam rectam .np. equidistantem recte .cl.; et copulabo recta
 Quod sic probatur. Quia est sicut .bk. ad .kl., ita .gm. ad .mn.; et sicut .kl. ad .la., ita .mn. ad .nd.
 Erit sicut .bk. ad .ka., ita .gm. ad .md.; quare erit sicut .gm.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0149
-   :page: 142
-
-.. picture:: 0149.g1.png
-   :alt: Archival folio 0149 g1
-
 .. picture:: 0149.g1.svg
    :alt: Geometric diagram on folio 0149 (figure 1)
 
-.. picture:: 0149.g2.png
-   :alt: Archival folio 0149 g2
-
 .. picture:: 0149.g2.svg
    :alt: Geometric diagram on folio 0149 (figure 2)
-
-.. picture:: 0149.g3.png
-   :alt: Archival folio 0149 g3
 
 .. picture:: 0149.g3.svg
    :alt: Geometric diagram on folio 0149 (figure 3)
@@ -1454,42 +1059,25 @@ et ponam superficiem .dz. in .bi. equalem numero .e.; et copulabo rectam .di., q
 
 **SED** si geometrice operari uolumus, copulabo rectam .ac., ut in hac alia cernitur figura; et diuidam eam super punctum .e. in duo equa, et copulabo rectam .be. Recta uero .be. aut transibit per punctum .d., aut non: transeat primum per punctum .d.
 Dico, quadrilaterum .abcd. diuisum esse in duo equa á linea .db.; quod sic probatur: trigona quidem .abe. et .ebc. sibi inuicem sunt equalia, nec non et trigonum .aed. equale est trigono .ced.
-Vnde si ab equalibus equalia auferamus, que remanebunt,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0150
-   :page: 143
-
-.. picture:: 0150.g1.png
-   :alt: Archival folio 0150 g1
-
-.. picture:: 0150.g1.svg
-   :alt: Geometric diagram on folio 0150 (figure 1)
-
-.. picture:: 0150.g2.png
-   :alt: Archival folio 0150 g2
-
-.. picture:: 0150.g2.svg
-   :alt: Geometric diagram on folio 0150 (figure 2)
-
-.. picture:: 0150.g3.png
-   :alt: Archival folio 0150 g3
-
-.. picture:: 0150.g3.svg
-   :alt: Geometric diagram on folio 0150 (figure 3)
-
-.. picture:: 0150.g4.png
-   :alt: Archival folio 0150 g4
-
-.. picture:: 0150.g4.svg
-   :alt: Geometric diagram on folio 0150 (figure 4)
-
-erunt equalia; ergo extracto trigono .aed. ex trigono .aeb., et trigonum .ced. ex trigono .ceb.,
+Vnde si ab equalibus equalia auferamus, que remanebunt, erunt equalia; ergo extracto trigono .aed. ex trigono .aeb., et trigonum .ced. ex trigono .ceb.,
 remanebunt trigona .abd. et .cdb. sibi inuicem equalia, ut predixi. Sed non transeat recta .eb. per punctum .d.; secabit ergo unum ex lateribus .ad. uel .cd.: secet quidem latus .cd. super punctum .z.;
 et copuletur recta .ed.; et iaceat .dz. ad .zi. sicut .bz. ad .ze.; et copuletur recta .bi. Dico si quidem, quadrilaterum .abcd. diuisum esse in duo equa á linea .bi.;
 quod sic probatur. Quoniam trigonum .ezd. et .biz. circa equales angulos, qui ad .z., contraria patiuntur latera, hoc est quod sunt mutue proportionis, ipsa trigona sibi inuicem sunt equalia.
 Est enim sicut .bz. ad .ze., ita .dz. ad .zi. Comune adiungatur trigonum .cez., erunt duo trigona .cez. et .biz. equalia trigono .ecd.; sed trigono .ecd. equale est trigonum .aed.; ergo trigona .cez. et .izb. equalia sunt trigono .ead.:
 sunt enim et trigona .eab. et .ebc. sibi inuicem equalia: quare si ab equalibus auferantur equalia, que remanebunt erunt equalia; auferatur quidem á trigono .eab. trigonum .ead., et á trigono .ebc. auferantur trigona .cez. et .izb.,
 remanebunt quadrilaterum .abzd. et trigonum .edz. equalia trigono .cib.: sed trigono .edz. equale est trigonum .biz.; quare quadrilaterum .abid. equale est trigono .cbi., ut predixi.
+
+.. picture:: 0150.g1.svg
+   :alt: Geometric diagram on folio 0150 (figure 1)
+
+.. picture:: 0150.g2.svg
+   :alt: Geometric diagram on folio 0150 (figure 2)
+
+.. picture:: 0150.g3.svg
+   :alt: Geometric diagram on folio 0150 (figure 3)
+
+.. picture:: 0150.g4.svg
+   :alt: Geometric diagram on folio 0150 (figure 4)
 
 .. rubric:: *Incipit de diuisione figurarum plurium laterum.*
 
@@ -1502,36 +1090,7 @@ et erit recta .gd. diuidens penthagonum .abcde. in duo equa. Et si punctus datus
 tunc diuidam penthagonum á linea .af. in duo equa, et copulabo rectam .hf., cui protraham equidistantem lineam .ai.; et copulabo rectam .hi., que diuidit penthagonum .abcde. in duo equa; quod sic probatur.
 Quoniam trigona .hfa. et .hfi. sunt inter duas equidistantes, et super eandem basim .hf.; ideo sibi inuicem sunt equalia: si comuniter addatur quadrilaterum .hbcf., erit quadrilaterum .hbci. equale quadrilatero .abcf.:
 sed quadrilaterum .abcf. est dimidium penthagoni .abcde.; quare et quadrilaterum .hbci. erit dimidium penthagoni .abcde. Sed non sit penthagonum datum equilaterum et equiangulum, ut penthagonum .abgde.; et uolo ipsum diuidere in duo equa;
-producam rectam .eg.; et super dimidium ipsius ponam punctum .z., á quo diuidam quadrilaterum .abge. in duo equa á linea .zi.; et copulabo rectam .zd., que etiam diuidit trigonum .egd. in duo equa: recta quidem .zd. aut est
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0151
-   :page: 144
-
-.. picture:: 0151.g1.png
-   :alt: Archival folio 0151 g1
-
-.. picture:: 0151.g1.svg
-   :alt: Geometric diagram on folio 0151 (figure 1)
-
-.. picture:: 0151.g2.png
-   :alt: Archival folio 0151 g2
-
-.. picture:: 0151.g2.svg
-   :alt: Geometric diagram on folio 0151 (figure 2)
-
-.. picture:: 0151.g3.png
-   :alt: Archival folio 0151 g3
-
-.. picture:: 0151.g3.svg
-   :alt: Geometric diagram on folio 0151 (figure 3)
-
-.. picture:: 0151.g4.png
-   :alt: Archival folio 0151 g4
-
-.. picture:: 0151.g4.svg
-   :alt: Geometric diagram on folio 0151 (figure 4)
-
-in directo recte .zi., aut non: esto primum una earum in directo alterius, ut in hac tertia cernitur figura: et erit manifestum quod linea .id. diuidet penthagonum .abgde. in duo equa:
+producam rectam .eg.; et super dimidium ipsius ponam punctum .z., á quo diuidam quadrilaterum .abge. in duo equa á linea .zi.; et copulabo rectam .zd., que etiam diuidit trigonum .egd. in duo equa: recta quidem .zd. aut est in directo recte .zi., aut non: esto primum una earum in directo alterius, ut in hac tertia cernitur figura: et erit manifestum quod linea .id. diuidet penthagonum .abgde. in duo equa:
 quod etiam si á puncto .t. dato super rectam .ab. ipsum penthagonum diuidere uis, copulabo rectam .td.; et ipsi ponam ei equidistantem rectam .ik., et copulabitur .tk.;
 que etiam diuidet idem penthagonum in duo equa: demonstratio est eadem ut supra. Sed non sit recta .zd. in directo .zi.; copulabo quidem rectam .id.; et ponam ei equidistantem rectam .zl.;
 et copulabo rectam .il.; que etiam diuidet penthagonum .abgde. in duo equa. Probatio. Recte quidem .iz. et .zd. diuidunt penthagonum .abgde. in duas portiones equales: et sunt trigona .idz. et .idl. sibi inuicem equalia:
@@ -1545,33 +1104,34 @@ que sunt .bczf. et .fzde.; et hoc fit secundum uulgarem modum. **SED** si geomet
 ut in hac alia cernitur figura: et diuidemus quadrilaterum .bcde. in duo equa á linea .ik.; que si transierit per punctum .f., diuiditur per lineam .fk. penthagonum .bcdef. in duo equa;
 quia si ex quadrato .bcki. auferamus triangulum .bif.; et á quadrilatero .ikde. auferamus triangulum .ief., remanebunt quadrilatera .fc. et .fd. sibi inuicem equalia.
 
+.. picture:: 0151.g1.svg
+   :alt: Geometric diagram on folio 0151 (figure 1)
+
+.. picture:: 0151.g2.svg
+   :alt: Geometric diagram on folio 0151 (figure 2)
+
+.. picture:: 0151.g3.svg
+   :alt: Geometric diagram on folio 0151 (figure 3)
+
+.. picture:: 0151.g4.svg
+   :alt: Geometric diagram on folio 0151 (figure 4)
+
 Et si recta .ik. secat latus .ef. super punctum .l., ut in hac ultima figura cernitur. Ponam .ml. ad .lf. sicut .il. ad .lk.; et copulabo rectam .km., que diuidet penthagonum .bcdef. in duas sectiones equales,
 quarum una erit quadrilaterum .mkde., alia penthagonum .bckmf.: probatio: copulabo rectam .if., et erunt trigona .ifl. et .kml. sibi inuicem equalia, cum sit proportio .ml. ad .fl. sicut .il. ad .lk.:
 quare trigonum .ife. equale est trigonis .ile. et .klm.: est enim et trigono .ief. equale trigonum .bif.; quare trigonum .bif. equale est trigonis .iel. et .klm.:
 unde si á quadrilatero .bcki. auferamus trigonum .bfi.; et á quadrilatero .ikde. auferamus trigona .ile. et .klm., remanebunt quadrilaterum .bckl., et trigonum .ifl. equalia quadrilatero .kdem.:
-est enim trigonum .klm. equale trigono .ilf.; quare penthagonum .bckmf. equale est quadrilatero .mkde., ut predixi: quam etiam diuisionem perducemus á puncto .f., si copulauerimus .fk., et ponemus .ei. equidistantem lineam .mn., et copulauerimus .fn.; et sic erunt
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0152
-   :page: 145
-
-.. picture:: 0152.g1.png
-   :alt: Archival folio 0152 g1
-
-.. picture:: 0152.g1.svg
-   :alt: Geometric diagram on folio 0152 (figure 1)
-
-.. picture:: 0152.g2.png
-   :alt: Archival folio 0152 g2
-
-.. picture:: 0152.g2.svg
-   :alt: Geometric diagram on folio 0152 (figure 2)
-
-quadrilatera .bcnf. et .fnde. sibi inuicem equalia: quod etiam penthagonum si in tres equas partes diuidere uolumus, ascidemus á quadrilatero .bcnf. tertiam partem cum linea .op.; et á quadrilatero .fnde. secabimus similiter tertiam partem cum linea .qd.;
+est enim trigonum .klm. equale trigono .ilf.; quare penthagonum .bckmf. equale est quadrilatero .mkde., ut predixi: quam etiam diuisionem perducemus á puncto .f., si copulauerimus .fk., et ponemus .ei. equidistantem lineam .mn., et copulauerimus .fn.; et sic erunt quadrilatera .bcnf. et .fnde. sibi inuicem equalia: quod etiam penthagonum si in tres equas partes diuidere uolumus, ascidemus á quadrilatero .bcnf. tertiam partem cum linea .op.; et á quadrilatero .fnde. secabimus similiter tertiam partem cum linea .qd.;
 et erit penthagonum .bcdef. diuisum in tres equas partes, quarum una est quadrilaterum .bcpo., secunda penthagonum .opdqf., tertia trigonum .qde.
 Et notandum quod si exagonum diuidere uolumus, diuidemus ipsum in duo quadrilatera á linea protracta in ipso, que ponat tria latera eius in unam partem, et reliqua tria in aliam;
 et super dimidium ipsius linee ponemus punctum, á quo diuidemus utrumque quadrilaterum in duo equa; ut si in exagono .abcdef. protraxerimus lineam .ad., diuidet ipsum exagonum in duo quadrilatera, que sunt .abcd. et .adef.:
 unde si super dimidium linee .ae. posueramus punctum .g.; et ab ipso protraxerimus rectas diuidentes utrumque quadrilaterum in duo equa; et deinceps immitati fuerimus ea que dicta sunt superius, poterimus ipsum exagonum cum linea una in duo equa diuidere;
 nec non et poterimus permutare sectiones ab omni puncto dato super aliquod ex lateribus eius; nec non, si secundum hoc processerimus in reliquis figuris plurium laterum, poterimus ad notitiam diuisionis ipsarum sauissime peruenire.
+
+.. picture:: 0152.g1.svg
+   :alt: Geometric diagram on folio 0152 (figure 1)
+
+.. picture:: 0152.g2.svg
+   :alt: Geometric diagram on folio 0152 (figure 2)
 
 .. rubric:: *Incipit de diuisione circulorum, et eorum partium.*
 
@@ -1587,36 +1147,7 @@ diuisus est ergo circulus .abg. in tres sectiones equales, ut oportet. Et si in 
 et puncta ipsarum sectionum cum centro copulare studeas, et peruenies ad optata.
 
 Si uero circulum per lineas equidistantes in tria diuidere uolumus, hoc sine labore maximo fieri non posse cognosce;
-tamen qualiter hoc secundum propinquitatem fieri debeat, demonstrabo. Ponam primum in circulo .abg. rectam .ag., que sit latus trigoni equilateri cadentis in ipso; quare periferia .ag. erit tertia pars periferie totius circuli
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0153
-   :page: 146
-
-.. picture:: 0153.g1.png
-   :alt: Archival folio 0153 g1
-
-.. picture:: 0153.g1.svg
-   :alt: Geometric diagram on folio 0153 (figure 1)
-
-.. picture:: 0153.g2.png
-   :alt: Archival folio 0153 g2
-
-.. picture:: 0153.g2.svg
-   :alt: Geometric diagram on folio 0153 (figure 2)
-
-.. picture:: 0153.g3.png
-   :alt: Archival folio 0153 g3
-
-.. picture:: 0153.g3.svg
-   :alt: Geometric diagram on folio 0153 (figure 3)
-
-.. picture:: 0153.g4.png
-   :alt: Archival folio 0153 g4
-
-.. picture:: 0153.g4.svg
-   :alt: Geometric diagram on folio 0153 (figure 4)
-
-.abg.; et ponam á centro .d. rectam .db. equidistantem recte .ag., et copulabo rectas .da. dg. ab. et .bg., et erunt trigona .dag. et .bag. sibi inuicem equalia:
+tamen qualiter hoc secundum propinquitatem fieri debeat, demonstrabo. Ponam primum in circulo .abg. rectam .ag., que sit latus trigoni equilateri cadentis in ipso; quare periferia .ag. erit tertia pars periferie totius circuli .abg.; et ponam á centro .d. rectam .db. equidistantem recte .ag., et copulabo rectas .da. dg. ab. et .bg., et erunt trigona .dag. et .bag. sibi inuicem equalia:
 quibus si addatur augmentum comune portionem circuli contempta sub recta .ag., et arcu .ag.; erit figura contempta sub rectis .ba. et .bg., et arcu .ag. equalis sectori .dag.,
 qui est tertia pars circuli; quare figura contenta sub rectis .ba. et .bg., et arcu .ag. tertia pars est circuli .abg.:
 cui addatur portio circuli contenta sub recta .bg., et arcu .bg., erit portio circuli contenta sub recta .ab., et periferia .agb. plus tertia partis circuli .abg. secundum quantitatem portionis .bg.:
@@ -1635,18 +1166,7 @@ Similiter si circulum .abgde. in quatuor equas partes diuidere uolumus, dyametro
 deinde semidyametrum .cz. super punctum .k. diuidam; et sit proportio .ck. ad .cz. sicut .611. ad .1512.: et ponam rectam .cl. equalem recte .ck.; et per puncta .l.k. producam rectas .bh. et .df.
 secantes dyametrum .az. ad angulos rectos, erit unusquisque semicirculorum secundum propinquitatem diuisus in duo equa. Et si inter duas equidistantes á dato circulo .abg., cuius centrum sit .d., datam partem, que sit tertia, auferre uolumus,
 ponam rectam .ab. latus trianguli equilateri cadentis in circulo .abg.; et per centrum .d. ponam ei equidistantem rectam .dg., et copulabo rectam .bg.; et diuidam periferiam .ab. in duo equa super punctum .e., et protraham rectam .ez. equidistantem recte .bg.
-Dico quod figura contenta sub rectis .bg. et .ez., et arcubus .eb. et .gz. tertia pars est circuli .abg. Probatio: protraham rectas .da. et .db. et .ag.; et erunt trigona
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0154
-   :page: 147
-
-.. picture:: 0154.g1.png
-   :alt: Archival folio 0154 g1
-
-.. picture:: 0154.g1.svg
-   :alt: Geometric diagram on folio 0154 (figure 1)
-
-.gab. et .dab. equalia: quibus cum in comune additur portio .abe., erit figura contenta sub rectis .ga. et .gb., et arcu .aeb. equalis sectori .daeb., qui est tertia pars circuli .abg.;
+Dico quod figura contenta sub rectis .bg. et .ez., et arcubus .eb. et .gz. tertia pars est circuli .abg. Probatio: protraham rectas .da. et .db. et .ag.; et erunt trigona .gab. et .dab. equalia: quibus cum in comune additur portio .abe., erit figura contenta sub rectis .ga. et .gb., et arcu .aeb. equalis sectori .daeb., qui est tertia pars circuli .abg.;
 ergo figura contenta sub rectis .ga. et .gb., et arcu .aeb. est tertia pars circuli .abg.: et quia recte .bg. et .ez. equidistantes sunt, erunt arcus .eb. et .gz. equales.
 Sed arcui .eb. equalis est arcus .ae.; ergo et arcus .ae. equalis est arcui .gz.: comune addatur arcus .bg., erit quidem arcus .aebg. equalis arcui .ebgz.; quare portio circuli .ezgb. equalis est portioni circuli .agbe.:
 comuniter auferatur portio contenta sub recta .bg., et arcu .gb., remanebit figura contenta sub rectis .gb. et .ez., et arcubus .be. et .gz. equalis tertie parti circuli,
@@ -1659,6 +1179,21 @@ sunt enim circuli ad se inuicem sicuti ad quadrata dyametrorum; ut in duodecimo 
 est enim quadratum linee .ea. triplum quadrati linee .ez.; quare circulus .abcd. triplus est circuli .zit.; et sunt ambo circuli equidistantes, cum unum habeant centrum.
 Secta est ergo á circulo .abcd. tertia eius pars per circulum .zit. equidistantem ei; quod oportebat facere.
 
+.. picture:: 0153.g1.svg
+   :alt: Geometric diagram on folio 0153 (figure 1)
+
+.. picture:: 0153.g2.svg
+   :alt: Geometric diagram on folio 0153 (figure 2)
+
+.. picture:: 0153.g3.svg
+   :alt: Geometric diagram on folio 0153 (figure 3)
+
+.. picture:: 0153.g4.svg
+   :alt: Geometric diagram on folio 0153 (figure 4)
+
+.. picture:: 0154.g1.svg
+   :alt: Geometric diagram on folio 0154 (figure 1)
+
 .. rubric:: *Incipit De diuisione portionum circulorum.*
 
 **SI** Semicirculum .abg. in duo equa secare uis;
@@ -1670,29 +1205,14 @@ semidyametrum .bd. super punctum .z. diuide: et sit .dz. ad .zb. sicut .611. ad 
 que habentur ex his que diximus in diuisione circuli in quatuor partes. Et si portio circuli, siue sit minor, siue maior semicirculo, in duo equa diuidere uis, simili modo
 super dimidium corde eius sagittam protrahe: uerbi gratia: sit data portio maior semicirculo .abg.; et super dimidium corde ipsius sagittam .da.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0155
-   :page: 148
-
-.. picture:: 0155.g1.png
-   :alt: Archival folio 0155 g1
-
 .. picture:: 0155.g1.svg
    :alt: Geometric diagram on folio 0155 (figure 1)
-
-.. picture:: 0155.g2.png
-   :alt: Archival folio 0155 g2
 
 .. picture:: 0155.g2.svg
    :alt: Geometric diagram on folio 0155 (figure 2)
 
-.. picture:: 0155.g3.png
-   :alt: Archival folio 0155 g3
-
 .. picture:: 0155.g3.svg
    :alt: Geometric diagram on folio 0155 (figure 3)
-
-.. picture:: 0155.g4.png
-   :alt: Archival folio 0155 g4
 
 .. picture:: 0155.g4.svg
    :alt: Geometric diagram on folio 0155 (figure 4)

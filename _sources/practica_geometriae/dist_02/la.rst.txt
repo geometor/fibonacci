@@ -1,8 +1,13 @@
 :type: la
 :title: DISTINCTIO II — DE INVENTIONE RADICUM
 :layout: book
+:canonical_id: Distinctio II
+:breadcrumb_title: Distinctio II
 :order: 2
+:language: la
 :folio: boncompagni_1862_vol2_practica_geometriae:0025
+:folios: pg:0025, pg:0026, pg:0027, pg:0028, pg:0029, pg:0030, pg:0031, pg:0032, pg:0033, pg:0034, pg:0035, pg:0036, pg:0037
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Distinctio secunda, Incipit capitulum de inuentione radicum quadratarum tam in integris quam in ruptis.
 
 .. _dist-02-la:
@@ -19,9 +24,6 @@ DISTINCTIO II — DE INVENTIONE RADICUM
 
 .. _dist-02-roots-la:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0025
-   :page: 18
-
 Distinctio Secunda — De Inuentione Radicum
 ------------------------------------------
 
@@ -34,12 +36,7 @@ Distinctio Secunda — De Inuentione Radicum
 **CVM** autem per geometricales regulas campos mensurare uolumus, oportet nos in quibusdam dimensionibus radices quinque numerorum inuenire. Quare qualiter radices numerorum inueniatur, secundum quod in hoc opere sufficere uideatur, presentialiter demonstrare curaui. 
 Est enim radix numeri latus alicuius quadrature; quia cum multiplicatur latus in se ipsum, perficitur embadum illius quadrature : quare summa multiplicationis lateris recte dicitur quadratus; cum in se quadratam contineat superficiem.
 
-Et est notandum, quia una figura est radix numerorum unius figure, et duarum; due
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0026
-   :page: 19
-
-figure sunt radix trium, et quatuor; tres figure sunt radix quinque figurarum, et sex; quatuor figure sunt radix septem figurarum, et octo, et sic deinceps. 
+Et est notandum, quia una figura est radix numerorum unius figure, et duarum; due figure sunt radix trium, et quatuor; tres figure sunt radix quinque figurarum, et sex; quatuor figure sunt radix septem figurarum, et octo, et sic deinceps. 
 Radices autem quadratorum numerorum unius figure, et duarum oportet scire cordetenus, ut possimus cum ipsis in inuentione radicum plurium figurarum subtilius procedere. 
 Est enim unum radix de .1; quia semel unum, unum facit; et 2 sunt radix de .4., et 3 de 9, et 4 de 16., et 5 de 25., 
 et 6 de 36, et .7 de 49, et 8 de 64, et 9 de 81., et 10 de .100. Reliqui uero, qui sunt infra hos quadratos numeros, non habent radicem. 
@@ -58,12 +55,7 @@ et .1. super .4.; et copulabis ipsa 10. cum .4. primi gradus, erunt .104.; de qu
 Rursus si radicem de .960 inuenire uolueris, pone radicem de .9., scilicet .3 sub .6.; et dupla ipsa .3., erunt .6., que pones sub ipso .3.; 
 per que .6. oportet quandam figuram multiplicare, que ponenda est ante .3.; et ipsam multiplicationem de .6. superiore extrahere, et remaneat inde figura; que cum fuerit copulata cum .0.; 
 et possis extrahere multiplicationem ipsius figure in se ipsam, et non remaneat ultra duplum radicis inuente; eritque illa figura .0. : 
-quod .0. cum multiplicatum fuerit per .6., que fuerunt duplum de .3.; et ipsa multiplicatio extracta fuerit de .6., remanebunt eadem
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0027
-   :page: 20
-
-6.; que cum copulata fuerint cum .0., quod est in primo gradu, faciunt .60.; 
+quod .0. cum multiplicatum fuerit per .6., que fuerunt duplum de .3.; et ipsa multiplicatio extracta fuerit de .6., remanebunt eadem 6.; que cum copulata fuerint cum .0., quod est in primo gradu, faciunt .60.; 
 de quibus .60. cum extracta fuerit multiplicatio de .0. in se ipso, remanebunt .60., que sunt duplum de 30, scilicet de radice inuenta. 
 Si autem uolueris scire radicem numeri quatuor figurarum, inuenias primum radicem duarum figurarum ultimarum; et superfluum copulabis cum remanentibus duabus figuris, et operabis secundum hoc quod diximus in tribus figuris: 
 ad cuius rei euidentiam sint .1234.; quibus uolumus radicem inuenire: pone sub .3. radicem ultimarum figurarum, scilicet de .12.; que radix est .3., et remanentia .3. pones super .2. de .12.; et copulabis ipsa .3. cum sequentibus figuris, erunt .334.; 
@@ -81,12 +73,7 @@ remanebunt tibi .4.: que copulabis cum sequentibus .4., que sunt in secundo grad
 et copulabis ipsa cum .2. primi gradus, erunt .122. : de quibus extrahes 64., scilicet multiplicationem de .8. in se, remanent .58.; et sic habes .78. pro radice de .6142., et remanent .58. 
 Verum si radicem de .8172. reperire uolueris, radicem de 81., scilicet .9., pone sub .7.; et de duplo ipsius .9 pone .8 sub .9., et .1. post ipsum uersus sinistram; 
 in quibus .1. et 8 oportet multiplicare ponendam figuram singulariter, et de inceps ipsam figuram in se ipsam; et sic sunt tres multiplicationes, que sunt extrahende gradatim de 72., que remanent de .81. post inuentionem radicis de .81.: 
-unde euidenter cognoscimus, nullam post se cadere preter .0., cum deficiat gradus, unde possit extrahi prima multiplicatio; quia si prima multiplicatio extrahatur de .7., oportet
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0028
-   :page: 21
-
-secundam extrahere de .2.; 
+unde euidenter cognoscimus, nullam post se cadere preter .0., cum deficiat gradus, unde possit extrahi prima multiplicatio; quia si prima multiplicatio extrahatur de .7., oportet secundam extrahere de .2.; 
 et sic non habemus unde extraheremus tertiam multiplicationem. Vel aliter, quoniam primus gradus quemcumque gradum multiplicat, ipsum gradum surgit ex multiplicatione; quare ponenda figura, que cadit in primo gradu multiplicata in tertio gradu, scilicet in .1., facit tertium gradum; qui gradus minime est in .72.: 
 ergo radix de :math:`8^{m}`, et 172 est 90, et remanent .72. Et si uolueris radicem alicui numero quinque figurarum inuenire, inuenies per premissam doctrinam radicem tribus ultimis figuris: et si inde aliquid superfuerit, pones illum superfluum super ipsum gradum; 
 uel gradus de quo, uel de quibus superfuerit; et copulabis ipsum superfluum cum duabus reliquis figuris; et pones duplum inuente radicis sub ipsa radice; similem gradum sub similj gradu; 
@@ -103,12 +90,7 @@ pone .3. sub .7., et .1. sub .6., remanentem .26. pone super 87., scilicet 2. su
 et quia quatuor restant figure in numero, quas gradatim debemus delere per tres multiplicationes, que fieri debent cum figura ponenda ante .31.; quarum una erit per .6., et alia per 2, et alia per se ipsam; 
 oportet itaque, ut primam multiplicationem accipiamus de .26.: quare diuides .26. per 6., que sunt duplum de 3 inuentis in radice; et positis sub .3., exibunt .4.; et ideo ponenda sunt .4. ante .31.; ponemus ergo .4. ante .31., 
 cum fieri possit; et multiplicabis ipsa .4 per .6., et extrahes de .26., et remanentia .2. pone super .6; et copulabis ipsa cum .6., que sunt in secundo gradu, faciunt 26.: 
-de quo numero extrahes multiplicationem de .4. in .2.,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0029
-   :page: 22
-
-que posita sunt sub .1., remanent .18., uidelicet .1. super .2., et .8 super .9.: et copulabis ipsa .18 cum .5 primi gradus, erunt .185.; 
+de quo numero extrahes multiplicationem de .4. in .2., que posita sunt sub .1., remanent .18., uidelicet .1. super .2., et .8 super .9.: et copulabis ipsa .18 cum .5 primi gradus, erunt .185.; 
 de quibus extrahes multiplicationem de .4. in se ipsis, remanent .169.; et sic habes .314 pro radice de 98765, et remanent 169. Et si uolueris inuenire radicem alicui numero sex figurarum. Inuenias primum radicem quatuor ultimis figuris; 
 et residuum quod superfuerit, copulabis cum sequentibus duabus figuris; et deinceps operabis ut supra. Verbi gratia : uolumus reperire radicem de 123456. Inuenies primum radicem de .1234, que est 35, et remanent .9.; et pone .35 sub .45.; 
 et .9. que remanent pone sub .4.; et copulabis ipsa .9. cum .56., faciunt .956.; et duplicabis inuentum .35., erunt .70.; de quibus pone .0. sub .5., et 7 sub .3.; et quoniam figure sunt tres que restant; 
@@ -126,12 +108,7 @@ Item si uolueris inuenire radicem alicuius numeri septem figurarum. Inuenies pri
 Verbi gratia : uolumus inuenire radicem de .9876543.; et quoniam radix septem figurarum sunt quatuor figure, oportet ponere primam figuram radicis sub quarto gradu, et sequentem figuram sub tertio, aliam sub secundo: 
 quas tres figuras inuenies inueniendo radicem quinque figurarum ultimarum, scilicet de 98765.; quorum radix est .314., et remanent .169. super quintum, et quartum, et tertium gradum: 
 quibus 169. copulatis cum duabus reliquis figuris, scilicet cum .43, faciunt .16943.: deinde duplica inuenta .314., et habebis .8. sub .4., et 2 sub .1., et 6 sub .3.: 
-per quas tres figuras multiplicanda est gradatim ponenda figura, et deinceps in se ipsam; et sic erunt quatuor multiplicationes, quas debemus extrahere gradatim de quinque figuris predictis, scilicet
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0030
-   :page: 23
-
-de .16.; 
+per quas tres figuras multiplicanda est gradatim ponenda figura, et deinceps in se ipsam; et sic erunt quatuor multiplicationes, quas debemus extrahere gradatim de quinque figuris predictis, scilicet de .16.; 
 quare diuides .16. per .6., qui primus multiplicandus est, exibunt .2.: quare pones .2. in primo gradu radicis; et multiplica ea per .6. de 628., erunt .12.; que extrahes de .16, remanent .4. super .6.; 
 que copulabis cum .9, faciunt, .49: de quibus extrahes multiplicationem de .2. in .2, remanent .45 super 49; que copulabis cum .4. secundi gradus, faciunt .454.; de quibus extrahes multiplicationem de .2. in .8., remanent .438., scilicet .4 super quartum gradum, et 3 super tertium, et 8 super secundum: 
 et copulabis .438. cum .3 primi gradus, faciunt 4383; de quibus extrahes multiplicationem de 2 in se ipsis, remanent .4379., que sunt minus duplo radicis inuente; et radix est .3142. 
@@ -151,12 +128,7 @@ ergo radix de perticis 67. sunt uncie 684, et :math:`\frac{1}{55}`; quibus uncei
 quibus pedibus .49. diuisis per 6 reddunt perticas 8, et remanent pes (sic) .1.: ergo radix de perticis .67 est pertice .8., et pes .1., et uncie 2, et :math:`\frac{1}{55}`; ct sic studeas facere in omnibus similibus. 
 Et si uolueris radicem numero graduum inuenire. Multiplica secunda unius gradus, scilicet 3600. in se ipsis, erunt .12960000; per quem numerum multiplica gradus, quibus radicem inuenire desideras; et summe multiplicationis radicem inuenias; 
 et superfluum diuide per duplum radicis inuente, et habebis secunda, que fuerint in radice quesita: quibus secundis diuisis in .60. reddent minuta : quibus minutis diuisis in .60., reddent gradus; 
-et sic habebis gradus, et minuta, et secunda, et partes unius secundi, que fuerint
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0031
-   :page: 24
-
-in radice quorumlibet graduum. 
+et sic habebis gradus, et minuta, et secunda, et partes unius secundi, que fuerint in radice quorumlibet graduum. 
 Et si primum perticas, deinde pedes, post hoc uncias, ad extremum partes uncie, que sunt in radice quarumlibet perticarum, gradatim inuenire desideras. Inuenias primum radicem perticarum, ut dictum est: 
 deinde de perticis que remanserint, fac dimidios soldos, scilicet pedes; et diuide eos per duplum perticarum inuentarum in radice, et habebis pedes; et ex hoc quod remanserit, fac denarios; 
 ex quibus extrahe multiplicationem peduum inuentorum in se ipsos; residuumque triplicabis, scilicet facies inde uncias; quas diuides iterum per duplum perticarum, et pedum inuentorum in radice, 
@@ -177,27 +149,16 @@ quare per :math:`\frac{7}{8}` pone minus, scilicet :math:`\frac{6}{7}`, uel :mat
 et sic, secundum hunc modum, potes cuilibet numero perticarum, uel perticarum et peduum; etiam et perticarum, et peduum, et unciarum radicem subtiliter inuenire.
 
 De fractionibus quidem graduum in minuta et secunda inueniendis in libro nostro abaci 
-satis aperte monstrauimus; uere quidem radices numerorum, qui non sunt quadrati, in lineis haberi possunt, in numeris uero minime. Est enim modus reperiendi radices in lineis, ut protrahas lineam illius quantitatis, uel numeri, cuius radicem
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0032
-   :page: 25
-
-.. picture:: 0032.g1.png
-   :alt: Archival folio 0032 g1
+satis aperte monstrauimus; uere quidem radices numerorum, qui non sunt quadrati, in lineis haberi possunt, in numeris uero minime. Est enim modus reperiendi radices in lineis, ut protrahas lineam illius quantitatis, uel numeri, cuius radicem habere desideras, 
+eique lineam unius unitatis super addas, et in medio illius linee centrum figas, in spatio dimidie linee circulum ducas; et a puncto, quod est inter unitatem et lineam, ad rectos angulos lineam usque ad circulum protrahe; et illa linea erit uera radix quesiti numeri. 
+Exempli causa: uolumus radicem .67. inuenire. Adiaceat quedam recta .ab., que sit .67.; cui addatur in directo unitas .ag., erit tota .gb. 68: diuidaturque .gb. in duo equalia super punctum .d.; 
+et spatio .dg. uel .db. circulus circinetur .gebz. Et protrahatur ad rectos angulos linea .ae.; dico quod linea .ae. uera radix est linee .ab., scilicet de 67.
 
 .. picture:: 0032.g1.svg
    :alt: Circle gebz with diameter bg, center d, and perpendicular chord ez
 
-.. picture:: 0032.g2.png
-   :alt: Archival folio 0032 g2
-
 .. picture:: 0032.g2.svg
    :alt: Proportional segments a=20, e=600, b=30 and g, z, d
-
-habere desideras, 
-eique lineam unius unitatis super addas, et in medio illius linee centrum figas, in spatio dimidie linee circulum ducas; et a puncto, quod est inter unitatem et lineam, ad rectos angulos lineam usque ad circulum protrahe; et illa linea erit uera radix quesiti numeri. 
-Exempli causa: uolumus radicem .67. inuenire. Adiaceat quedam recta .ab., que sit .67.; cui addatur in directo unitas .ag., erit tota .gb. 68: diuidaturque .gb. in duo equalia super punctum .d.; 
-et spatio .dg. uel .db. circulus circinetur .gebz. Et protrahatur ad rectos angulos linea .ae.; dico quod linea .ae. uera radix est linee .ab., scilicet de 67.
 
 Protrahatur quidem recta .ea. in directo ad punctum .z.; et quoniam recta .ba. stat super rectam .ez., facit duos angulos, aut rectos, aut duobus rectis equales. Rectus quidem qui sub .bae., rectus quoque, qui sub .baz. 
 Et quoniam recta .ag. per centrum ducta secat quamdam rectam .ez. ad rectos angulos, ipsam rectam per equalia secare necesse est. Equalis ergo recte .ea. recta .az. 
@@ -220,12 +181,6 @@ Similiter in qua proportione est 12 ad 24, in eadem proportione est dimidium de 
 Quoniam numerus .g. radix est numeri .a., scilicet de 20.; ergo .g., se ipsum multiplicans, .a. facit; et .g. quidem .d. multiplicans, numerum .z. facit. Quam multiplex ergo est a ex .g., tam multiplex est .z ex d.: quare sicut .g. est ad .d., ita .a. est ad .z. 
 Rursus quoniam .d. radix est ex .b., scilicet de 30; cum .d. itaque se ipsum multiplicat, .b. facit. Sed .d. multiplicans .g, z facit. Quam multiplex ergo est .z. ex .g., tam multiplex est .b. ex .d. 
 Quare sicut .g. est ad .d., ita .z.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0033
-   :page: 26
-
-.. picture:: 0033.g1.png
-   :alt: Archival folio 0033 g1
 
 .. picture:: 0033.g1.svg
    :alt: Similar triangles adb and aeg with parallel db and eg (3, 4, 27, 48)
@@ -256,23 +211,11 @@ inuenias quadratos, qui sunt in eorum proportione; eritque .9 et 16.; quorum rad
 quorum radix est summa predicte iunctionis. Que regula probatur per proportiones similium triangulorum hoc modo: adiaceant in directo recte .ab. et .bg.; quarum .ab. sit radix de .27., et .bg. de 48.; 
 et a puncto .a. angulum faciens protrahatur recta .ad.de.; et ad sit .3., et .de. sit .4.; et copuletur .eg.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0034
-   :page: 27
-
-.. picture:: 0034.g1.png
-   :alt: Archival folio 0034 g1
-
 .. picture:: 0034.g1.svg
    :alt: Similar triangles adb and aeg
 
-.. picture:: 0034.g2.png
-   :alt: Archival folio 0034 g2
-
 .. picture:: 0034.g2.svg
    :alt: Line segment abg (27, 48)
-
-.. picture:: 0034.g3.png
-   :alt: Archival folio 0034 g3
 
 .. picture:: 0034.g3.svg
    :alt: Line segment bag
@@ -297,30 +240,16 @@ sicut quadratus numerus ad quadratum numerum; et hoc cognoscitur, quia multiplic
 Verbi gratia : sit recta .ba. radix de .20, et recta .ag. sit radix de 30., erit quadratus linee .ba. cum quadrato linee .ag. .50.; et multiplicatio .ba. in .ag. surgit
 in radicem de 600.; quare duplum multiplicationis .ba. in .ag. surgit in radicem quadrupli de 600., scilicet in radicem de 2400. : que cum radicem non habeant, scimus quod ex adiunctione
 predicta non possumus habere numerum, aut radicem numeri; sed habemus pro earum coniunctione radicem numeri, et radicis, hoc est radicem de 50., et radicis de 2400.
-Vnde, ut inde habeamus illud quod possumus, inueniatur radix de .2400. quam propius potest, que est 49, minus :math:`\frac{1}{98}`; et addantur 50 supradictis, erunt .99,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0035
-   :page: 28
-
-.. picture:: 0035.g1.png
-   :alt: Archival folio 0035 g1
+Vnde, ut inde habeamus illud quod possumus, inueniatur radix de .2400. quam propius potest, que est 49, minus :math:`\frac{1}{98}`; et addantur 50 supradictis, erunt .99, minus :math:`\frac{1}{98}`; quibus inuenies radicem, et habebis propositum: uel inuenias radicem de 20 et de .30. quam propius potes; et adde eas insimul, et habebis similiter propositum.
 
 .. picture:: 0035.g1.svg
    :alt: Triangle agb with parallel de to bg
 
-.. picture:: 0035.g2.png
-   :alt: Archival folio 0035 g2
-
 .. picture:: 0035.g2.svg
    :alt: Line segment agb
 
-.. picture:: 0035.g3.png
-   :alt: Archival folio 0035 g3
-
 .. picture:: 0035.g3.svg
    :alt: Line segment agb
-
-minus :math:`\frac{1}{98}`; quibus inuenies radicem, et habebis propositum: uel inuenias radicem de 20 et de .30. quam propius potes; et adde eas insimul, et habebis similiter propositum.
 
 .. _dist-02-sub-la:
 
@@ -345,18 +274,10 @@ erunt duo quadrati linearum .ab. et .gb. equales quadrato .ag., et duplo multipl
 .bg. in .ba. Sed .bg. in .ba. est radix multiplicationis de 45 in 125., scilicet .75.; que .75. duplicata faciunt .150.; que extracta de 170, remanent .20. pro quadrato linee .ag.; quod oportebat ostendere.
 Et si uis extrahere radicem de 20 ex radice de 30.; quia .20 et 30 non sunt in proportione quadratorum numerorum. Inuenies radicem de .20. et de 30 quam propius potes; et extrahe
 radicem de 20 de radice de 30.; et sic habebis residuum non ad plenum, sed fere: uel aliter adde .20 cum .30., erunt .50.; et multiplica .20 per 30., erunt .600.;
-de quibus accipe duas radices, scilicet duplum radicis eius, hoc est radicem quadrupli
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0036
-   :page: 29
-
-.. picture:: 0036.g1.png
-   :alt: Archival folio 0036 g1
+de quibus accipe duas radices, scilicet duplum radicis eius, hoc est radicem quadrupli de 600., que est fere 49., minus :math:`\frac{1}{98}`; et extrahe eam de 50., remanet :math:`\frac{1}{98}\ 1`; cui inuenias radicem, et habebis quesitum residuum, secundum propinquitatem.
 
 .. picture:: 0036.g1.svg
    :alt: Proportional segments a=40, g=15, b=600 and d, z, e
-
-de 600., que est fere 49., minus :math:`\frac{1}{98}`; et extrahe eam de 50., remanet :math:`\frac{1}{98}\ 1`; cui inuenias radicem, et habebis quesitum residuum, secundum propinquitatem.
 
 .. _dist-02-div-la:
 
@@ -381,12 +302,7 @@ radicem de .16., scilicet per .4., egrediuntur similiter .2. Et nota, quia illud
 radicem de .20. diuidere uolumus, egredientur .2. similiter ex dicta diuisione. SI alicui fractioni uel fractionibus radicem inuenire desideras, dupliciter tibi hoc facere demonstrabimus. Primus modus est, ut ipsam partem, uel partes accipias
 ex aliquo magno numero; et quot habueris, multiplica per ipsum numerum; et sume multiplicationis radicem inuenias; ipsamque per supradictum numerum diuide; et sic habebis propositum. Verbi gratia: uolumus inuenire radicem de :math:`\frac{2}{3}`:
 accipe :math:`\frac{2}{3}` ex aliquo magno numero. Sitque numerus ille .60. Nam quanto maiorem numerum acceperis, tanto propius uere radici deueneris: :math:`\frac{2}{3}` quidem de .60. sunt .40.; quibus multiplicatis per .60., reddent .2400.;
-quorum radix, que est .49., minus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0037
-   :page: 30
-
-:math:`\frac{1}{98}`, diuide per 60, et habebis propositum. Nam si hoc in pedibus, et unceis habere desideras, accipe :math:`\frac{2}{3}` ex unceis unius pertice, scilicet de .108.,
+quorum radix, que est .49., minus :math:`\frac{1}{98}`, diuide per 60, et habebis propositum. Nam si hoc in pedibus, et unceis habere desideras, accipe :math:`\frac{2}{3}` ex unceis unius pertice, scilicet de .108.,
 exibunt .72.; quibus multiplicatis per .108., ueniunt 7776; quibus accipias radicem, eritque :math:`\frac{2}{11}\ 88`; et tot uncie sunt in radice de :math:`\frac{2}{3}` unius pertice. Similiter si uis habere in minutis et secundis radicem
 de :math:`\frac{4}{5}` unius gradus, accipe :math:`\frac{4}{5}` ex secundis unius gradus, scilicet ex .3600, erunt 2880; que multiplica per .3600., erunt quarta 10368000.; quorum radix dabit tibi secunda, que sunt in radice de :math:`\frac{4}{5}`.
 

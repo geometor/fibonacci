@@ -1,0 +1,164 @@
+src.geometor.fibonacci.assemble
+===============================
+
+.. py:module:: src.geometor.fibonacci.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic source-first multi-book Book Codex assembler for GEOMETOR Fibonacci.
+
+   Compiles 100% of both Book Codices directly from the flat archival folio layers
+   under ``resources/`` on every ``publish assemble`` invocation:
+
+   1. **Practice of Geometry** (``docsrc/practica_geometriae/``) from
+      ``resources/boncompagni_1862_vol2_practica_geometriae/``:
+
+      - Book Root ``.. collection::`` container (``index.rst``) from
+        ``structure_map.json["collections"]`` via ``sync_collection_containers``
+      - Book-level analytical summary (``summary.rst``) and frontmatter/apparatus
+        (``title-la.rst``, ``concordance.rst``, ``glossary.rst``, ``people/*.rst``)
+      - All 8 distinctions (``dist_01``–``dist_08``) across 4 synchronized tracks
+        (``index.rst``, ``la.rst``, ``summary.rst``, ``notes.rst``), with ``la.rst``
+        de-paginated directly from ``folios/<NNNN>.rst`` across 232 body folios
+        (``0008``–``0231``, ``0234``–``0241``), lossless mid-page ``.. unit-break::``
+        splitting, cross-folio hyphenation and sentence healing (floating leading
+        marginal diagrams cleanly after merged paragraphs), and synchronization of
+        all 370 calibrated ``.euclid-graphic`` vector SVGs (pruning superseded
+        routine diagram PNGs from ``docsrc/`` while retaining them in ``resources/``).
+
+   2. **The Book of Calculation** (``docsrc/liber_abbaci/``) from
+      ``resources/boncompagni_1857_vol1_liber_abbaci/``:
+
+      - Book Root ``.. collection::`` container (``index.rst``), ``summary.rst``,
+        and ``title-la.rst``
+      - Selected chapters (``cap_01``, ``cap_12``) across 4 synchronized tracks
+        with ``la.rst`` compiled straight from ``folios/0008.rst``–``0014.rst`` and
+        ``folios/0289.rst``–``0290.rst``.
+
+   Usage::
+
+       python -m geometor.fibonacci.assemble --check
+       python -m geometor.fibonacci.assemble
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.fibonacci.assemble.VOL2_EDITION
+   src.geometor.fibonacci.assemble.VOL1_EDITION
+   src.geometor.fibonacci.assemble.UNIT_TRACKS
+   src.geometor.fibonacci.assemble.ROOT_TRACKS
+   src.geometor.fibonacci.assemble.EDITIONS
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.fibonacci.assemble.EditionConfig
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.fibonacci.assemble.default_repo_root
+   src.geometor.fibonacci.assemble.slice_folio_for_unit
+   src.geometor.fibonacci.assemble.compile_unit_la_body
+   src.geometor.fibonacci.assemble.assemble_edition
+   src.geometor.fibonacci.assemble.assemble_book
+   src.geometor.fibonacci.assemble.assemble_all
+   src.geometor.fibonacci.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: VOL2_EDITION
+   :value: 'boncompagni_1862_vol2_practica_geometriae'
+
+
+.. py:data:: VOL1_EDITION
+   :value: 'boncompagni_1857_vol1_liber_abbaci'
+
+
+.. py:data:: UNIT_TRACKS
+   :value: 'English: index | Latin: la | Summary: summary | Notes: notes'
+
+
+.. py:data:: ROOT_TRACKS
+   :value: 'English: index | Latin: title-la | Summary: summary'
+
+
+.. py:class:: EditionConfig
+
+   Declarative configuration for one Boncompagni archival edition.
+
+
+   .. py:attribute:: edition_slug
+      :type:  str
+
+
+   .. py:attribute:: book_docsrc
+      :type:  str
+
+
+   .. py:attribute:: folio_prefix
+      :type:  str
+
+
+   .. py:attribute:: frontmatter_files
+      :type:  tuple[str, ...]
+      :value: ('title-la.rst',)
+
+
+
+   .. py:attribute:: frontmatter_dirs
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+.. py:data:: EDITIONS
+   :type:  dict[str, EditionConfig]
+
+.. py:function:: default_repo_root() -> pathlib.Path
+
+   Return the root directory of the ``geometor/fibonacci`` repository.
+
+
+.. py:function:: slice_folio_for_unit(text: str, *, unit_slug: str, default_unit: str) -> list[str]
+
+   Extract the portion of a folio ``.rst`` belonging to ``unit_slug`` across ``.. unit-break::``.
+
+
+.. py:function:: compile_unit_la_body(unit: dict[str, Any], folios_dir: pathlib.Path, smap_folios: dict[str, Any]) -> str
+
+   Compile de-paginated diplomatic Latin RST body for ``unit`` from ``folios/<NNNN>.rst``.
+
+
+.. py:function:: assemble_edition(edition_slug: str, repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble one Fibonacci Book Codex edition deterministically from ``resources/<edition>/``.
+
+
+.. py:function:: assemble_book(book_or_edition: str, repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble one book by either edition slug or ``docsrc`` book folder name.
+
+
+.. py:function:: assemble_all(repo_root: pathlib.Path | str | None = None, *, write: bool = True, check: bool = False) -> dict[str, Any]
+
+   Assemble every registered edition in ``geometor/fibonacci`` deterministically.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for ``python -m geometor.fibonacci.assemble``.
+
+

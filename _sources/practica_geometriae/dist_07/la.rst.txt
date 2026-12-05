@@ -1,8 +1,13 @@
 :type: la
 :title: DISTINCTIO VII — DE ALTITUDINIBUS ET QUADRANTE
 :layout: book
+:canonical_id: Distinctio VII
+:breadcrumb_title: Distinctio VII
 :order: 7
+:language: la
 :folio: boncompagni_1862_vol2_practica_geometriae:0209
+:folios: pg:0209, pg:0210, pg:0211, pg:0212, pg:0213
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Incipit septima distinctio de inuentione altitudinum rerum eleuatarum, et profunditatum atque longitudinum planitierum.
 
 .. _dist-07-la:
@@ -19,12 +24,6 @@ DISTINCTIO VII — DE ALTITUDINIBUS ET QUADRANTE
 
 .. _dist-07-survey-la:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0209
-   :page: 202
-
-.. picture:: 0209.g1.png
-   :alt: Archival folio 0209 g1
-
 .. picture:: 0209.g1.svg
    :alt: Height measurement with rod de=5 at distance cd=5 and cb=30
 
@@ -40,36 +39,7 @@ Incipit Septima Distinctio de Inuentione Altitudinum
 Si uis metiri aliquam altitudinem: Erige astam in plano: et fac eam stare orthogonaliter super ipsum planum: et elonga te ab ipsa asta, et ab altitudine metienda: et pones oculum in terra prospiciens per summitatem aste: et si uisus tuus transibit ad punctum summitatis metiende altitudinis, signa punctum in terra in locum ubi erit oculus.
 Et si linea egrediens ab oculo tuo per summitatem aste non uenerit ad punctum summitatis altitudinis ipsius, muta te retro uel ante, donec linea progrediens ab oculo tuo per summitatem aste ascendat recte ad summitatem altitudinis predicte: et tunc erit proportio plani, quod est inter oculum et rem eleuatam, ad ipsam rem eleuatam quam uis metiri,
 sicut planum, quod est inter oculum et astam, ad ipsam astam. Verbi gratia. Sit altitudo .ab., que sit erecta super planum, in quo sit linea .bc.; quare angulus .abc. erit rectus; et in ipso plano, et super rectam .bc. orthogonaliter erigatur asta .de.; et punctus .c. sit oculus tuus, a quo transeat linea .ac.
-ascendens per summitatem aste, que est punctus .e.; et erit trigonum .abc. ex summitate .ab. et linea .bc. existens in plano; et ex linea .ac., quam facit oculus tuus; et trigonum .edc. erit ex asta .ed. et ad planum .dc. et linea .c.e.: trigona quidem
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0210
-   :page: 203
-
-.. picture:: 0210.g1.png
-   :alt: Archival folio 0210 g1
-
-.. picture:: 0210.g1.svg
-   :alt: Height measurement with rod de=8 at cd=12 and cb=60 giving ab=40
-
-.. picture:: 0210.g2.png
-   :alt: Archival folio 0210 g2
-
-.. picture:: 0210.g2.svg
-   :alt: Height measurement with rod de=12 at cd=9 and db=45 giving ab=60
-
-.. picture:: 0210.g3.png
-   :alt: Archival folio 0210 g3
-
-.. picture:: 0210.g3.svg
-   :alt: Tree height measurement by sighting across staff cd
-
-.. picture:: 0210.g4.png
-   :alt: Archival folio 0210 g4
-
-.. picture:: 0210.g4.svg
-   :alt: Tree height measurement by two arrows ac and bc
-
-.abc. et .edc. sibi inuicem sunt similia, quia sunt equiangula; est enim uterque angulorum .abc. et .edc. rectus: et angulus qui ad .c. utrique triangulo est communis; reliquus qui ad .a.
+ascendens per summitatem aste, que est punctus .e.; et erit trigonum .abc. ex summitate .ab. et linea .bc. existens in plano; et ex linea .ac., quam facit oculus tuus; et trigonum .edc. erit ex asta .ed. et ad planum .dc. et linea .c.e.: trigona quidem .abc. et .edc. sibi inuicem sunt similia, quia sunt equiangula; est enim uterque angulorum .abc. et .edc. rectus: et angulus qui ad .c. utrique triangulo est communis; reliquus qui ad .a.
 reliquo qui sub .ced. est equalis: equiangula ergo sunt trigona .abc. et .dec.; quare et similia. Similia enim trigona circa equales angulos habent latera proportionalia; est enim sicut .cd. ad .de., ita .cb. ad .ba.
 Vnde si .cd. et .de., scilicet spatium quod est inter oculum et astam; et ipsa asta .de. fuerint nota, erit nota linea .cb.; erit utique nota et altitudo .ab.: quia si equalis est .cd.
 ex .de., equalis erit .cb. ex .ba.; et si maior, maior: et si minor, minor: Que ostendantur cum numeris. Esto asta .ed. quinque palmorum; et spatium .cd. sit equale ei; et sit spatium .cb. 30. ulnarum;
@@ -79,6 +49,18 @@ uel in minoribus numeris sicut .3. ad .2., ita .cb. ad .ba.: unde si multiplicau
 Quare spatium .cb. erit minus altitudine .ab., ut in hac tertia patet figura; in qua ponimus .cd. 9., scilicet spatium quod est inter oculum et astam: et astam .ed. 12., et planum .cb. 45.
 Quare quantum addit .ed. super .dc., tantum addet altitudo .ab. super planum .bc.: est enim .ed. ad .dc. proportio sexquitertia. Quare altitudo .ab. addit super planum .cb. tertiam eius, que est .15.; et sic altitudo .ab. est .60.: uel si .45., scilicet .cb., multiplicentur per .12., hoc est per .ed.; et summa diuidatur per .cd., scilicet per .9., uenient .60. pro altitudine .ab.: uel si 1/3 ex .cb. multiplicetur per 1/3 ex .ed., et diuidatur per 1/3 ex .cd., uenient similiter .60. pro .ab.:
 
+.. picture:: 0210.g1.svg
+   :alt: Height measurement with rod de=8 at cd=12 and cb=60 giving ab=40
+
+.. picture:: 0210.g2.svg
+   :alt: Height measurement with rod de=12 at cd=9 and db=45 giving ab=60
+
+.. picture:: 0210.g3.svg
+   :alt: Tree height measurement by sighting across staff cd
+
+.. picture:: 0210.g4.svg
+   :alt: Tree height measurement by two arrows ac and bc
+
 uel si 1/3 ex .cb. multiplicetur per 1/3 ex .ed., uenient .60. pro altitudine .ab. Ex hoc quidem quidam uolens metiri in nemoribus arbores aptas nauibus, talem modum acceperunt: habent arundinem
 equalem sue stature, quam habent ab extremitate tali usque ad oculum; et ponunt se in terra contra arborem, quam metiri uolunt, extense tenendo arundinem orthogonaliter erectam secus extremitatem utriusque tali, ut quanta
 sit altitudo arundinis, tanta sit longitudo stature a talo usque ad oculum ipsius; et mutant se aliquando uersus arborem appropinquando, aliquando elongando ab ea; et hoc faciunt donec transeat uisus eorum per
@@ -86,24 +68,7 @@ summitatem arundinis ad summitatem arboris: et tunc quanta est longitudo, que es
 et sit .e. oculus eius, cuius uisus linea .ae. transiens per punctum .c.; et tunc erit .eb. sicut .ed. ad .dc., ut superius ostensum est. Geometre uero, uolendo aliquam subtilitatem geometricam ostendere, stant non
 multum longe ab arbore, et cum arcu duas sagittas sagittant ad arborem, unam ad radicem eius: et aliam ad punctum sumitatis eius; sed unicuique sagitte ligant unum filum, et tendunt ipsa fila
 perducentes ea ad unum punctum in plano, facientes ex ipsis filis et ex arbore trigonum orthogonium, cuius cathetus est ipsa arbor; et eius basis est filum sagitte ad pedem arboris protracte, et
-eius ypothenusa est filum alterius sagitte, quod subtendit angulum rectum. Verbi gratia: sit arbor linea .ab.; et filum inferioris sa-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0211
-   :page: 204
-
-.. picture:: 0211.g1.png
-   :alt: Archival folio 0211 g1
-
-.. picture:: 0211.g1.svg
-   :alt: Wooden triangle ecf sighting summit a (cf=3, fb=30, ab=40)
-
-.. picture:: 0211.g2.png
-   :alt: Archival folio 0211 g2
-
-.. picture:: 0211.g2.svg
-   :alt: Geometric quadrant (horoscopum) with shadow square ahdi and plumb line ad
-
-gitte sit .bc., et filum alterius sit .ac. Cumque utriusque fili mensuram habuerint: quadratum fili .bc. extrahetur ex quadrato fili .ac., remanet eis quadratum arboris .ab.: ut si filum
+eius ypothenusa est filum alterius sagitte, quod subtendit angulum rectum. Verbi gratia: sit arbor linea .ab.; et filum inferioris sagitte sit .bc., et filum alterius sit .ac. Cumque utriusque fili mensuram habuerint: quadratum fili .bc. extrahetur ex quadrato fili .ac., remanet eis quadratum arboris .ab.: ut si filum
 .ac. fuerit cubitorum .50., et filum .bc. fuerit .30., auferatur quadratum de .30., quod est .900., de quadrato de .50., quod est .2500., remanebunt pro quadrato arboris .ab. 1600.; cuius radix, que est .40., est altitudo arboris .ab.
 Possumus etiam dimensionem cuiuscumque altitudinis per aliquem triangulum ligneum habere, dum in ipso triangulo ab uno angulorum cathetus producta fuerit; et basis super quam cathetus cadet ponatur in plano. Verbi gratia: sit altitudo metienda .ab.;
 et triangulus ligneus esto .e.c.f., cuius cathetus esto .ed.; et stet trigonum .ecf. super planum altitudinis, ita ut linea .ed. stet orthogonaliter super ipsum planum: et tunc ponant oculum super latus trigoni .ec.; qui oculus sit
@@ -113,6 +78,12 @@ facies donec oculus tuus per .e. uideat .a.: et cum hoc factum fuerit, erit ut d
 .4., et .cb. 30. passuum, erit propter hoc altitudo .ab. passus .40.; quia .ed. addit super .cd. tertiam eius: quare et .ab. addit similiter tertiam super .cb.: uel si .cb. multiplicetur per .ed.,
 et summa diuidatur per .cd., uenient similiter .40. pro altitudine .ab. Et quia pulcre et subtiliter et facile cum quadrante, quem quidem oroscopum uocant, altitudines metiuntur, ipsum quadrantem, et ea
 que in ipso ponuntur ad nostrum propositum facientia designare curaui ad presens ut subtilius que intendo ualeam demonstrare.
+
+.. picture:: 0211.g1.svg
+   :alt: Wooden triangle ecf sighting summit a (cf=3, fb=30, ab=40)
+
+.. picture:: 0211.g2.svg
+   :alt: Geometric quadrant (horoscopum) with shadow square ahdi and plumb line ad
 
 .. picture:: /_static/figures/quadrans_surveying.svg
    :alt: Descriptio Quadrantis cum Quadrato Umbrae (12 x 12 puncta)
@@ -125,24 +96,7 @@ habeat quatuor angulos equales quatuor rectis: et quia augulus .bac. diuisus est
 quare unusquisque angulorum .adh. et .adi. semirectus est. Quare trigona .hda. et .ida. equicruria sunt; sunt enim et orthogonia: quare linea .ad. subtendens angulos rectos trigonorum .ahd. et .aid. est duplum uniuscuiusque
 laterum .ah. dh. id. ai.; ergo et ipsa quatuor latera sibi inuicem sunt equalia: tetragonum ergo est quadrilaterum .ahdi.; et in puncto .a. figi filum cum quodam plumbino, quod pendeat extra arcum
 .bdc.; et diuidam utrumque latus .dh. et .di. in partes .12. uel .60. equales, et notabo ipsas partes omnes, ut in similibus instrumentis notate inueniuntur: et sic perfecta est forma quadrantis; et
-non est in ea linea .eg.: sunt enim .e. et .g. foramina: et si cum hoc instrumento altitudinem aliquam metiri uolueris; poneres oculum ad foramen .e., et stabis contra altitudinem me-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0212
-   :page: 205
-
-.. picture:: 0212.g1.png
-   :alt: Archival folio 0212 g1
-
-.. picture:: 0212.g1.svg
-   :alt: Quadrant surveying Prima (plumb line on d)
-
-.. picture:: 0212.g2.png
-   :alt: Archival folio 0212 g2
-
-.. picture:: 0212.g2.svg
-   :alt: Quadrant surveying Secunda (plumb line on ik)
-
-tiendam; et leuabis quadrantem a parte .b., uel declinabis donec uisus tuus egrediatur per foramen .e., et transeat per foramen .g., et perueniat ad cacumen altitudinis metiende; et tunc in ipsa linea cadet linea .eg.,
+non est in ea linea .eg.: sunt enim .e. et .g. foramina: et si cum hoc instrumento altitudinem aliquam metiri uolueris; poneres oculum ad foramen .e., et stabis contra altitudinem metiendam; et leuabis quadrantem a parte .b., uel declinabis donec uisus tuus egrediatur per foramen .e., et transeat per foramen .g., et perueniat ad cacumen altitudinis metiende; et tunc in ipsa linea cadet linea .eg.,
 quam superius notauimus: et consideratur punctus ubi cadit predictum filum super lineas .hd. di.; quia si ceciderit filum super punctum .d., tunc tanta erit altitudo metienda, quanta erit longitudo, que est inter
 te et pedem ipsius altitudinis; et tantum plus quantum est statura tua. Et si filum ceciderit inter puncta .d.i. super lineam .di., ut dicamus in puncto .k., tunc erit proportio plani, quod est
 inter te et altitudinem, ad superhabundantiam, quam habet ipsa altitudo super staturam tuam, sicut .k.i. ad .ia., hoc est sicut .ki. ad .di.; et hec est proportio partis uel partium ad suum totum: et
@@ -161,17 +115,14 @@ reliquo qui sub .adi. equalis est; quare trigonum .qoe. trigono .aid. similis es
 et .fn. est planum, quod est inter te et radicem altitudinis .f.q.: cui si addatur altitudo .fo., hoc est .en., scilicet statura tua, erit altitudo .fq. nota; et hoc uolumus demonstrare. Et si filum
 ceciderit super lineam .di. in puncto .k., ostendetur etiam, trigonum .qoe. simile esse trigono .aik.: erit itaque angulus .kai. equalis angulo .oqe.; et anguli qui ad .o.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0213
-   :page: 206
+.. picture:: 0212.g1.svg
+   :alt: Quadrant surveying Prima (plumb line on d)
 
-.. picture:: 0213.g1.png
-   :alt: Archival folio 0213 g1
+.. picture:: 0212.g2.svg
+   :alt: Quadrant surveying Secunda (plumb line on ik)
 
 .. picture:: 0213.g1.svg
    :alt: Quadrant surveying with plumb line on hl (M)
-
-.. picture:: 0213.g2.png
-   :alt: Archival folio 0213 g2
 
 .. picture:: 0213.g2.svg
    :alt: Large geometric quadrant measuring height oQ (nf=105, L=30)

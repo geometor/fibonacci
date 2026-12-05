@@ -1,8 +1,12 @@
 :type: notes
 :title: NOTES — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS
 :layout: book
+:canonical_id: Distinctio II (Notes)
+:breadcrumb_title: Notes
 :order: 2
 :folio: boncompagni_1862_vol2_practica_geometriae:0025
+:folios: pg:0025, pg:0026, pg:0027, pg:0028, pg:0029, pg:0030, pg:0031, pg:0032, pg:0033, pg:0034, pg:0035, pg:0036, pg:0037
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Philological and mathematical commentary on square root algorithms, Heronian convergence, and SymPy exact rational evaluation.
 
 .. _dist-02-notes:
@@ -48,3 +52,9 @@ Exact verification in SymPy:
    a2 = fibonacci_sqrt_step(N, a1)
    assert a2 == sp.Rational(721, 228)
    assert abs(float(a2) - float(sp.sqrt(10))) < 3e-5
+
+----
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0025``–``0037`` (pp. 18–30) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/fibonacci/tree/main/resources/boncompagni_1862_vol2_practica_geometriae/folios>`_ · `Edit this unit <https://github.com/geometor/fibonacci/tree/main/docsrc/practica_geometriae/dist_02>`_.

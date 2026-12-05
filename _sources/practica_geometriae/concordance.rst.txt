@@ -25,7 +25,7 @@ This concordance maps the principal propositions and algebraic constructions of 
      - ``euclid`` (I.def.1–23, II.1–10, III.35) · ``elements`` (G.1–G.58) · ``pacioli`` (*Summa* Dist. IX) · ``wildberger`` (lattice quadrance)
    * - :ref:`Distinctio II <dist-02-en>`
      - *Distinctio II* (Vol. II, pp. 18–30, ``fol. 11v–18v``)
-     - Positional, sexagesimal, and Pisan *uncia* square-root extraction via Euclid II.4 gnomon completion
+     - Positional, sexagesimal, and Pisan *uncia* square-root extraction via :ref:`Euclid II.4 <euclid:ii.4>` gnomon completion
      - ``euclid`` (II.4) · ``heron`` (*Metrica* I.8 root iteration) · ``archimedes`` (rational bounds for :math:`\sqrt{3}`)
    * - :ref:`Distinctio III <dist-03-en>`
      - *Distinctio III, Pars I* (Vol. II, pp. 39–41, ``fol. 23v–25r``)

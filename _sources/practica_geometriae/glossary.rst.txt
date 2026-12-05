@@ -119,7 +119,7 @@ Partners or co-owners sharing a field, orchard, well, or boundary access in fixe
 media et extrema proportio — extreme and mean ratio (:math:`\phi`)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Tradition**: Latin (Euclid VI.def.3 / II.11 / XIII.1–18)
+* **Tradition**: Latin (:ref:`Euclid VI.def.3 <euclid:vi.def.3>` / :ref:`II.11 <euclid:ii.11>` / XIII.1–18)
 * **English Rendering**: extreme and mean ratio (the golden section :math:`\phi`)
 
 Division of a segment :math:`BE` at :math:`G` so that the whole :math:`BE` is to the greater part :math:`BG` as :math:`BG` is to the lesser part :math:`GE` (:math:`BE : BG = BG : GE = \phi = \frac{1 + \sqrt{5}}{2}`). Used by Fibonacci in *Distinctio VI* (pp. 196–202) to construct the dodecahedron and icosahedron and in *Distinctio VIII* (pp. 207–208) for the pentagon and decagon.
@@ -149,7 +149,7 @@ Second-degree algebraic power :math:`x^2` ('wealth/square'); doubled in *Distinc
 linea binomialis / binomiale — binomial irrational
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Tradition**: Medieval Latin (Euclid Book X.36)
+* **Tradition**: Medieval Latin (:ref:`Euclid Book X.36 <euclid:x.36>`)
 * **English Rendering**: binomial irrational line (:math:`a + \sqrt{b}` or :math:`\sqrt{a} + \sqrt{b}`)
 
 Compound irrational magnitude formed by adding two lines commensurable in square only, classified into six species in Euclid Book X and tested systematically by Fibonacci in *Distinctio VIII* and *Flos*.
@@ -159,7 +159,7 @@ Compound irrational magnitude formed by adding two lines commensurable in square
 recisum (apotome) — apotome / residual irrational
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-* **Tradition**: Medieval Latin (from Gerard of Cremona's Euclid Book X.73)
+* **Tradition**: Medieval Latin (from Gerard of Cremona's :ref:`Euclid Book X.73 <euclid:x.73>`)
 * **English Rendering**: apotome / residual irrational line (:math:`a - \sqrt{b}` or :math:`\sqrt{a} - \sqrt{b}`)
 
 Irrational difference of two lines commensurable in square only—exemplified by the dodecahedron edge :math:`\sqrt{15} - \sqrt{3}` (a fourth apotome in a sphere of rational diameter :math:`6`, *Distinctio VI*, p. 196) and the decagon chord :math:`\sqrt{31\frac{1}{4}} - 2\frac{1}{2}` (*Distinctio VIII*, p. 208).

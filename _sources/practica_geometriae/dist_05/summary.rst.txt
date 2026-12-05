@@ -1,8 +1,12 @@
 :type: summary
 :title: SUMMARY — DISTINCTIO V: EXTRACTION OF CUBE ROOTS
 :layout: book
+:canonical_id: Distinctio V (Summary)
+:breadcrumb_title: Summary
 :order: 5
 :folio: boncompagni_1862_vol2_practica_geometriae:0155
+:folios: pg:0155, pg:0156, pg:0157, pg:0158, pg:0159, pg:0160, pg:0161, pg:0162, pg:0163, pg:0164, pg:0165
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Mathematical decomposition of cube root extraction, spatial partition of (a+b)^3, and rational bounds for surd cube roots.
 
 .. _dist-05-summary:

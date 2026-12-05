@@ -1,14 +1,18 @@
 :title: DISTINCTIO III — MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS
 :layout: book
+:canonical_id: Distinctio III
+:breadcrumb_title: Distinctio III
 :order: 3
 :folio: boncompagni_1862_vol2_practica_geometriae:0037
+:folios: pg:0037, pg:0038, pg:0039, pg:0040, pg:0041, pg:0042, pg:0043, pg:0044, pg:0045, pg:0046, pg:0047, pg:0048, pg:0049, pg:0050, pg:0051, pg:0052, pg:0053, pg:0054, pg:0055, pg:0056, pg:0057, pg:0058, pg:0059, pg:0060, pg:0061, pg:0062, pg:0063, pg:0064, pg:0065, pg:0066, pg:0067, pg:0068, pg:0069, pg:0070, pg:0071, pg:0072, pg:0073, pg:0074, pg:0075, pg:0076, pg:0077, pg:0078, pg:0079, pg:0080, pg:0081, pg:0082, pg:0083, pg:0084, pg:0085, pg:0086, pg:0087, pg:0088, pg:0089, pg:0090, pg:0091, pg:0092, pg:0093, pg:0094, pg:0095, pg:0096, pg:0097, pg:0098, pg:0099, pg:0100, pg:0101, pg:0102, pg:0103, pg:0104, pg:0105, pg:0106, pg:0107, pg:0108, pg:0109, pg:0110, pg:0111, pg:0112, pg:0113, pg:0114, pg:0115, pg:0116, pg:0117
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Scalene altitudes, the Euclidean incenter proof of Heron's formula, quadrilaterals, and the small-number 96-gon circle measurement.
 
 .. _dist-03-en:
 .. _unit-2-en:
 
 DISTINCTIO III — MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS
-======================================================================
+=====================================================================
 
 .. rubric:: *Scalene Altitudes, the Euclidean Incenter Proof of Heron's Formula, Quadrilaterals, and the 96-gon Circle Measurement*
 
@@ -24,9 +28,6 @@ Triangles by *Cathetus* and *Casus*
 
 *Latin Locus*: :ref:`De Mensuratione Trigonorum (pp. 30–39) <dist-03-cathetus-la>` · *Commentary*: :ref:`Notes on (13, 14, 15) & Rational Trigonometry <dist-03-s1-notes>`
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0037
-   :page: 30
-
 .. rubric:: *Here begins the third distinction, on the measurement of all fields.*
 
 **I have** therefore decided to divide this distinction into five parts. In the first of these we shall measure triangles; in the second, quadrilaterals; in the third, multilaterals, which consist of straight lines; in the fourth, circles and their portions, and moreover oblique figures, and those mixed of straight and curved lines; 
@@ -41,32 +42,18 @@ Equilateral indeed are those whose all three sides are equal to one another. Iso
 of which each falls from any of the angles upon the side subtending or receiving that angle.
 
 Now in right-angled triangles one of the perpendiculars falls within the triangle, and it is that which is produced from the right angle upon the side subtending that angle; 
-while the remaining perpendiculars are the two sides containing the right angle. Now in acute-angled triangles all three perpendiculars fall inside. For in obtuse-angled triangles two fall outside and the other inside. *Indeed the area, that is the surface, of all triangles is gathered* 
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0038
-   :page: 31
-
-.. picture:: 0038.g1.png
-   :alt: Archival folio 0038 g1
+while the remaining perpendiculars are the two sides containing the right angle. Now in acute-angled triangles all three perpendiculars fall inside. For in obtuse-angled triangles two fall outside and the other inside. *Indeed the area, that is the surface, of all triangles is gathered* *from the multiplication of half the cathetus into the whole base, or from the multiplication of half the base into the whole perpendicular*; which I shall take care to show with demonstrations. 
+If in a triangle from an angle that is not less than any of the remaining angles a cathetus is erected upon the side subtending that angle, it will fall within the triangle. If in triangle .abg. angle .bag. is not less than angle .abg. or .bga., 
+I say that if from point .a. upon straight line .bg. a cathetus is erected, it will fall within triangle .abg.
 
 .. picture:: 0038.g1.svg
    :alt: Geometric diagram on folio 0038 (figure 1)
 
-.. picture:: 0038.g2.png
-   :alt: Archival folio 0038 g2
-
 .. picture:: 0038.g2.svg
    :alt: Geometric diagram on folio 0038 (figure 2)
 
-.. picture:: 0038.g3.png
-   :alt: Archival folio 0038 g3
-
 .. picture:: 0038.g3.svg
    :alt: Geometric diagram on folio 0038 (figure 3)
-
-*from the multiplication of half the cathetus into the whole base, or from the multiplication of half the base into the whole perpendicular*; which I shall take care to show with demonstrations. 
-If in a triangle from an angle that is not less than any of the remaining angles a cathetus is erected upon the side subtending that angle, it will fall within the triangle. If in triangle .abg. angle .bag. is not less than angle .abg. or .bga., 
-I say that if from point .a. upon straight line .bg. a cathetus is erected, it will fall within triangle .abg.
 
 Not so; rather if it is possible, let it fall outside the triangle from side .b.; and let .gb. therefore be produced in a straight line indefinitely onto point .e.; 
 and let straight cathetus .az. be drawn upon .ge.; and .azb. will be a right-angled triangle having the angle at .azb. right: and since in triangle .azb. one side has been drawn out outside the triangle, namely .zb. to .bg., indeed the exterior angle at .abg. is greater than the interior opposite angle at .azb.: 
@@ -82,23 +69,11 @@ it will fall within the triangle. For the sake of example: let there be an acute
 And since straight line .ad. is a cathetus upon straight line .dbg., the angle at .adb. is right. But the angle at .abg., which is outside triangle .adb., is greater than the interior opposite angle at .adb. But that at .adb. is right; wherefore the angle at .abg. is greater than a right angle; 
 which is absurd, since triangle .abg. is acute-angled: therefore the cathetus from .a. does not fall outside triangle .abg.: for it falls inside; which was to be shown.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0039
-   :page: 32
-
-.. picture:: 0039.g1.png
-   :alt: Archival folio 0039 g1
-
 .. picture:: 0039.g1.svg
    :alt: Geometric diagram on folio 0039 (figure 1)
 
-.. picture:: 0039.g2.png
-   :alt: Archival folio 0039 g2
-
 .. picture:: 0039.g2.svg
    :alt: Geometric diagram on folio 0039 (figure 2)
-
-.. picture:: 0039.g3.png
-   :alt: Archival folio 0039 g3
 
 .. picture:: 0039.g3.svg
    :alt: Geometric diagram on folio 0039 (figure 3)
@@ -117,25 +92,14 @@ And since triangle .gdb. is similar to triangle .agb., about the common angle .b
 Again, since triangle .gda. is similar to triangle .agb., about their common angle .a. they have proportional sides. Therefore as straight line .da. is to .ag. from triangle .gda., so straight line .ga. from triangle .agb. is to straight line .ab. Wherefore .ad. into .ab. is equal to the square of line .ag. 
 Indeed it has been demonstrated that .db. into .ba. is equal to the square of line .gb. Wherefore the multiplication of .db. into .ba. together with the multiplication of line .ad. into .ab. is equal to the two squares of lines .bg. and .ga. 
 But the multiplication of .db. into .ab. together with .da. into .ab. is equal to the square of line .ab.; therefore the square of line .ab. is equal to the two squares of lines .bg. and .ga.; which was to be shown. With these things thus demonstrated, how triangles are measured we demonstrate. 
-But it is first to be noted that of right-angled and obtuse-angled triangles some
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0040
-   :page: 33
-
-.. picture:: 0040.g1.png
-   :alt: Archival folio 0040 g1
+But it is first to be noted that of right-angled and obtuse-angled triangles some are isosceles, others scalene. Of acute-angled triangles indeed some are equilateral, others isosceles, and others scalene. Wherefore, that we may have perfectly the doctrine of measuring all kinds of triangles, 
+we divide this part, namely the first of this third distinction, into three differences. In the first of these we shall measure right-angled triangles; in the second, acute-angled; in the third, obtuse-angled.
 
 .. picture:: 0040.g1.svg
    :alt: Geometric diagram on folio 0040 (figure 1)
 
-.. picture:: 0040.g2.png
-   :alt: Archival folio 0040 g2
-
 .. picture:: 0040.g2.svg
    :alt: Geometric diagram on folio 0040 (figure 2)
-
-are isosceles, others scalene. Of acute-angled triangles indeed some are equilateral, others isosceles, and others scalene. Wherefore, that we may have perfectly the doctrine of measuring all kinds of triangles, 
-we divide this part, namely the first of this third distinction, into three differences. In the first of these we shall measure right-angled triangles; in the second, acute-angled; in the third, obtuse-angled.
 
 .. rubric:: *Here begins the first difference.*
 
@@ -149,37 +113,20 @@ Wherefore triangle .hfd. is equal to triangle .beh.: therefore the whole triangl
 Similarly it will be shown if from point .i., namely the midpoint of .cd., a line .ia. is drawn equidistant and equal to line .cb., and straight line .ba. is joined; and triangle .abh. will be equal to triangle .hid.: if quadrilateral .bcih. is added in common, the whole quadrilateral .abci. will be equal to triangle .bcd.; 
 whose area of the quadrilateral is had from .ic. into .cb., that is from 3 into 8, as we said above. For if you wish to find side .bd. through the remaining sides, multiply side .bc. into itself, namely 8, which will be 64; to which add the multiplication of side .cd. into itself, namely 36, which will be 100; 
 the root of which, which is 10, is the length of the hypotenuse .bd. Let the hypotenuse .bd. be 10 perticas, and the base .cd. 6 perticas; and let the length of the cathetus .bc. be sought; you shall multiply the hypotenuse into itself, namely 10 by 10, which will be 100; 
-from which take away the multiplication of the base into itself, namely 36, there remain 64; whose root, namely 8, is the length of the cathetus .bc. Likewise let the hypotenuse be 10, and the cathetus be 8;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0041
-   :page: 34
-
-.. picture:: 0041.g1.png
-   :alt: Archival folio 0041 g1
+from which take away the multiplication of the base into itself, namely 36, there remain 64; whose root, namely 8, is the length of the cathetus .bc. Likewise let the hypotenuse be 10, and the cathetus be 8; and let the base .cd. be unknown. 
+From the square of .bd., namely from 100., extract the square of .bc., namely 64., there remain 36.; whose root, namely 6., is side .cd.
 
 .. picture:: 0041.g1.svg
    :alt: Geometric diagram on folio 0041 (figure 1)
 
-.. picture:: 0041.g2.png
-   :alt: Archival folio 0041 g2
-
 .. picture:: 0041.g2.svg
    :alt: Geometric diagram on folio 0041 (figure 2)
-
-.. picture:: 0041.g3.png
-   :alt: Archival folio 0041 g3
 
 .. picture:: 0041.g3.svg
    :alt: Geometric diagram on folio 0041 (figure 3)
 
-.. picture:: 0041.g4.png
-   :alt: Archival folio 0041 g4
-
 .. picture:: 0041.g4.svg
    :alt: Geometric diagram on folio 0041 (figure 4)
-
-and let the base .cd. be unknown. 
-From the square of .bd., namely from 100., extract the square of .bc., namely 64., there remain 36.; whose root, namely 6., is side .cd.
 
 .. rubric:: *Here begins the second difference.*
 
@@ -199,17 +146,8 @@ let line .dh. be drawn equidistant and equal to line .gf., that is equal to line
 
 Wherefore quadrilateral .dgfh. is equal to triangle .def. For quadrilateral .dgfh.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0042
-   :page: 35
-
-.. picture:: 0042.g1.png
-   :alt: Archival folio 0042 g1
-
 .. picture:: 0042.g1.svg
    :alt: Geometric diagram on folio 0042 (figure 1)
-
-.. picture:: 0042.g2.png
-   :alt: Archival folio 0042 g2
 
 .. picture:: 0042.g2.svg
    :alt: Geometric diagram on folio 0042 (figure 2)
@@ -218,7 +156,7 @@ consists of the multiplication of cathetus .dg. into .gf.,
 namely into half of .ef. Likewise let there be a scalene and acute-angled triangle .abc.; whose side .ab. let be 13 perticas; side .ac. let be 15 perticas; let base .bc. be 14 perticas. For in this triangle the cathetus cannot be found until first the *casus* upon the base, on which the perpendicular, namely the cathetus, falls, is found; 
 which *casus* can be found in three ways. The first way indeed is that you join the power of one side with the power of the base; and from their sum extract the power of the other side; and divide half of the remainder by the length of the base; and what comes from the division will be the *casus* on that side 
 from which the power of the side is joined with the power of the base. As in the above-written triangle, the power of whose base, namely of .14. into itself, is .196.; which added with the power of side .ab., namely with the multiplication of .13. into itself, which is .169., makes .365.: from which having extracted the power of side .ac., 
-namely .225., there remain .140.; half of which, namely .70., divided by the base, namely by .14., there come .5., which are the *casus* on side .ab., namely the quantity .bd.: the remainder indeed .dc. will be 9 perticas, namely the difference which is from .5. up to .14. 
+namely .225., there remain .140.; half of which, namely .70., divided by the base, namely by .14., there come .5., which are the *casus* on side .ab., namely the quantity .bd.: the remainder indeed .dc. will be 9 perticas, namely the difference which is from .5. up to .14.
 
 Likewise the power of side .ac., namely .225., added with the power of base .cb., namely with .196., makes .421.; from which having extracted the power of side .ab., namely .169., there remain .252.; half of which, namely .126., divided by the base, yields .9. for the *casus* .cd. 
 Another way is that you add the perticas of both hypotenuses, as in this triangle .13. with .15. will be .28.; divide which by .2., they will be .14.; multiply which by the difference which is from one of the hypotenuses up to that .14., namely by .1., they will be .14.; 
@@ -229,27 +167,19 @@ from the power of side .ab., namely from .169., there will remain .144.; whose r
 wherefore cathetus .ad. is .12., as we said before. Indeed the multiplication of the cathetus into half the base, or conversely, yields 84 perticas for the area of the whole triangle .abc. In the above-written isosceles triangle indeed we showed it to be equal to that right-angled quadrilateral which has in length the quantity of the cathetus of the same triangle, 
 and in breadth the quantity of half its base. *In this indeed we wish to demonstrate how triangles are equated to those right-angled quadrilaterals which have in length the quantity of the whole base of the triangles, and in breadth the quantity of half the cathetus*: let cathetus .ad. be divided into two equal parts upon point .e., 
 as is seen in this other figure; and through point .e. let line .fg. be drawn, which is equal and equidistant to line .bc.; and let straight lines .fb. and .gc. be joined, which will be equal and equidistant to one another; on account of which straight line .fg. is equidistant and equal to line .bc.: 
-and since cathetus .ad. is divided into two equal parts according to point .e.; and through point
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0043
-   :page: 36
-
-.. picture:: 0043.g1.png
-   :alt: Archival folio 0043 g1
-
-.. picture:: 0043.g1.svg
-   :alt: Geometric diagram on folio 0043 (figure 1)
-
-.e. is drawn the base .bc. equidistant to straight line .fg., which cuts straight lines .ab. and .ac. into two equal parts at points .h. and .I., according to what is declared in geometry; 
+and since cathetus .ad. is divided into two equal parts according to point .e.; and through point .e. is drawn the base .bc. equidistant to straight line .fg., which cuts straight lines .ab. and .ac. into two equal parts at points .h. and .I., according to what is declared in geometry; 
 and the angles at .e. will be right, just as are the angles at .d.: wherefore angles .f. and .g. are right: therefore if straight line .ae. is cut from .a. at .e., and straight line .eh. from .e. at .h.; and triangle .aeh. is placed upon triangle .bfh., straight line .ae. will fall upon straight line .fb.: 
 because straight line .fb. is equal to straight line .ed., which is equal to straight line .ea.; and straight line .eh. upon straight line .hf.; and straight line .ah. upon straight line .hb.; and angle .f. will be equal to angle .aef. Wherefore angle .f. is right: for the same reason the angle at .g. is right, 
 and triangle .cig. is equal to triangle .aei.: therefore the whole triangle .abc. is equal to quadrilateral .fbcg., which has on one side the quantity of the base, and on the other the quantity of half the cathetus, as was to be shown. Nor is it to be omitted that in quadrilateral .fbcg. the angle at .bcg. 
 is equal to the angle at .f.; because they are opposite: wherefore also angle .fbc. is equal to the angle at .g.; all which things are clearly declared in the book of Euclid, where it is shown that all figures which have opposite sides equal will likewise have equal angles: wherefore angles .fbc. and .bcg. are right: 
 therefore quadrilateral .fbcg. is right-angled, as it ought to be. In the second book of Euclid it is indeed demonstrated whence proceeds the first finding of the *casus* of the perpendicular in an acute-angled triangle.
 
+.. picture:: 0043.g1.svg
+   :alt: Geometric diagram on folio 0043 (figure 1)
+
 And we wish to demonstrate by geometric figures whence proceeds the finding of the same *casus* according to the second and third way. 
 Let the above-written triangle .abc. be described again; and let cathetus .ad. be drawn in it; and through points .bc. at right angles let straight lines .eb. and .fc. be drawn; and let straight line .eb. be equal to straight line .ac., namely 15; and straight line .fc. equal to straight line .ab., namely 13; 
-and let .fe. and .fd. and .de. be joined; and let straight line .ef. be divided into two equal parts upon point .g.; and from point .g. equidistant to both straight lines .fc. and .eb. let straight line .gh. be drawn; and through point .f. straight and equidistant to .bc. let straight line .fik. be drawn. 
+and let .fe. and .fd. and .de. be joined; and let straight line .ef. be divided into two equal parts upon point .g.; and from point .g. equidistant to both straight lines .fc. and .eb. let straight line .gh. be drawn; and through point .f. straight and equidistant to .bc. let straight line .fik. be drawn.
 
 Again through point .g. equidistant to straight lines .cb. and .fik. let straight line .gl. be drawn; and since triangles .adc. and .adb. are right-angled having right angles at .adc. and .adb., the power of side .ac. is equal to the two powers of lines .ad. and .dc., and the power of line .ab. 
 is equal to the two powers of lines .ad. and .db. Wherefore if the power of line .ad. is taken away in common, the power of the greater *casus* .dc. plus the power of the lesser .db. can equal as much as the power of line .ac. plus the power of line .ab. 
@@ -258,12 +188,6 @@ But the powers of lines .fc. and .cd. are equal to the power of line .fd. since 
 And since base .ef. is divided into two equal parts upon point .g.; line .dg. is indeed a cathetus upon line .ef.: wherefore each of the angles at .dge. and .dgf. is right. Again, since straight line .gh. is equidistant to straight line .fc.; and upon them falls straight line .cb.; 
 also the angles at .fch. and .ghc. are equal to two right angles. But that at .fch. is right; wherefore that at .ghc. is right; the exterior angle at .ghd. is right, because it is equal to the interior and opposite one at .fch.: therefore line .gh. is a cathetus upon straight line .bc. 
 Likewise since through point .f. is drawn line .fik. equidistant to line .cb.; and line .be.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0044
-   :page: 37
-
-.. picture:: 0044.g1.png
-   :alt: Archival folio 0044 g1
 
 .. picture:: 0044.g1.svg
    :alt: Geometric diagram on folio 0044 (figure 1)
@@ -286,21 +210,13 @@ which we added to half the base, namely .ch., which is .7., and we had .9. for s
 
 Let the above-said triangle .abg. lie again, whose side .ab. let be .13.; side .ag. also let be .15.; base indeed .bg. let be .14.; and let cathetus .ac. be drawn upon .bg., and since side .ag. is greater than .ab., the *casus* .gc. is greater than .cb.: wherefore from .cg. 
 let .cd. be taken away, which is equal to straight line .cb., and straight line .bd. will be divided into two equal parts upon point .c.; to which straight line .bd. in a straight line is added .dg. Wherefore the multiplication of .dg. into .bg. with the square of line .cd., or .cb., is equal to the square of line .cg. 
-Wherefore the square of line .cg., namely of the greater *casus*, exceeds the square of line .bc., namely of the lesser *casus*,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0045
-   :page: 38
-
-.. picture:: 0045.g1.png
-   :alt: Archival folio 0045 g1
-
-.. picture:: 0045.g1.svg
-   :alt: Geometric diagram on folio 0045 (figure 1)
-
-in the quantity of the multiplication of line .dg. into line .bg. But it was shown above in another figure, that the excess of the square of *casus* .cg. over the square of *casus* .cb. 
+Wherefore the square of line .cg., namely of the greater *casus*, exceeds the square of line .bc., namely of the lesser *casus*, in the quantity of the multiplication of line .dg. into line .bg. But it was shown above in another figure, that the excess of the square of *casus* .cg. over the square of *casus* .cb. 
 is as the excess of the square of side .ag. over the square of side .ab. Wherefore the excess of the square of side .ag. over the square of side .ab. is as the multiplication of straight line .dg. into straight line .bg. 
 But the square of side .ag., namely .225., exceeds the power of side .ab., namely .169., by .56.; wherefore the multiplication of .dg. into .bg. rises to .56. But .bg. is .14.; which divided into .56. yields .4. for the quantity of line .dg.; which .4. extracted from base .bg., namely from .14., there remains line .bd. 10.; 
 half of which, namely .5., will be in the lesser *casus* .bc.; which was to be shown.
+
+.. picture:: 0045.g1.svg
+   :alt: Geometric diagram on folio 0045 (figure 1)
 
 .. rubric:: *Here begins the third difference.*
 
@@ -317,30 +233,7 @@ which are gathered again from the multiplication of half of cathetus .ad. into b
 For you will find cathetus .ge. if you extract the power of line .eb. from the power of line .bg., or the power of line .ea. from the power of line .ag. And cathetus .ge. is 3 9/13 perticas; half of which, namely 1 11/13, if we multiply by base .ab., namely by 13, 
 we arrive at the same 24 perticas for the area of triangle .abg.
 
-For in the second book of Euclid it is clearly demonstrated whence proceeds the above-said method in finding the *casus* of perpendiculars which fall outside an obtuse angle in obtuse-angled triangles. Indeed we can by two other ways find those same *casus*, 
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0046
-   :page: 39
-
-.. picture:: 0046.g1.png
-   :alt: Archival folio 0046 g1
-
-.. picture:: 0046.g1.svg
-   :alt: Geometric diagram on folio 0046 (figure 1)
-
-.. picture:: 0046.g2.png
-   :alt: Archival folio 0046 g2
-
-.. picture:: 0046.g2.svg
-   :alt: Geometric diagram on folio 0046 (figure 2)
-
-.. picture:: 0046.g3.png
-   :alt: Archival folio 0046 g3
-
-.. picture:: 0046.g3.svg
-   :alt: Geometric diagram on folio 0046 (figure 3)
-
-namely by those which we demonstrated above with demonstrations. And this is the first way: add .13. with .15., namely side .ab. with side .ag., they will be .28.; half of which, namely .14., multiply by the difference, which is from those .14. up to one of the aforesaid sides, namely by .1., 
+For in the second book of Euclid it is clearly demonstrated whence proceeds the above-said method in finding the *casus* of perpendiculars which fall outside an obtuse angle in obtuse-angled triangles. Indeed we can by two other ways find those same *casus*, namely by those which we demonstrated above with demonstrations. And this is the first way: add .13. with .15., namely side .ab. with side .ag., they will be .28.; half of which, namely .14., multiply by the difference, which is from those .14. up to one of the aforesaid sides, namely by .1., 
 they will be .14.; which if you divide by .2., namely by half of the base, there will come .7.; from which having taken away .2., namely .bf., there will remain .5. for *casus* .bd.: upon which .7., if we add line .fg., we shall have .9. for the whole line .dg. 
 Another way indeed is that you extract the power of line .ab. from the power of line .ag., namely .169. from .225.; and the remainder, namely .56., divide by base .bg., namely by .4.; and what came from that division, .4., extract from the base, there will remain .10.; half of which, namely .5., is *casus* .bd. 
 Which things will be most clearly shown if we draw out line .gd. to point .h.; and let line .dh. be equal to line .db.; and let .ah. be joined, as is seen in this other figure. For in triangle .ahg. also cathetus .ad. is drawn within the triangle; and since straight line .hd. is equal to straight line .db., 
@@ -356,24 +249,24 @@ and from point .e., namely from the middle of line .df., let cathetus .eh. be dr
 of lines .ag. and .gc.; and the power of line .ab. to the powers of lines .ag. and .gb. Wherefore the power of lines .ac. and .gb. is equal to the power of lines .ab. and .gc., that is, the power of lines .fc. and .gc. is equal to the squares of lines .db. and .bg.: 
 wherefore straight lines .dg. and .gf. are equal to one another; and straight line .ge. is the cathetus upon .df.; and by the rest aforesaid it will be shown that .hk. is .13., namely
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0047
-   :page: 40
+.. picture:: 0046.g1.svg
+   :alt: Geometric diagram on folio 0046 (figure 1)
 
-.. picture:: 0047.g1.png
-   :alt: Archival folio 0047 g1
+.. picture:: 0046.g2.svg
+   :alt: Geometric diagram on folio 0046 (figure 2)
+
+.. picture:: 0046.g3.svg
+   :alt: Geometric diagram on folio 0046 (figure 3)
 
 .. picture:: 0047.g1.svg
    :alt: Geometric diagram on folio 0047 (figure 1)
-
-.. picture:: 0047.g2.png
-   :alt: Archival folio 0047 g2
 
 .. picture:: 0047.g2.svg
    :alt: Geometric diagram on folio 0047 (figure 2)
 
 equal to line .db. 
 and .ke. to be the excess of line .he. over .bd.; and triangle .ghe. to be similar to triangle .ekd. Wherefore as .dk. is to .ek., so .eh. is to .hg. Wherefore if the multiplication of .ek. into .eh. is divided by .dk., namely by .bh., which is half of line .bc., there will come line .hg. 10 1/2: 
-from which having extracted line .ch., namely 5 1/2, there will remain *casus* .cg. 5., as was to be shown. Wherefore cathetus .ag. will be .12.; half of which, if we multiply by base .cg., namely .6. by .11., surely will yield 66 perticas for the area of triangle .acb. 
+from which having extracted line .ch., namely 5 1/2, there will remain *casus* .cg. 5., as was to be shown. Wherefore cathetus .ag. will be .12.; half of which, if we multiply by base .cg., namely .6. by .11., surely will yield 66 perticas for the area of triangle .acb.
 
 ----
 
@@ -402,24 +295,7 @@ Wherefore triangle .aet. is equiangular and equilateral to triangle .azt. Wheref
 that is .az. and .bh. Again since straight line .zg. is equal to straight line .gh., indeed the two straight lines which are .ag. and .hb. will be equal to the two straight lines .ab. and .gh.; therefore .ag. and .hb., namely .eb., are half of the sides of triangle .abg. 
 Wherefore it will be shown that straight line .ae. is that in which half of the sides of triangle .abg. exceeds side .ag. Similarly it will be shown that straight line .eb. is that in which half of the sides of triangle .abg. exceeds side .bg.; 
 and .hg., or .gz., to be the excess over side .ab. Wherefore straight lines .ab. and .hg. are half of the sides of triangle .abg. Similarly also straight lines .ag. and .hb. are half of the sides of the same triangle: let straight lines .ab. and .ag. therefore be drawn in a straight line to points .L.M.; 
-and let .bl. be equal to straight line .hg., and .gm. equal to straight line .hb.; each of
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0048
-   :page: 41
-
-.. picture:: 0048.g1.png
-   :alt: Archival folio 0048 g1
-
-.. picture:: 0048.g1.svg
-   :alt: Geometric diagram on folio 0048 (figure 1)
-
-.. picture:: 0048.g2.png
-   :alt: Archival folio 0048 g2
-
-.. picture:: 0048.g2.svg
-   :alt: Geometric diagram on folio 0048 (figure 2)
-
-the straight lines .al. and .am. will therefore be as half of the sides of triangle .abg. Then let .at. be produced to point .k.; 
+and let .bl. be equal to straight line .hg., and .gm. equal to straight line .hb.; each of the straight lines .al. and .am. will therefore be as half of the sides of triangle .abg. Then let .at. be produced to point .k.; 
 and let straight lines .lk. and .km. be joined; and let that at .alk. be right. Wherefore that at .amk. will be right; because the two straight lines .al. and .ak. are equal to straight lines .ak. and .am.; and the angle at .lak. is equal to the angle at .kam.: wherefore also side .lk. is equal to side .mk.; 
 and the remaining angles will be equal to the remaining angles, which are subtended by equal straight lines: the angle at .akl. indeed to that at .akm., and that at .alk. to that at .amk.; but that at .alk. is right; therefore that at .amk. is right, as we said before. 
 And let there be cut from line .bg. a line equal to line .bl.; and let it be .bn.; and let .nk. and .kg. and .kb. be joined: and since .gh. is the excess of half the sides of triangle .abg. over side .ab., it is equal to line .bl., that is .bn. Wherefore .ng. is equal to .gm.; 
@@ -436,36 +312,13 @@ which is the excess over side .bg., multiplied into .bl., which is the excess ov
 and they are .te. and .th. and .tz.; therefore the product of .et. into half of base .ab. yields the area of triangle .atb.: similarly the product of .th., namely .te., into half of .bg. yields the area of triangle .btg.: for the same reason also the product of .tz., that is .te., into half of .ag. yields 
 the area of triangle .atg.
 
-Wherefore the product of .et. into .al., namely into half of the sides of triangle .abg., yields the area of triangle .abg.: wherefore the product of the square of .et. into the square of .al. is as the square of the area of
+.. picture:: 0048.g1.svg
+   :alt: Geometric diagram on folio 0048 (figure 1)
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0049
-   :page: 42
+.. picture:: 0048.g2.svg
+   :alt: Geometric diagram on folio 0048 (figure 2)
 
-.. picture:: 0049.g1.png
-   :alt: Archival folio 0049 g1
-
-.. picture:: 0049.g1.svg
-   :alt: Geometric diagram on folio 0049 (figure 1)
-
-.. picture:: 0049.g2.png
-   :alt: Archival folio 0049 g2
-
-.. picture:: 0049.g2.svg
-   :alt: Geometric diagram on folio 0049 (figure 2)
-
-.. picture:: 0049.g3.png
-   :alt: Archival folio 0049 g3
-
-.. picture:: 0049.g3.svg
-   :alt: Geometric diagram on folio 0049 (figure 3)
-
-.. picture:: 0049.g4.png
-   :alt: Archival folio 0049 g4
-
-.. picture:: 0049.g4.svg
-   :alt: Geometric diagram on folio 0049 (figure 4)
-
-triangle .abg., as was to be shown. 
+Wherefore the product of .et. into .al., namely into half of the sides of triangle .abg., yields the area of triangle .abg.: wherefore the product of the square of .et. into the square of .al. is as the square of the area of triangle .abg., as was to be shown. 
 And if in any triangle only two sides are proposed as known, and you wish through them to have knowledge of the area and of the other side, as in triangle .abg., whose sides .ab. and .bg. are known, it must first be considered whether the angle contained by the known sides, namely angle .abg., is right, 
 or less, or greater than a right angle. First let it be right; wherefore straight line .ab. is a cathetus upon straight line .bg. Therefore from the product of .ab. into half of .bg. comes the area of triangle .abg.; and if we take together into one the squares of the known lines .ab. and .bg., 
 there will come the known square of line .ag., whose root will be had for line .ag. But if the angle at .abg. is less than a right angle, then you will take on line .ab. some point, which let be .d.; from which upon line .bg. let cathetus .de. be drawn and let the sides of triangle .deb. be measured; 
@@ -483,17 +336,20 @@ and let .be. be .3., and .de. be .4.; wherefore .bh. will be .12.: which you wil
 Wherefore having divided the multiplication of .de. into .ba. by .db., there will come .16. for cathetus .ah.: and if from .bh., namely from 12, .bg., namely 7, is taken away, there will remain 5 for *casus* .gh.; whose square, namely .25., if it is added to the square of line .ah., 
 there will be had .281. for the square of line .ag.: wherefore side .ag. is the root of .281.; and from the product of half of .ah. into .gb. there will come .56. for the area of triangle
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0050
-   :page: 43
+.. picture:: 0049.g1.svg
+   :alt: Geometric diagram on folio 0049 (figure 1)
 
-.. picture:: 0050.g1.png
-   :alt: Archival folio 0050 g1
+.. picture:: 0049.g2.svg
+   :alt: Geometric diagram on folio 0049 (figure 2)
+
+.. picture:: 0049.g3.svg
+   :alt: Geometric diagram on folio 0049 (figure 3)
+
+.. picture:: 0049.g4.svg
+   :alt: Geometric diagram on folio 0049 (figure 4)
 
 .. picture:: 0050.g1.svg
    :alt: Geometric diagram on folio 0050 (figure 1)
-
-.. picture:: 0050.g2.png
-   :alt: Archival folio 0050 g2
 
 .. picture:: 0050.g2.svg
    :alt: Geometric diagram on folio 0050 (figure 2)
@@ -517,24 +373,7 @@ and if he cannot perfectly grasp this by eye, let him have a cord of thread, and
 and then let him move that cord around, until on each side with his hand it touches the greater side itself; and let him mark both points of contact, and divide the space between the two into two equal parts, and there will be the fall of the cathetus:
 then let him measure the cathetus with a rod, and multiply it by the length of half the base, namely by half of the greater side; and he will have the area of the triangle. For the evidence of which let there be triangle .abc. having side .bc. greater than .ab., or than .ac. Wherefore from angle .a. the cathetus is to be directed upon side .bc.; and if side .ab. is equal to side .ac.,
 the cathetus will fall in the middle of side .bc.; if smaller, it will fall toward .b.; and if greater, it will fall toward .c. Hence the surveyor will stand at point .a., and will observe where from that very point .a.
-it ought to fall upon line .bc.; which done, he will fix the cord at point .a., and will stretch it beyond line .bc. toward side .ab., since it is smaller than side .ac.: and let that cord be .ad.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0051
-   :page: 44
-
-.. picture:: 0051.g1.png
-   :alt: Archival folio 0051 g1
-
-.. picture:: 0051.g1.svg
-   :alt: Geometric diagram on folio 0051 (figure 1)
-
-.. picture:: 0051.g2.png
-   :alt: Archival folio 0051 g2
-
-.. picture:: 0051.g2.svg
-   :alt: Geometric diagram on folio 0051 (figure 2)
-
-he will hold the cord with his hand at point .d., namely a little outside the triangle he will lead that cord toward .c., until point .d. touches line .bc.;
+it ought to fall upon line .bc.; which done, he will fix the cord at point .a., and will stretch it beyond line .bc. toward side .ab., since it is smaller than side .ac.: and let that cord be .ad.; he will hold the cord with his hand at point .d., namely a little outside the triangle he will lead that cord toward .c., until point .d. touches line .bc.;
 and let its point of contact be .e.; wherefore cord .ae. will be cord .ad.: then he will lead the cord toward .b., until point .d. touches line .bc., wherever chance may grant; and let its point of contact be .f.,
 that is, when cord .af. is cord .ad.; and let him divide line .ef. into two equal parts upon point .h.; and from point .a. to point .h. he will draw line .ah.
 I say that .ah. is a cathetus upon line .bc.; for the reason that line .af. is equal to line .ae., and line .fh. to line .he.; wherefore he will measure with a rod cathetus .ah., and also side .bc.;
@@ -542,6 +381,12 @@ and he will multiply half of the cathetus by the whole base .bc., or conversely,
 should become smaller than the cathetus, or the area of the triangle should be planted with vines, or with trees, or full of crops, so that the cathetus cannot be had in the above-written manner; then as many perticas as are in side .ab.,
 so many feet let there be in line .ai.: likewise also as many perticas as are in side .ac., so many feet let there be in line .ak.; and let line .ik. be joined, and let him find the cathetus with the cord, in the above-written way,
 in triangle .aik.; and let it be .al., and he will produce cathetus .al. in a straight line upon point .m.; indeed line .am. is the cathetus of triangle .abc., as is clearly declared in geometry.
+
+.. picture:: 0051.g1.svg
+   :alt: Geometric diagram on folio 0051 (figure 1)
+
+.. picture:: 0051.g2.svg
+   :alt: Geometric diagram on folio 0051 (figure 2)
 
 .. rubric:: *On the proportions and accidents which occur in triangles through the drawing of lines in them.*
 
@@ -561,12 +406,6 @@ Since as .4. is to .9., so 4 8/13 are to .eg.: therefore you will multiply .9. b
 and if we do not know line .ae. only, .4. will have to be multiplied by 10 5/13, and divided by .9.; because as .bd. is to .da., so .ge. is to .ea. Likewise we shall demonstrate that line .de. is known;
 since it is equidistant to line .bg., triangle .ade. will be similar to that which is .abg. Wherefore about equal angles the sides are proportional: therefore as .ad. is to .de., so .ab. is to .bg.
 Wherefore if the multiplication of .ad. into .bg., namely of .4. into .14., is divided by .ab., there will come out 4 4/13 for line .de., which was to be shown.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0052
-   :page: 45
-
-.. picture:: 0052.g1.png
-   :alt: Archival folio 0052 g1
 
 .. picture:: 0052.g1.svg
    :alt: Geometric diagram on folio 0052 (figure 1)
@@ -591,20 +430,12 @@ and .it. to side .gd.; the remaining .zt. is similar to the remaining .bd.: ther
 and .gz. is half of .gb. Wherefore .iz. is the sixth part of .gb., namely 1/6. Therefore .zt. is the sixth of .bd., namely .2.; and .it. is the sixth of .gd., namely 1 1/2;
 which extracted from .ie., which is 9 1/3, there remains .te. 7 5/6, as we said before.
 
-Otherwise let .ic. be drawn equidistant to line .bd.; and triangle .icg. will be similar to triangles
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0053
-   :page: 46
-
-.. picture:: 0053.g1.png
-   :alt: Archival folio 0053 g1
+Otherwise let .ic. be drawn equidistant to line .bd.; and triangle .icg. will be similar to triangles .bdg. and .zti.: therefore as .gi. is to .gb., so .gc. is to .gd., and .ic. to .bd. For .gi. is the third part of .gb.;
+and .gc. is the third of .gd.; and .ic. is likewise the third of .bd.: therefore .gi. is 5, and .gc. 3, and .ic. 4. And since triangle .zti. is similar to triangle .icg.,
+as .zi. is to .ig., so .ti. is to .cg.: for .gi. is half of .ig.; wherefore .it. is half of .gc. and .zt. is half of .ic.; which was to be shown.
 
 .. picture:: 0053.g1.svg
    :alt: Geometric diagram on folio 0053 (figure 1)
-
-.bdg. and .zti.: therefore as .gi. is to .gb., so .gc. is to .gd., and .ic. to .bd. For .gi. is the third part of .gb.;
-and .gc. is the third of .gd.; and .ic. is likewise the third of .bd.: therefore .gi. is 5, and .gc. 3, and .ic. 4. And since triangle .zti. is similar to triangle .icg.,
-as .zi. is to .ig., so .ti. is to .cg.: for .gi. is half of .ig.; wherefore .it. is half of .gc. and .zt. is half of .ic.; which was to be shown.
 
 But if we produce lines .ze. and .ga. outside the triangle to point .h., and wish to know the quantity of lines .ah. and .eh., we shall multiply line .te. into .ef., and divide the product by .zt.,
 and we shall have line .fh.; and this we shall do because triangle .zte. is similar to triangle .efh.: for .te. is equidistant to straight line .gh.; and upon them falls straight line .zh.
@@ -621,27 +452,16 @@ for .gz. is equal to .zb.; and .hg. is equal to .bl. Again, since triangles .leb
 for .ae. is the third part of .ab. Wherefore .ae. is half of .eb.; and .ha. will be half of .bl., that is, of .hg.; there remains .ag. half of .hg.
 Wherefore .ha. is equal to .ag. But .ag. is .14.; wherefore .ah. will likewise be .14.; and each of the straight lines .hg. and .bl. will be .28. For if we wish to have the union of lines .ze. and .eh.;
 because as .zt. is to .ef., so .ze. is to .eh. But .zt. is to .ef. as half of .zt. is to half of .ef., that is, as .1. is to .2.
-Let a certain straight line .mno. lie adjacent;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0054
-   :page: 47
-
-.. picture:: 0054.g1.png
-   :alt: Archival folio 0054 g1
+Let a certain straight line .mno. lie adjacent; and let .mn. be .1., and let .no. be .2. And because as .mn. is to .no., so .ze. is to .eh., compoundedly they will also be proportional;
+and it will be as .mn. is to .mo., so .ez. is to .zh. Wherefore as the square of line .mn. is to the square of line .mo., that is, as .1. is to .9.,
+so the square of line .ze. is to the square of line .zh. Wherefore the square of line .zh. will be ninefold the square of line .ze. Wherefore if we multiply by .9. 65 13/36, which are the square of line .ze.,
+we shall have 588 1/4 for the square of line .zh.
 
 .. picture:: 0054.g1.svg
    :alt: Geometric diagram on folio 0054 (figure 1)
 
-.. picture:: 0054.g2.png
-   :alt: Archival folio 0054 g2
-
 .. picture:: 0054.g2.svg
    :alt: Geometric diagram on folio 0054 (figure 2)
-
-and let .mn. be .1., and let .no. be .2. And because as .mn. is to .no., so .ze. is to .eh., compoundedly they will also be proportional;
-and it will be as .mn. is to .mo., so .ez. is to .zh. Wherefore as the square of line .mn. is to the square of line .mo., that is, as .1. is to .9.,
-so the square of line .ze. is to the square of line .zh. Wherefore the square of line .zh. will be ninefold the square of line .ze. Wherefore if we multiply by .9. 65 13/36, which are the square of line .ze.,
-we shall have 588 1/4 for the square of line .zh.
 
 Otherwise, because triangle .zkh. is right-angled having the angle at .k. [right], let the squares of lines .zk. and .kh. be joined together, and we shall have the square of line .zh.
 For .kd. was found above to be 4 1/2, and .da. 5, and .ah. 14: wherefore the whole .kh. is 23 1/2; whose square is 552 1/4; and the square of line .zk. is .36.;
@@ -658,36 +478,7 @@ and .ed. be known; and let them be as above-written, and let the triangle be the
 Therefore .ag. is 5/8 of .bi.: indeed the whole .ad. was found to be twelve eighths of .bi.; since the whole .ad. is once .bi., and half of it.
 Wherefore having subtracted 5/8 from 12/8, there remains .gd. 7/8 of .bi. Therefore as .7. is to .8., so .gd. is to .bi. Wherefore having multiplied .8. by .14., namely by .gd., and divided the product by .7.,
 Or multiply the seventh of .14., namely .2., by .8., there will come out .16. for line .bi.; from which .16. having taken 5/8, there will come out .10. for line .ag.
-Again let there be the same triangle .abg.; and outside it let point .d. be taken, which is not in a straight line with line .bg.; and through point .d. let line .de. be drawn
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0055
-   :page: 48
-
-.. picture:: 0055.g1.png
-   :alt: Archival folio 0055 g1
-
-.. picture:: 0055.g1.svg
-   :alt: Geometric diagram on folio 0055 (figure 1)
-
-.. picture:: 0055.g2.png
-   :alt: Archival folio 0055 g2
-
-.. picture:: 0055.g2.svg
-   :alt: Geometric diagram on folio 0055 (figure 2)
-
-.. picture:: 0055.g3.png
-   :alt: Archival folio 0055 g3
-
-.. picture:: 0055.g3.svg
-   :alt: Geometric diagram on folio 0055 (figure 3)
-
-.. picture:: 0055.g4.png
-   :alt: Archival folio 0055 g4
-
-.. picture:: 0055.g4.svg
-   :alt: Geometric diagram on folio 0055 (figure 4)
-
-equidistant to base .bg.; and let .de. and .bg. be known, there will remain .ea. known; since the whole .ab. is known. And let a known point .z. be taken in .ab.; and let .dz. be joined;
+Again let there be the same triangle .abg.; and outside it let point .d. be taken, which is not in a straight line with line .bg.; and through point .d. let line .de. be drawn equidistant to base .bg.; and let .de. and .bg. be known, there will remain .ea. known; since the whole .ab. is known. And let a known point .z. be taken in .ab.; and let .dz. be joined;
 and let it be sent out to point .i. I say that the proportion of .gi. to .ia. will be known; let the figure be completed. And since triangle .dze. is similar to triangle .zat., as .ez. is to .za.;
 whose proportion is known, so known .de. is to .at. Wherefore .at. will be known. Again, since triangles .hzb. and .zat. are similar, as .az. is to .zb., which are known,
 so known .at. is to .bh. Wherefore .bh. will be known, and .bg. is given; therefore the whole .hg. is known. And since triangles .hig. and .iat. are similar,
@@ -695,6 +486,18 @@ as known .hg. is to known .at., so .gi. is to .ia.: therefore the proportion of 
 and let a known point .e. be taken in it; and through points .ae. let line .aez. be drawn. I say indeed that the proportion of .bz. to .zg. will be known:
 let therefore line .gi. be drawn equidistant to line .ab.; and let .az. be produced to .i., and triangles .aed. and .ieg. will be similar to one another. Wherefore as .de. is to .eg., so .ad. is to .gi.;
 therefore .gi. will be known, since .ad. is known; to which .gi. straight line .ab. has the proportion, as .bz. to .zg.: therefore the proportion of .bz. to .zg. is known; which was to be shown.
+
+.. picture:: 0055.g1.svg
+   :alt: Geometric diagram on folio 0055 (figure 1)
+
+.. picture:: 0055.g2.svg
+   :alt: Geometric diagram on folio 0055 (figure 2)
+
+.. picture:: 0055.g3.svg
+   :alt: Geometric diagram on folio 0055 (figure 3)
+
+.. picture:: 0055.g4.svg
+   :alt: Geometric diagram on folio 0055 (figure 4)
 
 And if the point through which the line from the angle passes is by no means on the cathetus, as in triangle .dez., in which point .a. is given on line .dg., which is not a cathetus,
 through which point passes line .eab.; and let the proportion of .ga. to .ad. be known, and also let .ge. be known. I say indeed that the proportion of .zb. to .bd. is known: with the same things arranged.
@@ -712,30 +515,7 @@ and through point .e. equidistant to cathetus .ad. let .hi. be drawn; and let th
 and since the sides of triangle .abg. are known, the *casus* .bd. will also be known; from which if known .bh. is subtracted, the remaining .hd. will be known. Wherefore .ia. is also known,
 since it is equal to .hd. on account of parallelogram .id.; and because triangles .beh. and .eit. are similar, as .he. is to .ei., so .bh. is to .it.; therefore .it. will be known;
 from which if .ia. is taken away, .at. will remain known. And since as .bg. is to .at., so .gz. is to .za., therefore the segments .gz. to .za. will be known, as we said before.
-Likewise if through a given point within the triangle from a given point on one of the sides of the triangle a line is drawn as far as one
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0056
-   :page: 49
-
-.. picture:: 0056.g1.png
-   :alt: Archival folio 0056 g1
-
-.. picture:: 0056.g1.svg
-   :alt: Geometric diagram on folio 0056 (figure 1)
-
-.. picture:: 0056.g2.png
-   :alt: Archival folio 0056 g2
-
-.. picture:: 0056.g2.svg
-   :alt: Geometric diagram on folio 0056 (figure 2)
-
-.. picture:: 0056.g3.png
-   :alt: Archival folio 0056 g3
-
-.. picture:: 0056.g3.svg
-   :alt: Geometric diagram on folio 0056 (figure 3)
-
-of the sides of the triangle, the proportion of the division of that side will be found.
+Likewise if through a given point within the triangle from a given point on one of the sides of the triangle a line is drawn as far as one of the sides of the triangle, the proportion of the division of that side will be found.
 For the sake of example: in triangle .bdg. let there be a given point, a known point .e. on base .gd.; and within the triangle let there be a given point .a., likewise known on line .zk.,
 which is equidistant to cathetus .bi.; and through points .ea. let line .et. be drawn. I say that the proportion of .dt. to .tb. is known: let the figure be completed. And since line .zk. is equidistant to cathetus .bi.,
 and .bk. is equidistant to .iz.; therefore .bk. is equal to straight line .iz. and .zk. to cathetus .bi.: since that is known, .zk. will also be known, and .za. is known, there remains .ak. known:
@@ -756,34 +536,32 @@ so .gk. is to .ga., namely to .15.: wherefore as .47. is to the third of .153., 
 Wherefore if we multiply .5. by .47., and divide the product by .51., there will come out 4 31/51 for line .gk. Indeed the remainder up to .15., namely 10 20/51, will remain for .ka.
 Otherwise let lines .em. and .ag. be sent out to .o., it will be as .eo. is to .al., so .ek. is to .ka.: by this proportion indeed we shall find .ak., and then we shall have .kg.; which was to be shown.
 
+.. picture:: 0056.g1.svg
+   :alt: Geometric diagram on folio 0056 (figure 1)
+
+.. picture:: 0056.g2.svg
+   :alt: Geometric diagram on folio 0056 (figure 2)
+
+.. picture:: 0056.g3.svg
+   :alt: Geometric diagram on folio 0056 (figure 3)
+
 For the knowledge of .go. and of .oe. will be had from the premise; because triangle .agd. is similar to triangle .afo. Again, if we wish to have knowledge of point .c., through which line .el. cuts cathetus .ad.,
 because triangle .ncd. is similar to triangle .lca., as .nd. is to .al., namely as two fifths are to themselves, and to .106. fifths, namely as 2 are to .106.,
 so .dc. is to .da. Wherefore .dc. is 2/9 of one whole, there remains .ca. 11 7/9. Or if we draw cathetus .nx., it will be as .ex. is to .xn., so .nd. is to .dc.:
 for .ef. is equal to .dz., and .dn. is equal to .fx. Wherefore .ex. is known.
 
 Again let .ge. be in place of .ez. in this other figure, and let it be 2; indeed the sides of the triangle and the cathetus,
-and also line .ti., let be where we said before; and let angle .egt. be right. Wherefore it will be equidistant to straight lines .it. and .ad.: and let line .ef. be drawn through points .ei. We wish therefore
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0057
-   :page: 50
-
-.. picture:: 0057.g1.png
-   :alt: Archival folio 0057 g1
-
-.. picture:: 0057.g1.svg
-   :alt: Geometric diagram on folio 0057 (figure 1)
-
-.. picture:: 0057.g2.png
-   :alt: Archival folio 0057 g2
-
-.. picture:: 0057.g2.svg
-   :alt: Geometric diagram on folio 0057 (figure 2)
-
-to know the segments of lines .gb. and .ad., and also .ab. Let line .ef. indeed be sent out to point .c., and line .ti. to point .l.; and let .cal. be joined;
+and also line .ti., let be where we said before; and let angle .egt. be right. Wherefore it will be equidistant to straight lines .it. and .ad.: and let line .ef. be drawn through points .ei. We wish therefore to know the segments of lines .gb. and .ad., and also .ab. Let line .ef. indeed be sent out to point .c., and line .ti. to point .l.; and let .cal. be joined;
 and let it be equidistant to line .bg.; and it will be as .eg. is to .ti., so .gz. is to .zt. Wherefore as .eg. and .ti. are to .ti., that is, as .5. is to .3., so .gt. is to .zt.:
 therefore .zt. will be 2 2/5, since .gt. is .4. Again, as .ti. is to .il., so .zt. is to .tc. Wherefore .lc. is 7 1/5; from which having subtracted .la., there remains .ac. 2 1/5.
 Again, as .td. is to itself and to .ac., so .dh. is to .da. Wherefore .dh. is 9 1/4, there remains .ha. 2 3/4. Again, because as .zb. is to itself and to .ac.,
 so .bf. is to .ba.; therefore .bf. will be 11 3/73; the remaining .fa. 1 70/73.
+
+.. picture:: 0057.g1.svg
+   :alt: Geometric diagram on folio 0057 (figure 1)
+
+.. picture:: 0057.g2.svg
+   :alt: Geometric diagram on folio 0057 (figure 2)
 
 **In** a right-angled triangle of known sides, let the side subtending the right angle be drawn outside the triangle through a known length;
 and from the end of that line to the right angle let a straight line be produced, that line also will be known. For example: let there be a right-angled triangle .abc. of known sides, having angle .abc. right;
@@ -804,18 +582,7 @@ the point of its foot. Hence when I wished to solve this question, I understood 
 and because as .ad. was to .ac., so .ed. to .bc., it was as the square of line .ad. to the square of line .ac., that is, as .900. to .125., so the square
 of line .ed. to the square of line .bc., which is .25. But the proportion of .900. to .125. in smallest numbers is as .36. to .5.; therefore as .36. is to .5.,
 so the square of line .ed. to .25.: alternately therefore .36. was to the square of line .ed., as .5. to .25. But .5. is the fifth part of .25.; wherefore .36. was 1/5 of the square of line .ed.
-Wherefore I multiplied .36. by .5., and had .180. for the square of line .ed.: which square I subtracted from the square of line .ad., namely from
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0058
-   :page: 51
-
-.. picture:: 0058.g1.png
-   :alt: Archival folio 0058 g1
-
-.. picture:: 0058.g1.svg
-   :alt: Geometric diagram on folio 0058 (figure 1)
-
-.900., there remained .720. for the square of line .ae.:
+Wherefore I multiplied .36. by .5., and had .180. for the square of line .ed.: which square I subtracted from the square of line .ad., namely from .900., there remained .720. for the square of line .ae.:
 or otherwise, because as .ad. is to .ac., so .ae. is to .ab.: therefore as .36. was to .5., so the square of line .ea. is to the square of line .ba., that is, to .100.:
 wherefore alternately as .5. is to .100., so .36. is to the square of line .ae. Wherefore .36. is to be multiplied by .20., because .5. is 1/20 of .100.; and likewise .720. is had
 for the square of line .ae.; therefore .ae. was the root of .720.: from which I subtracted line .ab., which is .10., there remained to me the root of .720. minus .10. for line .eb.:
@@ -839,11 +606,8 @@ when between those quantities some quantity is cast, the proportion of the first
 and of that which the cast quantity has to the second. Whose example let us set in numbers: let .7. be cast between .3. and .10.
 I say that the proportion of .3. to .10. is compounded of that which .3. has to .7., and that which
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0059
-   :page: 52
-
-.. picture:: 0059.g1.png
-   :alt: Archival folio 0059 g1
+.. picture:: 0058.g1.svg
+   :alt: Geometric diagram on folio 0058 (figure 1)
 
 .. picture:: 0059.g1.svg
    :alt: Geometric diagram on folio 0059 (figure 1)
@@ -872,24 +636,7 @@ therefore the proportion of .ga. to .ae. is compounded of the proportion of .gd.
 
 For it always happens that, when some proportion is compounded of two proportions,
 that very same proportion will also be compounded of the proportion of the antecedents to the permuted consequents. For example: the proportion of .8. to .15. is compounded of the proportion which .2. has to .3., and .4. to .5.;
-the proportion of .8. to .15. will also be compounded of the permuted proportions, namely of that which .2. has to .5., and of that which
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0060
-   :page: 53
-
-.. picture:: 0060.g1.png
-   :alt: Archival folio 0060 g1
-
-.. picture:: 0060.g1.svg
-   :alt: Geometric diagram on folio 0060 (figure 1)
-
-.. picture:: 0060.g2.png
-   :alt: Archival folio 0060 g2
-
-.. picture:: 0060.g2.svg
-   :alt: Geometric diagram on folio 0060 (figure 2)
-
-.4. has to .3.; because the multiplication of .3. into .5.
+the proportion of .8. to .15. will also be compounded of the permuted proportions, namely of that which .2. has to .5., and of that which .4. has to .3.; because the multiplication of .3. into .5.
 is equal to the multiplication of .5. into .3.; and .3. and .5. are consequents in each composition, and .2. and .4. are antecedents. In a similar way also it will be shown that the proportion of .ba. to .ad.
 is compounded of the proportion of .be. to .ez., and of that which .gz. has to .gd., if we draw within the triangle from point .d. a line equidistant to line .be.;
 and thus from the proportion which .ga. has to .ae. one combination of compounded proportions has been shown. Again I say that the proportion of .bd. to .da. is compounded of the proportion of .bz. to .ze.,
@@ -913,11 +660,11 @@ as .3. to .3.; wherefore straight line .gz. is equal to straight line .zd.; and 
 namely .bd. to .da., we extract the proportion which .1. has to .4., namely .ge. to .ga., there will remain the proportion which .2. has to .1., in the proportion .bz. to .ze.
 And although the proportions of the segments of the reflex lines are known, yet we cannot have the lengths of the reflex lines themselves except through knowledge of the base; which let us set to be the root of .97.; and let us strive upon side
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0061
-   :page: 54
+.. picture:: 0060.g1.svg
+   :alt: Geometric diagram on folio 0060 (figure 1)
 
-.. picture:: 0061.g1.png
-   :alt: Archival folio 0061 g1
+.. picture:: 0060.g2.svg
+   :alt: Geometric diagram on folio 0060 (figure 2)
 
 .. picture:: 0061.g1.svg
    :alt: Geometric diagram on folio 0061 (figure 1)
@@ -944,9 +691,6 @@ is compounded of the proportion of .ga. to .bz., and of the proportion of .be. t
 which can be shown in this *cata* figure, and which also I demonstrated in my book on the rule of *baractum*. But because from these is gathered only
 the science of having knowledge of some unknown quantity through knowledge of five known quantities; from which six quantities the proportion of one to another is compounded of two proportions of the remaining four quantities, I do not care to show the remaining combinations.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0062
-   :page: 55
-
 But how we ought to arrive at knowledge of an unknown quantity through five known quantities, I have taken care to demonstrate in order with the above-written numbers. Let therefore the proportion of the first quantity .a. to the second .b. be
 compounded of the proportion of the third quantity .g. to the fourth .d., and of the proportion of the fifth .e. to the sixth .z.; and let quantity .a. be unknown: and because the proportion of .a. to .b. comes from the proportion of
 the product of the antecedents of the two remaining proportions to the product of the two consequents of the same, the multiplication of the product of those antecedents into quantity .b. will be equal to the multiplication of those consequents into quantity .a.
@@ -967,12 +711,7 @@ which is from the partnership of the first quantity, to quantity .b., which is f
 and of that which .e. has to .z., according to what has been demonstrated: or the proportion of .a. to .b. is compounded of the proportion which .g. has to .z., and .e. to .d.
 Again the proportion of quantity .a. to quantity .g. is compounded of the proportions .b. to .d. and .e. to .z., or of the proportion which .b. has to .z. and .e. to .d.
 Also the proportion of quantity .a. to quantity .e. is compounded of the proportions .b. to .z. and .g. to .d., or of the proportions .b. to .d. and .g. to .z.
-In a similar way also is compounded the proportion of quantities .d. and .z., which are from the first partnership, to the three remaining quantities from the proportions of the four remaining quantities; and thus there are nine
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0063
-   :page: 56
-
-proportions compounded from the three quantities of the first partnership to the three quantities of the second partnership: and in the same way there will issue nine other compositions of proportion from the quantities of the second partnership to the three quantities of the first partnership;
+In a similar way also is compounded the proportion of quantities .d. and .z., which are from the first partnership, to the three remaining quantities from the proportions of the four remaining quantities; and thus there are nine proportions compounded from the three quantities of the first partnership to the three quantities of the second partnership: and in the same way there will issue nine other compositions of proportion from the quantities of the second partnership to the three quantities of the first partnership;
 and each of those compositions will come forth combined; and thus among all there will be eighteen combinations of proportions in those six quantities: and although the proportions are changed, yet the aforesaid partnerships are not changed [in name]:
 wherefore the product of each partnership will be 720, as we found above; and it is that which proceeds from the antecedent of the compounded proportion into the consequents of the compositions.
 For none of the six aforesaid quantities will be able to have a proportion to any from its own partnership compounded of the proportion of the remaining four quantities, namely the proportion of quantity .a. to quantity .d.,
@@ -1001,18 +740,7 @@ introduce the mind, I have proposed to demonstrate. These pertain to the solutio
 When numbers are multiplied into themselves, they are called roots; the products made from the multiplication are called squares, or *census*. But when numbers have no respect to roots or to square numbers, then they are simply called numbers.
 Wherefore according to this distinction every number is at times a root, or a square, or simple. For from these three essences three simple rules and as many composite ones arise. For the simple ones occur when in arithmetic or geometric questions
 roots are found to be equated to squares, or squares to a number, or parts of one square to be equated to roots, or to a number; or when a number is equated to roots, or to squares, and conversely. Composite indeed are when roots are found to be equated to squares
-and a number, or squares to roots and a number, or a number to roots and *census*. Now a square which is equated to roots is as if you say: a square is equated to four roots; the root therefore
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0064
-   :page: 57
-
-.. picture:: 0064.g1.png
-   :alt: Archival folio 0064 g1
-
-.. picture:: 0064.g1.svg
-   :alt: Geometric diagram on folio 0064 (figure 1)
-
-of the square is .4., and the square is .16.; that is, the side of the square, equilateral, and equiangular surface is .4., and its area is .16. For as many units as are in each of its sides, so many roots
+and a number, or squares to roots and a number, or a number to roots and *census*. Now a square which is equated to roots is as if you say: a square is equated to four roots; the root therefore of the square is .4., and the square is .16.; that is, the side of the square, equilateral, and equiangular surface is .4., and its area is .16. For as many units as are in each of its sides, so many roots
 are contained in its area, as is shown in this quadrilateral .abcd., which has in each of its sides .4. perticas. Wherefore its area is equal to four roots, of which one is quadrilateral .ae.; the second .zt.; the third .ik.; the fourth
 quadrilateral .lk.cd.: and if the side of the square is .5., it will be equated to roots; and the square will be .25. And when it is said: four squares are equal to .24. roots, then one square is equal to six roots; and each root is .6.,
 and the square is .36.: and when it is said: half of a square, or *census*, is equal to four roots, then the *census* will be equal to .8. roots; and the *census* will be .64., and its root will be .8. Likewise the fifth part of a square is equal
@@ -1021,35 +749,27 @@ And in the same manner it is done when roots are equal to *census*, the roots ar
 and when five squares are equal to .125., then the square is .25., and its root is .5.: or when the fourth part of a square is equal according to arithmetic to .16. dragmas; then the *census*, namely the square, will be .64., and its root
 is .8.
 
+.. picture:: 0064.g1.svg
+   :alt: Geometric diagram on folio 0064 (figure 1)
+
 Similarly every *census* augmented and diminished is to be reduced to one *census*. And in the same manner it is done when a number is equal to *census*. Now roots which are equal to numbers are as if you say: a root is equal to four;
 therefore the root is .4., and the *census* which is from it is .16.: and as if you say: six roots are equal to .30.; one root therefore is equal to .5.: and similarly if you say: half of a root is equal to .9.;
 therefore the root is .18., and the *census* which is from it is .324. Roots indeed which are equal to squares and a number are as if you say: .36. roots are equal to three *census* and .105. dragmas; this
 is .12. roots are equal to one *census* and .35. dragmas: and if you say: .5. roots are equal to half a *census* and .12. dragmas; this is .10. roots are equal to one *census* and .24. dragmas. Now squares which are equal to roots
 and a number are as if you say: three squares are equal to .12. roots and .36. dragmas; this is one *census* is equal to .4. roots and .12. dragmas: and if you say: a quarter of a *census* is equal to two roots and .12.
 dragmas; that is, a square is equal to eight roots and .48. dragmas. Also a number which is equal to squares and roots is as if you say: .78. dragmas are equal to two squares and .10. roots; that is, one square
-and .5. roots are equal to 39. And if you say: .32 are equal to half a square and six roots; this is one
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0065
-   :page: 58
-
-.. picture:: 0065.g1.png
-   :alt: Archival folio 0065 g1
-
-.. picture:: 0065.g1.svg
-   :alt: Geometric diagram on folio 0065 (figure 1)
-
-.. picture:: 0065.g2.png
-   :alt: Archival folio 0065 g2
-
-.. picture:: 0065.g2.svg
-   :alt: Geometric diagram on folio 0065 (figure 2)
-
-square, and twelve roots are equal to .64. dragmas: and thus we ought always to reduce questions to one *census*; and according to that which falls proportionally as the reduction of several squares, or parts of one square, to one square, in the same
+and .5. roots are equal to 39. And if you say: .32 are equal to half a square and six roots; this is one square, and twelve roots are equal to .64. dragmas: and thus we ought always to reduce questions to one *census*; and according to that which falls proportionally as the reduction of several squares, or parts of one square, to one square, in the same
 proportion are the roots and numbers to be reduced which are proposed with the squares or against them, so that we may come to the knowledge of squares and their roots, as we shall show in what follows. If indeed in square .abgd., which in each
 of its sides has .10. perticas, you desire to have its diameter .ag. or .bd., double its area, namely .100., there will be .200.; take the root of which, and you will have the length of one of the diameters. For example: since the angle is right which
 is under .abg., triangle .abg. is right-angled; wherefore the multiplication of side .ag., which is subtended under the right angle, into itself is equal to the two squares of lines .ab. and .bg. But the square of side .bg. is the area of tetragon .abgd.;
 and the square of side .ab. is equal to the square of side .bg.; wherefore the two squares of lines .ab. and .bg. are double the square of side .bg. But the square of diameter .ag. is equal to the squares of lines .ab. and .bg.;
 therefore the square of diameter .ag. is double the square of side .bg.; but the square of side .bg. is the area of tetragon .abgd.; therefore the square of side .ag. is double the area of tetragon .abgd.; which was to be shown.
+
+.. picture:: 0065.g1.svg
+   :alt: Geometric diagram on folio 0065 (figure 1)
+
+.. picture:: 0065.g2.svg
+   :alt: Geometric diagram on folio 0065 (figure 2)
 
 And this is that in
 which a *census* is equal to a number, namely the area is equal to 100. Wherefore double the area, namely the square of the diameter, will be 200. I say again that diameter .ag. is equal to diameter .bd.; since straight line .bg. is equal to straight line .ad. If commonly
@@ -1058,24 +778,7 @@ diameters .ag. and .bd. cut one another into equal parts upon point .e. Since st
 which are equal to one another, straight lines .ad. and .bg. will indeed be parallel: and since upon them fall straight lines .bd. and .ag., angle .adb. is equal to angle .dbg., and angle .dag. to angle .agb.; the remaining
 .aed. is equal to the remaining .beg. Wherefore triangle .aed. is equal to triangle .beg., and straight line .be. is equal to straight line .ed. Similarly also straight line .ge. is equal to straight line .ae.; therefore diameters
 .ag. and .bd. cut one another into equal parts; which was to be shown. For if the diameter of a given tetragon is the root of two hundred, and you do not know the area nor its side, take half of .200., there will be .100., which you have for the area;
-and their root, namely .10., you will have for
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0066
-   :page: 59
-
-.. picture:: 0066.g1.png
-   :alt: Archival folio 0066 g1
-
-.. picture:: 0066.g1.svg
-   :alt: Geometric diagram on folio 0066 (figure 1)
-
-.. picture:: 0066.g2.png
-   :alt: Archival folio 0066 g2
-
-.. picture:: 0066.g2.svg
-   :alt: Geometric diagram on folio 0066 (figure 2)
-
-the side; that is, two squares are equal to .200.: wherefore one square, namely the area of the tetragon, will be .100. And if the square of the diameter with the area of the tetragon make .300.; therefore three
+and their root, namely .10., you will have for the side; that is, two squares are equal to .200.: wherefore one square, namely the area of the tetragon, will be .100. And if the square of the diameter with the area of the tetragon make .300.; therefore three
 squares are equal to .300.; wherefore the third part of them, namely .100., will be the area. The remaining .200. indeed will be had for the square of the diameter; and the root of the area will be the side of the tetragon. And if the area and four of its sides make .140.;
 and you wish to separate the sides from the area. Let tetragon .ezit. lie adjacent, and let rectangular surface .ae. be added to it; and let .ai. be in a straight line with straight line .it., and .be. in a straight line with .ez.; and let each of straight lines .be.
 and .ai. be .4. on account of the number of sides of the tetragon; wherefore surface .ae. is equal to four sides of tetragon .et., since its side .ei. is one of the sides of surface .ae.; and surface .et. indeed contains the area of tetragon .zi.,
@@ -1088,6 +791,12 @@ thus let it be done in all questions in which a number is equal to a square and 
 of the sought *census*; which multiplied into itself will make the *census*. For example: .133. dragmas are equal to one *census* and twelve roots. Wherefore if we add the square of half the roots, namely .36., upon .133., they will make .169.; of whose
 root, namely .13., when .6., namely half of the roots, has been subtracted, there will remain .7. for the root of the sought *census*; and the *census* will be .49.
 
+.. picture:: 0066.g1.svg
+   :alt: Geometric diagram on folio 0066 (figure 1)
+
+.. picture:: 0066.g2.svg
+   :alt: Geometric diagram on folio 0066 (figure 2)
+
 Likewise there is a tetragon, from whose area if four of its sides are taken away, there remain .77.
 Let tetragon .bd. lie adjacent, and let point .a. be taken on straight line .gd.; and let .ga. be .4. perticas; and through point .a. let straight line .az. be produced parallel to either of straight lines .gb. and .de.: and since .ga. is .4.,
 surface .ba. must necessarily contain four sides, namely .4. roots from tetragon .bd. Wherefore if from tetragon .bd. quadrilateral .ba. is extracted, namely four of its sides, surface .zd. will remain 77. And since the two
@@ -1095,24 +804,7 @@ surfaces .ba. and .zd. are equal to tetragon .bd.; therefore the *census* is equ
 has been divided into two equal parts upon point .i., and to it has been joined in a straight line straight line .ad., the multiplication of .ad. into .gd. with the square of line .ai. will be equal to the square of line .di. But the multiplication of .ad.
 into .dg. is as the multiplication of .da. into .de., since .de. is equal to line .dg. But .da. into .de. is surface .zd., which is .77.; therefore .da. into .de. makes .77.: to which if
 the square of line .ai. is added, which is .4., there will be .81. for the square of line .di., whose root, namely .9., is line .di.: to which if line .ig. is added, .11. will be had for side .dg.
-Wherefore the area of square .bd. is eleven times eleven,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0067
-   :page: 60
-
-.. picture:: 0067.g1.png
-   :alt: Archival folio 0067 g1
-
-.. picture:: 0067.g1.svg
-   :alt: Geometric diagram on folio 0067 (figure 1)
-
-.. picture:: 0067.g2.png
-   :alt: Archival folio 0067 g2
-
-.. picture:: 0067.g2.svg
-   :alt: Geometric diagram on folio 0067 (figure 2)
-
-namely .121.; and four of its sides, namely surface .ba., is .44., surface .zd. remains 77, as was fitting.
+Wherefore the area of square .bd. is eleven times eleven, namely .121.; and four of its sides, namely surface .ba., is .44., surface .zd. remains 77, as was fitting.
 And thus is to be done in all questions in which a square is equal to roots and a number; namely upon the number let the square of half the roots be added; and from the collected sum let the root be taken, and to it let half of the roots be added;
 and thus will be had the root of the square, which multiplied into itself will make the sought square: as if it is proposed that a *census* is equal to ten roots and .39. dragmas, let the square of five roots, namely .25., be added upon .39., there will be .64.;
 upon whose root, namely upon .8., let half of the roots be added, namely .5., and you will have .13. for the root of the *census*; and the *census* will be .169.; and its ten roots are .130., which are produced from the multiplication of .10.
@@ -1132,11 +824,11 @@ are equal to a *census* and a number, questions are solved in two ways. Whence i
 and the quantity of the side of the tetragon is sought. Since the square of the diameter is double the tetragon; therefore the square of the diameter with the tetragon will be triple the tetragon; and three squares and four roots are equal to 279.
 Wherefore, so that you may reduce these to one *census*, take the third
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0068
-   :page: 61
+.. picture:: 0067.g1.svg
+   :alt: Geometric diagram on folio 0067 (figure 1)
 
-.. picture:: 0068.g1.png
-   :alt: Archival folio 0068 g1
+.. picture:: 0067.g2.svg
+   :alt: Geometric diagram on folio 0067 (figure 2)
 
 .. picture:: 0068.g1.svg
    :alt: Geometric diagram on folio 0068 (figure 1)
@@ -1163,23 +855,11 @@ the area is equal to the square of the diameter; therefore from the multiplicati
 is half of it, namely .200.: the side also is the root of .200., which is a little less than 14 1/7. Likewise when four sides are taken away from the area let .4. remain; how great therefore is its side?
 Let tetragon .abgd. lie adjacent; and let points .e. and .z. be taken; and let each of straight lines .az. and .de. be 4.; and let .ze. be joined.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0069
-   :page: 62
-
-.. picture:: 0069.g1.png
-   :alt: Archival folio 0069 g1
-
 .. picture:: 0069.g1.svg
    :alt: Geometric diagram on folio 0069 (figure 1)
 
-.. picture:: 0069.g2.png
-   :alt: Archival folio 0069 g2
-
 .. picture:: 0069.g2.svg
    :alt: Geometric diagram on folio 0069 (figure 2)
-
-.. picture:: 0069.g3.png
-   :alt: Archival folio 0069 g3
 
 .. picture:: 0069.g3.svg
    :alt: Geometric diagram on folio 0069 (figure 3)
@@ -1205,17 +885,8 @@ is the side of a tetragon whose diameter is equal to line .ab., on account of th
 roots of square .gk.; and square .tz. is .36.: wherefore the whole gnomon .q.r.s. is .36. and .12. roots of tetragon .gk. And gnomon .q.r.s. is equal to tetragon .gk., as has been shown. Whence if we put
 straight line .bg. as a thing, tetragon .gk. will be a *census*, which is equal to .12. of its roots and .36. dragmas: operate therefore in this according to what has been said when a *census* is equal to roots and a number.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0070
-   :page: 63
-
-.. picture:: 0070.g1.png
-   :alt: Archival folio 0070 g1
-
 .. picture:: 0070.g1.svg
    :alt: Geometric diagram on folio 0070 (figure 1)
-
-.. picture:: 0070.g2.png
-   :alt: Archival folio 0070 g2
 
 .. picture:: 0070.g2.svg
    :alt: Geometric diagram on folio 0070 (figure 2)
@@ -1241,24 +912,7 @@ take away the area, there remains .1.; add whose root upon .7., there will be .8
 and let .bg. be the shorter side, and let .gd. be the longer; and let straight line .bg. be produced to point .a.; and let straight line .ga. be equal to straight line .gd.; and let straight line .ab. be divided into two equal parts upon point
 .c.; therefore the whole line .ba. will be 14.; wherefore .bc., or .ac., is .7.: and since straight line .ba. has been divided into two equal parts and just as many unequal parts at points .g. and .c., .bg. into .ga.
 with the square of line .gc. will be equal to the square of line .ca. But .bg. into .ga. is as .bg. into .gd.; and from .bg. into .gd. there comes out the area; therefore .bg. into .ga. is .48.:
-to which if the square of line .gc. is added,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0071
-   :page: 64
-
-.. picture:: 0071.g1.png
-   :alt: Archival folio 0071 g1
-
-.. picture:: 0071.g1.svg
-   :alt: Geometric diagram on folio 0071 (figure 1)
-
-.. picture:: 0071.g2.png
-   :alt: Archival folio 0071 g2
-
-.. picture:: 0071.g2.svg
-   :alt: Geometric diagram on folio 0071 (figure 2)
-
-it will make .49.: therefore the square of line .gc. is .1.; whose root, namely .1., is line .gc., which added upon .ac., the whole .ag., namely .gd., will be 8, which is
+to which if the square of line .gc. is added, it will make .49.: therefore the square of line .gc. is .1.; whose root, namely .1., is line .gc., which added upon .ac., the whole .ag., namely .gd., will be 8, which is
 the longer side; therefore .gb. remains 6., as we said before. Likewise let the area be 48 and let the longer side exceed the shorter by the quantity of two. Take half of that two, it will be .1.; add whose square upon .48.,
 there will be .49.; from which take the root, which is .7., and add upon it .1., which was half of the two aforesaid, there will be .8., which is the longer side; from which take away .2., by which the longer
 side exceeded the shorter, there remain .6.; which we can also grasp in the above-written figure. Let the longer side be as we said before .gd., to which lies equal straight line .ga.; and let straight line .gf. be taken away from straight line .ga., which let be
@@ -1279,11 +933,11 @@ by the aforesaid things take care to separate the sides. Which are found in the 
 But the squares of portions .ab. and .be. with double .ab. into .be. are equal to the square of line .ae.; therefore the square of diameter .ag. with double .ab. into .be. is equal to the square of line .ae.
 Wherefore if the square of the diameter, namely .100., is taken away from the square of line .ae., namely from .196.,
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0072
-   :page: 65
+.. picture:: 0071.g1.svg
+   :alt: Geometric diagram on folio 0071 (figure 1)
 
-.. picture:: 0072.g1.png
-   :alt: Archival folio 0072 g1
+.. picture:: 0071.g2.svg
+   :alt: Geometric diagram on folio 0071 (figure 2)
 
 .. picture:: 0072.g1.svg
    :alt: Geometric diagram on folio 0072 (figure 1)
@@ -1306,12 +960,7 @@ there will remain the square of the diameter and .80., which are equal to the sq
 .10. for the diameter, as I said before. And if from the multiplication of the longer side into the area there comes out 384.; and the shorter side is .6.; and you wish to know how great the area is. Because from the multiplication of the shorter side into
 the longer comes out the area; and from the multiplication of the area into the longer side comes out .384.; therefore from the multiplication of the shorter side into the square of the longer the same comes out. Wherefore if we divide 384. by .6., namely by the shorter side,
 there will come out .64. for the square of the longer. Whose root, namely .8., is the longer side. And if it is proposed that the area is .48., and when the greater side is divided by the lesser there comes out 1 1/3.; and you wish to know each
-side, put the shorter side as .3. on account of 1/3., which is named from it; and multiply .3. by 1 1/3., there will be .4., which put for the greater
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0073
-   :page: 66
-
-side. Therefore in whatever ratio .3. is to .4.,
+side, put the shorter side as .3. on account of 1/3., which is named from it; and multiply .3. by 1 1/3., there will be .4., which put for the greater side. Therefore in whatever ratio .3. is to .4.,
 in the same is the shorter side to the greater: multiply therefore .3. by .4., there will be .12.; by which divide 48., there will come .4.; of which take the root, which is .2.; and multiply by it the posited
 .3. and 4, and you will have .6. for the shorter side, and .8. for the greater. Or otherwise: multiply 3 by 48, and divide by 4, there will come out .36.; whose root is the shorter side. Likewise multiply
 .4. by 48, and divide by .3., there will come out .64., whose root is the longer side. And if the lesser side is divided by the greater, and there come out 3/4.; put for the greater side .4. on account of 3/4., which
@@ -1333,12 +982,7 @@ you wish the shorter, subtract .2. from .8., there will remain 6, which is the s
 the lesser side, into a thing and into two dragmas, and you will have a *census* and two roots for the area: to which if the two sides are added, namely 2 roots and .2. dragmas, there will be a *census* and 4 roots
 and 2 dragmas, which are equal to .62. dragmas: take away therefore from each side .2. dragmas, and there remain a *census* and 4 roots, which are equal to 60 and so forth.
 
-And if the multiplication of the greater side into the diameter is 80., and the shorter side .6., multiply 80 into itself and 6 into itself, there will be .6400 and 36: take therefore the square of half of
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0074
-   :page: 67
-
-.36., namely .324.;
+And if the multiplication of the greater side into the diameter is 80., and the shorter side .6., multiply 80 into itself and 6 into itself, there will be .6400 and 36: take therefore the square of half of .36., namely .324.;
 and add with .6400., there will be .6724.; upon whose root, which is .82., add half of 36., there will be .100.; whose root, namely .10., is the diameter; by which divide 80., there will come .8., which is
 the longer side: or from .82. subtract .18., there remain .64., whose root is the longer side. But if you wish to reduce these to the computation of algebra; because from the multiplication of the longer side into the diameter there come out 80; therefore
 from the multiplication of their squares comes out the square of 80., namely .6400. But the square of the diameter is equal to two squares, namely of the longer and of the shorter side; and the square of the shorter side is .36. Therefore from the multiplication of the square
@@ -1357,19 +1001,11 @@ from each side, there will remain a *census* and six roots, which are equal to .
 the shorter side. But if from the area the shorter side is diminished, and there remain .42.; and the greater side exceeds the lesser by .2.; put therefore the lesser side as a thing, which multiply by a thing and two, namely by
 the longer side, there will come out a *census* and two roots, which are equal to the area; from which take away one root, namely the shorter side, there remains a *census* and a root, which are equal to 42.: put therefore upon 42 the square of half
 of a root, namely 1/4., there will be 42 1/4.; from whose root, namely from 6 1/2., take away 1/2., there will remain .6., which is the shorter side. And if from the area the greater side is taken away, and there remain .40.;
-and the greater is two more than the lesser, then it will be manifest that if the lesser side is taken away from
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0075
-   :page: 68
-
-.. picture:: 0075.g1.png
-   :alt: Archival folio 0075 g1
+and the greater is two more than the lesser, then it will be manifest that if the lesser side is taken away from the area, there will remain two more than that which remains when the greater side is taken away from the area; therefore having taken away
+the lesser side from the area, there remain 42: do therefore as above, and you will have what was proposed, if God wills.
 
 .. picture:: 0075.g1.svg
    :alt: Geometric diagram on folio 0075 (figure 1)
-
-the area, there will remain two more than that which remains when the greater side is taken away from the area; therefore having taken away
-the lesser side from the area, there remain 42: do therefore as above, and you will have what was proposed, if God wills.
 
 Or otherwise: put the greater side as a thing, and multiply it by the shorter side, namely by
 a thing, except two, there will be a *census*, minus two roots, which are equal to the area: subtract therefore thence one root, namely the greater side, there will remain a *census*, except three roots, which are equal to forty. Restore therefore the roots, and oppose
@@ -1384,18 +1020,7 @@ which extract from .24., there remain .20.; half of which you may have for the d
 and the area is .48.: do therefore as was said above: and you will have what was proposed. For if you wish to know whence these things proceed; let a certain straight line .ab. of .24. ells lie adjacent, in which is contained the sum of the joining
 of the two sides and the diameter; and let .ac. be equal to the greater side of the given rectangle, and .cd. to the lesser; there will remain therefore .bd. equal to the diameter. Let indeed there be constructed upon straight line .ab. tetragon .ae.; and let there be drawn
 diameter .fb.; and through points .c. and .d. let straight lines .cpig. and .dkmh. be drawn parallel to either of straight lines .af. and .be.; and through points .i. and .k. indeed let straight lines .lim. and .nko. be drawn. Since .ae. is a tetragon,
-those which are described about its diameter are tetragons; therefore .kdbc. and .knfh. are tetragons. Again because
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0076
-   :page: 69
-
-.. picture:: 0076.g1.png
-   :alt: Archival folio 0076 g1
-
-.. picture:: 0076.g1.svg
-   :alt: Geometric diagram on folio 0076 (figure 1)
-
-quadrilateral .nh. is a tetragon, .pimk. and .ilfg. indeed are tetragons; and the side of tetragon .do. is straight line .db.
+those which are described about its diameter are tetragons; therefore .kdbc. and .knfh. are tetragons. Again because quadrilateral .nh. is a tetragon, .pimk. and .ilfg. indeed are tetragons; and the side of tetragon .do. is straight line .db.
 Wherefore tetragon .do. is equal to the square of the diameter; and tetragon .pm. indeed has side straight line .pk., which is equal to straight line .cd., and .cd. is equal to the lesser side. Therefore tetragon .pm. is equal to the tetragon
 of the lesser side. Similarly it will be shown that tetragon .lg. is equal to the square of the greater side on account of straight lines .fg. and .li., which are equal to straight line .ac.; and .ac. lies equal to the greater side of the given rectangle. And
 since .pm. is a tetragon, straight line .kp. is equal to straight line .pi.; therefore .pi. is equal to the lesser side, and .il. is equal to the greater. Therefore supplement .ni. is equal to the area of the given quadrilateral; and supplement .ih.,
@@ -1415,8 +1040,8 @@ exceeds the lesser, there will remain .ml. equal to .lg., namely to the greater 
 .bd. and .pn. are tetragons, and they are about one angle, that at .a., they are about the same diameter; therefore if diameter .ac. is produced to point .o., then straight line .ao. will come as the diameter. Let straight line .dc. indeed be produced
 to .q., and straight line .bc. to .r.; therefore .qr. is a tetragon containing in itself the square of the diameter of the given rectangle: the whole tetragon .pn. therefore is equal to tetragon .bd. and gnomon .stu.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0077
-   :page: 70
+.. picture:: 0076.g1.svg
+   :alt: Geometric diagram on folio 0076 (figure 1)
 
 I shall indeed demonstrate that gnomon .stu. is equal to tetragon .bd., and to the tetragon of line .im., which is the excess by which the greater side exceeds the lesser. For supplements .pc. and .cn. are equal to surfaces .bk. and .fd.
 But the two surfaces .bk. and .fd. are equal to gnomon .xyz. and tetragon .fk. To which let there be added the equal to tetragon .qr., which is equal to tetragon .fk., double tetragon .fk. with gnomon .xyz. will be equal to gnomon .stu.
@@ -1436,18 +1061,7 @@ the shorter. For example: the excess indeed of the sides is .2.; which being mul
 these things happen on account of the rectangle whose longer side is .4., shorter .3., diameter also .5.: the excess indeed of these sides is one. Wherefore as .1. will be to whatever excess you wish,
 so these three sides will be to the sides of that rectangle of which some excess has been given. For example: if the excess will be .3.; because 3 is triple one, therefore triple will be
 its sides from the aforesaid sides, namely the diameter will be .15.; the greater side also .12., and the lesser .9. Whence if it is proposed that the diameter is .20.; and you wish to know the excess of the sides, divide .20. by .5., there will come out .4.,
-which is the excess of the sides: which multiply by
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0078
-   :page: 71
-
-.. picture:: 0078.g1.png
-   :alt: Archival folio 0078 g1
-
-.. picture:: 0078.g1.svg
-   :alt: Geometric diagram on folio 0078 (figure 1)
-
-4, and by .3., there will be .16. and 12, which are the sides. Likewise let the longer side be .20.; divide it therefore by .4., because the four is similar to the longer sides and 3 to the shorter and 5 to the diameters.
+which is the excess of the sides: which multiply by 4, and by .3., there will be .16. and 12, which are the sides. Likewise let the longer side be .20.; divide it therefore by .4., because the four is similar to the longer sides and 3 to the shorter and 5 to the diameters.
 Having divided .20. therefore by .4., there come .5. for the excess; which multiply by .3. and by .5., there will come .15. for the shorter side and 25 for the diameter. Again let the shorter side be .18.:
 divide it therefore by .3., there will come out .6. for the excess of the sides; which multiply by 4. and by 5., there will come 24 for the longer side, and 30 for the diameter.
 For if the excesses are unequal, as in the quadrilateral in which it is proposed that the diameter exceeds the greater side by .1., and the greater exceeds the lesser by .7., then we shall work by algebra:
@@ -1470,8 +1084,8 @@ which is equal to the given quadrilateral; therefore the area of the given quadr
 do therefore as we taught above. Otherwise set the lesser side to be a thing; and the greater side will be a thing and .7.: multiply therefore the thing into the thing, and the thing and 7 into itself; and add them,
 and there will be two *census* and 14 roots and 49 *dragmas*; which set opposite to the square of the diameter, and you will have what you seek.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0079
-   :page: 72
+.. picture:: 0078.g1.svg
+   :alt: Geometric diagram on folio 0078 (figure 1)
 
 Likewise there is an oblong, whose diameter is .20.; and that by which the diameter exceeds the greater side is not equal to that by which the greater exceeds the lesser. How much is therefore each side?
 You may indeed find some quadrilateral whose sides and diameter are rational, and whose increase is not equal. And let it be the above-said quadrilateral, whose lesser side is .5., and greater is .12.,
@@ -1494,12 +1108,6 @@ Let .fd. therefore be 4., there will remain .de. 64: and since .fd. and .de. hav
 the remainder will be .dg., which is .30.; and the diameter is .gf., namely .34. Likewise if it has been said: the increase of the diameter above the longer side is equal to the increase of the longer above the shorter;
 and the multiplication of the increase into the diameter makes .20. By the above-said reason divide .20 by 5, there come out .4., whose root, namely .2., is the increase; multiply therefore the increase by .5. and by .4 and by .3.,
 and you will have the diameter .10.; the greater side also .8., and the lesser .6.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0080
-   :page: 73
-
-.. picture:: 0080.g1.png
-   :alt: Archival folio 0080 g1
 
 .. picture:: 0080.g1.svg
    :alt: Geometric diagram on folio 0080 (figure 1)
@@ -1531,24 +1139,7 @@ And in the fourth are *diuersilateri* fields, which have no equidistance in thei
 and when we wish to measure this, it is necessary for us to have knowledge of one of the diameters. Let therefore its shorter diameter .bd. be of .10. perticas. Therefore rhombus .a.b.c.d. will be by that diameter
 divided into two equal triangles, each of which is isosceles. For the two sides which are .ab. and .ad. are equal to the two sides .cb. and .cd.; and their common side is .bd.
 Wherefore the angle which is under .bad. is equal to the angle which is under .bcd.; and the whole triangle .abd. is equal to the whole triangle .cbd. Therefore if we wish to have the area of this rhombus,
-we shall double the area of triangle .abd. or .bcd.; and thus we shall have what was proposed. For the area of triangle .abd. is gathered from the drawn cathetus .ae. into half of base .bd., as in triangles
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0081
-   :page: 74
-
-.. picture:: 0081.g1.png
-   :alt: Archival folio 0081 g1
-
-.. picture:: 0081.g1.svg
-   :alt: Geometric diagram on folio 0081 (figure 1)
-
-.. picture:: 0081.g2.png
-   :alt: Archival folio 0081 g2
-
-.. picture:: 0081.g2.svg
-   :alt: Geometric diagram on folio 0081 (figure 2)
-
-has been demonstrated. Wherefore if we multiply cathetus .ae. into the whole .bd., there will come double the area of triangle .abd., that is, the area of rhombus .abcd.: therefore cathetus .ae. falls in the middle of .bd., since isosceles
+we shall double the area of triangle .abd. or .bcd.; and thus we shall have what was proposed. For the area of triangle .abd. is gathered from the drawn cathetus .ae. into half of base .bd., as in triangles has been demonstrated. Wherefore if we multiply cathetus .ae. into the whole .bd., there will come double the area of triangle .abd., that is, the area of rhombus .abcd.: therefore cathetus .ae. falls in the middle of .bd., since isosceles
 is triangle .abd. Wherefore if you wish to have knowledge of it, subtract the square of line .eb. from the square of line .ab., namely .25. from 169, there will remain 144.; whose root, namely .12., is cathetus .ae.:
 for the same reason therefore also cathetus .ce. is likewise .12.; and .c.e. is a straight line in continuation of straight line .ea., since angles .aed. and .dec. are right. Wherefore the diameter is straight line .ac., and it is .24.
 Therefore the area of rhombus .abcd. is gathered from the multiplication of half of diameter .ac. into the whole diameter .bd.; which multiplication is .120.: likewise if diameter .ac. of 24 perticas has been given,
@@ -1557,6 +1148,12 @@ Wherefore if from the power of side .ba. we subtract the power of line .ae., nam
 Wherefore the whole diameter .bd. is .10. And since if we multiply cathetus .be. by half of base .ac., the area of triangle .abc. will come forth to us, wherefore if we multiply cathetus .be., namely half of diameter .bd.,
 into the whole diameter .ac., the area of the whole rhombus .abcd. will be rendered to us. For the multiplication of .be. into .ac., namely .5. into .24., makes .120., which is the area of rhombus .abcd.
 Therefore the area of all rhombuses is gathered from the multiplication of one diameter into half of the other; and this is the universal rule in them.
+
+.. picture:: 0081.g1.svg
+   :alt: Geometric diagram on folio 0081 (figure 1)
+
+.. picture:: 0081.g2.svg
+   :alt: Geometric diagram on folio 0081 (figure 2)
 
 Now if it is proposed that the greater diameter is 24., and the lesser .10.;
 and you wish to know the sides of the rhombus: join together into one the squares of half the diameters, namely of lines .ae. and .eb.; whose root, namely .13., you may have for each side.
@@ -1571,12 +1168,6 @@ to that namely in which it is proposed that the area is .60., and the sum of the
 whose root take away from half of .17., there will remain 5. for line .be.: the remainder which is up to .17. is line .ae.; therefore the double of them, namely .24. and .10., are the diameters.
 Likewise the sum of the diameters is .24.; and the greater exceeds the lesser by .14. How much is therefore the area? Take away .14 from 34., there will remain .20.; whose half, namely .10., is the shorter diameter.
 The remainder, namely .24., is the longer; multiply indeed half of one of the diameters by the other, and you will have the area.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0082
-   :page: 75
-
-.. picture:: 0082.g1.png
-   :alt: Archival folio 0082 g1
 
 .. picture:: 0082.g1.svg
    :alt: Geometric diagram on folio 0082 (figure 1)
@@ -1604,18 +1195,7 @@ by which the greater diameter exceeds the lesser, and so forth.
 Again I added the diameters together, and what came forth was .34.; and from the multiplication of one diameter by the other there came forth .240.
 How great is therefore each diameter? To show these things indeed, let there lie straight line .ab. of 34. perticas; and let it be divided into two equal parts, and as many unequal upon points .g. and .d.;
 and let .ad. be equal to the shorter diameter; there remains therefore .db. equal to the greater. From the multiplication indeed of .ad. into .db. with the square of line .dg. there comes forth the square of line .gb., namely of .17., which is .289.:
-from which if you subtract
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0083
-   :page: 76
-
-.. picture:: 0083.g1.png
-   :alt: Archival folio 0083 g1
-
-.. picture:: 0083.g1.svg
-   :alt: Geometric diagram on folio 0083 (figure 1)
-
-the multiplication of .ad. into .db., there will remain .49. for the square of .dg.; therefore .dg. is .7.; which being added with .bg., the whole .bd., namely the greater diameter, will be .24.; there remains .da. 10., which is the lesser diameter.
+from which if you subtract the multiplication of .ad. into .db., there will remain .49. for the square of .dg.; therefore .dg. is .7.; which being added with .bg., the whole .bd., namely the greater diameter, will be .24.; there remains .da. 10., which is the lesser diameter.
 Again I divided the greater diameter by the lesser, and there will come forth from the division 2 2/5, and the area of the rhombus is .120.; how great is therefore each diameter? Since it is as the whole to the whole,
 so is any part to the same part. Therefore as the greater diameter is to the lesser, so half of the greater will be to half of the lesser; and half of the greater is the greater side of quadrilateral .ef.,
 namely line .ae.; and half of the lesser is line .eb., namely the lesser side. For all numbers which have one and the same proportion, if the greater are divided by the lesser, the same thing will always come from the division.
@@ -1639,11 +1219,8 @@ Or otherwise we shall take in whole numbers the proportion which unity .a. has t
 which we shall divide by the squares of numbers .a and b., namely by 25, and by 144., there will come out for the greater side the root of two hundred and forty; and the lesser will be the root of 41 2/3.
 Or otherwise: set the lesser side to be a thing, and the greater side will be two things and two fifths of a thing: multiply therefore the thing into two things and two fifths, there will be
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0084
-   :page: 77
-
-.. picture:: 0084.g1.png
-   :alt: Archival folio 0084 g1
+.. picture:: 0083.g1.svg
+   :alt: Geometric diagram on folio 0083 (figure 1)
 
 .. picture:: 0084.g1.svg
    :alt: Geometric diagram on folio 0084 (figure 1)
@@ -1667,30 +1244,7 @@ makes double the area of triangle .bdc.; therefore it makes the area of the whol
 Which 9 27/37. you will multiply by diameter .bc., namely by 37; they yield 360 perticas for the area of the whole rhomboid .abcd. Similarly if outside triangle .bcd. you draw cathetus .bg. upon base .cg.;
 and we multiply that cathetus .bg. by the base of the triangle, namely by line .cd., you will have the area of the whole rhomboid .abcd. Likewise when cathetus .ch. is multiplied by base .ab., it will render the area of the same rhomboid.
 Each cathetus moreover is found by the rule which we demonstrated above in the obtuse-angled triangle. For example: having subtracted the powers of sides ca and ab, or bd and dc., namely 169 and 900.
-from the power of side .bc., namely from 1369., there remain 300;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0085
-   :page: 78
-
-.. picture:: 0085.g1.png
-   :alt: Archival folio 0085 g1
-
-.. picture:: 0085.g1.svg
-   :alt: Geometric diagram on folio 0085 (figure 1)
-
-.. picture:: 0085.g2.png
-   :alt: Archival folio 0085 g2
-
-.. picture:: 0085.g2.svg
-   :alt: Geometric diagram on folio 0085 (figure 2)
-
-.. picture:: 0085.g3.png
-   :alt: Archival folio 0085 g3
-
-.. picture:: 0085.g3.svg
-   :alt: Geometric diagram on folio 0085 (figure 3)
-
-whose half, if it is divided by base .cd., namely by 30, yields .5. for the quantity of .dg. or .ah.; whose power, namely .25., having been subtracted from the power of .bd., namely from .169.,
+from the power of side .bc., namely from 1369., there remain 300; whose half, if it is divided by base .cd., namely by 30, yields .5. for the quantity of .dg. or .ah.; whose power, namely .25., having been subtracted from the power of .bd., namely from .169.,
 there remains .144.; whose root, namely .12., is cathetus .bg. Which being multiplied by base .cd., namely 12 by 30, they yield .360 perticas for the area of the said rhomboid, as we taught above.
 Indeed the area of this rhomboid is investigated through two other catheti, which are .di. and .ak., which are found through diameter .ad. and through the sides of the rhomboid.
 Because when that diameter is drawn, the rhomboid itself is resolved into two acute-angled triangles, as is depicted in this other figure, one of which is triangle .acd., the other .abd.; and cathetus .id.,
@@ -1701,6 +1255,15 @@ and the remaining two sides .bd and .ce. of .37. perticas; and let shorter diame
 on account of the power of line .ec., which is equal to the powers of lines .cb and .be. Wherefore the angle which is under .cbe. is right. Similarly that which is under .bed. is found right.
 And triangle .cbe. is equal to triangle .bed. And since from the multiplication of cathetus .be. into half of base .ed. the area of triangle .bed. is gathered,
 but if we therefore multiply diameter .be. into side .ed., we shall have .420. perticas for the area of the whole rhomboid .bc.de.: similarly there occurs a rhomboid which by each diameter is divided into two obtuse-angled triangles.
+
+.. picture:: 0085.g1.svg
+   :alt: Geometric diagram on folio 0085 (figure 1)
+
+.. picture:: 0085.g2.svg
+   :alt: Geometric diagram on folio 0085 (figure 2)
+
+.. picture:: 0085.g3.svg
+   :alt: Geometric diagram on folio 0085 (figure 3)
 
 .. rubric:: *Here begins on the figures which have cut-off heads, of which there are four kinds in the first difference.*
 
@@ -1714,9 +1277,6 @@ there will remain .144.; whose root, which is .12., is perpendicular .ae. or .bf
 they will render .156. for the area of quadrilateral .abcd. itself. For example: when catheti .ae. and .bf. are drawn, there is produced the oblong quadrilateral .aefb.; whose area is gathered from the multiplication of cathetus .ae. into .ef.,
 which is equal to line .ab.; therefore .ef. is .8. perticas. Into which when the .12. perticas of cathetus .ae. are multiplied, they render .96. perticas for the area of quadrilateral .aefb.:
 which quadrilateral having been subtracted from quadrilateral .abcd., there remain two equal right-angled triangles, which are .aec. and .bfd.:
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0086
-   :page: 79
 
 for the multiplication of cathetus .ae. into half of .ec. renders the area of triangle .aec. Wherefore the multiplication of line .ae. into the whole .ec. renders the area of the two triangles .aec. and .bfd., which multiplication is .60.;
 which being added with 96., namely with the area of quadrilateral .aefb., renders .156., as we said before for the area of quadrilateral .abcd. Now if you wish to find diameter .da. or .cb.,
@@ -1743,17 +1303,8 @@ Wherefore we multiplied above 81 by 313, and divided by 169, and we had the squa
 
 Now if line .ca and .db. are drawn into the parts of .ab., until at point .h.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0087
-   :page: 80
-
-.. picture:: 0087.g1.png
-   :alt: Archival folio 0087 g1
-
 .. picture:: 0087.g1.svg
    :alt: Geometric diagram on folio 0087 (figure 1)
-
-.. picture:: 0087.g2.png
-   :alt: Archival folio 0087 g2
 
 .. picture:: 0087.g2.svg
    :alt: Geometric diagram on folio 0087 (figure 2)
@@ -1780,19 +1331,11 @@ base .bc. of 30. perticas; cathetus .ab. 16.; and side .dc. also 20. To have the
 whose half, namely .24., multiply by line .ab., namely by .16.: for the reason that it is erected orthogonally, there will be 484 perticas in the area of quadrilateral .abcd.
 For example: upon straight line .bc. from point .d. let cathetus .de. be drawn; indeed quadrilateral .abcd. will be divided into two, namely into the oblong quadrilateral .abcd.,
 and into the right-angled triangle .dec.; and .be. is equal to .ad., and .ad. is 18., and .be. is likewise .18.; and cathetus .de. is equal to cathetus .ab.:
-for each of them is 16.; the area therefore of quadrilateral .abed. is .288., which is gathered
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0088
-   :page: 81
-
-.. picture:: 0088.g1.png
-   :alt: Archival folio 0088 g1
+for each of them is 16.; the area therefore of quadrilateral .abed. is .288., which is gathered from the multiplication of .de. into .eb., that is of 16. into .18.: the area indeed of triangle .dec. is gathered from the multiplication of cathetus .de. into half of .ec., namely .16. into 6. make .96.;
+which having been added with 288., namely with the area of quadrilateral .abed., render 384. for the area of quadrilateral .abcd., as I said before.
 
 .. picture:: 0088.g1.svg
    :alt: Geometric diagram on folio 0088 (figure 1)
-
-from the multiplication of .de. into .eb., that is of 16. into .18.: the area indeed of triangle .dec. is gathered from the multiplication of cathetus .de. into half of .ec., namely .16. into 6. make .96.;
-which having been added with 288., namely with the area of quadrilateral .abed., render 384. for the area of quadrilateral .abcd., as I said before.
 
 And if you wish to have diameter .ac.;
 because triangle .abc. is right-angled, add the powers of lines .ab. and .bc., namely .259 with .900., there will be .1156.; whose root, namely 34., is the length of diameter .ac.
@@ -1818,28 +1361,17 @@ Now the third kind from this third difference is the figure which is called an u
 whose head and base are equidistant and unequal. And the remaining sides are raised upon the base according to an acute angle; and they are unequal, as quadrilateral .abcd.,
 whose head .ab. is of .10. perticas; and is equidistant to base .cd., which is of .24. perticas; and side .ac. is .13.; and side .bd. .15. perticas:
 for the area of this figure is gathered from the multiplication of the cathetus, which is drawn down from the head to the base, into half of the head and base. Now if that cathetus from point .a., or from point .b.,
-you wish to draw upon base .cd., it is necessary first to find the falls of the catheti themselves; the way of finding which is that you subtract the head from the base, namely .10. from 24, there remain .14.: from
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0089
-   :page: 82
-
-.. picture:: 0089.g1.png
-   :alt: Archival folio 0089 g1
-
-.. picture:: 0089.g1.svg
-   :alt: Geometric diagram on folio 0089 (figure 1)
-
-.. picture:: 0089.g2.png
-   :alt: Archival folio 0089 g2
-
-.. picture:: 0089.g2.svg
-   :alt: Geometric diagram on folio 0089 (figure 2)
-
-thence subtract the power of side .ac., namely .169., from the power of side .bd., namely from 225, there remain .56.; which divide by the above-written .14., there will come out .4.; which add with .14., there will be 18.;
+you wish to draw upon base .cd., it is necessary first to find the falls of the catheti themselves; the way of finding which is that you subtract the head from the base, namely .10. from 24, there remain .14.: from thence subtract the power of side .ac., namely .169., from the power of side .bd., namely from 225, there remain .56.; which divide by the above-written .14., there will come out .4.; which add with .14., there will be 18.;
 whose half, namely .9., is the longer fall .de. on the part of side .bd.: from which .9. up to 14. there are lacking .5., which are the shorter fall .fc. from side .ac., as we said in acute-angled triangles.
 Indeed when the power of the lesser fall, namely of .cf., which is .25., is subtracted from the power of side .ac., namely .169., there remain .144.; whose root, namely .12., is cathetus .af.
 Similarly when the power of .ed. is subtracted from the power of .bd., the power of .be. will remain 144.; wherefore .be. is .12., just as .af.: indeed the addition of the head and base, namely .10. and .24., makes .34.;
 whose half, namely .17., having been multiplied by cathetus .af., or .be., namely by 12., renders .204. for the area of quadrilateral .abcd.
+
+.. picture:: 0089.g1.svg
+   :alt: Geometric diagram on folio 0089 (figure 1)
+
+.. picture:: 0089.g2.svg
+   :alt: Geometric diagram on folio 0089 (figure 2)
 
 You will also gather the square of diameter .cb.
 if you unite the square of line .ce. with the square of cathetus .eb., and it is .369., whose root is diameter .cb. Now if you desire to know where it intersects cathetus .af., you will be able to do this in two ways:
@@ -1859,30 +1391,7 @@ Of the remaining two sides, one is raised upon the base according to an acute an
 whose head .ad. is .12. perticas; and base .bc. .16. perticas; and side .ab. .15. perticas; and side .dc. .13. perticas:
 this figure also is gathered from the multiplication of the cathetus into half of its head and base. For from point .a. upon base .bc. the cathetus falls inside quadrilateral .abcd.;
 while from point .d. the cathetus will fall outside. Wherefore so that we may find the quantity of the interior or exterior cathetus, it is necessary that its fall be found first. The way of finding which is that the head be subtracted from the base,
-namely .12. from .16., there remain .4.; whose power, namely 16, let be added with the power of side .cd., namely with .169., there will be 185.; which let be subtracted from the power of .ab., namely from .225., there remain
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0090
-   :page: 83
-
-.. picture:: 0090.g1.png
-   :alt: Archival folio 0090 g1
-
-.. picture:: 0090.g1.svg
-   :alt: Geometric diagram on folio 0090 (figure 1)
-
-.. picture:: 0090.g2.png
-   :alt: Archival folio 0090 g2
-
-.. picture:: 0090.g2.svg
-   :alt: Geometric diagram on folio 0090 (figure 2)
-
-.. picture:: 0090.g3.png
-   :alt: Archival folio 0090 g3
-
-.. picture:: 0090.g3.svg
-   :alt: Geometric diagram on folio 0090 (figure 3)
-
-.40.; whose half, namely 20, is to be divided by the above-written .4., there will come out .5. for the exterior fall .ce., as we demonstrated in the obtuse-angled triangle: which .5. having been added with base .cb.,
+namely .12. from .16., there remain .4.; whose power, namely 16, let be added with the power of side .cd., namely with .169., there will be 185.; which let be subtracted from the power of .ab., namely from .225., there remain .40.; whose half, namely 20, is to be divided by the above-written .4., there will come out .5. for the exterior fall .ce., as we demonstrated in the obtuse-angled triangle: which .5. having been added with base .cb.,
 namely with .16., render .21. for the whole line .eb.; from which having subtracted .12., which are the quantity of the head, there remain .9. for the quantity of the interior fall .fb.
 Wherefore when the power of .fb., namely .81., is subtracted from the power of side .ba., namely .225.; or the power of .ce., namely .25., is subtracted from the power of .cd., namely from 169, there will remain .144.;
 whose root, namely .12., is cathetus .af. or .de.: which namely 12 having been multiplied by half of the head and base, namely by 14., render .168. perticas for the area of the whole quadrilateral .abcd.
@@ -1892,6 +1401,15 @@ the catheti of which figures are found according to what we demonstrated above. 
 Likewise when the square of line .cf., namely .49., is added with the square of cathetus .fa., namely with .144., there will come out .193. for the square of diameter .ac. Now you can have the cutting of the diameters through the things that have been said above.
 Truly if into the parts of .a.d. we produce sides .ba. and .cd. to point .k., indeed ka. will be to kb., and kb and kd. to kc., as .ad. is to .bc., that is 3/4.
 Wherefore .ab. of kb., and dc of kc., are the fourth part; therefore .ka. is triple of .ab., and kd. of .dc. Wherefore ka. is .45., and kd is .29.
+
+.. picture:: 0090.g1.svg
+   :alt: Geometric diagram on folio 0090 (figure 1)
+
+.. picture:: 0090.g2.svg
+   :alt: Geometric diagram on folio 0090 (figure 2)
+
+.. picture:: 0090.g3.svg
+   :alt: Geometric diagram on folio 0090 (figure 3)
 
 If the sides of a quadrilateral
 are by no means equidistant, as in quadrilateral .abcd., whose side .ab. is .13. perticas; let side bc also be .15. perticas; and side .dc. .17. perticas; and side da .16. perticas;
@@ -1905,18 +1423,7 @@ you will therefore have the area of this figure if you unite the area of triangl
 .. rubric:: *Here begins the third part, on the measurement of fields having more than four sides.*
 
 **The manner** therefore of measuring multilateral figures is that you divide them into triangles, and gather the areas of all the triangles into one, and thus you will have the area of any multilateral figure whatsoever.
-And it is to be noted that a multilateral figure which consists of five sides is resolved at least into three triangles. Those indeed which consist of six sides into four; and thus always every multilateral figure is resolved into two triangles fewer than its sides. And although
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0091
-   :page: 84
-
-.. picture:: 0091.g1.png
-   :alt: Archival folio 0091 g1
-
-.. picture:: 0091.g1.svg
-   :alt: Geometric diagram on folio 0091 (figure 1)
-
-through the resolution of them into triangles multilateral figures can be measured, yet sometimes we can proceed more subtly in certain ones, namely when the figure is a pentagon, that is, of five sides; and you will be able to make from it
+And it is to be noted that a multilateral figure which consists of five sides is resolved at least into three triangles. Those indeed which consist of six sides into four; and thus always every multilateral figure is resolved into two triangles fewer than its sides. And although through the resolution of them into triangles multilateral figures can be measured, yet sometimes we can proceed more subtly in certain ones, namely when the figure is a pentagon, that is, of five sides; and you will be able to make from it
 two pieces, of which one will be a triangle, and the other becomes a quadrilateral, in which its sides will be equidistant, as in pentagon .abcde., from which triangle .abe. having been cut off, there remains quadrilateral .ebcd.
 with cut-off head, whose side .be. is equidistant to side .cd.; then you will gather the area of triangle .abe., and you will add it with the area of quadrilateral .bcde., and you will have the area of pentagon .abcde.
 Similarly when it is possible from a hexagon, namely from a figure which has six sides, you will make two quadrilaterals, each of which has two equidistant sides. Or let one make therefrom one quadrilateral, which
@@ -1930,17 +1437,11 @@ for .la., since it is half of straight line .ae., is equal to straight line .ag.
 is equal to the angle which is under .fal.: wherefore also base .fl. is equal to base .fg.; and angle .afl. is equal to .afg. angle
 .agf., and right is that which is under .agf., and that which is under .alf. will be right: wherefore straight line .fl. is a cathetus
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0092
-   :page: 85
-
-.. picture:: 0092.g1.png
-   :alt: Archival folio 0092 g1
+.. picture:: 0091.g1.svg
+   :alt: Geometric diagram on folio 0091 (figure 1)
 
 .. picture:: 0092.g1.svg
    :alt: Geometric diagram on folio 0092 (figure 1)
-
-.. picture:: 0092.g2.png
-   :alt: Archival folio 0092 g2
 
 .. picture:: 0092.g2.svg
    :alt: Geometric diagram on folio 0092 (figure 2)
@@ -1967,17 +1468,8 @@ and the chord of the pentagonal angle will be a *major* line, namely the root of
 of the same names are the pentagonal side and the chord of the pentagonal angle: as if the pentagonal side .ab. is the root of .40. minus the root of .320.;
 and chord .be. will be the root of .40., and of the root of 320.; and this is when we set diameter .az. to be .8., as will be demonstrated in its place.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0093
-   :page: 86
-
-.. picture:: 0093.g1.png
-   :alt: Archival folio 0093 g1
-
 .. picture:: 0093.g1.svg
    :alt: Geometric diagram on folio 0093 (figure 1)
-
-.. picture:: 0093.g2.png
-   :alt: Archival folio 0093 g2
 
 .. picture:: 0093.g2.svg
    :alt: Geometric diagram on folio 0093 (figure 2)
@@ -2015,18 +1507,7 @@ found above; since each of the *panora* contains 5 1/2 perticas.
 **And** if through knowledge of the circumferential line you desire to have the diameter of the circle, divide it by 3 1/7, that is, divide sevenfold of it by 22.
 For example: let the circumferential line be 44.; whose sevenfold if we divide by 22; or if we multiply the twenty-second part of 44 by .7., doubtless .14. will come forth for its diameter:
 and if you desire to have the area of the circle from the circumferential line alone, multiply the square of its half by 7; and divide what comes forth by 22.
-For example: half of curve .abgd. is 22, whose square is .484.; which multiplied by 7 will make 3388.; which divided by
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0094
-   :page: 87
-
-.. picture:: 0094.g1.png
-   :alt: Archival folio 0094 g1
-
-.. picture:: 0094.g1.svg
-   :alt: Geometric diagram on folio 0094 (figure 1)
-
-22, there come 154., as we found above: or if we divide 484 by 22, there will come .22; which multiplied by 7 similarly make 154. **And** if the diameter of the circle is .10.,
+For example: half of curve .abgd. is 22, whose square is .484.; which multiplied by 7 will make 3388.; which divided by 22, there come 154., as we found above: or if we divide 484 by 22, there will come .22; which multiplied by 7 similarly make 154. **And** if the diameter of the circle is .10.,
 the circumferential line will certainly be 31 2/7., which come forth from the multiplication of .10. by 3 1/7. Wherefore if we multiply half of the diameter, namely .5., by half of the circumferential line,
 namely by 15 5/7, there will come 78 4/7. Or if we multiply the square of the diameter, namely 100., by 11, and divide the sum by 14.; or if we multiply .11. by half of 100,
 and divide the sum by half of 14, namely by 7, there certainly come forth 78 4/7 for the area of the above-written circle. Or if we divide 100 by 7, there will come forth 14 2/7 *panora*,
@@ -2046,8 +1527,8 @@ Therefore from the multiplication of the semidiameter of the circle into less th
 that from the multiplication of the semidiameter of the circle into more than half of its circumference there comes forth more than the area of the circle. Wherefore it is concluded that from the multiplication of the semidiameter of the circle into half of the circumferential line comes forth its area.
 But it is to be sought again whence proceeds the finding of the area of the circle through
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0095
-   :page: 88
+.. picture:: 0094.g1.svg
+   :alt: Geometric diagram on folio 0094 (figure 1)
 
 the taking of eleven fourteenths of the square of its diameter.
 Since the area of any circle to the area of another is as the square of the diameter of the one to the square of the diameter of the other, as Euclid demonstrated in the second theorem of his twelfth book.
@@ -2075,12 +1556,7 @@ by 22, there certainly comes forth the area of that circle.
 and that discovery was very beautiful and subtle: which also I shall repeat not with his numbers, which he used to demonstrate; since it is possible with small numbers
 to demonstrate most fully the things which he showed with large ones. Let there lie at hand indeed circle .abgd., whose diameter let be line .ag.; and let its center be .c.;
 and I shall draw line .ez. touching the circle upon point .a. Wherefore diameter .a.g. is a cathetus upon straight line .ez.:
-then upon straight line .ac., and in that point .c., I shall draw angle .ace., which
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0096
-   :page: 89
-
-let be the third part of a right angle; wherefore angle .aec. will be 2/3 of one right angle, since angle .eac. is right. For the three angles of every triangle are equal to two right angles:
+then upon straight line .ac., and in that point .c., I shall draw angle .ace., which let be the third part of a right angle; wherefore angle .aec. will be 2/3 of one right angle, since angle .eac. is right. For the three angles of every triangle are equal to two right angles:
 and let .az. lie equal to straight line .ae.; and let straight line .cz. be joined, and triangle .caz. will be equal to triangle .cae.; and angle .cza. is equal to angle .cea.:
 for each of them is 2/3 of a right angle. Similarly since angle .ecz. is double angle .eca., angle .ecz. will similarly be 2/3 of a right angle:
 triangle .cez. is therefore equiangular and equilateral; wherefore straight line .ez. will be the side of an equilateral and equiangular hexagon containing circle .abgd. With these things thus in order
@@ -2104,18 +1580,7 @@ to find the roots of surd numbers, of those namely which do not have a root in n
 and .ai. I shall set to be .15.; and I shall divide again angle .ica. into two equal parts by line .ck., and .ak. will be the half-side of the figure described about circle
 .abgd., having .96. sides containing that circle. I shall add again the squares of lines .ca. and .ai.; and I shall have the square of side .ci., whose root is 229,
 and 7 1/32 unciae a little less; but the proportion of .ca. to .ak. is as the proportion of the joined sum of .ic. and .ca. to .ai.;
-therefore the proportion of .ca. to .ak. is almost 458 4/5 to 15. But the proportion of .ca. to .ak. is as the proportion of diameter .ga. to double
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0097
-   :page: 90
-
-.. picture:: 0097.g1.png
-   :alt: Archival folio 0097 g1
-
-.. picture:: 0097.g1.svg
-   :alt: Geometric diagram on folio 0097 (figure 1)
-
-.ai. But double .ai. is the side of the equilateral figure described about circle .abgd., having 96 sides; wherefore it is as 458 4/5 to 15.,
+therefore the proportion of .ca. to .ak. is almost 458 4/5 to 15. But the proportion of .ca. to .ak. is as the proportion of diameter .ga. to double .ai. But double .ai. is the side of the equilateral figure described about circle .abgd., having 96 sides; wherefore it is as 458 4/5 to 15.,
 so diameter .ga. to one of the sides of the above-said figure having .96. sides. Wherefore if we multiply 15 by 96, there will come forth .1440. for the sum of the sides of that figure:
 therefore the proportion of all the sides of the above-said figure to the diameter of the circle falling in it is as 1440 to 458 4/5. I shall find again the proportion of the circle to its diameter
 by the side of the figure falling in it having .96. sides in this manner: I shall set in the same circle .abgd. the side of the hexagon .ad., which is equal to semidiameter .ca.;
@@ -2126,8 +1591,8 @@ wherefore straight line .ad. will be .15, and straight line .gd. will be 26, min
 and I shall join straight line .am., and the proportion of straight line .al. to .ld. will be as .ag. to straight line .gd.:
 and when we join them, the proportion of straight line .ad. to .ld. will be as the joined sum of straight lines .ag. and .gd. to straight line .gd.; and when we permute, it will be as
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0098
-   :page: 91
+.. picture:: 0097.g1.svg
+   :alt: Geometric diagram on folio 0097 (figure 1)
 
 line to straight line .ad., that is, as 56 minus 2 1/13 unciae to 15., so .gd. to .dl.:
 and because angle .agd. is divided into two equal parts by line .gm., angle .agm. is equal to angle .dgm.,
@@ -2159,17 +1624,8 @@ and because the difference is small between the proportion which the circle has 
 therefore the ancient sages laid down that the circle is triple and a seventh of its diameter; and this I wished to show.
 **If** however you desire to measure a semicircular field, seek the area of that circle by one of the demonstrated ways; and have half of it for the area of that semicircle.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0099
-   :page: 92
-
-.. picture:: 0099.g1.png
-   :alt: Archival folio 0099 g1
-
 .. picture:: 0099.g1.svg
    :alt: Geometric diagram on folio 0099 (figure 1)
-
-.. picture:: 0099.g2.png
-   :alt: Archival folio 0099 g2
 
 .. picture:: 0099.g2.svg
    :alt: Geometric diagram on folio 0099 (figure 2)
@@ -2197,12 +1653,7 @@ and it is called a binomial, since it cannot be expressed in numbers. Whence if 
 and that line .cf. is called an *abscisio*, or *recisum*, or *apotome*, since it consists of a number minus a root: then we shall take the squares of lines .fc. and .cb.,
 and you will have the square of chord .bf. or .fg.: for how we take the square of *abscisio* .cf., I wish presently to demonstrate: you will set its names, namely 12 and 72,
 as is seen in the margin; and you will multiply 12 by 12, there will be 144; and the root of 72 by the root of 72, there will be 72; which joined together,
-there will be .216.; from which you will subtract double of 12 multiplied into the root of 72,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0100
-   :page: 93
-
-there will come 24 roots of 72; and thus are had for the square of line .cf. 216, minus 24 roots of 72, which are one root of 41472.
+there will be .216.; from which you will subtract double of 12 multiplied into the root of 72, there will come 24 roots of 72; and thus are had for the square of line .cf. 216, minus 24 roots of 72, which are one root of 41472.
 Or because line .ef. is divided as you please upon point .c., the two squares of lines .ef. and .ec. will be equal to the square of .cf.,
 and double the rectangular surface of .ec. into .ef. For the squares of lines .ef and ec. are 216; from which if we take away double the multiplication of .ef. into .ec.,
 namely 24. into the root of .72., there will certainly come forth 216 minus the root of 41472; and it is called a first *recisum*, as will be demonstrated in its place:
@@ -2228,24 +1679,7 @@ and in it let a known chord .bd. be given, which let be .8.; and we wish to find
 how to find through knowledge of the chord the length of each arrow; and through knowledge of the arrow to find also the length of the chord; and this demonstration is upon this;
 because line .ac. is divided into two equal parts upon point .f., and into two unequal parts upon point .e.;
 the multiplication of .ae. into .ec. with the square of line .ef. will certainly be equal to the square of line .fa.
-But .fa. is equal to .fb., since both of them are produced from center .f. and terminate in the periphery of the circle: wherefore the multiplication of .ae. into .ec. with the square
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0101
-   :page: 94
-
-.. picture:: 0101.g1.png
-   :alt: Archival folio 0101 g1
-
-.. picture:: 0101.g1.svg
-   :alt: Geometric diagram on folio 0101 (figure 1)
-
-.. picture:: 0101.g2.png
-   :alt: Archival folio 0101 g2
-
-.. picture:: 0101.g2.svg
-   :alt: Geometric diagram on folio 0101 (figure 2)
-
-of line .ef. is equal to the square of line .fb. But the square of line .fb. is equal to the two squares of lines .be. and .ef.; therefore the multiplication of .ae. into .ec.
+But .fa. is equal to .fb., since both of them are produced from center .f. and terminate in the periphery of the circle: wherefore the multiplication of .ae. into .ec. with the square of line .ef. is equal to the square of line .fb. But the square of line .fb. is equal to the two squares of lines .be. and .ef.; therefore the multiplication of .ae. into .ec.
 with the square of line .ef. is equal to the two squares of lines .be. and .ef.: wherefore if the squares of line .ef. are taken away in common, there will remain the multiplication of .ae. into .ec.
 equal to the square of line .be.: wherefore if we subtract the square of line .be. from the square of line .bf., namely .16 from 25., there will remain .9 for the square of line .ef.:
 wherefore .ef. is .3.; which added with .cf., there will be 8. for arrow .ce.: similarly .fe. having been subtracted from .af., there will remain .2. for line .ae.:
@@ -2273,8 +1707,11 @@ and the angle which is under .abz. is equal to the angle which is under .zbe.; w
 since peripheries .az. and .zd. are equal to one another; because equal angles stand upon equal peripheries, whether the angles have been placed at the center or at the periphery:
 for the angles which are at .b. are to one another
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0102
-   :page: 95
+.. picture:: 0101.g1.svg
+   :alt: Geometric diagram on folio 0101 (figure 1)
+
+.. picture:: 0101.g2.svg
+   :alt: Geometric diagram on folio 0101 (figure 2)
 
 equal, and stand upon peripheries .az. zd.; wherefore straight line .ze. is equal to straight line .zd.;
 triangle .zed. is therefore isosceles; wherefore point .i., which is the fall of cathetus .zi., falls in the middle of .ed.: and because triangle .bzd. is right-angled, since it is in a semicircle;
@@ -2302,9 +1739,6 @@ and a foot is of eighteen unciae; and an uncia of twenty puncta; or a pertica is
 and the above-written .66. chords are understood to be drawn in one semicircle, whose diameter is 42 perticas;
 and because any chord which is drawn in a circle is the chord of two arcs, equal if that chord is a diameter, or unequal if it is not a diameter;
 therefore I have arranged two arcs before those chords, as is shown in the following tables:
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0103
-   :page: 96
 
 .. list-table::
    :header-rows: 1
@@ -2712,12 +2146,6 @@ therefore I have arranged two arcs before those chords, as is shown in the follo
      - 0
      - 0
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0104
-   :page: 97
-
-.. picture:: 0104.g1.png
-   :alt: Archival folio 0104 g1
-
 .. picture:: 0104.g1.svg
    :alt: Geometric diagram on folio 0104 (figure 1)
 
@@ -2741,18 +2169,7 @@ But the proportion of triangle .hde. to triangle .ade. is as straight line .he. 
 is perpendicular to triangles .hde. and .ade.; therefore the proportion of angle .ide. to angle .eda. is greater than the proportion of straight line .he. to straight line .ea.: and if we compound, the proportion of angle
 .ida. to angle .eda. will be greater than the proportion of straight line .ah. to straight line .ae. But angle .gdi. is equal to angle .adh.; and straight line .gh. is equal to straight line .ah.; wherefore the proportion of angle
 .gdi. to angle .eda. is greater than the proportion of straight line .gh. to straight line .ae. But the proportion of angle .i.d.e. to angle .ade. was found greater than the proportion of straight line .he. to straight line .ea.
-Wherefore the proportion of the whole angle .gde. to angle .eda. is greater than the proportion of straight line
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0105
-   :page: 98
-
-.. picture:: 0105.g1.png
-   :alt: Archival folio 0105 g1
-
-.. picture:: 0105.g1.svg
-   :alt: Geometric diagram on folio 0105 (figure 1)
-
-.ge. to straight line .ea. But the proportion of angle .gde. to angle .ade. is as the proportion
+Wherefore the proportion of the whole angle .gde. to angle .eda. is greater than the proportion of straight line .ge. to straight line .ea. But the proportion of angle .gde. to angle .ade. is as the proportion
 of arc .gb. to arc .ba.; and the proportion of .ge. to .ea. is as the proportion of chord .gb. to chord .ba. Therefore the proportion of arc .gb. to arc .ba. is greater than the proportion of chord .gb. to
 chord .ba.: alternately therefore the proportion of arc .gb. to chord .gb. will be greater than the proportion of arc .ba. to chord .ba.; which it behooved to show. These things therefore being understood, if through a given
 chord of some circle whose diameter is known, you desire to find the arc of that chord; multiply that chord by the diameter of the tables, namely by 42, and what comes forth
@@ -2776,17 +2193,11 @@ let be of .42 perticas, namely the diameter of the tables; and from it let arc .
 between which chords falls the found chord, whose arc we seek in the tables. Hence we know that that arc falls between arc .ez. and arc .et.: let it fall therefore at point .i.; and let chord .ei. be drawn,
 which will be of .21 perticas, and 3 feet, and
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0106
-   :page: 99
-
-.. picture:: 0106.g1.png
-   :alt: Archival folio 0106 g1
+.. picture:: 0105.g1.svg
+   :alt: Geometric diagram on folio 0105 (figure 1)
 
 .. picture:: 0106.g1.svg
    :alt: Geometric diagram on folio 0106 (figure 1)
-
-.. picture:: 0106.g2.png
-   :alt: Archival folio 0106 g2
 
 .. picture:: 0106.g2.svg
    :alt: Geometric diagram on folio 0106 (figure 2)
@@ -2812,22 +2223,14 @@ divide by .nt., namely by .1856., extract .596 points, which are .1. foot, and .
 chord is line .et., and that arc is of .109. perticas, we shall have .109 perticas, and .1. foot, and .16. unciae, and .14. points for the arc of the tables: which if we multiply by 12,
 and divide by 42.; or if you multiply it by the sixth of .12., and divide the sum by the sixth of .42, you will have .31 perticas, and .1. foot, and .7. unciae, and 6 6/7 points for arc
 .abd. And if through known arc .afd you wish to have unknown chord .ad., multiply arc .afd. by the diameter of the tables, and divide the sum by diameter .ag., and you will have
-.22 perticas, and .4. feet, and .1. uncia, and .6. points for the above-written arc .ezi., which is an arc falling in the tables between arc .ez. and arc .ezt. Hence so that we may find the chord of it
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0107
-   :page: 100
-
-.. picture:: 0107.g1.png
-   :alt: Archival folio 0107 g1
-
-.. picture:: 0107.g1.svg
-   :alt: Geometric diagram on folio 0107 (figure 1)
-
-.ei., which will be similar to chord .ad. of the given circle .abgd. from the found arc .ezi.; and you will subtract arc .ez., there will remain .4. feet, and .1. uncia, and .6. points, which are in sum
+.22 perticas, and .4. feet, and .1. uncia, and .6. points for the above-written arc .ezi., which is an arc falling in the tables between arc .ez. and arc .ezt. Hence so that we may find the chord of it .ei., which will be similar to chord .ad. of the given circle .abgd. from the found arc .ezi.; and you will subtract arc .ez., there will remain .4. feet, and .1. uncia, and .6. points, which are in sum
 1466. points; which multiply by the difference which is between chord .ez. and chord .et., which are known from the tables; and that difference is line .nt., which is of 1856 points; and you will divide
 the sum by the points of one pertica, namely by arc .t.i.z., there will come out 3 1/2 feet for line .oi.; upon which add line .eo., which is equal to chord .ez., you will have
 22 perticas, and 3 1/2 feet for chord .ei., which is similar to your chord .ad.: wherefore you will multiply it by the sixth of 12, and divide it by the sixth of 42., there will come out .6 perticas, and
 one foot for chord .ad.; and thus according to those things which we have said, when the diameters of circles are known, we shall be able through given known chords in them to find their unknown arcs, and so forth.
+
+.. picture:: 0107.g1.svg
+   :alt: Geometric diagram on folio 0107 (figure 1)
 
 **When** therefore you know how to find arcs through chords, and chords through arcs, through those things which we have said; and you wish to find the area of some sector of a circle, take care to find its arc,
 and multiply half of it by the semidiameter of the circle; and what comes forth will be the area of that section. For example: let sector .abgd. be contained under straight lines .ab. and .ad.
@@ -2846,41 +2249,24 @@ to the area of the circle; therefore the areas of all sectors are gathered from 
 And so that this may become clear in numbers; let each of straight lines .ab. and .ad. be of .5. perticas; and let arc .bgd. be of .8 perticas; therefore the whole diameter will be of .10. perticas; you will multiply therefore
 semidiameter .ad. by half of arc .bgd., namely .5 by 4, there will come 20 for the area of sector .abgd.: and if you wish to have the area of sector .abez., you will multiply semidiameter
 .ae. into half of arc .bez., there will come 40. for the area of sector .abez. And if you wish to have only the area of some sector less than a semicircle, as the area of sector .abg., whose chord
-.ag. is of 16 perticas, and sagitta .bd. is of 4 perticas; take care to find the diameter of the circle from which that section is, in this manner: you will draw line .bd. in a straight line up to
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0108
-   :page: 101
-
-.. picture:: 0108.g1.png
-   :alt: Archival folio 0108 g1
-
-.. picture:: 0108.g1.svg
-   :alt: Geometric diagram on folio 0108 (figure 1)
-
-.. picture:: 0108.g2.png
-   :alt: Archival folio 0108 g2
-
-.. picture:: 0108.g2.svg
-   :alt: Geometric diagram on folio 0108 (figure 2)
-
-.. picture:: 0108.g3.png
-   :alt: Archival folio 0108 g3
-
-.. picture:: 0108.g3.svg
-   :alt: Geometric diagram on folio 0108 (figure 3)
-
-.. picture:: 0108.g4.png
-   :alt: Archival folio 0108 g4
-
-.. picture:: 0108.g4.svg
-   :alt: Geometric diagram on folio 0108 (figure 4)
-
-point .e.; and let the proportion of straight line .de. to straight line .da. be as .da. to .db.; wherefore .ed. will be .16, namely double line .da.; since .da. is double line .db.
+.ag. is of 16 perticas, and sagitta .bd. is of 4 perticas; take care to find the diameter of the circle from which that section is, in this manner: you will draw line .bd. in a straight line up to point .e.; and let the proportion of straight line .de. to straight line .da. be as .da. to .db.; wherefore .ed. will be .16, namely double line .da.; since .da. is double line .db.
 Or otherwise let .ad. be multiplied into .dg., namely .8 by 8., there will be 64; which let be divided by straight line .bd., namely by .4., there will come .16 for line .de., as we said; therefore the whole diameter .be. will be 20.;
 and let the center of the circle be taken as point .f.; and let .fa. fg. be joined, and there will be sector .fabg.: wherefore if we multiply .fb. into half of arc .abg., namely into arc .bg., there will come the area of sector
 .fabg.; from which if we take away the area of rectilinear triangle .fag., which is gathered from .fd. into .dg., there will certainly remain the area of the section contained under straight line .ag. and arc .abd.
 And if you desire to have the area of the remaining portion of the circle, which is contained under straight line .ag. and arc .aeg., multiply the semidiameter, namely .fe., into half of arc .aeg., and
 to the sum coming forth add the area of triangle .fag., and you will have the area of section .aeg.; and thus take care to work in similar cases.
+
+.. picture:: 0108.g1.svg
+   :alt: Geometric diagram on folio 0108 (figure 1)
+
+.. picture:: 0108.g2.svg
+   :alt: Geometric diagram on folio 0108 (figure 2)
+
+.. picture:: 0108.g3.svg
+   :alt: Geometric diagram on folio 0108 (figure 3)
+
+.. picture:: 0108.g4.svg
+   :alt: Geometric diagram on folio 0108 (figure 4)
 
 And if it should occur to you to measure a field having the figure of a sector, namely that it is composed of a triangle and a portion of a circle, as field .abgd., which is composed
 of triangle .abd. and a section of a circle .bgd., which is known not to be a sector if lines .ab. and .ad. are unequal to one another; or if a straight line having been drawn within the figure,
@@ -2891,29 +2277,18 @@ there is a field whose figure is called oval, or oblique, which is surrounded by
 are unequal to one another: this therefore you will be able to measure if you take care to resolve it into rectilinear figures; of which the first and greater will be the rectilinear quadrilateral
 contained under straight lines .ba. and .bg. and .da. and .dg., and there will remain from that figure four breasts, of which one is contained under straight line .ab. and curve .aeb. Another indeed is contained
 by straight line .bg. and curve .bzg. The third indeed is under straight line .gd. and curve .gid. And the fourth is contained under straight lines .da. and curve .dta.; in which four breasts
-if we draw rectilinear triangles .eab. and .zbg. and .igd. and .tad., there will remain of the whole figure only a little which is contained under .8. breasts: and if in each of them
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0109
-   :page: 102
-
-.. picture:: 0109.g1.png
-   :alt: Archival folio 0109 g1
-
-.. picture:: 0109.g1.svg
-   :alt: Geometric diagram on folio 0109 (figure 1)
-
-.. picture:: 0109.g2.png
-   :alt: Archival folio 0109 g2
-
-.. picture:: 0109.g2.svg
-   :alt: Geometric diagram on folio 0109 (figure 2)
-
-a triangle is drawn; and in the remaining breasts you take care to work that same thing, the whole oval figure above-written and spoken of will be resolved into rectilinear figures; and there will not remain from
+if we draw rectilinear triangles .eab. and .zbg. and .igd. and .tad., there will remain of the whole figure only a little which is contained under .8. breasts: and if in each of them a triangle is drawn; and in the remaining breasts you take care to work that same thing, the whole oval figure above-written and spoken of will be resolved into rectilinear figures; and there will not remain from
 it anything perceptible; of all which rectilinear figures, if we reduce the areas into one, surely we shall immediately have the area of the whole figure. Otherwise join the diameters
 .ag. and .bd. into one, and multiply half of them by 3 1/7; and what comes forth will be the quantity of curved line .a.b.g.d.; half of which if by half of the half
 of the two diameters you multiply, the area of the above-written figure will come forth. And so that these things may be had in numbers, let diameter .bd. be 16., and diameter .ag. 12; which joined together
 make .28.; half of which if you divide by 3 1/7, there will come .44. for curved line .abgd.; half of which, namely .22., if by half of half of the diameters,
 namely by .7., you multiply, they will yield .154 for its area.
+
+.. picture:: 0109.g1.svg
+   :alt: Geometric diagram on folio 0109 (figure 1)
+
+.. picture:: 0109.g2.svg
+   :alt: Geometric diagram on folio 0109 (figure 2)
 
 If in a circle a triangle is described, whose three angles touch the circumference of the circle, it is possible through knowledge of the sides of that triangle to find the diameter.
 For the evidence of which matter let there lie triangle .a.b.g. described in circle .abdg., whose three angles touch the belt in points .a.b.g.: from point .a. indeed let diameter
@@ -2931,24 +2306,7 @@ right to straight line .ae.; wherefore the multiplication of .ad. into cathetus 
 Wherefore if we multiply .ab. into .ag., or take the square of line .ab., or of line .ag., and divide the sum by cathetus .ae., there will come forth the quantity of diameter
 .ad.; and cathetus .ae. is known, since the sides of triangle .abg. are known; wherefore also diameter .ad. will be known. Which things so that they may be demonstrated in numbers, let each of straight lines .ab. and .ag.
 be of 10 perticas, and let straight line .bg. be 12. Wherefore cathetus .ae. will be 8: indeed from the product of .ab. into .ag., or from the square of line .ab. or .ag., there come forth 100; which having been divided by .ae.,
-namely by .8., there will come 12 1/2 for diameter .ad.: or otherwise because the two straight lines .ad. and .bg. cut one another in circle .abdg., the multiplication of .ae. into .ed. will be as
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0110
-   :page: 103
-
-.. picture:: 0110.g1.png
-   :alt: Archival folio 0110 g1
-
-.. picture:: 0110.g1.svg
-   :alt: Geometric diagram on folio 0110 (figure 1)
-
-.. picture:: 0110.g2.png
-   :alt: Archival folio 0110 g2
-
-.. picture:: 0110.g2.svg
-   :alt: Geometric diagram on folio 0110 (figure 2)
-
-the multiplication of .be. into .eg.; wherefore if we multiply .be. into .eg., and divide by .ae., namely 36 by 8, there will come 4 1/2 for line .ed. Wherefore the whole diameter .ad. will be 12 1/2, as we said before.
+namely by .8., there will come 12 1/2 for diameter .ad.: or otherwise because the two straight lines .ad. and .bg. cut one another in circle .abdg., the multiplication of .ae. into .ed. will be as the multiplication of .be. into .eg.; wherefore if we multiply .be. into .eg., and divide by .ae., namely 36 by 8, there will come 4 1/2 for line .ed. Wherefore the whole diameter .ad. will be 12 1/2, as we said before.
 But let each of straight lines .ab and .ag. be known with diameter .ad.; and let straight line .bg. be unknown; since triangle .abd. is right-angled, and from its right angle
 upon base .ad. at right angles straight line .be. has been drawn, triangles .abe. and .bed. will be similar to one another, and also to the whole triangle .abd.; wherefore as .da. is to .ab.,
 so is .ab. to .ae.; wherefore if we divide the square of line .ab., which is 100, by diameter .ad., there will come .8. for cathetus .ae.; whose square if it is taken away from the square
@@ -2971,23 +2329,17 @@ of .ad. into .bg.; therefore if we join the multiplication of .ab. into .dg. wit
 Which things let be demonstrated in numbers: from the square indeed of diameter .ad. let the squares of lines .ab and .ag. be taken away, and there will remain the known squares of lines .bd. and .dg.,
 since triangles .abd. and .agd. are right-angled; and .bd. will be 9 3/4; and straight line .gd. will be 6 1/4. Hence if
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0111
-   :page: 104
+.. picture:: 0110.g1.svg
+   :alt: Geometric diagram on folio 0110 (figure 1)
 
-.. picture:: 0111.g1.png
-   :alt: Archival folio 0111 g1
+.. picture:: 0110.g2.svg
+   :alt: Geometric diagram on folio 0110 (figure 2)
 
 .. picture:: 0111.g1.svg
    :alt: Geometric diagram on folio 0111 (figure 1)
 
-.. picture:: 0111.g2.png
-   :alt: Archival folio 0111 g2
-
 .. picture:: 0111.g2.svg
    :alt: Geometric diagram on folio 0111 (figure 2)
-
-.. picture:: 0111.g3.png
-   :alt: Archival folio 0111 g3
 
 .. picture:: 0111.g3.svg
    :alt: Geometric diagram on folio 0111 (figure 3)
@@ -2998,60 +2350,30 @@ Similarly it will be shown that triangle .aeb. is similar to triangle .adc.; whe
 
 I shall multiply indeed .ab. into .cd.; and I shall add what comes forth with the product of .ad. into .bc.; and the sum which comes forth I shall divide by the known diameter. And if side .ab. is unknown, from the multiplication of .ac. into .bd. I shall subtract the product of .ad. into .bc.; and the remainder I shall divide by .cd., and there will come .ab.; and thus you may understand in the rest.
 
-If in a circle whose diameter is 8 you desire to find the side of an equilateral triangle inscribed in the circle, remove a fourth part from the square of the whole diameter, or triple the square of the semidiameter, and you will have .48. for the square of each of the sides of the triangle inscribed in that circle: which if you multiply into half of its cathetus, namely by .3, there will come three roots of .48., that is one root of .432. for the area of that triangle, which is .20. perticas, and .4. feet, and 12 3/4 unciae. Whence it is had that the ratio of the area of any triangle inscribed in a circle to the square of its diameter is as .20, and .4 feet, and 12 3/4 unciae to 64.: wherefore if we multiply these by the square of whatever diameter you wish, and divide by 64, we shall have the area of the triangle inscribed in that circle. And because a triangle inscribed in a circle is half of a hexagon inscribed in
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0112
-   :page: 105
-
-.. picture:: 0112.g1.png
-   :alt: Archival folio 0112 g1
+If in a circle whose diameter is 8 you desire to find the side of an equilateral triangle inscribed in the circle, remove a fourth part from the square of the whole diameter, or triple the square of the semidiameter, and you will have .48. for the square of each of the sides of the triangle inscribed in that circle: which if you multiply into half of its cathetus, namely by .3, there will come three roots of .48., that is one root of .432. for the area of that triangle, which is .20. perticas, and .4. feet, and 12 3/4 unciae. Whence it is had that the ratio of the area of any triangle inscribed in a circle to the square of its diameter is as .20, and .4 feet, and 12 3/4 unciae to 64.: wherefore if we multiply these by the square of whatever diameter you wish, and divide by 64, we shall have the area of the triangle inscribed in that circle. And because a triangle inscribed in a circle is half of a hexagon inscribed in the same circle, the ratio of the area of the hexagon to the square of the diameter of its circle will be as .41, and 3 feet, and 7 1/2 unciae to 64.; which having been multiplied by the square of the diameter of any circle whatsoever, if the sum is divided by 64, there will come indeed the area of the hexagon inscribed in that circle. And if in circle .abgd. its diameter .bd. is .8.; and you wish to find the pentagonal or decagonal side inscribed in that circle, upon diameter .b.d. from center .e. let cathetus .ea. be erected; and let .ed. be divided into two equal parts at point .z.; and let straight line .az. be joined; and let straight line .z. lie equal to straight line .az., and let straight line .ai. be joined. I say indeed that straight line .ai. is the pentagonal side: and straight line .ie. is the decagonal side; which is proved thus: because line .ed. is divided into two equal parts at .z.; and in a straight line with it is adjoined line .ei., the multiplication of .ei. into .id. with the square of line .ez. is equal to the square of line .zi. But straight line .zi. lies equal to straight line .az.; therefore the product of .ie. into .di. with the square of line .ez. is equal to the square of line .az. But to the square of line .az. are equal the squares of lines .ae. and .ez.; therefore the product of .ie. into .id. with the square of line .ze. is equal to the two squares of lines .ae. and .ez.: let the square of line .ez. be removed in common, the multiplication of .ei. into .id. will remain equal to the square of semidiameter .ae., that is to the square of semidiameter .de., since .de. is equal to line .ae.; therefore line .d.i. is divided in mean and extreme ratio.
 
 .. picture:: 0112.g1.svg
    :alt: Geometric diagram on folio 0112 (figure 1)
 
-.. picture:: 0112.g2.png
-   :alt: Archival folio 0112 g2
-
 .. picture:: 0112.g2.svg
    :alt: Geometric diagram on folio 0112 (figure 2)
 
-the same circle, the ratio of the area of the hexagon to the square of the diameter of its circle will be as .41, and 3 feet, and 7 1/2 unciae to 64.; which having been multiplied by the square of the diameter of any circle whatsoever, if the sum is divided by 64, there will come indeed the area of the hexagon inscribed in that circle. And if in circle .abgd. its diameter .bd. is .8.; and you wish to find the pentagonal or decagonal side inscribed in that circle, upon diameter .b.d. from center .e. let cathetus .ea. be erected; and let .ed. be divided into two equal parts at point .z.; and let straight line .az. be joined; and let straight line .z. lie equal to straight line .az., and let straight line .ai. be joined. I say indeed that straight line .ai. is the pentagonal side: and straight line .ie. is the decagonal side; which is proved thus: because line .ed. is divided into two equal parts at .z.; and in a straight line with it is adjoined line .ei., the multiplication of .ei. into .id. with the square of line .ez. is equal to the square of line .zi. But straight line .zi. lies equal to straight line .az.; therefore the product of .ie. into .di. with the square of line .ez. is equal to the square of line .az. But to the square of line .az. are equal the squares of lines .ae. and .ez.; therefore the product of .ie. into .id. with the square of line .ze. is equal to the two squares of lines .ae. and .ez.: let the square of line .ez. be removed in common, the multiplication of .ei. into .id. will remain equal to the square of semidiameter .ae., that is to the square of semidiameter .de., since .de. is equal to line .ae.; therefore line .d.i. is divided in mean and extreme ratio.
-
 For as .id. is to .de., so is .de. to .ei.; and the hexagonal side is line .de.: since therefore to the side of a hexagon a straight line is adjoined which with the whole is divided according to mean and extreme ratio at the point of their conjunction, that straight line which is joined to the hexagonal side is the decagonal side, as Euclid demonstrates in the thirteenth book. Wherefore straight line .ei. is the decagonal side. And because, as the same Euclid shows in the same book, the pentagonal side has power equal to the hexagonal and decagonal side, straight line .ai. will indeed be the pentagonal side, since it has power equal to the squares of lines .ae. and .ei., namely to the squares of the hexagonal and decagonal side, which side .ai. I shall show with numbers to be the minor line, namely the root of the fourth apotome.
 
-For example: diameter .bd. is .8.; wherefore each of the straight lines .ae. and .ed. is .4.; whose half, namely .ze., is .2. Hence if we join together the squares of lines .ae. and .ez., we shall have .20. for the square of each of lines .az. and .zi.; therefore straight line .ei. consists of a root minus a number: for it is the root of .20. with two taken away from it: which if we multiply into itself, there will come 24., minus four roots of .20.; which four roots are one root of sixteen times 20., namely of .320.; which if we add with the square of line .ae., namely with .16., there will be had .40, minus the root of 320. for the square of line .ai.; whose root is line .ai.: and because it is the root of a number minus a root, we say that it is the minor line, since the difference which is between the square of 40, namely between .1600. and .320., is not a square number, the root of which apotome by approximation is taken thus: the root of 320., which is about 18, minus a ninth, is subtracted from .40., there remain 22 1/9, whose root, which is .4., and 4 feet, and 3. unciae, and .17. points, by the closest approximation is line .ai., namely the pentagonal side inscribed in the above-written circle. For from this all the pentagonal sides of any circles whatsoever can easily be had; because as 4, and 2. feet, and .3 unciae, and 17 points is to 8., so will the pentagonal side of any circle whatsoever be to its diameter. Hence if we multiply the diameter of any circle by 4, and 2 feet, and 3 unciae, and 17 points,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0113
-   :page: 106
-
-.. picture:: 0113.g1.png
-   :alt: Archival folio 0113 g1
+For example: diameter .bd. is .8.; wherefore each of the straight lines .ae. and .ed. is .4.; whose half, namely .ze., is .2. Hence if we join together the squares of lines .ae. and .ez., we shall have .20. for the square of each of lines .az. and .zi.; therefore straight line .ei. consists of a root minus a number: for it is the root of .20. with two taken away from it: which if we multiply into itself, there will come 24., minus four roots of .20.; which four roots are one root of sixteen times 20., namely of .320.; which if we add with the square of line .ae., namely with .16., there will be had .40, minus the root of 320. for the square of line .ai.; whose root is line .ai.: and because it is the root of a number minus a root, we say that it is the minor line, since the difference which is between the square of 40, namely between .1600. and .320., is not a square number, the root of which apotome by approximation is taken thus: the root of 320., which is about 18, minus a ninth, is subtracted from .40., there remain 22 1/9, whose root, which is .4., and 4 feet, and 3. unciae, and .17. points, by the closest approximation is line .ai., namely the pentagonal side inscribed in the above-written circle. For from this all the pentagonal sides of any circles whatsoever can easily be had; because as 4, and 2. feet, and .3 unciae, and 17 points is to 8., so will the pentagonal side of any circle whatsoever be to its diameter. Hence if we multiply the diameter of any circle by 4, and 2 feet, and 3 unciae, and 17 points, and divide by 8., we shall have the decagonal side of that circle. But if you desire to find the chord of the pentagonal angle .be. in pentagon .abcde., around which pentagon let circle .abgde. be described. Draw diameter .bz. of that circle, which let be .8.; and you will join .ze., which will be the decagonal side: and because angle .zeb. is in semicircle .zeb.; therefore it is right. Wherefore if from the square of diameter .bz., which is .64., the square of the decagonal side .ze. is taken away, which we found above to be .24., minus the root of 320.; whose root is called the major line, since it is the root of the fourth binomial, there will remain 40, and the root of 320., which is the length of chord .be. Whence it can be had that of whatever terms the square of the pentagonal side is, of the same terms will be the chord of the pentagonal angle. But the pentagonal side is the root of the fourth apotome, namely of a number minus a root; and the square of the chord is the fourth binomial; and because an apotome is less than its binomial; therefore the root of the fourth apotome is called the minor line: and the root of the fourth binomial is called the major.
 
 .. picture:: 0113.g1.svg
    :alt: Geometric diagram on folio 0113 (figure 1)
 
-and divide by 8., we shall have the decagonal side of that circle. But if you desire to find the chord of the pentagonal angle .be. in pentagon .abcde., around which pentagon let circle .abgde. be described. Draw diameter .bz. of that circle, which let be .8.; and you will join .ze., which will be the decagonal side: and because angle .zeb. is in semicircle .zeb.; therefore it is right. Wherefore if from the square of diameter .bz., which is .64., the square of the decagonal side .ze. is taken away, which we found above to be .24., minus the root of 320.; whose root is called the major line, since it is the root of the fourth binomial, there will remain 40, and the root of 320., which is the length of chord .be. Whence it can be had that of whatever terms the square of the pentagonal side is, of the same terms will be the chord of the pentagonal angle. But the pentagonal side is the root of the fourth apotome, namely of a number minus a root; and the square of the chord is the fourth binomial; and because an apotome is less than its binomial; therefore the root of the fourth apotome is called the minor line: and the root of the fourth binomial is called the major.
-
 Otherwise let diameter .ati. be drawn cutting chord .be. at point .t.; and I shall join straight line .ib., and triangle .iba. will be right-angled; and it is divided by cathetus .bt. into two triangles similar to one another and to the whole; wherefore as .ia. is to .ab., so is .ab. to .at.: wherefore if we divide the square of line .ab., which is .40, minus the root of .320., by diameter .ai., namely by .8., there will be had .5, minus the root of .5. for line .at.: which subtracted from the whole .ai., there will remain .3, and the root of .5. for line .ti.: hence if we multiply .ti. into .ta., and quadruple that which comes forth, there will similarly be had .40, and the root of .320 for the square of line .be.: for the root of 320. is 18 minus 1/9; which added with .40, make 58, minus a ninth, for the square of line .be., whose root is .7, and .3 feet, and .11 unciae, and .14 points. Through which chord also you will be able to have knowledge of similar chords inscribed in any circle, if you multiply it by the diameter of that circle, and divide the sum by .8. And so that we may have the area of the above-written pentagon, we shall multiply 3/4 of the diameter, namely .6, by 5/6 of chord .be.; or 5/6 of .6, which are .5., multiply by the whole chord .be., and there will come about .38 perticas, and 1 1/2 denarii of measure for the area of pentagon .abgde.: through which also we can have knowledge of the areas of all pentagons inscribed in any circles whatsoever: if we multiply 38 perticas, and 1 1/2 denarii by the squares of the diameters of those circles, and divide by the square of the proposed circle, namely by 64.; because Euclid also at the beginning of the twelfth book shows that similar rectilinear figures in circles are to one another as the squares of their diameters: alternately therefore as the square of the diameter of one circle is to the multilateral inscribed in it, so is the square of another circle to a similar multilateral inscribed in it: we can also otherwise have knowledge of chord .be.; and it will be had from those things which are proved in the fourteenth book of Euclid, that the chord of the pentagonal angle together with the pentagonal side has power equal to five times the square of the semidiameter of the circle: wherefore if we take five times the square of half of the diameter, we shall have .80.; from which if we subtract the square of the pentagonal side, namely 40, minus the root of 320, there will remain 40, and the root of 320. for the square of chord .be., as we said before: or if we multiply the diameter by 5/64, we shall have .40. for the greater term: and if from the square of the square of the diameter we take 5/64, that is from 4096, we shall have 320; whose root is the lesser term; and thus you will be able to do in other circles.
 
-Indeed the area of an equilateral and equiangular triangle inscribed in a circle whose
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0114
-   :page: 107
-
-.. picture:: 0114.g1.png
-   :alt: Archival folio 0114 g1
+Indeed the area of an equilateral and equiangular triangle inscribed in a circle whose diameter is .8.; we found above to be .20 square perticas, and .4. feet, and 12 3/4 unciae. Indeed the area of the tetragon is 32, namely half of 64., namely of the square of the diameter. That of the pentagon indeed is 38 1/24. That of the hexagon also is .41, and .3 feet, and 7 1/2 unciae. The area of the octagon indeed is 45 perticas, and .1 foot, and 9 4/9 unciae, which are had from the multiplication of the double diameter into half the side of the tetragon, namely from 16 into the root of .8. The area also of the decagon is 47 perticas, and 2 1/2 unciae, which are had from the multiplication of five times the fourth part of the diameter into the pentagonal side, namely from .10., into .4 perticas, and .4. feet, and .3 unciae, and .17 points. For the area of the dodecagon is .48 perticas, which come forth from the multiplication of half the diameter into half of all the sides of the hexagon inscribed in that circle. And when you have knowledge of all these things, you will easily be able to have the area of similar figures inscribed in other circles, if you are not unmindful of the aforesaid things. Having therefore unfolded those things which pertain to the demonstrations of circles, let us now proceed to the reduction of fields which lie on the ascent of mountains.
 
 .. picture:: 0114.g1.svg
    :alt: Geometric diagram on folio 0114 (figure 1)
 
-.. picture:: 0114.g2.png
-   :alt: Archival folio 0114 g2
-
 .. picture:: 0114.g2.svg
    :alt: Geometric diagram on folio 0114 (figure 2)
-
-diameter is .8.; we found above to be .20 square perticas, and .4. feet, and 12 3/4 unciae. Indeed the area of the tetragon is 32, namely half of 64., namely of the square of the diameter. That of the pentagon indeed is 38 1/24. That of the hexagon also is .41, and .3 feet, and 7 1/2 unciae. The area of the octagon indeed is 45 perticas, and .1 foot, and 9 4/9 unciae, which are had from the multiplication of the double diameter into half the side of the tetragon, namely from 16 into the root of .8. The area also of the decagon is 47 perticas, and 2 1/2 unciae, which are had from the multiplication of five times the fourth part of the diameter into the pentagonal side, namely from .10., into .4 perticas, and .4. feet, and .3 unciae, and .17 points. For the area of the dodecagon is .48 perticas, which come forth from the multiplication of half the diameter into half of all the sides of the hexagon inscribed in that circle. And when you have knowledge of all these things, you will easily be able to have the area of similar figures inscribed in other circles, if you are not unmindful of the aforesaid things. Having therefore unfolded those things which pertain to the demonstrations of circles, let us now proceed to the reduction of fields which lie on the ascent of mountains.
 
 .. rubric:: *Here begins the fifth part, on the measurement of fields that lie on mountains.*
 
@@ -3059,58 +2381,28 @@ When, therefore, you desire to measure any field that lies on the ascent or on t
 
 For that will be the area of the fourth field. For mountains are not measured according to the apparent surfaces in them; since houses, and buildings, trees, and likewise crops do not rise at a right angle upon those surfaces themselves. Hence are sought the areas of those planes upon which the apparent surfaces of mountains lie: and upon which planes all the aforesaid things rise at a right angle. For how through the sides of sloping surfaces you may have knowledge of the sides of the plane surfaces existing beneath them, I wish at present to demonstrate. Let there lie indeed line .ab. for the side of some sloping surface lying on a mountain; and let line .bg. be the side of the plane existing beneath side .ab.; and let straight line .ag. fall perpendicularly upon .bg., making the angle at .g. right: it is indeed necessary through knowledge of the apparent side .ab. to find most truly the hidden side .bg., and likewise knowledge of the perpendicular .ag. Which is done in two ways. For the first way, and that which wise surveyors use, is that at point .a. you place the head of the measuring rod, extending it toward .b. upon line .ab., and hold immovably the head of the rod which is upon .a.: but raise the other upward until the rod itself lies equidistant to line .gb.; which is known through a certain instrument which is called an archipendulum, as I shall demonstrate below: and then through the lower head of the rod let a pebble fall upon line .ab.; and where the pebble falls, there with the same rod begin in the same order to measure with the rod; and thus you will do until you have finished measuring the whole line .ab.
 
-For example: let the rod first be placed .ae., so that it is equidistant to side .gb.; and through point .e. let the pebble fall upon point .c.; upon which point let him place again the head of the rod, holding it with the archipendulum equidistant with line .gb., which let be .cf.; and from point .f. let the pebble fall upon point .h., and from point .h. toward .b.; and place the rod again equidistant to line .bg., which let be .hi.; and through .i. let the pebble fall upon point .b. For as many times as the rod is placed falling upon line .ab., so many times will there be one rod
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0115
-   :page: 108
-
-.. picture:: 0115.g1.png
-   :alt: Archival folio 0115 g1
+For example: let the rod first be placed .ae., so that it is equidistant to side .gb.; and through point .e. let the pebble fall upon point .c.; upon which point let him place again the head of the rod, holding it with the archipendulum equidistant with line .gb., which let be .cf.; and from point .f. let the pebble fall upon point .h., and from point .h. toward .b.; and place the rod again equidistant to line .bg., which let be .hi.; and through .i. let the pebble fall upon point .b. For as many times as the rod is placed falling upon line .ab., so many times will there be one rod in side .gb. For example: because rod .ae. is equidistant to side .gb., angle .eag. will be right, since the angle at .g. is right: and because .ec. is the fall of the pebble, if we send out a line through .c. from point .e. upon line .gb., which let be line .ek., straight line .ek. will be a cathetus upon straight line .gb.: wherefore straight line .ek. is equidistant and equal to straight line .ag.; wherefore .gk. is equal to the length of rod .ae. Similarly if through .h. we draw line .f.l., you will find, with the same things disposed, line .kl. to be equal to rod .ef. Again, if through the fall of the pebble falling from .i. onto point .b. we draw line .ib., it will be equidistant and equal to line .hl.; wherefore .lb. is also equal to .hi., namely to the rod; therefore as many times as the rod was taken equidistantly to line .gb. upon line .ab., so many times will the length of one rod be line .gb., as we said before. For an archipendulum is a wooden instrument having the form of an isosceles triangle; and from one of the angles hangs a thread with a plumb: and when you have placed the base of that archipendulum upon the rod, and from the upper angle the plumb with the thread falls upon the midpoint of its base: then the rod will stand equidistantly to that plane which you wish to measure; which you will be able to perceive by the eye in the underlying figure, in which is set for the rod line .po., upon which archipendulum .abg. is erected; and from point .a. falls the thread with the plumb .ad. through point .e., which is in the middle of .bg. And if in the preceding figure the apparent side .ab. descends in a straight line, it will not be necessary to place the rod with the archipendulum except once; because when you have placed rod .ae. equidistant to side .gb., and upon the fall .ec. have erected a reed equal to line .ec., triangle .aec. will be similar to triangle .abg.; because when upon equidistant lines .ae. and .bg. straight line .ab. falls, angle .aec. will be equal to angle .abg: similarly because upon equidistant lines .ag. and .ec. straight line .ab. falls, angle .gab. will be equal to angle .eca.; wherefore the remaining angle which is under .aec. remains equal to the remaining one which is under .agb.: wherefore proportionally as .ac. is to the whole .ab., so is rod .ae. to the whole .gb. Hence if we multiply .ab. into .ae., and divide by .ac., there will come forth indeed line .gb.; that is, if you make a rod equal to line .ac., and with it you measure the whole line .ab., you will similarly have line .gb.; because as many equal lines .ac. as there are in line .ab., so many equal rods .ae. are in side .gb.: similarly as many equal lines .ac. as there are in line .ab., so many equal lines .ec. are in altitude .ag. Hence if we multiply .ab. by .ec., and divide by .ac., there will come forth indeed the altitude of cathetus .ag.: and this investigation of the cathetus is very useful in finding the altitudes of pyramids.
 
 .. picture:: 0115.g1.svg
    :alt: Geometric diagram on folio 0115 (figure 1)
 
-.. picture:: 0115.g2.png
-   :alt: Archival folio 0115 g2
-
 .. picture:: 0115.g2.svg
    :alt: Geometric diagram on folio 0115 (figure 2)
-
-.. picture:: 0115.g3.png
-   :alt: Archival folio 0115 g3
 
 .. picture:: 0115.g3.svg
    :alt: Geometric diagram on folio 0115 (figure 3)
 
-in side .gb. For example: because rod .ae. is equidistant to side .gb., angle .eag. will be right, since the angle at .g. is right: and because .ec. is the fall of the pebble, if we send out a line through .c. from point .e. upon line .gb., which let be line .ek., straight line .ek. will be a cathetus upon straight line .gb.: wherefore straight line .ek. is equidistant and equal to straight line .ag.; wherefore .gk. is equal to the length of rod .ae. Similarly if through .h. we draw line .f.l., you will find, with the same things disposed, line .kl. to be equal to rod .ef. Again, if through the fall of the pebble falling from .i. onto point .b. we draw line .ib., it will be equidistant and equal to line .hl.; wherefore .lb. is also equal to .hi., namely to the rod; therefore as many times as the rod was taken equidistantly to line .gb. upon line .ab., so many times will the length of one rod be line .gb., as we said before. For an archipendulum is a wooden instrument having the form of an isosceles triangle; and from one of the angles hangs a thread with a plumb: and when you have placed the base of that archipendulum upon the rod, and from the upper angle the plumb with the thread falls upon the midpoint of its base: then the rod will stand equidistantly to that plane which you wish to measure; which you will be able to perceive by the eye in the underlying figure, in which is set for the rod line .po., upon which archipendulum .abg. is erected; and from point .a. falls the thread with the plumb .ad. through point .e., which is in the middle of .bg. And if in the preceding figure the apparent side .ab. descends in a straight line, it will not be necessary to place the rod with the archipendulum except once; because when you have placed rod .ae. equidistant to side .gb., and upon the fall .ec. have erected a reed equal to line .ec., triangle .aec. will be similar to triangle .abg.; because when upon equidistant lines .ae. and .bg. straight line .ab. falls, angle .aec. will be equal to angle .abg: similarly because upon equidistant lines .ag. and .ec. straight line .ab. falls, angle .gab. will be equal to angle .eca.; wherefore the remaining angle which is under .aec. remains equal to the remaining one which is under .agb.: wherefore proportionally as .ac. is to the whole .ab., so is rod .ae. to the whole .gb. Hence if we multiply .ab. into .ae., and divide by .ac., there will come forth indeed line .gb.; that is, if you make a rod equal to line .ac., and with it you measure the whole line .ab., you will similarly have line .gb.; because as many equal lines .ac. as there are in line .ab., so many equal rods .ae. are in side .gb.: similarly as many equal lines .ac. as there are in line .ab., so many equal lines .ec. are in altitude .ag. Hence if we multiply .ab. by .ec., and divide by .ac., there will come forth indeed the altitude of cathetus .ag.: and this investigation of the cathetus is very useful in finding the altitudes of pyramids.
-
-Wise ancients indeed used to arrange a similar triangle with reeds in this manner. Having therefore drawn the above-written figure .agb., whose side .ab. lies on the apparent slope of the mountain, through which they wished to have the length of plane .bg., and likewise the altitude .ag.; they therefore erected upon the foot of the mountain a reed .bc. orthogonally of any magnitude whatsoever, upon which they placed another reed making angle .c. right, whose other head lay upon line .ab.; which reed let be line .ce.; and thus triangle .cbe. was similar to triangle .abg.; wherefore as .be. was to .ba., so was .ec. to .bg.: they therefore multiplied .ab. by .ce., and divided by .be.; and thus they had knowledge of side .bg. Similarly because as .be. was to .ba., so was .cb. to .ag.; they multiplied .ab. by .bc., and divided by .be.; and thus they had altitude .ag. And if a field placed on a mountain has the form of the surface of some portion of a column, so that the apparent surface is convex, like surface .abde., whose sides .ab. and .de. are arcs
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0116
-   :page: 109
-
-.. picture:: 0116.g1.png
-   :alt: Archival folio 0116 g1
+Wise ancients indeed used to arrange a similar triangle with reeds in this manner. Having therefore drawn the above-written figure .agb., whose side .ab. lies on the apparent slope of the mountain, through which they wished to have the length of plane .bg., and likewise the altitude .ag.; they therefore erected upon the foot of the mountain a reed .bc. orthogonally of any magnitude whatsoever, upon which they placed another reed making angle .c. right, whose other head lay upon line .ab.; which reed let be line .ce.; and thus triangle .cbe. was similar to triangle .abg.; wherefore as .be. was to .ba., so was .ec. to .bg.: they therefore multiplied .ab. by .ce., and divided by .be.; and thus they had knowledge of side .bg. Similarly because as .be. was to .ba., so was .cb. to .ag.; they multiplied .ab. by .bc., and divided by .be.; and thus they had altitude .ag. And if a field placed on a mountain has the form of the surface of some portion of a column, so that the apparent surface is convex, like surface .abde., whose sides .ab. and .de. are arcs of a circle; while the remaining sides .ad. and .be. are straight; and let side .be. be at the summit of the mountain; let side .ad. also be toward the foot. I shall understand first the sides of the plane existing beneath that surface to be .agdz. and .gz., and likewise the altitudes .bg. and .ez. falling orthogonally upon plane .adzg., and at points .g. and .z.; wherefore angles .agb. and .dze. are right: I shall measure indeed upon arcs .ba. and .ed. with the rod and archipendulum, throwing pebbles upon those arcs, beginning from points .be., which are at the height of the field, and descending all the way to points .ad.; and thus I shall have the quantities .ag. and dz.: and because side .ad. is straight, and likewise in the plane of surface .gadz., I shall measure it just as the sides of planes are measured.
 
 .. picture:: 0116.g1.svg
    :alt: Geometric diagram on folio 0116 (figure 1)
 
-.. picture:: 0116.g2.png
-   :alt: Archival folio 0116 g2
-
 .. picture:: 0116.g2.svg
    :alt: Geometric diagram on folio 0116 (figure 2)
 
-of a circle; while the remaining sides .ad. and .be. are straight; and let side .be. be at the summit of the mountain; let side .ad. also be toward the foot. I shall understand first the sides of the plane existing beneath that surface to be .agdz. and .gz., and likewise the altitudes .bg. and .ez. falling orthogonally upon plane .adzg., and at points .g. and .z.; wherefore angles .agb. and .dze. are right: I shall measure indeed upon arcs .ba. and .ed. with the rod and archipendulum, throwing pebbles upon those arcs, beginning from points .be., which are at the height of the field, and descending all the way to points .ad.; and thus I shall have the quantities .ag. and dz.: and because side .ad. is straight, and likewise in the plane of surface .gadz., I shall measure it just as the sides of planes are measured.
-
 Then I shall measure side .be. whether it is equidistant and equal to side .gz.; which is known if catheti .bg. and .ez. are equal; and thus I shall have knowledge of side .gz. For how it may be known whether catheti .bg. and .ez. are equal to one another or not will be demonstrated in the underlying figure: or it will be able to be perceived by the eye if points .b. and .e. are in the same plane: if, however, one of them is higher, line .be. at point .e. will be ascending or descending. Let .e. be a point higher than point .b.; wherefore upon side .eb. I shall measure with the rod and archipendulum in the above-written order; and thus I shall have knowledge of side .zg.: and if plane .adzg. is rectangular, I shall multiply .ga. into .ad., and I shall have the area of quadrilateral .az., which will be the area of the apparent convex surface: and if plane .az. is not rectangular, I shall take care to find diameter .gd., whose knowledge I shall have if I measure upon arc .bd. with the rod and archipendulum: then I shall join into one the area of triangles .gad. and .dzg., and I shall have what is sought.
 
-And if the convexity of the field declines to both sides, like arc .cfh., whose highest part let be point .f. I shall understand again the side of the plane .ca. to be joined orthogonally with altitude .af.: and if arc .fc. is equal to arc .fh., the double of line .ca. will be the chord of arc .cfh., namely the length of the side of the whole plane falling under arc .cfh., provided however that arc .cfh. is not greater than a semicircle: because if it were greater than a semicircle, then the diameter of the circle would be the length of the apparent surface. But let arc .fh. be less than arc .fc.; and I shall understand line .hi. to be joined orthogonally with line .fi.; and I shall understand line .cak. to be equidistant to line .ih., and .ak. equal to line .ih.: wherefore if .hk. is drawn, line .ia. and .hk. will be equal and equidistant; wherefore the angle at .k. is right; wherefore the whole line .ck. will be the side of the plane falling under arc .cfh.; and .hk. is the altitude which is from .a. to .i.: these things therefore being understood, I shall measure with the rod and archipendulum from .f. to .c., and from .f. to .h., and I shall have the length of side .ck.: or otherwise I shall erect a reed upon point .c. orthogonally, which let be .cb.; and I shall fit with it another reed of such magnitude as when it makes a right angle at point .b., the other side touches arc .fc.; which reed let be line .bg. I shall investigate therefore as finely as I can the lengths of reeds .cb. and .bg., and I shall join their squares: and of the joined sum the root I shall find, which will be the length of chord .cg.; which I shall divide into two equal parts at point .d.; and from point .d. I shall understand cathetus .de. to be raised upon chord .cg.: wherefore point .e. will divide arc .cg. into two halves. And because as is held in the eleventh book, every triangle is in one surface; if I draw straight line .de. from part .e. through surface .bcg., it will fall upon one of sides .cb. and .bg., or into angle .b. contained by them. When .cb. and .bg. are equal, then it will fall
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0117
-   :page: 110
-
-upon point .b.; and if one of them is greater, then it will fall upon the greater of them. Let indeed .cb. be greater than .bg.; and let line .de. be drawn in thought until it meets line .cb. at point .l.; triangles .cbg. and .edl. will indeed be right-angled and similar, since they have angle .lcd. in common: wherefore as .bc. is to .bg., so is .cd. to .dl.: wherefore I shall multiply .bg. by .cd., and divide by .bc., and I shall have .dl. known. Likewise as .bc. is to .cg., so is .cd. to .cl.: wherefore I shall multiply .cg. by .cd., and divide by .bc., and I shall have the quantity of line .cl.; which I shall take finely, and I shall go; and I shall take a straight reed which falls from .l. to .e., whose length I shall take away from the found .ld., and the sagitta .ed. will remain known: wherefore if I multiply .cd. into .dg., and divide by .de., and add what comes forth with .ed., I shall have the diameter of the circle to which arc .cfh. belongs: and when through the found diameter you find the chord of double arc .gf. through those things which we spoke of in the tables, and take half of that chord, you will clearly have knowledge of line .gam.: to which if you add the length of reed .bg., you will have knowledge of the whole line .bm., that is of line .ce. Similarly if through the same diameter you find the chord of double arc .fh., half of it will be line .hi., which is equal to line .ak.; and thus you will have knowledge of the whole straight line .ck., namely the length of the plane existing beneath the convex surface. And when the sides of the planes upon which the apparent surfaces of mountains rise you know how to find, you will be able to find their areas finely through those sides: since those planes are of three sides, or of four, or of more: or round: or of some part of a circle: or that it even has an oblique form deviating from true roundness. And when you have the form of that plane through those things which have been said in this third distinction, you will be able to find its area: wherefore putting an end to this distinction, to the fourth distinction let us proceed, in which we shall teach how to divide fields of whatever form they may be.
+And if the convexity of the field declines to both sides, like arc .cfh., whose highest part let be point .f. I shall understand again the side of the plane .ca. to be joined orthogonally with altitude .af.: and if arc .fc. is equal to arc .fh., the double of line .ca. will be the chord of arc .cfh., namely the length of the side of the whole plane falling under arc .cfh., provided however that arc .cfh. is not greater than a semicircle: because if it were greater than a semicircle, then the diameter of the circle would be the length of the apparent surface. But let arc .fh. be less than arc .fc.; and I shall understand line .hi. to be joined orthogonally with line .fi.; and I shall understand line .cak. to be equidistant to line .ih., and .ak. equal to line .ih.: wherefore if .hk. is drawn, line .ia. and .hk. will be equal and equidistant; wherefore the angle at .k. is right; wherefore the whole line .ck. will be the side of the plane falling under arc .cfh.; and .hk. is the altitude which is from .a. to .i.: these things therefore being understood, I shall measure with the rod and archipendulum from .f. to .c., and from .f. to .h., and I shall have the length of side .ck.: or otherwise I shall erect a reed upon point .c. orthogonally, which let be .cb.; and I shall fit with it another reed of such magnitude as when it makes a right angle at point .b., the other side touches arc .fc.; which reed let be line .bg. I shall investigate therefore as finely as I can the lengths of reeds .cb. and .bg., and I shall join their squares: and of the joined sum the root I shall find, which will be the length of chord .cg.; which I shall divide into two equal parts at point .d.; and from point .d. I shall understand cathetus .de. to be raised upon chord .cg.: wherefore point .e. will divide arc .cg. into two halves. And because as is held in the eleventh book, every triangle is in one surface; if I draw straight line .de. from part .e. through surface .bcg., it will fall upon one of sides .cb. and .bg., or into angle .b. contained by them. When .cb. and .bg. are equal, then it will fall upon point .b.; and if one of them is greater, then it will fall upon the greater of them. Let indeed .cb. be greater than .bg.; and let line .de. be drawn in thought until it meets line .cb. at point .l.; triangles .cbg. and .edl. will indeed be right-angled and similar, since they have angle .lcd. in common: wherefore as .bc. is to .bg., so is .cd. to .dl.: wherefore I shall multiply .bg. by .cd., and divide by .bc., and I shall have .dl. known. Likewise as .bc. is to .cg., so is .cd. to .cl.: wherefore I shall multiply .cg. by .cd., and divide by .bc., and I shall have the quantity of line .cl.; which I shall take finely, and I shall go; and I shall take a straight reed which falls from .l. to .e., whose length I shall take away from the found .ld., and the sagitta .ed. will remain known: wherefore if I multiply .cd. into .dg., and divide by .de., and add what comes forth with .ed., I shall have the diameter of the circle to which arc .cfh. belongs: and when through the found diameter you find the chord of double arc .gf. through those things which we spoke of in the tables, and take half of that chord, you will clearly have knowledge of line .gam.: to which if you add the length of reed .bg., you will have knowledge of the whole line .bm., that is of line .ce. Similarly if through the same diameter you find the chord of double arc .fh., half of it will be line .hi., which is equal to line .ak.; and thus you will have knowledge of the whole straight line .ck., namely the length of the plane existing beneath the convex surface. And when the sides of the planes upon which the apparent surfaces of mountains rise you know how to find, you will be able to find their areas finely through those sides: since those planes are of three sides, or of four, or of more: or round: or of some part of a circle: or that it even has an oblique form deviating from true roundness. And when you have the form of that plane through those things which have been said in this third distinction, you will be able to find its area: wherefore putting an end to this distinction, to the fourth distinction let us proceed, in which we shall teach how to divide fields of whatever form they may be.
 
 .. qed::
 
