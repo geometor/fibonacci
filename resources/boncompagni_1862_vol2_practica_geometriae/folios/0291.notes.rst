@@ -1,0 +1,6 @@
+Folio 0291 (p. [284]) — Philological & Structural Notes
+=======================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0291`` (printed page ``[284]``).
+- **Classification**: ``archive_boilerplate`` · Unit: ``backmatter`` · Language: ``la``.
+- **Summary**: Ecclesiastical Imprimatur leaf (Fr. Hieron. Gigli / Fr. A. Ligi-Bussi) with Biblioteca Nazionale stamp.

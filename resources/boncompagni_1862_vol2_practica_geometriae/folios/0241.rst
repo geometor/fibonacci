@@ -1,0 +1,18 @@
+:folio: 0241
+:page: 234
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+numero et radice, cum sit duplum numeri .bk. Ergo tota superficies .di. constat ex numero et radice, et ex radice numeri et radices (*sic*); ex quorum coniunctione nunquam poterit numerus ratiocinatus procreari.
+
+Quare impossibile est, .ab. linea esse radix secundi binomij; nec etiam erit quarti uel quinti binomij; quod eisdem demonstrationibus demonstratur, cum ipsa binomia constent similiter ex numero et radice.
+
+Sed si possibile est, esto linea .ab. radix tertij uel sexti binomij; et multiplicetur .ab. inse, et proueniat .bk., quod est compositum ex radicibus duorum diuersorum numerorum. Quare tota .gk. est trium nominum;
+que multiplicata in .kl., scilicet in radice numeri .bk., proueniet radix radicis numeri et radicum pro superficie .de.: sed superficies .et. constat ex duabus radicibus. Quare tota superficies .di. est inratiocinata.
+Non ergo linea .ab. est radix alicuius binomij. Similiter eisdem demonstrationibus demonstrabitur, quod linea .ab. non est radix alicuius recisi; quia si esset radix secundi uel quarti aut quinti recisi, esset itaque superficies .de.
+radix numeri minus radice. Vel radix radicis minus numero, scilicet quod superficies .de. esset radix secundi uel quarti aut quinti recisi; et superficies .et. esset numerus minus radice, uel radix minus numero;
+similiter si linea .ab. esset radix tertij uel sexti recisi, esset itaque superficies .de. radix radicis numeri minus radice radicum. Vel esset radix radicis radicum minus radice numeri; ex qua cum superficie .et.
+nullatenus posset numerus ratiocinatus prouenire. Ergo linea .ab., ut demonstratum est, non est aliqua ex quindecim lineis, de quibus fit mentio in .X.° euclidis, ut predixi. Et quia hec questio solui non potuit
+in aliquo suprascriptorum, studui solutionem eius ad propinquitatem reducere. Et inueni unam ex .X. radicibus nominatis, scilicet numerum .ab., secundum propinquitatem, esse unum et minuta .XXII. et secunda .VII. et tertia .XLII. et quarta .XXXIII. et quinta .IIII. et sexta .XL.

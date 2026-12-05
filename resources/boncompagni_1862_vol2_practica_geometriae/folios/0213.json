@@ -1,0 +1,64 @@
+{
+  "folio": "0213",
+  "page": "206",
+  "source_image": "0213.png",
+  "width": 1250,
+  "height": 1684,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        220,
+        530,
+        375,
+        365
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0213.g1.png",
+      "image": "0213.g1.png",
+      "svg_file": "0213.g1.svg",
+      "svg": "0213.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.8,
+      "caption": "Quadrant surveying with plumb line on hl (M)"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        665,
+        1065,
+        495,
+        505
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0213.g2.png",
+      "image": "0213.g2.png",
+      "svg_file": "0213.g2.svg",
+      "svg": "0213.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.07,
+      "caption": "Large geometric quadrant measuring height oQ (nf=105, L=30)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+:folio: 0095
+:page: 88
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+adsumptionem undecim quartarum decimarum quadrati sui dyametrj.
+Quoniam embadum alicuius circulj ad embadum alterius est sicut quadratum dyametrj unius ad quadratum dyametrj alterius, ut Euclides in secundo theoremate duodecimj sui libri demonstrauit.
+Erit permutatim sicut quadratum dyametrj alicuius circulj ad embadum ipsius, ita omnia quadrata dyametrorum omnium circulorum erunt ad embada ipsorum circulorum. Quare cum inuenta fuit proportio quadrati dyametri unius circulj
+ad suum embadum, tunc fuit inuenta proportio quadrati dyametrj unius cuiuslibet circulj ad suum embadum. fuit enim quadratum dyametrj suprascripti circulj 196., et embadum ipsius .154., quorum proportio est
+sicut 14 ad 11. in minimis numeris. Quare erit sicut 14 ad quadratum dyametrj cuiusuis circulj, ita .11. erit ad embadum ipsius. Vnde cum multiplicauerimus .11. per quadratum dyametrj cuius uis circulj;
+et summam diuiserimus per .14., proueniet embadum ipsius circulj; quod oportebat ostendere. Similiter si perticas 154 redigemus in panora, uenient panora 28. Ergo erit sicut 196 ad panora .28.,
+ita quadratum dyametrj cuius uis circulj erit ad panora continentia embadum ipsius. Sed 196 ad .28. sunt sicut .7 ad .1.; quare erunt sicut .7. ad .1., ita quadratum dyametrj cuius uis
+circulj erit ad panora embadi ipsius. Quare si ex quadrato dyametrj cuius uis circulj septimam acceperimus, nimirum panora, que sunt in embado ipsius circulj, prouenient, ut superius demonstrauimus.
+Et notandum, quia que proportio est unius quantitatis ad aliam, eadem erit cuius uis multiplicis unius ad idem multiplex alterius. Quare que proportio est dyametri antecedentis circulj ad dyametrum consequentis,
+eadem erit linee circumferentis antecedentis circulj ad lineam circumferentis consequentis. Et eadem erit proportio medietatis lineę circumferentis antecedentis circulj
+ad medietatem linee circumferentis consequentis. Quare erit sicut quadratum diametrj antecedentis circulj ad quadratum dyametrj consequentis, ita quadratum semicircunferentie
+antecedentis ad quadratum semicircunferentię consequentis: et quia est sicut quadratum dyametrj antecedentis circulj ad quadratum dyametrj consequentis, ita embadum ad embadum:
+erit utique sicut quadratum semicircunferentię antecedentis circulj ad quadratum semicircunferentię consequentis, ita embadum antecedentis circulj ad embadum consequentis:
+permutatim ergo erit sicut quadratum semicircunferentię antecedentis circulj ad suum embadum, ita quadratum semicircunferentię consequentis erit ad suum embadum; fuit medietas lineę circumferentis supradictj circulj
+22, cuius quadratum est 484; et embadum eius fuit 154.; quorum proportio in minimis numeris est sicut 22 ad .7; ergo sicut 22 est ad .7,
+ita quadratum semicircunferentis lineę cuius uis circulj erit ad suum embadum. Quare cum multiplicantur .7 per quadratum semicircunferentis linee alicuius circulj; et summa diuiditur
+per 22, prouenit utique embadum ipsius circulj.
+
+.. picture:: /_static/figures/circle_96gon_bounds.svg
+   :alt: Demonstratio Circuli per Figuram 96 Laterum
+   :caption: Circulus ( C A ) super dyametrum [ C G ] cum contingente / E Z / ad A, bisectrice [ C F ] et chorda / Y A / trianguli semicircularis GYA.
+
+**OSTENDENDVM** est etiam quomodo inuentum fuit, lineam circumferentem omnis circulj esse triplam et septimam sui dyametrj ab Archimenide phylosopho;
+et fuit illa inuentio pulcra et subtilis ualde: quam etiam reiterabo non cum suis numeris, quibus ipse usus fuit demonstrare; cum possibile sit cum paruis numeris
+ea que ipse cum magnis ostendit plenissime demonstrare. Adiaceat quidem circulus .abgd., cuius dyameter sit linea .ag.; et centrum eius sit .c.;
+et protraham lineam .ez. contingentem circulum super punctum .a. Quare dyameter .a.g. cathetus est super rectam .ez.:
+deinde super rectam .ac.; et in ipso puncto .c. protraham angulum .ace., qui

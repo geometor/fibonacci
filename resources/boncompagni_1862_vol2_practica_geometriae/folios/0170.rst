@@ -1,0 +1,31 @@
+:folio: 0170
+:page: 163
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0170.g1.svg
+   :alt: Geometric diagram on folio 0170 (figure 1)
+
+.. picture:: 0170.g2.svg
+   :alt: Geometric diagram on folio 0170 (figure 2)
+
+**CVM** autem aliquod corpus huius prime partis mensurare desideras; embadum basis ipsius, secundum quod superius in tractatu embadorum docui, diligenter inquiras: quod per ipsius corporis altitudinem multiplica, et quod prouenerit,
+erit embadum ipsius corporis: est enim altitudo corporum huius prime partis linea recta, que orthogonaliter erigitur supra basem, et terminatur in superficiem equidistantem basi. Et ut hec aperte monstrentur, adiaceat
+primum cubus .aeg. habens palmos .10. in latitudine: longitudine: et altitudine. Cuius sex superficies sunt tetragone, cum habeant angulos rectos, lateraque equalia; et sit basis eius tetragonum .ac., cui equidistans est
+tetragonum .eg.: cumque aream basis, que est .100., in lineam .ac., que est altitudo cubi, multiplicaueris, .1000. palmos cubicos pro embado ipsius cubi habebis: et si dyametrum ipsius cubi, scilicet lineam
+.hb. habere uis, quadrata laterum .ba. et .ad. insimul iunge, et habebis .200. pro linea .db.: quibus si addatur tetragonum linee .dh., quod est .100., habebuntur .300. pro quadrato dyametri .bh.:
+ergo dyameter .bh. est radix trecentorum. Et notandum quod recta .bh. est dyameter spere, in qua cadit cubus .aeg. Et tantum notitiam dyametri .bh. habueris; et per ipsam latera cubi, et embadum eius
+habere desideras: dyametrum in se multiplica, et eius quod prouenerit tertiam accipe, et habebis tetragonum lateris cubi; quod tetragonum, si per radicem eius multiplicaueris, nimirum embadum ipsius cubi procreabitur.
+Et si aliquis dixerit: agregaui quadratum dyametri cubi cum quadrato ipsius lateris, et prouenerunt .400.; ponam latus .ab. rem, quam multiplicabo in se, et proueniet census; quem addam cum triplo eius,
+scilicet cum quadrato dyametri .bh., proueniet .iiij.or census, qui equantur .400. dragmis: diuide ergo .400. per .4., ueniet .100. pro quadrato lateris cubi, quod est .ab.; quare .ab. est 10.
+Item agregaui quadratum dyametri cum latere ipsius, et prouenerunt .310.: ponam iterum latus .ab. rem, scilicet radicem; quare quadratum dyametri .bh. equatur tribus censibus, hoc triplo quadrati linee .ab.: ergo
+pro quadrato dyametri cubi, et pro latere ipsius habentur tres census, et una radix, que equantur .310.: redige hoc ad censum unum, scilicet accipe tertiam partem omnium adiacentium, et proueniet census,
+et tertia radicis, que equantur 1/3 103.: quare dimidianda est illa tertia radicis, et proueniet 1/6; quam in se multiplica, ueniet 1/36; quam adde cum 1/3 103, erunt 13/36 103.; quorum radicem accipe,
+que est 1/6 10, et extrahe inde sextam pro ea quam multiplicasti, remanebunt .10. pro latere .ab.; cuius quadratum, scilicet .100. triplica, et habebis quadratum dyametri .bh.: et sic secundum hoc possumus consimiles
+subtilitates in cubis inuenire. Rursus esto solidum, cuius basis sit tetragona habens in uno quoque latere pedes .10.; altitudo quoque ipsius sit plus uel minus laterum basis; multiplicabis similiter embadum basis per eius altitudinem;
+quam pono esse .12., uenient pedes .1200. pro embado ipsius solidi; cuius dyametrum inuenies esse radicem de .344.: si super duplo quadrati lateris ipsius, scilicet super .200., addideris quadratum altitudinis eius, quod
+est .144. Et si proponatur, dyametrum solidi equidistantium laterum esse radicem de .344., cuius basis sit tetragona; et eius altitudo excedat latera basis in duobus; et queratur latus ipsius basis, nec non
+et ipsius solidi embadum, ut in solido .aei., cuius dyameter sit linea .tb.; ponam latus .ab. radicem, et addam quadratum linee .ab. cum quadrato linee .ad., et uenient duo census
+pro quadrato linee .db.: et signabo punctum .c. in rectam .dt., et sit .ct. duo; remanebit ergo .dc. equalis recte .da.; quare .dc.

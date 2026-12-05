@@ -1,0 +1,43 @@
+:folio: 0132
+:page: 125
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0132.g1.svg
+   :alt: Geometric diagram on folio 0132 (figure 1)
+
+.. picture:: 0132.g2.svg
+   :alt: Geometric diagram on folio 0132 (figure 2)
+
+.. picture:: 0132.g3.svg
+   :alt: Geometric diagram on folio 0132 (figure 3)
+
+deinde paralilogramum .ec. diuidam in duo equa per lineam protractam a puncto .i., que sit linea .il., que abscidit a paralilogramo .ac. tertiam partem eius,
+scilicet quadrilaterum .ilcd., ut in tertia patet figura. Et si punctus .i. erit inter .ef., abscidam a paralilogramo .ac. paralilogramum .fc., quod est tertia pars eius;
+et residuum diuidam in duo equa per lineam protractam a puncto .i., que sit recta .im.; et abscidatur per lineam .im. quadrilaterum .iabm. a paralilogramo .ac.,
+quod est tertia pars eius; relique due partes erunt quadrilaterum .imhf., et paralilogramum .fc., ut in quarta figura, scilicet in rumboide .abcd., demonstratur.
+Eodem modo potest omnem paralilogramum diuidi in quatuor uel plures partes equales. Verbi gratia: si uis paralilogramum aliquod diuidere in quatuor partes equales, diuide primo ipsum in duo equa:
+aut per dyametrum ipsius: aut per rectam equidistantem duobus lateribus eius; deinde unamquamque ipsarum duarum portionum in duo equa secabis; et erit totum paralilogramum in .IIIIor. partes diuisum.
+
+.. rubric:: *De diuisione paralilogramorum in partes inequales.*
+
+Esto paralilogramum .abgd., quod in equaliter inter tres consortes diuidere uolumus, ita quod primus habeat medietatem, secundus tertiam, tertius sextam.
+Diuidam primum paralilogramum .ag. in duo paralilogramina equalia, que sunt .az. et .eg.; deinde ab uno ipsorum secabo tertiam partem, que sit paralilogramum .ig.,
+hoc est quod recta .id. sit tertia pars ex .ed. Dico, paralilogramum .ag. diuisum esse in tres portiones predictas, quarum medietas est paralilogramum .az., et eius sexta est paralilogramum .ig.,
+et reliquum, scilicet paralilogramum .et., est tertia pars totius .ag. Quoniam .id. est tertia ex .ed., erit .id. sexta pars ex tota .ad.;
+quare paralilogramum .ig. sextam partem esse dico ex toto paralilogramo .ag.: possumus quidem qualemcumque partem uolumus accipere ex predictis a linea producta a puncto dato extra, uel intus,
+uel super unum ex lateribus paralilogramj per ea que dicta sunt.
+
+.. rubric:: *Incipit de diuisione quatuor figurarum caput abscisarum, que duo tantum latera habent equidistantia.*
+
+**CAPVT** abscisarum speties sunt quatuor, prima quarum dicitur semicaput abscisa, altera eque caput abscisa, tertia diuerse caput abscisa, quarta caput abscisa declinans;
+et quia omnium harum diuidendj modus est unus, ipsas omnes per ordinem ponere disposui eisdem litteris, siue notulis denotatis;
+ut que dicta super aliquam ipsarum inueniantur, super unam quamque reliquarum esse dicta cognoscas. Adiaceant ergo .IIIIor. speties caput abscisarum .abgd. habentia latera .ad. et .bg. equidistantia;
+et uolumus quamlibet ipsarum diuidere per rectam equidistantem basibus earum, que sunt recte .bg.: et quia ex equidistantibus .ad. et .bg. minor est .ad. quam .bg.,
+si protraxerimus rectas .ba. et .gd., in partes .ad. concurrent: concurrant enim ad punctum .e.; et sit quadratus recte .ze. medietas quadratorum rectarum .eb. et .ae.; et per punctum .z.
+protraham .zi. rectam equidistantem basi .bg. Dico, trapeziem .abgd. in duo equa diuisum esse a linea .zi. equidistante recte .bg.; quod sic probatur. Quoniam quadrata linearum .eb. et .ae.
+dupla sunt quadrato linee .ez. Dupla erunt et trigona .ebg. et .ead. trigono .ezi., cum sint sibi inuicem similia. Sed si de trigono .ebg. relinquamus trigono .ezi., qui est equalis sibi idem,
+remanebunt quadrilaterum .zbgi., et trigonum .ead. equalia trigono .ezi.: comuniter si auferatur trigonum .ead., remanebit quadrilaterum .zg. equale quadrilatero .ai.:
+diuisum est ergo quadrilaterum .abgd. in duo equa a linea .zi.; quod oportebat facere.

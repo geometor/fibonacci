@@ -1,0 +1,6 @@
+Folio 0004 (p. [i]) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0004`` (printed page ``[i]``).
+- **Classification**: ``frontmatter`` · Unit: ``title-la`` · Language: ``it``.
+- **Summary**: Half-title leaf: La Practica Geometriae di Leonardo Pisano secondo la lezione del Codice Urbinate n. 292.

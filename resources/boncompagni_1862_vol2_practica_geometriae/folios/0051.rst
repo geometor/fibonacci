@@ -1,0 +1,40 @@
+:folio: 0051
+:page: 44
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0051.g1.svg
+   :alt: Geometric diagram on folio 0051 (figure 1)
+
+.. picture:: 0051.g2.svg
+   :alt: Geometric diagram on folio 0051 (figure 2)
+
+tenebit cum manu lensam super punctum .d., scilicet aliquantulum extra trigonum ducet ipsam lensam uersus .c., donec .d. punctus tangat lineam .bc.;
+sitque contactus eius punctus .e.; quare lensa .ae. erit lensa .ad.: deinde ducet lensam uersus .b., donec punctus .d. tangat lineam .bc., ubi sors dederit; sitque contactus ipsius punctus .f.,
+hoc est cum lensa .af. sit lensa .ad.; et diuidat lineam .ef. in duo equalia supra punctum .h.; et a puncto .a. in punctum .h. protrahet lineam .ah.
+Dico quoniam .ah. cathetus est super lineam .bc.; ideo quia equalis est linea .af. linee .ae., et linea .fh. linee .he.; quare mensurabit cum pertica cathetum .ah., nec non et latus .bc.;
+et multiplicabit dimidium catheti per totam basem .bc., uel econuerso, et habebit aream trigoni .abc. Nam si trigonum suprascriptum .abc. tam magnum fuerit, uel lensa quam habuerit,
+fiat minor catheto, aut area trigoni uineata, uel arborata fuerit, aut plena segetibus, ita quod cathetus ordine suprascripto habere non possit; tunc quot sunt pertice in latere .ab.,
+tot pedes sint in linea .ai.: similiter et quod pertice fuerint in latere .ac., tot pedes sint in linea .ak.; et copuletur linea .ik., et inueniat cathetum cum lensa, suprascripto modo,
+in trigono .aik.; sitque .al., et protrahet cathetum .al. in directo supra punctum .m.; linea uero .am. est cathetus trigoni .abc., ut in geometria aperte declaratur.
+
+.. rubric:: *De proportionibus et accidentijs, que fiunt in trigonis per protractionem linearum in ipsis.*
+
+**Cvm** duo sint nota latera trigoni ; et in eis recta protrahatur equidistans reliquo lateri; et sectiones unius lateris note fuerint;
+tunc sectiones alterius note erunt, et linea protracta nota erit. Sit trigonum .abg., et in ipso protracta sit linea .de. equidistans basis .bg., secansque latera .ab. et .ag.;
+et sit .ad. 4., et .bd. 9., et .ag. 15., et .bg. 14. Dico quod sectiones .ae. et .eg. note erunt.
+
+Quoniam equidistans est linea .de. linee .bg., proportionaliter secta sunt trigoni latera,
+ut Euclides in sexto libro ostendit. Est enim ut .ad. ad .db., ita .ae. ad .eg. Ergo sicut .4. est ad .9., ita .ae. est ad .eg. Similiter erunt coniuncte proportionales
+sicut .ad. ad .ab., ita .ae. est ad .ag., scilicet sicut .4. ad .13., ita .ae. ad .ag., scilicet ad .15.
+Quare multiplicatio de .4. in .15. est sicut multiplicatio de .13. in lineam .ae.: ergo diuisis .60. per .13., ueniunt 8/13 4. pro linea .ae.; quibus extractis ex .ag., scilicet de .15.,
+remanent 5/13 10. pro linea .eg. Vel aliter, quia permutatim est sicut .ab., scilicet .13., ad .db., scilicet .9., ita .ag., scilicet .15., est ad .eg.
+Quare si diuiserimus nouies .15., scilicet .135., per .13., nimirum ad eadem 5/13 10. ueniemus pro linea .eg.; uel quia est sicut .4. ad .9., ita .ae. est ad .eg.:
+diuidenda est linea .ag. in .4. et .9., scilicet in .13. partes, et erunt pro linea .ae. 4/13. ex tota .ag.; et pro linea .eg. erunt 9/13. similiter ex .ag.:
+quare acceptis 4/13. et 9/13. de .15., habebimus supradicta 8/13 4. et 5/13 10. Sed sit .ad. 4., et .db. 9., et .ae. 8/13 4.; et .eg. sit ignota.
+Quoniam est sicut .4. ad .9., ita 8/13 4. sunt ad .eg.: multiplicabis itaque .9. per 8/13 4.; et diuides per .4., exibunt 5/13 10. pro linea .eg.:
+et si ignorauerimus lineam .ae. tantum, multiplicandum erit .4. per 5/13 10., et diuidendum per .9.; quia sicut .bd. ad .da., ita .ge. ad .ea. Similiter demonstrabimus, lineam .de. esse notam;
+cum ipsa sit equidistans linee .bg., erit simile trigonum .ade. ei quod est .abg. Quare circa equales angulos latera sunt proportionalia: est ergo sicut .ad. ad .de., ita .ab. ad .bg.
+Quare si multiplicatio ex .ad. in .bg., scilicet de .4. in .14., diuisa fuerit per .ab., egredientur 4/13 4. pro linea .de., que oportebat ostendere.

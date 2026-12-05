@@ -1,0 +1,38 @@
+:folio: 0088
+:page: 81
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0088.g1.svg
+   :alt: Geometric diagram on folio 0088 (figure 1)
+
+ex multiplicatione .de. in .eb., hoc est de 16. in .18.: area quidem trigonj .dec. colligitur ex multiplicatione catheti .de. in dimidium .ec., scilicet .16. in 6. faciunt .96.;
+quibus additis cum 288., scilicet cum embado quadrilateri .abed., reddunt 384. pro embado quadrilateri .abcd., ut predixi.
+
+ET si dyametrum .ac. habere uis;
+quia orthogonium est trigonum .abc., adde potentias linearum .ab. et .bc., scilicet .259 cum .900., erunt .1156.; cuius radix, scilicet 34., est longitudo dyametri .ac.
+Item ut habeas dyametrum .bd., adde potentiam catheti .de. cum potentia basis .eb., scilicet 256. cum .324, erunt .580.; quorum radix, que est surda, est longitudo dyametri .bd.
+Quare dicemus, dyametrum .bd. radicem esse de 580.; uel quadratum dyametri .bd. esse .580. Sed ut sciamus intersecationem dyametrorum, faciemus ut supra,
+uidelicet addemus capud cum base, scilicet .18. cum 30, erunt .48.: est ergo sicut .18 ad .48., ita .af. est ad totum dyametrum .ac.
+Nam .18. ad .48. est sicut 3 ad .8. Quare est sicut .3. ad .8., ita .af. est ad .ac. Quare multiplicabis .3 per 34, et diuidemus per 8.,
+hoc est 3 per 17; et diuidemus per 4., exibunt 3/4 12. pro linea .af. Reliquum quod est usque in .34., scilicet 1/4 21., est linea .fc.
+Similiter quia simile est .afd. trigono .bfc., erit sicut .af. ad .ac., hoc est sicut .3 est ad .8., ita .df. est ad .db.;
+ergo .df ex .db. est 3/8; remanet .fb. 5/8 ex .db. Sed quia surda est linea db., accipiemus proportionem earum in quadratis ipsorum.
+Est ergo quadratum de .3. ad quadratum de .8, hoc est sicut .9. est ad .64., ita ad quadratum dyametri .bd., scilicet ad 580. est quadratum linee .df.:
+quare multiplicabimus .9. per 580., et diuidemus summam per 64.; uel multiplicabimus .9. per quartum de 580., scilicet per 145., et diuidemus summam per quartum de .64., scilicet per .16.;
+quia semper debemus imitari modum euitationis. Quem in libro abbaci docuimus, scilicet accipere minimos numeros eandem proportionem habentes in multiplicationibus et diuisionibus:
+Est enim .580 ad 64., sicut quarta de 580. ad quartam de 64, exibunt 9/16 81. pro quadrato linee .df. Rursus quia linea .fb. est 5/8 ex dyametro .bd.;
+multiplicabis quadratum de 5, scilicet 25 per 145, et diuidemus summam per .16., exibunt 9/16 226 pro quadrato linee .fb.
+
+NAM si in partes .a et d. recte .ba. et .cd. protracte fuerint. donec se tetigerint in punctum .g., ut in hac alia figura ostenditur; et uolueris scire quantitatem linee .ag.;
+multiplica quidem .ed. per .da., scilicet .16 per 18, et diuide per .ce., scilicet per 12., exibunt .24. Est enim simile trigonum .dec. trigono .gad.; quare est sicut .ce. ad .ed.,
+ita .da. ad .ag.: per equale enim erit sicut .ec. est ad .cd., ita .ad. est ad .dg. Quare multiplicato .cd., scilicet .20., per .da., scilicet per 18; et diuiso per ec.,
+reddit .30 pro quantitate .dg., ut suprascripta figura ostenditur.
+
+TERTIVM uero genus ex hac tertia differentia est figura, que diuersecaput abscisa dicitur.
+cuius caput et basis sunt equidistantia et inequalia sunt. Reliqua uero latera eleuantur supra basem secundum acutum angulum; et sunt inequalia, ut quadrilaterum .abcd.,
+cuius caput .ab. est perticarum .10.; et est equidistans basi .cd., que est perticarum .24.; latus quoque .ac. est .13.; latus uero .bd. pertice .15.:
+huius enim figure embadum colligitur ex multiplicatione catheti, qui deducitur a capite in basem in dimidium capitis et basis. Nam si ipsam cathetum a puncto .a., uel a puncto .b.
+supra basem .cd. protrahere uolueris, oportet primum inuenire casus ipsorum cathetorum; quorum inueniendj modus est, ut extrahas caput a base, scilicet .10. de 24, remanent .14.: de

@@ -1,0 +1,25 @@
+:folio: 0224
+:page: 217
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+in se, ueniet census, et 2 res, et dragma una, que equantur censui, et 5. dragmis:
+abice ab utraque parte censum, et dragmam, remanebunt .2. res equales .4. dragmis; ergo res est .2. dragmarum; et quadratum eius est .4. quesitus numerus: cui si addatur .5., ueniet .9.;
+qui numerus quadratus est; et radix eius est .3. Et si ponamus cum re dragmas duas, multiplicemus ea in se, exibit census, et .4. res, et .4. dragme equales censui, et .5. dragmis:
+proiciamus ab utraque parte censum, et .4., remanebunt .4. res equales uni dragme; quare res est 1/4 dragmę; qua in se multiplicata facit 1/16 unius dragmę pro quesito numero: cui si addantur .5., uenient 1/16 5.;
+qui numerus quadratus est; et radix eius est 1/4 2. Aliter pone pro ipso quadratum numerum quadratum .ag.; et addatur ei superficies .de., que sit .5.; et iaceat linea .ge. in directo lineę .bg.;
+et erit numerus superficialis numerus .ae., et prouenit ex .ab. in .be.: et proponitur numerus .ae. esse quadratus; quare numeri .ab. et .be. similes superficiales sunt; hoc est quod proportio numeri .eb. ad numerum .ab. ae.,
+sicut quadratus numerus ad quadratum numerum. Vnde possumus infinitos duos numeros inuenire habentes inter se proportionem sicut quadratus numerus ad quadratum numerum, cum quibus poterimus ad propositum deuenire.
+Quare ponamus proportionem numeri .eb. ad numerum .ba., hoc est ad numerum .gb., esse sicut .4. Quare proportio .eg. ad .gb. erit sicut .5. ad .4.; et est proportio superficiei .de. ad quadratum .db.
+sicut .eg. recta ad rectam .gb.: ergo superficies .de. ad quadratum .db. est sicut .5. ad .4.: unde si superficies .de. est .5., et quadratum .db. est .4.; ergo quesitus quadratus numerus est .4.:
+cui si addatur .5., ueniunt .9., qui etiam quadratus est. Et nota quod proportio superficiei .de., que est .5., ad quadratum .db. oportet esse sicut aliquis quadratus numerus, cuius quinta pars sit quadrata
+ad alium quemlibet quadratum numerum. Verbi gratia: sit proportio .eb. ad .bg. sicut est .5. ad .1.; erit ergo proportio .de., que est .5., ad .db. sicut .80. ad .1.; de quibus .80. sextadecima pars.
+Vnde quadratum .db. est 1/16 de .1., cuius radix est 1/4, quod habetur pro latere .gb.; et sic tota superficies .ae. erit 1/16 5., cuius radix est 1/4 2., ut superius inuenctum est.
+Aliter quia omnes quadrati numeri ordinate proueniunt ex aggregatione ipsorum numerorum ab unitate ascendentium per ordinem; si colligamus impares numeros, qui sunt infra .5., scilicet .1. et .3., procreabuntur inde .4.; qui numerus quadratus est:
+cui si addantur .5., uenient .9., qui est quadratus numerus: et si multiplicauerimus aliquem imparem quadratum numerum, ut dicamus .9., per .5., uenient .45.; et acceperimus quadratum,
+qui prouenit ex aggregatione omnium numerorum imparium, qui sunt ab uno usque in .43., hoc est qui sunt infra .45.; qui quadratus numerus est .484., et eius radix est .22.; et super ipsum quadratum addiderimus .45.,
+nimirum in quadratum numerum .529. ueniemus: et quia ita est, si diuiserimus utrumque quadratum numerum per ipsum quadratum numerum, per quem multiplicauimus .5., nimirum duo quadrati numeri ex ipsa diuisione prouenerint, quorum unus excedit alterum in .5., ut quesitum est;
+et erit unus ipsorum quadratorum 7/9 53., et alter 7/9 58.: et si uis habere radices eorum, diuide radicem de .9., uenient 1/3 7. Similiter si multiplicauerimus .5. per aliquem
+quadratum parem in duas, uel in quatuor, uel in plures partes, ita quod unaqueque pars sit impar; et iaceant ipse partes impares in ordine imparium numerorum, poterimus ad solutionem suprascriptę questionis deuenire. Verbi gratia: multiplicemus .5.

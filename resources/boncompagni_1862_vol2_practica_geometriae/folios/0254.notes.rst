@@ -1,0 +1,6 @@
+Folio 0254 (p. 247) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0254`` (printed page ``247``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 247; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247)).

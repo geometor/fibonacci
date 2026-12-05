@@ -1,0 +1,6 @@
+Folio 0165 (p. 158) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0165`` (printed page ``158``).
+- **Classification**: ``body`` · Unit: ``dist_05, dist_06`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 158; mid-page unit break from dist_05 to dist_06.

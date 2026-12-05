@@ -1,0 +1,40 @@
+:folio: 0146
+:page: 139
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0146.g1.svg
+   :alt: Geometric diagram on folio 0146 (figure 1)
+
+.. picture:: 0146.g2.svg
+   :alt: Geometric diagram on folio 0146 (figure 2)
+
+.. picture:: 0146.g3.svg
+   :alt: Geometric diagram on folio 0146 (figure 3)
+
+.. picture:: 0146.g4.svg
+   :alt: Geometric diagram on folio 0146 (figure 4)
+
+trigonum .dcz., erunt quadrilaterum .ezcd. equale triangulo .dct., scilicet dimidio totius quadrilateri .ac. Et notandum, quod si dyameter .bd. diuidat quadrilaterum .ac. in duo equa, peruenient similiter ea que diximus in his duabus figuris.
+Sed si diuisio ceciderit super latus .ab., ut recta .di., que sit diuidens quadrilaterum .abcd. in duo equa, aliter operari oportet. Diuidam quadrilaterum .ac. ab angulo .b. cum recta .bk.;
+et tunc si .k. fuerit datus punctus super latus .ad., á quo egredi oporteat recta diuidens quadrilaterum .ac. in duo equa, recta erit ipsa linea .kb.
+Sed si .k. non fuerit datus punctus, erit tunc datus punctus inter .k. et .d., aut inter .k. et .a.: sit primum datus punctus .e. inter .d.k.; et copuletur recta .be.;
+et per punctum .k. protraham rectam .kl. equidistantem recte .eb., et copulabitur recta .el., que diuidet quadrilaterum .ac. in duo equa; et probabitur ordine supradicto.
+
+Rvrsvs sit datus punctus .e. inter .a. et .k., copulabitur similiter recta .eb.; et per punctum .k. ducatur equidistans recta .km., et copulabitur recta .em., que erit diuidens quadrilaterum .ac. in duas sectiones equales, que sunt quadrilatera .am. et .ec., ut in sexta patet figura:
+quod etiam probabitur ordine supradicto. Adsignabo quidem per modum superius demonstratum quomodo diuidantur diuersilatera quadrilatera á puncto dato super unum ex lateribus ipsius.
+Esto quadrilaterum .abcd.; et datus punctus sit .e. cadens primum super dimidium lateris .ab.; et ducam á puncto .d. rectam .dz. equidistantem recte .ab.; et diuidam eam in duo equa super punctum .i.;
+et copulabo rectas .ei. et .ci. et .ec.; et ducam rectam .it. equidistantem recte .ec.; et copulabo rectam .et.; et erit quadrilaterum .ac. in duo equa diuisum á linea .et.
+Quod sic probatur. Quadrilaterum itaque .az. est duorum laterum equidistantium; et linea .ei. secat equidistantia latera eius, que sunt .ab. et .dz. in duo equa; quare quadrilaterum .ez. est dimidium quadrilateri .az.
+Similiter quia bases .zi. et .id. sibi inuicem equales sunt, erunt trigona .czi. et .cid. sibi inuicem equalia; quare trigonum .ciz. dimidium est trigoni .cdz.: fuit etiam quadrilaterum .ez. dimidium quadrilateri .az.; ergo quadrilaterum .ebci. dimidium quadrilateri est .ac.
+Sunt enim et trigona .eci. et .ect. sibi inuicem equalia; quibus si addatur in comune triangulum .ebc., erit quadrilaterum .ebct. equale quadrilatero .ebci.
+Sed quadrilaterum .ebci. dimidium est quadrilateri .ec.; quare et quadrilaterum .bt. dimidium est quadrilateri .ec.; quare quadrilaterum .bt. dimidium est quadrilateri .ac., ut oportet. Quibus ita explicatis poterimus diuidere in duo equa omne quadrilaterum ab omni puncto dato super aliquod ex lateribus ipsius:
+et si punctus datus fuerit extra uel intus, per quod linea egredi ualeat, que diuidat quadrilaterum in duo equa, poterimus hoc cum operatione filorum subtiliter operari.
+
+.. rubric:: *Demonstratio qualiter abscidatur á quadrilatero diuersilatero quantacumque pars data ab angulo dato.*
+
+**ESTO** rursus quadrilaterum .abcd., de quo uolo ab angulo .d. abscidere datam partem, que sit tertia.
+Subtendam quidem angulo .d. dyametrum .ac., et secabo ipsum cum dyametro .db. super punctum .e.; recta quidem .ce. aut tertia pars est dyametri .ac., aut non. Sit primum .ec. tertia pars ex .ac.;
+abscidet utique dyameter .bd. tertiam partem ex quadrilatero .ac., que est trigonum .bcd. Quod sic probabitur. Quia trigona .dce. et .dca. sunt sub una altitudine, erunt adinuicem sicut bases .ce. ad

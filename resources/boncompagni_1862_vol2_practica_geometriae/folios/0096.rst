@@ -1,0 +1,32 @@
+:folio: 0096
+:page: 89
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+sit tertia pars recti; quare angulus .aec. erit 2/3 unius anguli recti, cum angulus .eac. sit rectus. Sunt enim omnis trigonj tres anguli duobus rectis equales:
+et iaceat .az. equalis recte .ae.; et copuletur recta .cz., et erit trigonum .caz. equale trigono .cae.; et angulus .cza. equalis est angulo .cea.:
+est enim unus quisque eorum 2/3 angulj recti. Similiter cum angulus .ecz. duplus sit angulo .eca., erit similiter angulus .ecz. 2/3 angulj recti:
+equiangulum ergo est et equilaterum trigonum .cez.; quare recta .ez. erit latus exagonj equilaterj et equiangulj continentis circulum .abgd. Quibus ita per ordinem
+peractis, ponam .ce. esse 30; quare .ae. erit 15: et quia orthogonion est trigonum .cae., si ex quadrato lateris .ce. tollatur quadratum lateris .ae.,
+scilicet .225 de 900, remanebunt 675 pro quadrato lateris .ca.; ergo latus .ca. est radix de 675: quam si subtiliter ceperemus, inueniemus, ipsam esse secundum propinquitatem
+perticarum .26. minus unceis 1/13 2. Constat enim pertica ex unceis .108.: deinde diuidatur angulus .eca. in duo dimidia á linea .cf.,
+que diuidet arcum .ab. super punctum .y. Et cum habeatur ex demonstrationibus Euclidis, equales angulos á centro super equales periferias consistere;
+equalis est ergo periferia .ay. periferie .by.: fuit itaque .ae. semilatus exagonicj. Quare et .af. erit semilatus dodecagonj continentis circulum .abgd.
+Et quia angulus .eca. in duo equa diuisus est á linea .cf., proportionaliter erit sicut .ec. ad .ca. ita .ef. ad .fa., ut Euclides in sexto declarauit libro:
+quare erit sicut coniunctum ex .ec. et .ca. ad .ea., hoc est sicut 56 minus unceis 1/13 2 est ad .ea., ita coniunctum ex .ef. fa., quod est .15.,
+ad lineam .fa.: permutatim ergo erit sicut coniunctum ex .ec. et .ca. ad .ea., hoc sicut 56 minus unceis 1/13 2 sunt ad 15., ita .ca. erit ad .af.
+Quare ponam .ea. esse 56 minus 1/13 2, et .af. erit 15. Quare si coniunxerimus quadrata linearum .ca. et .af., habebimus pro quadrato linee .cf. 3359
+minus unceis 2/3 16; quorum radix, que est 58, minus unceis 4/5 4, est latus .cf. Deinde diuidam angulum .fc. in duo equa á linea .ch.;
+et erit .ah. semjlatus figure equilaterę habentis latera .24., et descripta circa circulum .abgd.: et quia angulus .fca. diuisus est in duo equa á linea .ch.,
+erit proportio coniuncti ex .fc. et .ca. ad .ca. sicut .fa. ad .ah.: permutatim ergo erit sicut coniunctum ex .fc. et .ca. ad .fa.,
+hoc est sicut 114 minus unceis 7/8 6 ad .15., ita .ca. ad .ah.: quare ponam .ca. esse .144 minus unceis 7/8 6, et .ah. erit 15;
+quare si ex coniunctione quadratorum ipsorum radicem acceperimus, habebimus 115 minus unceis 16/23 8. pro linea .ch. Rursus diuidam angulum .hca. in duo equa
+cum linea .ci.; et erit .ai. semilatus equilatere figure habentis latera .48, et descriptę circa circulum .abgd., cuius .ai. proportio ad .ac. erit sicut .15.
+ad coniunctum ex .ac. et .ch., hoc est ad 229, minus unceis 11/72 15, secundum maximam propinquitatem. Non enim possumus uere procedere quando oportet
+inuenire radices numerorum surdorum, eorum uidelicet qui radicem non habent in numeris. Ponam ergo .ca. esse 229 minus unceis 11/72 15;
+et .ai. ponam esse .15.; et diuidam iterum angulum .ica. in duo equa á linea .ck., et erit .ak. semilatus figure descriptę circa circulum
+.abgd., habentis latera .96. continentia ipsum circulum. Addam iterum quadrata linearum .ca. et .ai.; et habebo quadratum lateris .ci., cuius radix est 229,
+et uncie 1/32 7 aliquantulum minus; sed proportio .ca. ad .ak. est sicut proportio coniuncti ex .ic. et .ca. ad .ai.;
+ergo proportio .ca. ad .ak. est quasi 4/5 458 ad 15. Sed proportio .ca. ad .ak. est sicut proportio dyametrj .ga. ad duplum

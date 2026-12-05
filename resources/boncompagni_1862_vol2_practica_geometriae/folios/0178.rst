@@ -1,0 +1,37 @@
+:folio: 0178
+:page: 171
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0178.g1.svg
+   :alt: Geometric diagram on folio 0178 (figure 1)
+
+.. picture:: 0178.g2.svg
+   :alt: Geometric diagram on folio 0178 (figure 2)
+
+.. picture:: 0178.g3.svg
+   :alt: Geometric diagram on folio 0178 (figure 3)
+
+cathetus .ae. erit .8.: deinde inueniam casum trigoni .dae. super basem .ae. sic: ex quadrato quidem, quod fit ex .de., auferam quadratum ex .da., scilicet 144 de 160., remanebunt .16.;
+quibus diuisis per .ae., uenient .2.; quibus additis cum .ae., erunt .10.; cuius dimidium, scilicet .5., est maior casus a latere maiori .de.: quare ponam .h. super punctum casus, ut sit .eh. 5,
+remanebunt pro .ah. .3.: ergo si quadratum linee .ah. auferatur ex quadrato linee .da.; uel ex quadrato linee .de. auferatur quadratum linee .eh., erit illud quod remanebit, scilicet 135., quadratum catheti .dh.
+Et notandum, quod si angulus .dah. esset rectus, tunc .da. esset cathetus descendens a puncto .d.; et si angulus .dah. esset maior recto, tunc cathetus descendens a puncto .d. caderet extra triangulum
+super lineam .af.: simili quoque modo si angulus .deh. esset rectus, tunc .de. esset altitudo pyramidis; et obtusus esset angulus .deh., tunc cathetus descendens a puncto .d. caderet inter puncta .e.c.
+extra triangulum: et si unusquisque angulorum .dah. et .deh. acutus esset, caderet utique tunc perpendicularis inter puncta .a.e. super lineam .ae. Esto rursus pyramis, cuius summitas sit .a.;
+basis quoque eius sit trigonum .bcd. diuersilaterum, cuius latus .bc. sit 13.; latus quoque .cd. 14.; latus uero .db. 15., cuius cathetus esto recta .be.; ex reliquis uero lateribus descendentibus
+a puncto .a. ad puncta .b.c.d. sint latera .ac. et .ad. equalia, quorum unumquodque sit pedum .10.; reliquum uero latus .ab. sit .15.: uolo ergo cathetum cadentem a puncto .a.
+super planum, in quo est trigonum .bcd., inuenire. Protraham primum in trigono .acd. cathetum .af.; et per punctum .f. in superficie trigoni .bcd. protraham lineam .fg. facientem rectos angulos
+.gfd. et .gfe.; et copulabo rectam .ag.; et in trigono .afg. super lineam .fg. cathetum producam, que erit cathetus cadens a puncto .a. super planum trigoni .bcd.;
+que cathetus sic per numerum inuenitur: quia rectus est angulus .gfd., erit linea .fg. equidistans catheti .be.; quare est sicut .df. ad .de., ita .dg. ad .db.: est enim .de. 9,
+et .df. est .7., scilicet dimidium ex .cd., cum equiclurium sit trigonum .acd.; ergo est sicut 7 ad 9., ita .dg. ignota ad .db. notam, que est .15.: quare si multiplicauerimus .7. per .15.,
+et diuiserimus per .9., uenient 2/3 11. pro linea .dg. Similiter si multiplicauerimus .df. per .be., scilicet 7 per 12, et diuiserimus per .de., uenient 1/3 9 pro linea .fg.:
+deinde in trigono .abd. super latus .bd. cathetum protraham .ah., et erit casus longior .bh. 2/3 11.; breuior uero .dh. erit 1/3 3.: quare quadratum catheti .ah. erit 8/9 88;
+cum quo si addatur quadratum linee .hg., quod est 4/9 69., erunt 1/3 158.. pro quadrato linee .ag. Rursus si de quadrato linee .ad. auferatur quadratum ex .df.,
+scilicet 49 de .100., remanebunt .51. pro quadrato linee .af.; ergo linea .af. est radix de .51.; et linea .ag. est radix de 1/3 158.; linea quoque .fg. est 1/3 9.:
+et postquam habemus latera trigoni .afg. nota, possumus notitiam catheti descendentis ab .a. super lineam .fg. habere per doctrinam, quam docuimus in dimenetione embadorum triangulorum.
+
+**RVRSVS** adiaceat pyramis .a.b.g.d., cuius basis est trigonum .abg. diuersilaterum; latera uero descendentia a puncto .d. in puncta .a.b.c. sint similiter diuersa, et inequalia; quare aliquando erit unum ex eis
+orthogonaliter erectum super trigonum .abg., et quandoque erunt omnia latera declinantia. Verbi gratia: sit latus .ab. 10., et .ag. 9., et .bg. 5., et .da. 15.; latus quoque .db. 13., et .gd.
+sit .12.; in hoc pyramide recta

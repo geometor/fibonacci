@@ -1,0 +1,38 @@
+:folio: 0089
+:page: 82
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0089.g1.svg
+   :alt: Geometric diagram on folio 0089 (figure 1)
+
+.. picture:: 0089.g2.svg
+   :alt: Geometric diagram on folio 0089 (figure 2)
+
+inde extrahe potentiam lateris .ac., scilicet .169., ex potentia lateris .bd., scilicet de 225, remanent .56.; que diuide per .14. suprascripta, exibunt .4.; que adde cum .14., erunt 18.;
+cuius dimidium, scilicet .9., est casus longior .de. a parte lateris .bd.: a quibus .9. usque in 14. desunt .5., que sunt casus breuior .fc. a latere .ac., ut in trigonis acutiangulis diximus.
+Extracta quidem potentia minoris casus, scilicet ex .cf., que est .25., ex potentia lateris .ac., scilicet .169., remanent .144.; cuius radix, scilicet .12., est cathetus .af.
+Similiter extracta potentia .ed. ex potentia .bd., remanebit potentia .be. 144.; quare .be. est .12., sicut .af.: addictio quidem capitis et basis, scilicet .10. et .24., faciunt .34.;
+quorum dimidio, scilicet .17., multiplicato per cathetum .af., uel .be., scilicet per 12., reddunt .204. pro embado quadrilateri .abcd.
+
+QVADRATVM quoque dyametri .cb. colliges
+si quadratum linee .ce. cum quadrato catheti .eb. coadunaueris, et est .369., quorum radix est dyameter .cb. Nam si ubi intersecat cathetum .af. scire desideras, hoc dupliciter facere potueris:
+primum quidem quia equidistans est linee .ab linee .cf., est sicut .ab. ad se et ad .cf., ita .ag. est ad .af.; ergo .ag. est 2/3 ex .af., scilicet .8., remanet .gf. 4.
+Sunt enim similia trigona .agb. et .cgf. Similiter et .bg. est 2/3 ex .bc. Similiter quadratum eius est 4/9 ex quadrato ipsius dyametrj.
+Quare multiplica .4. per 369, et diuide per 9.; uel nonam de 369 multiplica per .4., erunt .164 pro quadrato linee .bg. :
+et quia .bg. est 2/3 ex .bc., remanet .gc. 1/3 ex .bc.; quare quadratus eius est 1/9 de 369, scilicet .41. Aliter quia similia sunt trigona .ceb. et .cfg.,
+est sicut .cf. ad .ce., ita .fg. ad .eb., scilicet tertia pars. ergo .fg. est .4. ut predixi. Similiter propter eandem et cg est 1/3 ex cb., et cetera.
+
+POSSVMVS enim, secundum ea que dicta sunt in hac parte, etiam et in trigonis reperire dyametrum .da.; et scire ubi intersecat cathetum .be., nec non ubi se secat cum dyametro .bc.,
+etiam si ab angulis .cd., uel ab aliquo puncto dato super rectam .cd., uel intus, uel extra figuram protraheretur linea super datas partes laterum .db. uel .ca.;
+et emitteretur extra figuram pariter cum linea .ab., donec insimul coniungerentur, possumus scire punctum coniunctionis ipsarum, nec non et quantitatem linearum protractarum.
+Nam si latera .ca. et .db. extra educere uolueris, donec ad punctum .h. concurrant caput, scilicet 10 ex base, scilicet de .24 extrahe reliquum, scilicet per 14.
+diuide multiplicationem capitis .ab. in latus .ac., scilicet de .10. in .13, exibunt 2/7 9 pro linea .ah. Similiter si diuiseris multiplicationem .ab. in .bd., scilicet de .10. in .15. per 14.,
+uenient 5/7 10. pro longitudine linee .bh. QVARTVM uero genus est figura, que caput abscisa declinans dicitur, cuius caput et basis sunt inequalia et equidistantia.
+Ex reliquis duobus lateribus unum supra basem eleuatur secundum acutum angulum. Reliquum super eandem basem facit angulum amplum, ut in quadrilatero .abcd. subscripto,
+cuius caput .ad. est pertice .12.; basis uero .bc. pertice .16.; latus quoque .ab. pertice .15.; latus quoque .dc. pertice .13.:
+hec etiam figura colligitur ex multiplicatione catheti in dimidium capitis et basis ipsius. Nam a puncto .a. supra basem .bc. cathetus cadit infra quadrilaterum .abcd.;
+a puncto uero .d. cathetus cadet extra. Quare ut inueniamus quantitatem catheti interioris uel exterioris, oportet ut inueniatur primum casus ipsius. Cuius inueniendi modus est, ut extrahatur caput a base,
+scilicet .12. de .16., remanent .4.; quorum potentia, scilicet 16, addatur cum potentia lateris .cd., scilicet cum .169., erunt 185.; que extrahantur ex potentia .ab., scilicet de .225., remanent

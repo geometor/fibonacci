@@ -1,0 +1,37 @@
+:folio: 0210
+:page: 203
+:unit: dist_07
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0210.g1.svg
+   :alt: Height measurement with rod de=8 at cd=12 and cb=60 giving ab=40
+
+.. picture:: 0210.g2.svg
+   :alt: Height measurement with rod de=12 at cd=9 and db=45 giving ab=60
+
+.. picture:: 0210.g3.svg
+   :alt: Tree height measurement by sighting across staff cd
+
+.. picture:: 0210.g4.svg
+   :alt: Tree height measurement by two arrows ac and bc
+
+.abc. et .edc. sibi inuicem sunt similia, quia sunt equiangula; est enim uterque angulorum .abc. et .edc. rectus: et angulus qui ad .c. utrique triangulo est communis; reliquus qui ad .a.
+reliquo qui sub .ced. est equalis: equiangula ergo sunt trigona .abc. et .dec.; quare et similia. Similia enim trigona circa equales angulos habent latera proportionalia; est enim sicut .cd. ad .de., ita .cb. ad .ba.
+Vnde si .cd. et .de., scilicet spatium quod est inter oculum et astam; et ipsa asta .de. fuerint nota, erit nota linea .cb.; erit utique nota et altitudo .ab.: quia si equalis est .cd.
+ex .de., equalis erit .cb. ex .ba.; et si maior, maior: et si minor, minor: Que ostendantur cum numeris. Esto asta .ed. quinque palmorum; et spatium .cd. sit equale ei; et sit spatium .cb. 30. ulnarum;
+erit propter hoc et altitudo .ab. similiter .30. ulnarum, cum .cd. sit equalis .de., ut in prima figura patet. Item esto .cd. maior asta .ed., erit propter hoc et planum .cb. maius altitudine .ab.,
+ut in hac secunda figura patet, in qua ponimus spatium .cd. 12. palmorum: et astam .ed. octo palmorum; et planum .cb. 60. ulnarum. Quare erit ut .cd. ad .de., hoc est sicut .12. ad .8.;
+uel in minoribus numeris sicut .3. ad .2., ita .cb. ad .ba.: unde si multiplicauerimus .60. per .2., et diuiserimus per .3., uenient ulne .40. pro altitudine .ab. Rursus esto .cd. minor quam .de.
+Quare spatium .cb. erit minus altitudine .ab., ut in hac tertia patet figura; in qua ponimus .cd. 9., scilicet spatium quod est inter oculum et astam: et astam .ed. 12., et planum .cb. 45.
+Quare quantum addit .ed. super .dc., tantum addet altitudo .ab. super planum .bc.: est enim .ed. ad .dc. proportio sexquitertia. Quare altitudo .ab. addit super planum .cb. tertiam eius, que est .15.; et sic altitudo .ab. est .60.: uel si .45., scilicet .cb., multiplicentur per .12., hoc est per .ed.; et summa diuidatur per .cd., scilicet per .9., uenient .60. pro altitudine .ab.: uel si 1/3 ex .cb. multiplicetur per 1/3 ex .ed., et diuidatur per 1/3 ex .cd., uenient similiter .60. pro .ab.:
+
+uel si 1/3 ex .cb. multiplicetur per 1/3 ex .ed., uenient .60. pro altitudine .ab. Ex hoc quidem quidam uolens metiri in nemoribus arbores aptas nauibus, talem modum acceperunt: habent arundinem
+equalem sue stature, quam habent ab extremitate tali usque ad oculum; et ponunt se in terra contra arborem, quam metiri uolunt, extense tenendo arundinem orthogonaliter erectam secus extremitatem utriusque tali, ut quanta
+sit altitudo arundinis, tanta sit longitudo stature a talo usque ad oculum ipsius; et mutant se aliquando uersus arborem appropinquando, aliquando elongando ab ea; et hoc faciunt donec transeat uisus eorum per
+summitatem arundinis ad summitatem arboris: et tunc quanta est longitudo, que est inter oculum et pedem arboris, tantam dicunt esse altitudinem arboris. Verbi gratia: sit altitudo arboris .ab., arundinis .cd., et statura hominis .de.;
+et sit .e. oculus eius, cuius uisus linea .ae. transiens per punctum .c.; et tunc erit .eb. sicut .ed. ad .dc., ut superius ostensum est. Geometre uero, uolendo aliquam subtilitatem geometricam ostendere, stant non
+multum longe ab arbore, et cum arcu duas sagittas sagittant ad arborem, unam ad radicem eius: et aliam ad punctum sumitatis eius; sed unicuique sagitte ligant unum filum, et tendunt ipsa fila
+perducentes ea ad unum punctum in plano, facientes ex ipsis filis et ex arbore trigonum orthogonium, cuius cathetus est ipsa arbor; et eius basis est filum sagitte ad pedem arboris protracte, et
+eius ypothenusa est filum alterius sagitte, quod subtendit angulum rectum. Verbi gratia: sit arbor linea .ab.; et filum inferioris sa-

@@ -1,0 +1,64 @@
+{
+  "folio": "0162",
+  "page": "155",
+  "source_image": "0162.png",
+  "width": 926,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        690,
+        195,
+        160,
+        255
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0162.g1.png",
+      "image": "0162.g1.png",
+      "svg_file": "0162.g1.svg",
+      "svg": "0162.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 3.5,
+      "caption": "Plato moving-square construction for two mean proportionals (first variant)"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        675,
+        505,
+        175,
+        225
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0162.g2.png",
+      "image": "0162.g2.png",
+      "svg_file": "0162.g2.svg",
+      "svg": "0162.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 3.66,
+      "caption": "Plato moving-square construction for two mean proportionals (second variant)"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+:folio: 0232
+:page: [225]
+:unit: opuscoli-title
+:kind: frontmatter
+:language: it
+:status: ok
+
+OPUSCOLI DI LEONARDO PISANO
+===========================
+
+| **OPUSCOLI**
+| DI
+| **LEONARDO PISANO**
+| SECONDO LA LEZIONE
+| DI UN CODICE DELLA BIBLIOTECA AMBROSIANA DI MILANO
+| contrassegnato *E. 75, Parte Superiore.*

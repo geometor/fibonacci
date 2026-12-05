@@ -1,0 +1,33 @@
+:folio: 0105
+:page: 98
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0105.g1.svg
+   :alt: Geometric diagram on folio 0105 (figure 1)
+
+.ge. ad rectam .ea. Sed proportio anguli .gde. ad angulum .ade. est sicut proportio
+arcus .gb. ad arcum .ba.; et proportio .ge. ad .ea. est sicut proportio corde .gb. ad cordam .ba. Ergo proportio arcus .gb. ad arcum .ba. est maior proportione corde .gb. ad
+cordam .ba.: permutatim ergo erit proportio arcus .gb. ad cordam .gb. maior proportione arcus .ba. ad cordam .ba.; quod oportebat ostendere. His itaque intellectis, si per cordam
+datam alicuius circulj; cuius dyameter sit nota, arcum ipsius corde inuenire desideras; ipsam cordam per dyametrum tabularum, scilicet per 42, multiplica, et quod prouenerit,
+diuide per dyametrum circulj dati, et quod prouenerit, erit corda tabularum similis date corde: accipe arcum eius in tabulis, et multiplica eum per dyametrum dati circulj, et
+quod prouenerit, diuide per dyametrum tabularum, et habebis arcum quesite corde. Ad cuius rei euidentiam esto circulus .abg., cuius dyameter .bg. sit perticarum .10.; et in
+ipso data sit corda .ab. 5 perticarum; et uis habere notitiam ex arcu .abe.; multiplica .ab. cordam per 42, et diuides per dyametrum .bg., prouenient .21. pro corda tabularum
+similis corde .ab.: quam quere in tabulis, et accipe arcum, qui est indirecto ipsius; et qui est minor semicirculo, cum queras notitiam ex arcu .aeb., qui est etiam
+minor semicirculo; et est minor arcus corde ipsius perticarum .22.; quas si multiplicaueris per 10, scilicet per dyametrum .bg.; et summam diuiseris per 42, prouenient 5/21 5 pro arcu .aeb.:
+et si uolueris habere notitiam maioris arcus .b.d.g.a., inuenias maiorem arcum in tabulis, qui est in directo corde inuente; et inuenies, ipsum esse .110 perticarum:
+multiplicabis eas similiter per 10, et diuides per 42, et uenient pertice 4/21 26 pro arcu .b.d.g.a. Item sit corda .ab. perticarum .8., et pedum .3., et unciarum 2/7 16.;
+et dyameter .bg. sit .10., ut diximus: multiplica ergo perticas .8, et pedes .3, et uncias 2/7 16 per 42; et summam diuides per 10., uenient 36, et pedes .2., que sunt corda tabularum
+similes corde date .ba.; quare arcum eius minorem, si minorem uis scire, uel maiorem; si de maiori, scilicet ex arcu .bdga. notitiam uis habere; et est minor arcus
+ipsius corde. 42; que multiplica per 10, scilicet per dyametrum .bg.; et quod prouenerit, diuide per dyametrum tabularum, qui est 42., et prouenient 10 pro arcu .aeb.:
+et si maiorem arcum corde perticarum 36, et pedum 2., que est .90, multiplica per .10.; et summam diuiserimus per 42, uenient 3/7 21 pro arcu maioris semicirculj .bdg.
+RVRSVS adiaceat circulus alter .abgd., cuius dyameter .ag. sit .12; et uis corda .ad. sit perticarum .6, et unius pedis; et queritur notitia ex arcu .afd., qui est minor semicirculo;
+multiplica itaque 6, et pedem unum per 42, erunt pertice 259; quas diuide per 12, scilicet per .ag., uenient pertice .21, et pedes .3, et uncie .9. pro corda tabularum
+similis corde .ad.; que corda non inuenitur in tabulis, sed cadit inter cordam arcus perticarum 22, et cordam arcus perticarum .23., scilicet inter 21 et 21, et pedes .5.,
+et uncias 2, et puncta .16. Vnde ut habeamus arcum inuente corde, uolumus per figuram geometricam demonstrare. Adiaceat semicirculus .ezitk., cuius dyameter .ek.
+sit perticarum .42, scilicet dyameter tabularum; et ex ipso accipiatur arcus .ez. et .et., quorum .ez. sit .22, et .et. sit .23; et protrahantur corde .ez. et .et., erit corda .ez. perticarum
+.21.; et corda .et. perticarum 21, et pedum .5., et unciarum .2., et punctorum .16., ut superius in tabulis continetur;
+inter quas cordas cadit corda inuenta, cuius arcum querimus in tabulis. Vnde scimus, ipsum arcum cadere inter arcum .ez., et arcum .et.: cadat itaque in puncto .i.; et protrahatur corda .ei.,
+que erit perticarum .21, et pedum 3, et

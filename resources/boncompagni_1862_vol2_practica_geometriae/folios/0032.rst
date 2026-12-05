@@ -1,0 +1,39 @@
+:folio: 0032
+:page: 25
+:unit: dist_02
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0032.g1.svg
+   :alt: Circle gebz with diameter bg, center d, and perpendicular chord ez
+
+.. picture:: 0032.g2.svg
+   :alt: Proportional segments a=20, e=600, b=30 and g, z, d
+
+habere desideras, 
+eique lineam unius unitatis super addas, et in medio illius linee centrum figas, in spatio dimidie linee circulum ducas; et a puncto, quod est inter unitatem et lineam, ad rectos angulos lineam usque ad circulum protrahe; et illa linea erit uera radix quesiti numeri. 
+Exempli causa: uolumus radicem .67. inuenire. Adiaceat quedam recta .ab., que sit .67.; cui addatur in directo unitas .ag., erit tota .gb. 68: diuidaturque .gb. in duo equalia super punctum .d.; 
+et spatio .dg. uel .db. circulus circinetur .gebz. Et protrahatur ad rectos angulos linea .ae.; dico quod linea .ae. uera radix est linee .ab., scilicet de 67.
+
+Protrahatur quidem recta .ea. in directo ad punctum .z.; et quoniam recta .ba. stat super rectam .ez., facit duos angulos, aut rectos, aut duobus rectis equales. Rectus quidem qui sub .bae., rectus quoque, qui sub .baz. 
+Et quoniam recta .ag. per centrum ducta secat quamdam rectam .ez. ad rectos angulos, ipsam rectam per equalia secare necesse est. Equalis ergo recte .ea. recta .az. 
+Rursus quoniam in circulo .gebz. due recte, que sunt .bg. et .ez., se inuicem secant supra punctum .a., erit multiplicatio .ba. in .ag., sicut multiplicatio .ea. in .az. Sed multiplicatio .ae. in .az. est sicut multiplicatio .ea. in se ipsam. 
+Quare multiplicatio .ba. in .ag. est sicut multiplicatio .ae. in se. Multiplicatio quidem .ba. in .ag., scilicet de .67. in .1., facit 67. Et multiplicatio uero ex .ae. in se facit similiter .67.; et hoc uolumus.
+
+.. _dist-02-mult-la:
+
+De multiplicatione radicum
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+**Nvnc** autem ostendamus, qualiter radices numerorum per radices multiplicentur. Et qualiter insimul addantur. Et quomodo minores de maioribus extrahantur. Etiam et quo ordine inter se diuidantur. 
+Cvm autem uolueris multiplicare radicem de 16 per radicem de .25, cum 16 et 25 sint quadrati numeri. Accipe radices eorum, que sunt 4 et 5; et multiplica eas insimul, egredientur .20. pro quesita multiplicatione. 
+Si uero radicem de 16 per radicem de 30. multiplicare uis; cum radix de 30 sit surda, multiplicabis .16 per 30, erunt .480.; quibus inuenies radicem quam propius poteris, et habebis summam dicte multiplicationis. 
+Rursus si uolueris multiplicare radicem de 20 per radicem de 30., multiplica 20 per 30, erunt .600.; quibus inuenies radicem, et habebis propositum. 
+Verbi gratia: sit .a. 20., et .b. .30., et g sit radix de .20., et d. sit radix de .30.; multiplicato quidem .a. in .b. faciat .e., scilicet .600.; 
+et multiplicato .g. in .d. faciat .z. Dico quoniam .z. radix est sexcentorum, scilicet ex .e. Sed primo dicendum est, quod sicut aliquis numerus est ad aliquem numerum, ita est quoduis multiplex unius ad idem multiplex alterius; 
+et que uis pars unius ad eandem partem alterius: quod probabimus in .12 et 24.: in qua enim proportione sunt 12 ad 24., in eadem est duplum de 12 ad duplum de 24., et triplum ad triplum, et deinceps quadruplum, et que secuntur multiplicia. 
+Similiter in qua proportione est 12 ad 24, in eadem proportione est dimidium de 12. ad dimidium de 24., et tertium ad tertium, et deinceps: his itaque demonstratis, reuertamur ad proposita. 
+Quoniam numerus .g. radix est numeri .a., scilicet de 20.; ergo .g., se ipsum multiplicans, .a. facit; et .g. quidem .d. multiplicans, numerum .z. facit. Quam multiplex ergo est a ex .g., tam multiplex est .z ex d.: quare sicut .g. est ad .d., ita .a. est ad .z. 
+Rursus quoniam .d. radix est ex .b., scilicet de 30; cum .d. itaque se ipsum multiplicat, .b. facit. Sed .d. multiplicans .g, z facit. Quam multiplex ergo est .z. ex .g., tam multiplex est .b. ex .d. 
+Quare sicut .g. est ad .d., ita .z.

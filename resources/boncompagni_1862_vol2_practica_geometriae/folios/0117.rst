@@ -1,0 +1,41 @@
+:folio: 0117
+:page: 110
+:unit: dist_03, dist_04
+:kind: body
+:language: la
+:status: ok
+
+super punctum .b.. et si una ipsarum fuerit maior, tunc cadet super maiorem ipsarum. Esto siquidem maior .cb. quam .bg.; et protrahatur in intellectu linea .de. donec concurrat cum linea .cb. in puncto .l.; erunt siquidem trigona .cbg. et .edl. orthogonia et similia, cum habeant angulum .lcd. comunem: quare erit sicut .bc. ad .bg., ita .cd. ad .dl.: quare multiplicabo .bg. per .cd., et diuidam per .bc., et habebo notam .dl. Item est sicut .bc. ad .cg., ita .cd. ad .cl.: quare multiplicabo .cg. per .cd., et diuidam per .bc., et habebo quantitatem lineę .cl.; quam accipiam subtiliter, et ibo; et accipiam arundinem rectam, que cadat ab .l. in .e., cuius longitudinem tollam ex inuenta .ld., et remanebit sagitta .ed. nota: quare si multiplicauero .cd. in .dg., et diuidam per .de.; et quod prouenerit addam cum .ed., habebo dyametrum circulj, cuius est arcus .cfh.: cumque per inuentum dyametrum cordam dupli arcus .gf. inueneris per ea que in tabulis diximus; et ipsius cordę dimidium acceperis, habebis sane notitiam lineę .gam.: cui si addideris longitudinem arundinis .bg., habebis notitiam totius lineę .bm., hoc est lineę .ce. Similiter si per eundem dyametrum inueneris cordam duplj arcus .fh., dimidium eius erit linea .hi., que est equalis lineę .ak.; et sic habebis notitiam totius rectę .ck., scilicet longitudinem plani existentis sub gibosa superficie. Cumque latera planorum, super que apparentes superficies montium eleuantur, inuenire sciueris, poteris eorum embada per ipsa latera subtiliter inuenire: cum ipsa plana sunt ex tribus lateribus, uel ex IIIIor, uel ex pluribus: uel rotunda: uel ex aliqua parte circulj: uel quod etiam habeat formam obliquam deuiantiam a uera rotunditate. Cumque formam ipsius plani habueris per ea que in hac tertia distinctione dicta sunt, embadum ipsius inuenire poteris: quare huic distinctioni finem imponens, ad quartam distinctionem accedamus, in qua docebimus diuidere campos cuiuscumque sint formę.
+
+.. qed::
+
+   Explicit distinctio tertia.
+
+.. unit-break:: dist_04
+
+.. _dist-04-sidepoint-la:
+.. _unit-3-sidepoint-la:
+
+De Divisione Trigonorum ab Angulo vel a Puncto Dato in Latere
+-------------------------------------------------------------
+
+*Versio Anglica*: :ref:`Dividing Triangles from a Vertex or Side Point (pp. 110–112) <dist-04-sidepoint-en>` · *Commentarius*: :ref:`Notae ad Librum Divisionum Euclidis <dist-04-s1-notes>`
+
+.. picture:: /_static/figures/division_side_point.svg
+   :alt: Divisio Trigoni ABG in Duo Equalia a Puncto D in Latere
+   :caption: Trigonus < A B G > (13, 14, 15) divisus a puncto D (BD = 5, DG = 9) per punctum medium E et equidistantem [ E Z ] ad [ A D ], efficiens lineam divisionis / D Z / (GZ = 11 2/3).
+
+.. picture:: 0117.g1.svg
+   :alt: Geometric diagram on folio 0117 (figure 1)
+
+.. rubric:: *Explicit distinctio tertia, incipit quarta de diuisione camporum inter consortes.*
+
+**QVARTAM** siquidem distinctionem in partes quatuor diuidimus: in prima quarum triangulos: in secunda quadrilateros: in tertia multilateres: in quarta circulos, et eorum portiones diuidere docebimus.
+
+.. rubric:: *Incipit pars prima de diuisione triangulorum.*
+
+**CVM** itaque triangulum aliquem in duas equas partes ab uno angulorum diuidere uis, ab ipso angulo super dimidium lateris subtendentis ipsi lineam protrahe; et habebis optatum. 
+Verbi gratia: uolumus trigonum .abg. a puncto .a. in duo equa diuidere: diuidatur siquidem latus .bg. in duo equa super punctum .d.; et copuletur recta .ad.; dico siquidem, trigonum .abg. in duo equa trigona esse diuisum: 
+sunt enim trigona .abd. et .adg. sibi inuicem equalia, cum sint super equales bases, et sub eadem altitudine, que est ductio catheti ab .a. in lineam .bg.: sunt enim trigona sibi inuicem sub eadem altitudine existentia, sicut bases in principio sexti libri habentur: 
+quare est sicut .bd. ad .dg., ita trigonum .abd. ad trigonum .adg.: est enim basis .bd. equalis basi .dg.; quare trigona .abd. et .adg. sibi inuicem sunt equalia, ut prediximus; 
+uel si protraxerimus cathetum ab .a. super lineam .bg., erunt utique cathetus ipse utriusque trigoni .abd. et .adg., equabitur multiplicationi dimidij eiusdem catheti in basem .bg.

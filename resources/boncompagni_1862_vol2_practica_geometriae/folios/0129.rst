@@ -1,0 +1,52 @@
+:folio: 0129
+:page: 122
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0129.g1.svg
+   :alt: Geometric diagram on folio 0129 (figure 1)
+
+.. picture:: 0129.g2.svg
+   :alt: Geometric diagram on folio 0129 (figure 2)
+
+.. picture:: 0129.g3.svg
+   :alt: Geometric diagram on folio 0129 (figure 3)
+
+ex lateribus trigonj. Rursus si infra trigonum .abg. duo puncta data fuerint .de.; et uolumus triangulum .abg. in tres equas partes diuidere per rectas transeuntes per puncta .de., 
+abscidemus primum a trigono .abg. triangulum .zig. per lineam .zi. transeuntem per punctum .d. continentem duas tertias trigonj .abg., remanebit quadrilaterum .zabi. pro tertia parte trianguli .abg.: 
+de inde triangulum .izg. diuidemus in duo media a linea .tk. transeunte per punctum .e.; et erit una portio earum quadrilaterum .tzik., et alia erit trigonum .tkg.: 
+eodemque modo procedas, si puncta data fuerint extra triangulum.
+
+**ET** si triangulum .abg. per equidistantes rectas basi .bg. diuidere uolumus, protraham latus .ba. secundum quantitatem tertie partis ipsius in puncto .d.; 
+et iaceat in directo ipsius recta .de. equalis recte .da., et erit tota .ae. quantitas duarum tertiarum linee .ba.: et ponam lineam .az. mediam inter .ba. et .ad.: 
+rursus inter .ba. et .ae. in proportione media ponam rectam .ai.; et per puncta .zi. protraham rectas .zt. ik. equidistantes basi .bg. 
+Dico, trigonum .abg. diuisum esse in tres partes equales, quarum una est trigonum .azt., altera quadrilaterum .zikt., tertia erit quadrilaterum .ibgk.; 
+quod sic probatur: quia est sicut .ba. ad .az., ita .az. ad .ad.; erit sicut .ba. ad .ad., ita trigonum .abg. ad .azt., cum ipsa trigona sibi inuicem sint similia: 
+est enim .ba. ex .ad. tripla; quare et trigonum .abg. triplum est trigoni .azt.. Ergo trigonum .azt. tertia pars est trigoni .abg. 
+Rursus quia est sicut .ba. ad .ia., ita .ai. ad .ae. erit sicut .ba. ad .ae., ita trigonum, quod ab .ea. ei quod ab .ai. simile; 
+et similiter descripta sunt enim trigona .aik. et .abg. sibi inuicem similia super latera .ai. et .ab. descripta; 
+quare est sicut .ea. ad .ab., hoc est sicut .2. est ad .3., ita trigonum .aik. est ad trigonum .abg.: 
+due ergo tertie trigoni .abg. est trigonum .aik.; de quo si auferatur trigonum .azt., quod est tertia pars trigoni .abg., 
+remanebit quadrilaterum .zikt. tertia pars trigonj .abg.: residuum uero simile quadrilaterum .ibgk. erit alia tertia pars: diuisum est ergo trigonum .abg. in tres partes equales; quod oportebat facere. 
+Et sic per demonstratos modos omnia genera trigonorum possunt diuidi in quatuor partes uel plures. Vnde ad diuisionem quadrilaterum ueniamus.
+
+----
+
+.. _dist-04-trapezoid-la:
+.. _unit-3-trapezoid-la:
+
+De Divisione Quadrilaterorum, Trapeziorum, Multilaterorum et Circulorum
+-----------------------------------------------------------------------
+
+*Versio Anglica*: :ref:`Divisions of Quadrilaterals, Trapezoids & Circles (pp. 122–148) <dist-04-trapezoid-en>` · *Commentarius*: :ref:`Notae ad Divisionem Trapezij <dist-04-s3-notes>`
+
+.. rubric:: *Incipit de diuisione quadrilaterorum.*
+
+**GENERA** quidem quadrilaterorum sunt tria, paralilogramina uidelicet, et caput ascisa: atque diuersilatera: paralilogramina quoque sunt, quorum latera et anguli oppositi sibi inuicem equantur: quorum speties sunt quatuor:
+in prima quarum sunt tetragona, que omnia latera equalia et angulos rectos habent; in secunda uero sunt parte altera longiora, que tantum duo latera habent sibi inuicem opposita equalia, et omnes angulos rectos habent:
+in tertia quoque sunt rumbi, qui ex quatuor lateribus equalibus constant, sed angulos habent inequales. In quarta sunt rumboides, quorum tantum duo latera sibi inuicem opposita, nec non et angulos oppositos equales habent:
+et quia unus est modus diuidendj has quatuor speties paralilogramorum; omnes figuras eorum sub eisdem notulis terminare disposui, ut que in una earum dixerimus, idem in reliquis de ea esse uideatur.
+Adiaceat quidem tetragonum: et parte altera longius: rumbus: et rumboides .abcd., quorum unumquodque in duo equa diuidi oporteat; quoniam paralilogramina sunt quadrilatera .abcd., dyametri ipsorum ipsos per equalia secant;
+quare si protraxerimus dyametrum .ac., uel .bd., ut in prima cernitur figura, erunt utique in duas equales partes ab unoquoque dyametrorum ipsorum diuisa.

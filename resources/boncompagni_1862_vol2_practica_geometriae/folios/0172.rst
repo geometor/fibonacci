@@ -1,0 +1,30 @@
+:folio: 0172
+:page: 165
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0172.g1.svg
+   :alt: Geometric diagram on folio 0172 (figure 1)
+
+aggregatum est .730.; dimidiabo siquidem ea, et uenient .365. pro quadrato dyametri .hb., cum quibus operandum est ut supra. Sed si dictum fuerit: agregaui altitudinem .dh. cum quadrato dyametri .hb.,
+et habui .377.; et fuit .dh. uno plus ex .da., et .da. uno plus ex .ab.; ponam similiter .ba. rem; quare et .ad. erit res, uno addito, et .dh. erit res, duobus additis;
+et erunt quadrata earum trium linearum, secundum quod demonstratum est superius, tres census, et sex radices, et 5, que equantur quadrato dyametri .hb.: cui si addatur altitudo .dh., que est radix,
+duobus additis, erunt tres census, et septem radices: septem additis, que equantur .377.: de quibus comuniter diminutis .7., remanebunt tres census, et septem radices, que equantur .370.; quare census, et radices
+1/3 2 equantur 123 et 1/3: deinde procedas ut supra. Sed si unde procedat embadum similium solidorum embadum prouenire ex multiplicatione basis ipsius in eius altitudinem scire uis, considera quod,
+cum ex altitudine ipsius summatur mensura unius pedis; et per terminum ipsius pedis superficies equidistans basi infra ipsum solidum adsignetur, erunt tunc tot pedes cubici inter basim, et ipsam superficiem, quot pedes
+superficiales fuerint in embado basis. Similiter si per duplum unius pedis ex altitudine superficiem aliam signauerimus equidistantem basi, erunt utique inter ipsam superficiem, et basem tot pedes cubici, quot in duplo
+basis sunt pedes superficiales. Similiter ex triplo unius pedis accepta in altum procreatur solidum, in cuius embado erunt tot pedes cubici in ipso solido, quot fuerunt in triplo basis pedes superficiales:
+ergo quoniam multiplex est altitudo cuiuscumque solidi unius pedis, tam multiplices sunt pedes embadi ipsius solidi ex embado basis. Quare quando multiplicatur embadum basis per altitudinem solidi, habetur utique embadum solidi,
+ut dictum est. Et quamuis non eleuetur aliquod solidum a lineis orthogonaliter erectis supra basem, tamen solida, que super equas bases, et sub eadem altitudine sunt, sibi inuicem equentur;
+erit utique illud idem in eo, uidelicet quod ex ducta base in eius altitudinem procreabitur embadum solidi; hoc idem intelligi potest de quoque corpore huius prime partis.
+
+**ADIACEAT** rursus solidum equidistantium superficierum .dhf., cuius basis .abcd. sit orthogonia, super quam sint erecte recte .ae. bf. cg. dh. minime orthogonaliter stantes, ita ut anguli .abf. et .dcg. sint acuti;
+quare anguli .eab. et .hdc. sunt otusi; et erunt superficies .af. et .dg. ambo rumbi, uel rumboides: relique uero due superficies .fc. et .ed. erunt aliquando rectiangule, aliquando non:
+sed qualescumque sint, si altitudinem ipsius solidi inueniremus, et eam per basis embadum multiplicauerimus, ipsius solidi embadum incontanter habebimus. Nam qualiter ipsam altitudinem habere debeamus, breuiter indicabo:
+a puncto quidem .f. super lineam .ab. cathetum protraham .fi.; linea uero .fi. aut est cathetus super superficiem .ac., aut non. Nam si cathetus est, erit altitudo ipsius corporis ipsa linea .if.:
+si uero cathetus non est linea .if., protraham per punctum .i. rectam .ko. ad rectos angulos super rectam .ab.; super quam protraham cathetum a puncto .f., et habebo altitudinem ipsius corporis;
+uel aliter, secundum uulgarem modum, eiciam a puncto .f. super planum .ac. plumbum cum filo cadere faciam; et sic inueniam cathetum eius, si a puncto .f. ceciderit super latus .ab., uel extra.
+Nam si infra corpus ceciderit super basem .ac., et corpus densatum fuerit, ita ut non possit plumbum orthogonaliter cadere a puncto .f. infra basem .ac., faciam ipsum cadere a puncto .h.,
+uel etiam a puncto .e., ut cadat extra figuram. Sed si

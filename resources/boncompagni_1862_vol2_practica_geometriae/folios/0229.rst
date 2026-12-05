@@ -1,0 +1,29 @@
+:folio: 0229
+:page: 222
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0229.g1.svg
+   :alt: Geometric diagram on folio 0229
+
+pro linea .be. 10. minus radice 1/3 rei: et quia anguli .cfe. et .feb. sunt recti, erit linea .cf. equidistans lineę .be.: sunt enim .ci. et .fe. sibi inuicem equidistantes; quare .cf. et .ie.
+sibi inuicem sunt equales, nec non et recta .ei. recte .fe. equalis est: vnde si tollatur .cf., scilicet .ie., ex tota .bg., que est .10., remanebunt pro linea .cf. 10. minus duabus radicibus 1/3 rei;
+quibus additis cum mensura lateris .be., que est .10. minus radice 1/3 rei, egredientur .20., diminutis tribus radicibus 1/3 rei, pro quantitate laterum .cf. et .be.; quorum medietatem, que est .10. minus radice 3/4 rei,
+si multiplicauerimus in lineam .fe., que est radix rei, ueniet radix .100. rerum minus radice 3/4 census, que equantur .10.: adde utrique parti radicem census 3/4, et erunt .10. dragme, et radix 3/4 census,
+que equantur radici .100. rerum: multiplicemus ergo .10., et radicem 3/4 census in se, uenient uenient (sic) 100., et 3/4 census, et radix .300. censuum, que equantur .100. rebus, scilicet multiplicationi radicis .100. rerum in se:
+reduce hec omnia ad censum, quod est ut multiplices omnia que habes per .31., et erunt census, et dragme 1/3 133., et radix censuum 1/3 533. equales rebus 1/3 133.: abice ab utraque parte radicem censuum 1/3 533.,
+remanebunt census, et dragme 1/3 133. equales rebus 1/3 133., diminuta ex eis radice censuum 1/3 533.: dimidia ergo radices, erunt 2/3 66. minus radice dragmarum 1/3 133.; quas duc in se, uenient 4/9 4444.,
+et radix 10/27 2370370.; quorum radicem habice ex medietate radicum, scilicet ex 2/3 66. minus radice 1/3 133., residuum erit res, scilicet quadratum lateris .ef.; que sic fiunt: radicem 10/27 2270370, que est circa .1539.,
+et minuta .26., et secunda .2., et tertia 35., abice 4/9 4444., remanebunt .2904., et minuta .50., et secunda .37., et tertia .25.; quorum radicem, que est .53., et minuta .53., et secunda .47.,
+et tertia .46., adde cum radice de 1/3 133., que est .11., et minuta .32., et secunda .49., et tertia .23., erunt .65., et minuta .26., et secunda .36., et tertia .50.; que tolle ex 2/3 66,
+remanebit .1., et minuta .13., et secunda .23., et tertia pro quantitate rei; quorum radix, que est circa .1., et minuta .6., et secunda .21., et tertia .20., erit linea .ef.; et hoc uolui demonstrare.
+Et si uis habere notitiam laterum .cf. et .be., dupliciter ea inuenire poteris: primum secundum propinquitatem accipe 1/3 rei, scilicet de .1., et minutis 13, et secundis 23, et tertia, uenient miuuta .22., et secunda .27.,
+et tertia .6., et quarta .40. pro quadrato lineę .eg.; quorum radicem, que est minuta 38., et secunda .18., et tertia .42., tolle ex tota .bg., remanebit .be. nota: et si duplum de minutis .38.,
+et secundis 18, et tertijs 42. tolles ex .10., quod remanebit, erit latus .cf. Et si uis habere notitiam lateris .cb., multiplica .ci. et .ib. in se, ueniet res 1/3 1. pro quadrato lineę .cb.
+Quare multiplica .1., et miuuta .13., et secunda 23, et tertia .1. per 1/3 1.; et eius quod prouenerit radicem accipe, et habebis latus .cb.: est enim medietas laterum .cf. et .de. 9., et minuta .2.,
+et secunda .31., et tertia .57.; que ducta in .ef., scilicet in .1., et minuta 6, et secunda .21., et tertia .20., uenient .10. et parum plus, uidelicet tertia .2., et quarta .43., et quinta .36.
+Aliter quia quadratum lineę .eg. est 1/3 quadrati lineę .ef.; et quadratum lineę .ef. est 2/3 66. miuus radice 1/3 133, et radice differentię, que est inter radicem 10/27 2370370. et 4/9 4444., accipe 1/3 de 2/3 66,
+et de radicibus suprascriptis, et habebis pro quadrato lineę .eg. 2/9 22. minus radice 22/27 14., et miuus radice differentię, que est inter 1/9 radicis de 10/27 2370370 et 1/9 de 4/9 4444.,
+hoc est inter radicem 13472 9263 et 67/81 493.: et cum ex his acceperis radicem, habebis .3990. pro linea .eg. circa minuta .38., et secunda .27., et tertia .42.:

@@ -1,0 +1,64 @@
+{
+  "folio": "0218",
+  "page": "211",
+  "source_image": "0218.png",
+  "width": 921,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        646,
+        595,
+        222,
+        210
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0218.g1.png",
+      "image": "0218.g1.png",
+      "svg_file": "0218.g1.svg",
+      "svg": "0218.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 5.97,
+      "caption": "Decagon abgdeihc inscribed in circle with center m"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        648,
+        855,
+        222,
+        218
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0218.g2.png",
+      "image": "0218.g2.png",
+      "svg_file": "0218.g2.svg",
+      "svg": "0218.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.5,
+      "caption": "Decagon abgdeihtc with chord ch and center m"
+    }
+  ]
+}

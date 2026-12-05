@@ -1,0 +1,37 @@
+:folio: 0039
+:page: 32
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0039.g1.svg
+   :alt: Geometric diagram on folio 0039 (figure 1)
+
+.. picture:: 0039.g2.svg
+   :alt: Geometric diagram on folio 0039 (figure 2)
+
+.. picture:: 0039.g3.svg
+   :alt: Geometric diagram on folio 0039 (figure 3)
+
+In ampligonio trigono si ab angulo acuto cathetus trahatur super latus subtendens ipsum angulum, extra trigonum cadet. Sit trigonum ampligonium .bdg., amplum habens angulum, qui sub .bdg. 
+Dico, si ab angulo .dbg. cathetus ducatur super .gd. rectam, extra trigonum .bdg. cadet. Non enim; sed si possibile est, cadat inter .dg. ad punctum .a. Et quoniam .ba. cathetus est 
+super rectam .gd.; angulus quidem, qui sub .bad., rectus est. Est enim maior recto, qui sub .bda. Quare in trigono .bda. sunt duo anguli duobus rectis maiores; quod est impossibile. 
+Non enim a puncto .b. super .gd. cathetus infra trigonum .bdg. cadit. Similiter ostendetur, nec a puncto .g. super lineam .bd. cathetum posse infra trigonum .bgd.: exterius enim cadunt; 
+quod oportebat ostendere. SI in duabus lineis angulum continentibus recta aliqua inciderit; et in medio ipsius sumatur punctus; et a puncto ad angulum protrahatur recta; 
+si ipsa recta equalis fuerit linee iacenti a dicto puncto usque ad unam linearum continentium angulum, tunc angulus ille rectus erit. Exempli causa: sint due linee .ab. et .bg. 
+continentes angulum .abg.; et in eis incidit recta (sic) .de.; in medio cuius accipiatur punctus .z., protrahatur .zb. Dico quoniam si .zb. recta equalis est recte .ze. uel .zd., 
+quod angulus .abg. est rectus. Quoniam tres linee, que sunt .zb. et .zd. et .ze. sibi inuicem equales sunt; si a puncto .z. spatio unius ipsarum circulus circinabitur, nimirum per puncta .d.b.e. ueniet; 
+infra quem circulum coaptata est quedam recta .de., infra quam est centrum circuli; ideo recta .de. est dyameter illius circuli; a quo dyametro comprehensus est arcus .d.b.e.: ergo semicirculus est .d.b.e., 
+infra quem est angulus .dbe. Angulus quidem, qui est in semicirculo, rectus est; ut Euclides in tertio suo libro ostendit. Ex hoc enim manifestum est, quod si recta .zb. maior esset 
+quam recta .zd. uel .ze.; angulus quidem .dbe. acutus esset. Si uero minor esset .zb. quam .zd. uel .ze., obtusus esset angulus .abg.
+
+*In orthogonio quidem trigono quadratus lateris* 
+*subtendentis angulum rectum equus est duobus quadratis laterum continentium angulum rectum.* Sit trigonum orthogonium .abg. rectum habens angulum, qui sub .agb. Dico quoniam quadratum linee .ab. equalem esse duobus quadratis 
+linearum .ag. et .gb.: protraham super rectam .ab. a puncto .g. cathetum .gd.; eritque trigonum .abg. diuisum in duobus trigonis orthogonijs, que sunt .gdb. et .gda.; et sunt sibi inuicem similia 
+et toti, ut Euclides in sexto libro demonstrauit. Et quoniam simile est trigonum .gdb. trigono .agb., circa comunem angulum .b. habent latera proportionalia. Est enim sicut .db. ad .bg. 
+ex trigono .dbg., ita .gb. ex trigono .bag. est ad lineam .ab. Quare multiplicatio .db. in .ba. equa est quadrato linee .bg. Rursus quoniam simile est trigonum .gda. trigono .agb., 
+trigono .agb., circa comunem angulum ipsorum .a. latera habent proportionalia. Est ergo sicut recta .da. ad .ag. ex triangulo .gda., ita recta .ga. ex triangulo .agb. est ad rectam .ab. 
+Quare .ad. in .ab. equatur quadrato linee .ag. Demonstratum quidem est et .db. in .ba. equari quadrato linee .gb. Quare multiplicatio .db. in .ba. cum multiplicatione linee .ad. in .ab. equatur duobus quadratis 
+linearum .bg. et .ga. Sed multiplicatio .db. in .ab. cum .da. in .ab. equa est quadrato linee .ab.; ergo quadratus linee .ab. equatur duobus quadratis linearum .bg. et .ga.; quod oportebat ostendere. 
+Iis itaque demonstratis, qualiter trigona mensurentur, demonstramus. Sed notandum primum, quod ex trigonis orthogonijs ampligonijs alia

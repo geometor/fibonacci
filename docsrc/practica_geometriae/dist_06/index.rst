@@ -1,7 +1,11 @@
 :title: DISTINCTIO VI — SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA
 :layout: book
+:canonical_id: Distinctio VI
+:breadcrumb_title: Distinctio VI
 :order: 6
 :folio: boncompagni_1862_vol2_practica_geometriae:0165
+:folios: pg:0165, pg:0166, pg:0167, pg:0168, pg:0169, pg:0170, pg:0171, pg:0172, pg:0173, pg:0174, pg:0175, pg:0176, pg:0177, pg:0178, pg:0179, pg:0180, pg:0181, pg:0182, pg:0183, pg:0184, pg:0185, pg:0186, pg:0187, pg:0188, pg:0189, pg:0190, pg:0191, pg:0192, pg:0193, pg:0194, pg:0195, pg:0196, pg:0197, pg:0198, pg:0199, pg:0200, pg:0201, pg:0202, pg:0203, pg:0204, pg:0205, pg:0206, pg:0207, pg:0208, pg:0209
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Mensuration of prisms, pyramids, cones, and spheres, and the inscription of the five Platonic solids inside a sphere of diameter 6.
 
 .. _dist-06-en:
@@ -24,9 +28,6 @@ Part I — Dimension of Prisms, Pyramids, Cones, and Spheres
 
 *Latin Locus*: :ref:`Distinctio VI (Pars I) — De Dimensione Corporum (pp. 158–189) <dist-06-solids-la>` · *Commentary*: :ref:`Notes on Archimedes & Stereometry <dist-06-s2-notes>`
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0165
-   :page: 158
-
 .. rubric:: *Here begins the sixth distinction, on the measurement of solids.*
 
 The kinds of bodies indeed are several, of which these are: solids, prisms, pyramids, columns, spheres, and their parts, as well as bodies which are called of many bases, and are described about spheres:
@@ -34,9 +35,6 @@ properly indeed a solid is that which has breadth, length, and height, and consi
 
 A prism also is half of a solid,
 consisting of three parallelograms and two triangles, which is obtained when a surface cuts a six-based solid along its diagonals, dividing it into two equal portions, each of which is called a prism or wedge.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0166
-   :page: 159
 
 A pyramid indeed is a figure drawn from a base, of whatever form it may be, to a single point. A column, however, is a figure raised orthogonally upon a circular base and terminated in a circle which is equal to its base;
 or it is that which a rectangular parallelogram sweeps out around one immovably fixed side brought back to the same point; which is also called a round figure. A pyramid of a column is what a right triangle sweeps out around one
@@ -59,12 +57,7 @@ and remaining following books of Euclid, having been proved, are most clearly se
 surface they lie. And every triangle is in one surface. And when two plane surfaces intersect one another, their common section is a straight line. And when upon the intersection of two straight lines
 some straight line stands perpendicularly, it will stand orthogonally to the whole surface. And when a straight line stands upon the common intersection of three lines, containing a right angle with each of them, these three lines are in one
 surface as straight lines; if they are perpendicular to the same surface, they are parallel. Between two parallel lines, however a straight line is joined, it lies in their surface. Of parallel lines, if one is perpendicular to any surface,
-the other is perpendicular to the same. Lines parallel to any single line, even though they are not all in the same surface, are also parallel to one another. Two lines containing an angle, if they are parallel to two lines
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0167
-   :page: 160
-
-containing another angle, even though not in one surface, the angles nevertheless are equal. From one point of any surface it is impossible to erect two perpendiculars to the same surface on the same side.
+the other is perpendicular to the same. Lines parallel to any single line, even though they are not all in the same surface, are also parallel to one another. Two lines containing an angle, if they are parallel to two lines containing another angle, even though not in one surface, the angles nevertheless are equal. From one point of any surface it is impossible to erect two perpendiculars to the same surface on the same side.
 If two lines containing a surface are parallel to two lines containing another surface, even though not in one surface, these surfaces are parallel. When a surface cuts two parallel surfaces, their common sections
 are parallel. If parallel surfaces cut two lines, it is necessary that they be cut proportionally. Whatever surfaces are drawn out from a perpendicular standing upon any surface will stand orthogonally upon that same surface.
 Whenever surfaces standing orthogonally upon any surface intersect one another, their common section is perpendicular to the underlying surface. If a solid angle contains three plane angles, any two of them taken together are greater than the remaining one.
@@ -80,9 +73,6 @@ equal to the two angles which the other similarly contains on either side with t
 then the straight lines joining the points upon which the perpendiculars fall with the angles themselves will also contain equal angles with the erected lines. Between two solids of parallel sides, one of which is contained by three
 proportional lines and the other by equal sides, each equal to the mean of the three proportionals, then both their angles become equal and they themselves are equal. If upon proportional lines similar solids of parallel sides are constructed with the same arrangement,
 they themselves also become proportional: and if similar solids of parallel sides are proportional, the lines also upon which they are constructed are conversely proved to be proportional.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0168
-   :page: 161
 
 If all the sides of two opposite surfaces of a cube are divided through the middle, and between the points of division two surfaces are described intersecting the cube and one another, their common section bisects the diagonal of the cube and is bisected by it.
 If two wedges, of which the parallelogram of the one is double the triangular base of the other, are of equal height, it is necessary that they be equal. Of all pyramids of the same altitude, whose bases are triangles, when each is divided into two equal pyramids similar to the wholes and into
@@ -101,9 +91,6 @@ is triple the square of the greater part. Whenever any rational line is divided 
 if an equilateral triangle is inscribed, the square of its side is triple the square of half the diameter. If to the side of a decagon inscribed in a circle the side of a hexagon is joined in a straight line, the whole line is divided in mean and extreme ratio, of which the greater part
 is the side of the hexagon. In an equilateral pentagon inscribed in a circle, the pentagonal side is equal in square to the hexagonal side and the decagonal side. In an equilateral pentagon inscribed in a circle, if the chords of two of its angles cut one another, it is necessary that each be cut
 at the same point in mean and extreme ratio, and the greater part of each is equal to the pentagonal side.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0169
-   :page: 162
 
 In every circle whose diameter is rational, the side of the equilateral pentagon is irrational, which is called the minor line. In a sphere whose diameter is rational in length, if a solid of 20 equilateral triangular bases is constructed,
 its side is irrational, which is called the minor line. In a sphere whose diameter is rational in square, if a solid of 12 pentagonal bases is constructed, its side is irrational, whose name is the apotome.
@@ -125,17 +112,8 @@ Between two circles which are from one center, to describe a many-angled surface
 the lesser sphere. And within a given sphere to construct solids of 4, and 6, and 8, and 12, and 20 bases; and also to arrange the sides of those five figures together within one sphere:
 and to fit certain of the aforementioned five solids within certain others of them: as is taught to be done in the fifteenth book.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0170
-   :page: 163
-
-.. picture:: 0170.g1.png
-   :alt: Archival folio 0170 g1
-
 .. picture:: 0170.g1.svg
    :alt: Geometric diagram on folio 0170 (figure 1)
-
-.. picture:: 0170.g2.png
-   :alt: Archival folio 0170 g2
 
 .. picture:: 0170.g2.svg
    :alt: Geometric diagram on folio 0170 (figure 2)
@@ -159,12 +137,6 @@ is 144. And if it is proposed that the diagonal of a solid of parallel sides is 
 the volume of the solid itself, as in solid .aei., whose diagonal is line .tb.; I shall posit side .ab. to be a root, and add the square of line .ab. with the square of line .ad., and there will come two censuses
 for the square of line .db.: and I shall mark point .c. on straight line .dt., and let .ct. be two; therefore .dc. will remain equal to straight line .da.; wherefore .dc.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0171
-   :page: 164
-
-.. picture:: 0171.g1.png
-   :alt: Archival folio 0171 g1
-
 .. picture:: 0171.g1.svg
    :alt: Geometric diagram on folio 0171 (figure 1)
 
@@ -186,18 +158,7 @@ of lines .ba., and .ad., and .dh., whose sum is 365. And if in a similar manner 
 with two added; wherefore from the square of line .ab., that is from .ab. by itself, there comes forth a census; and from .ad. by itself there comes forth a census, and two roots, with one added; and from .dh. there comes forth a census, and 4 roots,
 and four; and thus we shall have three censuses, and six roots, with five added, for the square of diagonal .hb., which is 365: if 5 are subtracted in common, there will remain 360, which are equal to three squares and six roots:
 wherefore a census and two roots are equal to 120; wherefore if we multiply half of the roots by itself, there will come one; which being added with 120, there will be 121; from whose root let 1 be subtracted, and there will remain 10 for .ba.;
-wherefore .ad. is 11, and .dh. is 12. Similarly if it be said: I added the squares of lines .ab., and .ad., and .dh. with the square of diagonal .hb., and the whole of that which
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0172
-   :page: 165
-
-.. picture:: 0172.g1.png
-   :alt: Archival folio 0172 g1
-
-.. picture:: 0172.g1.svg
-   :alt: Geometric diagram on folio 0172 (figure 1)
-
-was aggregated was 730; I shall indeed halve them, and there will come 365 for the square of diagonal .hb., with which one must operate as above. But if it is said: I have added altitude .dh. with the square of diagonal .hb.,
+wherefore .ad. is 11, and .dh. is 12. Similarly if it be said: I added the squares of lines .ab., and .ad., and .dh. with the square of diagonal .hb., and the whole of that which was aggregated was 730; I shall indeed halve them, and there will come 365 for the square of diagonal .hb., with which one must operate as above. But if it is said: I have added altitude .dh. with the square of diagonal .hb.,
 and I had 377; and .dh. was one more than .da., and .da. one more than .ab.; I shall likewise posit .ba. to be a thing; wherefore .ad. also will be a thing with one added, and .dh. will be a thing with two added;
 and the squares of those three lines, according to what was demonstrated above, will be three censuses, and six roots, and 5, which are equal to the square of diagonal .hb.: to which if altitude .dh. is added, which is a root
 with two added, there will be three censuses and seven roots with seven added, which are equal to 377: from which when 7 are diminished in common, there will remain three censuses and seven roots, which are equal to 370; wherefore a census and
@@ -209,6 +170,9 @@ therefore as many times as the altitude of any solid is a multiple of one foot, 
 as has been said. And although some solid be not raised by lines erected orthogonally upon the base, nevertheless solids which are upon equal bases and under the same altitude are equal to one another;
 the very same thing will be true in it, namely that from the base multiplied into its altitude the volume of the solid will be produced; this same thing can be understood of every body of this first part.
 
+.. picture:: 0172.g1.svg
+   :alt: Geometric diagram on folio 0172 (figure 1)
+
 Let there lie again a solid of parallel surfaces .dhf., whose base .abcd. is right-angled, upon which let straight lines .ae., .bf., .cg., .dh. be erected by no means standing orthogonally, so that angles .abf. and .dcg. are acute;
 wherefore angles .eab. and .hdc. are obtuse; and surfaces .af. and .dg. will both be rhombi or rhomboids: while the remaining two surfaces .fc. and .ed. will sometimes be rectangular and sometimes not:
 but of whatever sort they may be, if we find the altitude of the solid itself and multiply it by the area of the base, we shall immediately have the volume of the solid itself. For how we ought to obtain that altitude I shall briefly indicate:
@@ -216,29 +180,18 @@ from point .f. indeed upon line .ab. I shall draw perpendicular .fi.; now line .
 but if line .if. is not perpendicular, I shall draw through point .i. straight line .ko. at right angles upon straight line .ab.; upon which I shall draw a perpendicular from point .f., and I shall have the altitude of the body itself;
 or otherwise, according to the common way, I shall cast a plumb with a thread from point .f. upon plane .ac. and let it fall; and thus I shall find its perpendicular, whether from point .f. it falls upon side .ab. or outside it.
 For if it falls within the body upon base .ac., and the body is solid, so that the plumb cannot fall orthogonally from point .f. onto base .ac., I shall make it fall from point .h.,
-or even from point .e., so that it falls outside the figure. But if
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0173
-   :page: 166
-
-.. picture:: 0173.g1.png
-   :alt: Archival folio 0173 g1
-
-.. picture:: 0173.g1.svg
-   :alt: Geometric diagram on folio 0173 (figure 1)
-
-.. picture:: 0173.g2.png
-   :alt: Archival folio 0173 g2
-
-.. picture:: 0173.g2.svg
-   :alt: Geometric diagram on folio 0173 (figure 2)
-
-we wish to work according to the art, we must use the instrument of reeds: thus I shall erect a reed orthogonally from point .b. upon base .ac., let it be .bm., whose length is known; and I shall fit upon it
+or even from point .e., so that it falls outside the figure. But if we wish to work according to the art, we must use the instrument of reeds: thus I shall erect a reed orthogonally from point .b. upon base .ac., let it be .bm., whose length is known; and I shall fit upon it
 a reed .mn. making a right angle, namely at .m.; and let us posit straight line .of. to be the perpendicular of solid .dhf.; and the ratio of .bm. to .of. will be as .bn. to .bf.: therefore if the length of straight line .bf. is known,
 then the perpendicular .fo. will likewise be had as known; all of which let us also show with numbers: let side .ab. be 18; side .bc. also 12; and let each of the sides .ae., .bf., .cg., .dh. be 20;
 and we wish to find perpendicular .fo.: let reed .bm. indeed be 4, and reed .mn. 3; wherefore .bn. will be 5; and I shall join straight line .bo., and triangle .fob. will be similar to triangle .bmn.;
 wherefore as .fb. is to .bn., so will .fo. be to .mb.; .fb. is quadruple .bn.; therefore .fo. will be quadruple .mn.; wherefore .fo. will be 16; from the multiplication of .ab. by .bc. there come forth 216;
 which multiplied into .fo., namely into 16, there come 3456 for the volume of solid .dhf.
+
+.. picture:: 0173.g1.svg
+   :alt: Geometric diagram on folio 0173 (figure 1)
+
+.. picture:: 0173.g2.svg
+   :alt: Geometric diagram on folio 0173 (figure 2)
 
 And if we wish to measure some prism, which according to some is called a wedge, we multiply the base, which is triangular,
 into its altitude, according to what is done in solids of six bases: for the clarity of which let there be wedge .abgdez., whose base is triangle .abg.; and let lines .ad., .bc., .gz. be equal to one another,
@@ -254,24 +207,13 @@ And so that we may state some things therefrom with numbers, let us posit side .
 and I shall draw in triangle .abg. perpendicular .al., which will be 12; which I shall multiply by half of .bg., and there will come 84 for the area of triangle .abg.; which multiplied into altitude .ad., let it be 20, there will come 1680
 for the volume of prism .abgdez. And if straight lines .da., and .eb., and .zg. are not erected orthogonally upon triangle .abg., but incline to some side, take care to find the altitude of the wedge itself by the methods demonstrated
 in the preceding solid. And if of wedge .abgdez. the base .ebgz. lies in the plane, I shall multiply its area by half of perpendicular .al., and I shall have what is proposed. For example: because quadrilateral .eg. is right-angled,
-I shall multiply .bg. by .be., namely 14
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0174
-   :page: 167
-
-.. picture:: 0174.g1.png
-   :alt: Archival folio 0174 g1
+I shall multiply .bg. by .be., namely 14 by 20, and there will come 280 for the area of the quadrilateral base .eg.; which multiplied into half of .al., namely into 6, there will come 1680, as above, for the volume of prism .abgdez.
 
 .. picture:: 0174.g1.svg
    :alt: Geometric diagram on folio 0174 (figure 1)
 
-.. picture:: 0174.g2.png
-   :alt: Archival folio 0174 g2
-
 .. picture:: 0174.g2.svg
    :alt: Geometric diagram on folio 0174 (figure 2)
-
-by 20, and there will come 280 for the area of the quadrilateral base .eg.; which multiplied into half of .al., namely into 6, there will come 1680, as above, for the volume of prism .abgdez.
 
 But if some body is compounded from a solid of six parallel bases and some wedge, as are chests in which grain is kept: join together into one the volume of the solid with the volume of the prism,
 and you will have what is proposed; or add half the perpendicular of the triangle onto the altitude of the solid of parallel sides, and multiply what comes forth by the base of the chest. For example: let there be a chest whose base is a right-angled quadrilateral
@@ -292,18 +234,7 @@ and there will be 5520 for the volume of the whole body.
 And even if the base of any body of this first part is quadrilateral, yet not rectangular, nor even are the sides parallel, provided that it terminates in a similar and equal surface parallel to the base,
 without doubt its volume will be had if the area of the base is multiplied into the altitude of the body; which will be manifestly seen if, through the diagonals of the base and of the surface parallel to it, we make a surface pass cutting the body itself
 into two prisms, whose volume will be had, as has been demonstrated, by the multiplication of the base of each, which will be triangles, by their altitude, which is the same. In a similar manner also, if the base
-of any body of this part is pentagonal or of more sides, they can
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0175
-   :page: 168
-
-.. picture:: 0175.g1.png
-   :alt: Archival folio 0175 g1
-
-.. picture:: 0175.g1.svg
-   :alt: Geometric diagram on folio 0175 (figure 1)
-
-be resolved into three or more wedges having triangular bases, since any plane rectilinear figure is resolved into triangles two fewer than the number of its sides, as a pentagon which is resolved into three triangles,
+of any body of this part is pentagonal or of more sides, they can be resolved into three or more wedges having triangular bases, since any plane rectilinear figure is resolved into triangles two fewer than the number of its sides, as a pentagon which is resolved into three triangles,
 a hexagon into 4, etc. Whence when you multiply the areas of all the triangles falling within the base of similar bodies, that is, the area of the base itself, by the altitude of the body, do not doubt that you will certainly have the volume of the body itself.
 But because in finding the areas of many-sided figures falling in circles we can say other things besides those which have been said, so that this work may be complete, I have taken care to say some things therefrom at present.
 The area indeed of an equilateral and equiangular hexagon falling in a circle is had from the multiplication of the diameter by three quarters of the chord of the hexagonal angle; which chord is the side of an equilateral triangle falling in the same circle,
@@ -316,6 +247,9 @@ Which will also be had from the multiplication of three quarters of the diameter
 by seven eighths of the chord of the hexagonal angle. The area of an octagon also arises from the multiplication of the diameter of the circle containing it by the whole chord of the octagonal angle; which chord is the side of the square falling in the circle itself:
 and thus according to this investigation the areas of figures of more sides falling in circles can be found.
 
+.. picture:: 0175.g1.svg
+   :alt: Geometric diagram on folio 0175 (figure 1)
+
 And if you desire to measure a column whose base diameter is 7 feet, and its altitude indeed,
 namely its axis, is 20 feet, multiply the area of the circle of its base, which is :math:`38\frac{1}{2}`, by its altitude, and you will have 770 feet for the volume of the column itself.
 And it is to be noted that for all bodies of whatever form they may be, when they are similar to one another, the ratio of the volume of the one to the volume of the other will be as the triplicate ratio of a like side of the one to a like side of the other.
@@ -325,23 +259,11 @@ so is 8 to 12, and 12 to 18, and 18 to 27; and thus the ratio from 8 to 27 is th
 and divide the product by 8, without doubt the volume of the larger solid will come forth, etc. And it is to be noted that whatever was said above of solids or of a column, understand this same of cisterns and wells,
 since in them are understood to be breadth, length, and depth.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0176
-   :page: 169
-
-.. picture:: 0176.g1.png
-   :alt: Archival folio 0176 g1
-
 .. picture:: 0176.g1.svg
    :alt: Geometric diagram on folio 0176 (figure 1)
 
-.. picture:: 0176.g2.png
-   :alt: Archival folio 0176 g2
-
 .. picture:: 0176.g2.svg
    :alt: Geometric diagram on folio 0176 (figure 2)
-
-.. picture:: 0176.g3.png
-   :alt: Archival folio 0176 g3
 
 .. picture:: 0176.g3.svg
    :alt: Geometric diagram on folio 0176 (figure 3)
@@ -365,30 +287,7 @@ of line .ai.: therefore the square of line .ei. is 12; to which if the square of
 will be 48, namely :math:`\frac{4}{9}` of the square of line .ai.: which if it is subtracted from the square of line .db., there will remain 96 for the square of perpendicular .de.: indeed from the multiplication of .ai. by .bi. there comes forth the root of 3888 for the area of triangle
 .abg.: which if it is multiplied by a third of .de., that is by a ninth of its square, which is :math:`10\frac{2}{3}`, there will come 41472 for the square of the volume of pyramid .abgd., whose root is :math:`203\frac{2}{3}`, and a little more;
 which excess is less than :math:`\frac{1}{20}` and more than :math:`\frac{1}{21}`. From this indeed it will be manifest that in every equilateral pyramid the square of its altitude is :math:`\frac{2}{3}` of the square of one of its sides; and also
-the square of the straight line proceeding from each of the angles to the foot of the altitude of the pyramid is a third of the square of the same side: which we can
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0177
-   :page: 170
-
-.. picture:: 0177.g1.png
-   :alt: Archival folio 0177 g1
-
-.. picture:: 0177.g1.svg
-   :alt: Geometric diagram on folio 0177 (figure 1)
-
-.. picture:: 0177.g2.png
-   :alt: Archival folio 0177 g2
-
-.. picture:: 0177.g2.svg
-   :alt: Geometric diagram on folio 0177 (figure 2)
-
-.. picture:: 0177.g3.png
-   :alt: Archival folio 0177 g3
-
-.. picture:: 0177.g3.svg
-   :alt: Geometric diagram on folio 0177 (figure 3)
-
-investigate in this way. For .bi. is half of .bg.; wherefore the square of .bi. is a fourth of the square of .ab.; wherefore the square of .ai. is :math:`\frac{3}{4}` of the square which is made from straight line .ab.:
+the square of the straight line proceeding from each of the angles to the foot of the altitude of the pyramid is a third of the square of the same side: which we can investigate in this way. For .bi. is half of .bg.; wherefore the square of .bi. is a fourth of the square of .ab.; wherefore the square of .ai. is :math:`\frac{3}{4}` of the square which is made from straight line .ab.:
 for straight line .ae. is :math:`\frac{2}{3}` of .a.i.; wherefore the square of .ae. is :math:`\frac{4}{9}` of the square of straight line .ai.; therefore the square of .ae., that is of .be. or of .ge., is :math:`\frac{4}{9}` of :math:`\frac{3}{4}` of the square of side .ab.
 But :math:`\frac{4}{9}` of :math:`\frac{3}{4}` of anything is as much as :math:`\frac{3}{4}` of :math:`\frac{4}{9}` of the same thing, that is :math:`\frac{1}{3}`; therefore the square of each of the straight lines .ae., .be., .ge. is a third of the square of side .ba., that is, of side .da.
 Whence if from the square of side .da. the square of line .ae. is subtracted, there will remain for the square of altitude .de. :math:`\frac{2}{3}` of the square of side .da., as I said before. And it is to be noted that in every pyramid whose base is a triangle
@@ -408,23 +307,20 @@ indefinitely to points .f., .c.; then upon straight line .f.c. I shall draw a pe
 between points .a., .f. or .e., .c., or sometimes at point .a. or at point .e.; all of which let us show with numbers. Let each of the sides .ab. and .ag. be 10; and side .bg. 12;
 and each of the sides .db. and .dg. 14; let side .da. also be 12: I shall first find perpendicular .de., which will be the root of 160, since the square of foot .be. is subtracted from the square of side .db. Similarly
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0178
-   :page: 171
+.. picture:: 0177.g1.svg
+   :alt: Geometric diagram on folio 0177 (figure 1)
 
-.. picture:: 0178.g1.png
-   :alt: Archival folio 0178 g1
+.. picture:: 0177.g2.svg
+   :alt: Geometric diagram on folio 0177 (figure 2)
+
+.. picture:: 0177.g3.svg
+   :alt: Geometric diagram on folio 0177 (figure 3)
 
 .. picture:: 0178.g1.svg
    :alt: Geometric diagram on folio 0178 (figure 1)
 
-.. picture:: 0178.g2.png
-   :alt: Archival folio 0178 g2
-
 .. picture:: 0178.g2.svg
    :alt: Geometric diagram on folio 0178 (figure 2)
-
-.. picture:: 0178.g3.png
-   :alt: Archival folio 0178 g3
 
 .. picture:: 0178.g3.svg
    :alt: Geometric diagram on folio 0178 (figure 3)
@@ -449,30 +345,7 @@ and after we have the sides of triangle .afg. known, we can have knowledge of th
 
 Again, let there lie pyramid .a.b.g.d., whose base is scalene triangle .abg.; and let the sides descending from point .d. to points .a., .b., .c. be likewise diverse and unequal; wherefore sometimes one of them will be
 erected orthogonally upon triangle .abg., and sometimes all the sides will be inclined. For example: let side .ab. be 10, and .ag. 9, and .bg. 5, and .da. 15; side .db. also 13, and let .gd.
-be 12; in this pyramid straight line
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0179
-   :page: 172
-
-.. picture:: 0179.g1.png
-   :alt: Archival folio 0179 g1
-
-.. picture:: 0179.g1.svg
-   :alt: Geometric diagram on folio 0179 (figure 1)
-
-.. picture:: 0179.g2.png
-   :alt: Archival folio 0179 g2
-
-.. picture:: 0179.g2.svg
-   :alt: Geometric diagram on folio 0179 (figure 2)
-
-.. picture:: 0179.g3.png
-   :alt: Archival folio 0179 g3
-
-.. picture:: 0179.g3.svg
-   :alt: Geometric diagram on folio 0179 (figure 3)
-
-.dg. is its perpendicular, since the squares of lines .bg. and .gd. are equal to the square of line .db., and also the squares of lines .dg. and .ga. are equal to the square of line .ad.; therefore if a third of .dg.
+be 12; in this pyramid straight line .dg. is its perpendicular, since the squares of lines .bg. and .gd. are equal to the square of line .db., and also the squares of lines .dg. and .ga. are equal to the square of line .ad.; therefore if a third of .dg.
 is multiplied by the area of triangle .abg., there will be had the volume of pyramid .a.b.g.d. But let not the perpendicular of the pyramid be one of the lines descending from its summit, as in pyramid .abcd., whose side .ab. is 13,
 .bc. 14, .ac. 15; side .bd. also 13, and .dc. 15, and .da. 14. First in triangle .abc. I shall draw perpendicular .ae.; and in triangle .dbc. I shall draw perpendicular .df.;
 and through point .f. I shall draw line .fh. parallel to perpendicular .ae., so that angle .hfc. is right: then in triangle .dac. I shall draw perpendicular .dg. upon straight line .ac.; from all of which line .dh. will be had as known;
@@ -494,17 +367,17 @@ and divide the product by the square of .be., which is 16, there will likewise c
 falling from point .d. upon side .ba.; which is done thus: from the square which is made from .da., I shall subtract the square of .db., namely 289 from 361, and there will remain 72 to be divided by side .ba.,
 which is the root of 160; wherefore the square of 72, which is 5184, I shall divide by 160, and there will come :math:`32\frac{2}{5}`; which added with 160, there will come :math:`192\frac{2}{5}`: from which if there is subtracted
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0180
-   :page: 173
+.. picture:: 0179.g1.svg
+   :alt: Geometric diagram on folio 0179 (figure 1)
 
-.. picture:: 0180.g1.png
-   :alt: Archival folio 0180 g1
+.. picture:: 0179.g2.svg
+   :alt: Geometric diagram on folio 0179 (figure 2)
+
+.. picture:: 0179.g3.svg
+   :alt: Geometric diagram on folio 0179 (figure 3)
 
 .. picture:: 0180.g1.svg
    :alt: Geometric diagram on folio 0180 (figure 1)
-
-.. picture:: 0180.g2.png
-   :alt: Archival folio 0180 g2
 
 .. picture:: 0180.g2.svg
    :alt: Geometric diagram on folio 0180 (figure 2)
@@ -528,18 +401,7 @@ by a surface parallel to its base, and you wish to know the volume of the remain
 will be the volume of the truncated pyramid. For example: if from pyramid .dabg., whose base is triangle .abg., there is taken away pyramid .dezi., whose base, namely triangle .ezi., is parallel to base .abg.;
 and we wish to find the volume of the curtailed pyramid .abgezi.: from the volume indeed of pyramid .dabg. we shall take away the volume of pyramid .dezi.; and what remains will be the volume of the truncated pyramid .abgezi.:
 or otherwise, since triangle .ezi. is parallel to triangle .abg., and the sides of triangle .ezi. cut surfaces .dab. and .dbg. and .dga., the sides
-of those triangles themselves will also be parallel; side .ez. indeed to side .ab., and side .ei. to side .ag.: likewise also side .zi. to side .bg.: and since
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0181
-   :page: 174
-
-.. picture:: 0181.g1.png
-   :alt: Archival folio 0181 g1
-
-.. picture:: 0181.g1.svg
-   :alt: Geometric diagram on folio 0181 (figure 1)
-
-in triangles .dab., .dag., and .dbg. the straight lines .ez., .ei., and .zi. are drawn parallel to the bases .ab., .ag., and .bg., the exterior angles will be equal to the opposite interior angles, since
+of those triangles themselves will also be parallel; side .ez. indeed to side .ab., and side .ei. to side .ag.: likewise also side .zi. to side .bg.: and since in triangles .dab., .dag., and .dbg. the straight lines .ez., .ei., and .zi. are drawn parallel to the bases .ab., .ag., and .bg., the exterior angles will be equal to the opposite interior angles, since
 that under .dez. is equal to the angle under .dab., and also the angles under .dze., .dzi., .diz., .die., and .dei. are equal to the angles under .dba., .dbg., .dgb., .dga., and .dag..
 For the angles .zei., .eiz., and .ize. are also equal to the angles .bag., .agb., and .gba., since the surface .ezi. is parallel to the surface .abg..
 Therefore the solid angles at .e., .z., and .i. of the pyramid .dezi. are equal to the solid angles which are at .a., .b., and .g..
@@ -557,22 +419,16 @@ For .h. is sevenfold .y.; wherefore the truncated pyramid .abgezi. is sevenfold 
 which is 21. Wherefore if we multiply 84 by 7, we shall have 588 for the volume of truncated pyramid .abgezi.: or if from the whole pyramid .dabg., which is 672, which comes from multiplying the third part of altitude .dk.,
 which is 8, into triangle .abg., which is 84, we subtract 84, namely pyramid .dezi., there will likewise remain 588 for pyramid .abgezi..
 
+.. picture:: 0181.g1.svg
+   :alt: Geometric diagram on folio 0181 (figure 1)
+
 Let there again lie before us pyramid .dabg., whose summit is .d.; and let pyramid .dezi. be taken away from pyramid .dabg. by surface .ezi. parallel to base .abg.; and let perpendicular .dtk. be drawn in it from point .d..
 I say that the volume of the truncated pyramid .abgezi. comes from multiplying the third part of its altitude, which is .ek., into the sum of the areas of its base, and of its top, and of the surface which is in mean proportion
 between the surface of the base and the surface of the top. Which is proved thus: upon straight line .bg. indeed I shall set out a rectangular surface .bm. equal to the surface of triangle .abg.; and I shall place line .ng.
 equal to line .z.i.; and I shall apply upon straight line .ng. the rectangular surface .nopg.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0182
-   :page: 175
-
-.. picture:: 0182.g1.png
-   :alt: Archival folio 0182 g1
-
 .. picture:: 0182.g1.svg
    :alt: Geometric diagram on folio 0182 (figure 1)
-
-.. picture:: 0182.g2.png
-   :alt: Archival folio 0182 g2
 
 .. picture:: 0182.g2.svg
    :alt: Geometric diagram on folio 0182 (figure 2)
@@ -597,12 +453,6 @@ and of .dt. into surfaces .R. and .S. for the volume of three times the truncate
 Wherefore as .bd. is to .zd., so is .kd. to .dt.. But as .bd. is to .zd., so is .bg. to .ng., and .mg. to .pg.: wherefore by division as .bn. is to .ng., or as .mp. is to .pg., so will .kt. be to .dt..
 But as .mp. is to .pg., so is surface .qm. to surface .bp.; wherefore the multiplication of .tk. into surface .bp.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0183
-   :page: 176
-
-.. picture:: 0183.g1.png
-   :alt: Archival folio 0183 g1
-
 .. picture:: 0183.g1.svg
    :alt: Geometric diagram on folio 0183 (figure 1)
 
@@ -624,18 +474,7 @@ which comes from multiplying the third of perpendicular .dt. into triangle .ezi.
 if the base of any truncated pyramid is quadrilateral, or multilateral, or circular, all the things that have been said follow from them; yet so that this work may be more complete, let us propose a certain truncated pyramid having a circular base and top.
 
 Let there be indeed a truncated pyramid .ec., whose base is circle .abcd., and its top is circle .efgh., and its altitude is line .ik., whose endpoints are the centers of the aforesaid circles;
-and let their diameters .bd. and .fh. be drawn; and let those circles be parallel to one another. Wherefore the third of .ik. will be multiplied into the sum of the surfaces of circles .abcd. and .efgh., and of that surface which is mean in proportion of each
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0184
-   :page: 177
-
-.. picture:: 0184.g1.png
-   :alt: Archival folio 0184 g1
-
-.. picture:: 0184.g1.svg
-   :alt: Geometric diagram on folio 0184 (figure 1)
-
-circle. For example: between the semidiameter .bk. of .bd. and .i.f., place line .l.m. in mean proportion, with whose interval let circle .mno. be drawn with compasses. I say first that circle .mno. falls in mean proportion between circle .abc.
+and let their diameters .bd. and .fh. be drawn; and let those circles be parallel to one another. Wherefore the third of .ik. will be multiplied into the sum of the surfaces of circles .abcd. and .efgh., and of that surface which is mean in proportion of each circle. For example: between the semidiameter .bk. of .bd. and .i.f., place line .l.m. in mean proportion, with whose interval let circle .mno. be drawn with compasses. I say first that circle .mno. falls in mean proportion between circle .abc.
 and circle .efg.. Proof. Since as straight line .bk. is to straight line .lm., so is straight line .lm. to straight line .if.. Wherefore as .bk. is to .fi., so will the square of .bk. be to the square of .lm..
 But as the square of .bk. is to the square of .ml., so is the square of diameter .bd. to the square of diameter .pm.. For as the square of diameter .bd. is to the square of diameter .pm., so is circle .abcd. to circle .mnpo.:
 therefore as the square of semidiameter .bk. is to the square of semidiameter .ml., so is circle .abc. to circle .mno.; and because as .bk. is to .lm., so is .lm. to .if., as the square of .bk.
@@ -650,33 +489,13 @@ the perpendicular of triangle .qbd.; in which if we draw line .fr. parallel to l
 and triangles .qif. and .frb. will be similar to one another. Whence if we subtract .kr., that is .if., from .kb., there will remain .br. equal to 3: and because as .br. is to .rf., so is .fi. to .iq.:
 if we multiply .rf. by .if., and divide by .br., there will come 5 for perpendicular .qi.. Wherefore the whole .qk. is 20, which is the altitude of pyramid .qabcd..
 
+.. picture:: 0184.g1.svg
+   :alt: Geometric diagram on folio 0184 (figure 1)
+
 I shall demonstrate again in another way how from multiplying the altitude of any truncated pyramid into the sum of the surfaces of its base and top, and of that surface which is mean in proportion between both,
 there comes forth three times that truncated pyramid. To demonstrate which, let there lie before us truncated pyramid .abgdez., whose base is .q., the greater triangle .abg.; and let its top be the lesser triangle .dez. parallel to the base.
 Indeed let straight line .it. lie between .ab. and .de. in mean proportion, and let triangle .kit. be similar to each of the triangles .abg. and .dez.; and as .ab., the first, is to .de., the third, so will triangle .abg. be to triangle .kit..
-Again let it be as .it. is to .de., that is as .ab. is to .it., so is .de. to .i.: alternately as .bg. is to .de., so will .it. be to .i.. But as .it. is to .b., so is triangle .kit. to triangle .dez.; therefore equally as triangle .abg. is to triangle
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0185
-   :page: 178
-
-.. picture:: 0185.g1.png
-   :alt: Archival folio 0185 g1
-
-.. picture:: 0185.g1.svg
-   :alt: Geometric diagram on folio 0185 (figure 1)
-
-.. picture:: 0185.g2.png
-   :alt: Archival folio 0185 g2
-
-.. picture:: 0185.g2.svg
-   :alt: Geometric diagram on folio 0185 (figure 2)
-
-.. picture:: 0185.g3.png
-   :alt: Archival folio 0185 g3
-
-.. picture:: 0185.g3.svg
-   :alt: Geometric diagram on folio 0185 (figure 3)
-
-.kit., so is triangle .kit. to triangle .dez.; therefore triangle .kit. is in mean proportion between triangle .abg. and triangle .dez.. Indeed let there be raised upon triangle .kit. perpendicular .km. equal to the perpendicular falling between triangle .daz. and triangle .abg.;
+Again let it be as .it. is to .de., that is as .ab. is to .it., so is .de. to .i.: alternately as .bg. is to .de., so will .it. be to .i.. But as .it. is to .b., so is triangle .kit. to triangle .dez.; therefore equally as triangle .abg. is to triangle .kit., so is triangle .kit. to triangle .dez.; therefore triangle .kit. is in mean proportion between triangle .abg. and triangle .dez.. Indeed let there be raised upon triangle .kit. perpendicular .km. equal to the perpendicular falling between triangle .daz. and triangle .abg.;
 and let straight lines .mi. and .mt. be joined; and the altitude of pyramid .mkit. will be equal to the altitude of the truncated pyramid .abgdez.. Next let straight lines .ae., .eg., and .dg. be drawn; and in the said truncated pyramid there will be made three continually proportional pyramids,
 of which the greater is pyramid .abge., the mean .agde., and the lesser .dgze.. Which is proved thus. Since lines .de. and .ab. are parallel, and upon them are triangles .abe. and .ade., the altitude of both triangles will be one;
 wherefore as .ab. is to .de., so will triangle .abe. be to triangle .ade.; and so the greater pyramid .gabe. to the mean pyramid .gade.. For both pyramids are under one altitude, which is from point .g.;
@@ -690,6 +509,15 @@ so is pyramid .eabg. to pyramid .mkit.. It has also been demonstrated that as .a
 Wherefore as pyramid .gdae. is to pyramid .gdez., that is as .ab. is to .de., so will pyramid .mkit. be to pyramid .gdez.: therefore pyramids .eabg., .mkit., and .gdez. are continually proportional, and under equal altitude, and are equal to the whole pyramid .abgdez..
 Whence if their altitude be multiplied into their bases, namely into triangles .abg., .kit., and .dez., doubtless three times those pyramids, that is of the whole truncated pyramid .abgdez., will come forth; and this is what I wished to demonstrate.
 
+.. picture:: 0185.g1.svg
+   :alt: Geometric diagram on folio 0185 (figure 1)
+
+.. picture:: 0185.g2.svg
+   :alt: Geometric diagram on folio 0185 (figure 2)
+
+.. picture:: 0185.g3.svg
+   :alt: Geometric diagram on folio 0185 (figure 3)
+
 .. rubric:: *Having explained these things which pertain to the cubic areas of pyramids and their parts.*
 
 .. rubric:: *Now let us treat of those things which regard the measurement of spheres and their parts.*
@@ -697,17 +525,8 @@ Whence if their altitude be multiplied into their bases, namely into triangles .
 If within a sphere a point be taken from which four straight lines equal to one another meet the surface of the sphere, and their endpoints are not in one plane surface, the point will be the center of the sphere.
 For example: let there be a sphere .ab.; and in it let there be point .z., from which four straight lines .zb., .zg., .zd., and .ze. are drawn equal to one another; and let points .b., .g., .d., and .e. not be in one plane surface. I say that point .z. is the center of sphere .ab..
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0186
-   :page: 179
-
-.. picture:: 0186.g1.png
-   :alt: Archival folio 0186 g1
-
 .. picture:: 0186.g1.svg
    :alt: Geometric diagram on folio 0186 (figure 1)
-
-.. picture:: 0186.g2.png
-   :alt: Archival folio 0186 g2
 
 .. picture:: 0186.g2.svg
    :alt: Geometric diagram on folio 0186 (figure 2)
@@ -729,24 +548,7 @@ which can be drawn from .a. to the circumference line .bgd. are equal to line .a
 all the way to its summit: if it were not so, then let the multiplication of line .ab. into a quantity longer or shorter than half the circumference of circle .bgd. be that area of the surface of pyramid .abgd.; and let it be quantity .iz.;
 and double .iz. is longer than circle .bgd.. Therefore I shall make upon circle .bgd. a rectilinear figure having equal sides and angles containing it; and let its sides added together be less than double line .iz.,
 which let be figure .tkl.: and I shall draw lines .at., .ak., .al.; and I shall show line .ab. to be perpendicular upon line .bk.
-in this way: I shall draw line .et., and the squares of lines .eb. and .bt. will be equal to the square of line .et.. Let the square
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0187
-   :page: 180
-
-.. picture:: 0187.g1.png
-   :alt: Archival folio 0187 g1
-
-.. picture:: 0187.g1.svg
-   :alt: Geometric diagram on folio 0187 (figure 1)
-
-.. picture:: 0187.g2.png
-   :alt: Archival folio 0187 g2
-
-.. picture:: 0187.g2.svg
-   :alt: Geometric diagram on folio 0187 (figure 2)
-
-of perpendicular .ae. be added in common, then the squares of lines .ae. and .et., that is the square of .at., will be equal to the squares of lines .ae., .eb., .bt.,
+in this way: I shall draw line .et., and the squares of lines .eb. and .bt. will be equal to the square of line .et.. Let the square of perpendicular .ae. be added in common, then the squares of lines .ae. and .et., that is the square of .at., will be equal to the squares of lines .ae., .eb., .bt.,
 that is to the squares of lines .ab. and .bt.. Wherefore angle .abt. is right; therefore .ab. is perpendicular upon line .tk.::
 similarly it will be shown that line .ag. is perpendicular upon .k. .akl., and .ad. upon line .ti.: and because straight lines .ab., .ag., and .ad. are equal to one another,
 there will come from the multiplication of one of them, say of .ab., into half the sides of triangle .tkl. the area of the surface of pyramid .atkl.
@@ -766,15 +568,15 @@ by a longer or shorter line than the circumference of circle .bgd., so that from
 comes the area of the surface of pyramid .abgd., which is between the summit of its vertex and circle .bgd.; and this is what I wished to demonstrate. Whence if we set perpendicular .ae. to be 24,
 and semidiameter .eb. 7, line .ab. will certainly be 25; which if we multiply into half the circumference of circle .bgd., which is 22, there will come 550 for the area of the surface of pyramid .abgd..
 
+.. picture:: 0187.g1.svg
+   :alt: Geometric diagram on folio 0187 (figure 1)
+
+.. picture:: 0187.g2.svg
+   :alt: Geometric diagram on folio 0187 (figure 2)
+
 If a surface cuts a pyramid of a column parallel to its base, the common section of the surface and the pyramid will be a line containing a circle, through whose center the axis of the pyramid will pass,
 which is the straight line drawn from the summit of the pyramid to the center of the circle of its base. To demonstrate which: let there be pyramid .abcd., whose summit is .a., and whose base is circle .bcde.,
 whose center is .f.; and let surface .hikl., which is parallel to circle .bcde., cut this pyramid. I say that the common section of pyramid .abcd. and surface .hikl. is a circle. Proof. I shall mark upon circle .bcd.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0188
-   :page: 181
-
-.. picture:: 0188.g1.png
-   :alt: Archival folio 0188 g1
 
 .. picture:: 0188.g1.svg
    :alt: Geometric diagram on folio 0188 (figure 1)
@@ -802,18 +604,7 @@ whose base is circle .abg., and its top is circle .dez.; which circles are paral
 and let two diameters .bg. and .ez. be produced parallel to one another: and let their endpoints be joined with lines .be. and .gz..
 I say that from multiplying one of the lines .be., .gz. into half the circumference of circles .abg., .dez. comes the area of the surface
 which is between circle .abg. and circle .dez.. Which is proved thus. Let pyramid .mabg. be completed; and let straight lines .be. and .gz. be drawn to point .m.,
-and straight lines .mb. and .mg. will be equal to one another: and straight lines .me. and .mz. are also equal to one another. Wherefore straight line .be. is equal to straight line .gz.. And since every circle adds over its diameter
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0189
-   :page: 182
-
-.. picture:: 0189.g1.png
-   :alt: Archival folio 0189 g1
-
-.. picture:: 0189.g1.svg
-   :alt: Geometric diagram on folio 0189 (figure 1)
-
-its triple and a seventh, as circle .abg. is to its diameter .bg., so will circle .dez. be to its diameter .ez.:
+and straight lines .mb. and .mg. will be equal to one another: and straight lines .me. and .mz. are also equal to one another. Wherefore straight line .be. is equal to straight line .gz.. And since every circle adds over its diameter its triple and a seventh, as circle .abg. is to its diameter .bg., so will circle .dez. be to its diameter .ez.:
 and on this account as arc .bag., which is half of circle .abg., is to diameter .bg., so will arc .edz., which is half of circle .dez., be to diameter .ez.:
 alternately therefore arc .bag. is to arc .edz. as .bg. is to .ez.. But as .bg. is to .ez., so is .mb. to .me., since in triangle .mbg. straight line .ez. is parallel to base .bg.:
 indeed let me cut off from arc .bag. arc .ag. equal to arc .edz.; and the ratio of arc .bag. to arc .ag. will be as straight line .mb. to straight line .me.:
@@ -840,11 +631,8 @@ namely into 15, make 462 for the area of the surface contained between circles .
 which comes from .mb. into arc .bag., namely 25 into 22, there be taken away the area of the surface of pyramid .mez., which comes from .me. into arc .dz., namely 10
 into :math:`8\frac{4}{5}`, there will likewise remain 462 for the area contained between circle .edz. and circle .bag.; and this I wished to declare.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0190
-   :page: 183
-
-.. picture:: 0190.g1.png
-   :alt: Archival folio 0190 g1
+.. picture:: 0189.g1.svg
+   :alt: Geometric diagram on folio 0189 (figure 1)
 
 .. picture:: 0190.g1.svg
    :alt: Geometric diagram on folio 0190 (figure 1)
@@ -873,24 +661,7 @@ since straight line .bh. falls upon them, making with them exterior angles equal
 Again because straight lines .im. and .dh. join parallels .mk. and .id., .mh. will be equal to straight line .id.. Wherefore the whole .ah. is equal to straight lines .gl., .fk., .di. joined together.
 Let semidiameter .ea. be added in common, and semidiameter .ea. with straight lines .lg., .kf., .id. will be equal to the whole .eh.; and this is what I wished to demonstrate.
 
-If in half of a sphere a body is composed from any number of portions of pyramids
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0191
-   :page: 184
-
-.. picture:: 0191.g1.png
-   :alt: Archival folio 0191 g1
-
-.. picture:: 0191.g1.svg
-   :alt: Geometric diagram on folio 0191 (figure 1)
-
-.. picture:: 0191.g2.png
-   :alt: Archival folio 0191 g2
-
-.. picture:: 0191.g2.svg
-   :alt: Geometric diagram on folio 0191 (figure 2)
-
-of columns: and the uppermost of these is a complete pyramid having its summit at the pole of the sphere over the pole of the circle of the base of the hemisphere;
+If in half of a sphere a body is composed from any number of portions of pyramids of columns: and the uppermost of these is a complete pyramid having its summit at the pole of the sphere over the pole of the circle of the base of the hemisphere;
 and let the circle of its base be the top of the following portion, whose base is also the top of the following portion of a pyramid; and let this always be done, until the base of the lowest portion
 is the greatest circle falling in the sphere; and let all the circles of the portions be parallel to the greatest circle; and let the perpendicular falling from the pole of that greatest circle,
 namely from that over which the vertex point of the uppermost portion falls to the center of the sphere, pass through the centers of all the circles: and let the straight lines falling upon the endpoints of the diameters
@@ -914,17 +685,14 @@ Wherefore the multiplication of .hz. into .zc. is equal to the square of line .e
 is as the square of semidiameter .ae.: but from .zc. double is .zi.; wherefore the multiplication of .hz. into .zi. will be as double the square of semidiameter .ae.:
 which double, if it be multiplied by :math:`3\frac{1}{7}`, returns double the area of circle .abgd.; therefore double the area of circle .abgd. comes from the multiplication of .zh. into .zi. multiplied by :math:`3\frac{1}{7}`: for greater is
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0192
-   :page: 185
+.. picture:: 0191.g1.svg
+   :alt: Geometric diagram on folio 0191 (figure 1)
 
-.. picture:: 0192.g1.png
-   :alt: Archival folio 0192 g1
+.. picture:: 0191.g2.svg
+   :alt: Geometric diagram on folio 0191 (figure 2)
 
 .. picture:: 0192.g1.svg
    :alt: Geometric diagram on folio 0192 (figure 1)
-
-.. picture:: 0192.g2.png
-   :alt: Archival folio 0192 g2
 
 .. picture:: 0192.g2.svg
    :alt: Geometric diagram on folio 0192 (figure 2)
@@ -954,24 +722,7 @@ and it is less than double the area of the circle of the hemisphere containing t
 
 And because these things which have been demonstrated are clear and open, it is gathered that the area of the surface of half of any sphere is double the area of the greatest circle falling in the sphere,
 whose diameter is the diameter of the sphere. Wherefore the area of the surface of the whole sphere will be quadruple the area of that circle; let these things be demonstrated with numbers.
-If you wish to gather the area of the surface of a sphere whose diameter is 7: the area of the greatest circle falling in it, which is :math:`38\frac{1}{2}`,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0193
-   :page: 186
-
-.. picture:: 0193.g1.png
-   :alt: Archival folio 0193 g1
-
-.. picture:: 0193.g1.svg
-   :alt: Geometric diagram on folio 0193 (figure 1)
-
-.. picture:: 0193.g2.png
-   :alt: Archival folio 0193 g2
-
-.. picture:: 0193.g2.svg
-   :alt: Geometric diagram on folio 0193 (figure 2)
-
-quadruple it; or multiply the square of the diameter, which is 49, by :math:`3\frac{1}{7}`, and 154 is had for the area of the surface of that sphere:
+If you wish to gather the area of the surface of a sphere whose diameter is 7: the area of the greatest circle falling in it, which is :math:`38\frac{1}{2}`, quadruple it; or multiply the square of the diameter, which is 49, by :math:`3\frac{1}{7}`, and 154 is had for the area of the surface of that sphere:
 and if you multiply half the square of the diameter by :math:`3\frac{1}{7}`, or double the area of the above-written circle, you will certainly have 77 for the area of the surface of the aforesaid half of the sphere.
 And if 154, which is the area of the surface of the whole sphere, [you multiply] into the sixth of the diameter of the sphere, namely into :math:`1\frac{1}{6}`, or if the third part of 154
 you multiply into half the diameter, which is :math:`3\frac{1}{2}`, you will have :math:`179\frac{2}{3}`, which is the area of the magnitude of the whole sphere: because it has been proved by the wise
@@ -995,11 +746,11 @@ therefore the multiplication of line .ag. into the third of each surface of sphe
 therefore sphere .zh. is much greater than the body, and it is within it; but this is impossible: not therefore is the multiplication of line .ag., which is half the diameter of sphere .ab.,
 into the third of its surface greater than its body; therefore it is equal to its body; and that is the declaration of what we wished. And since this has been declared, and we wish to have half of any sphere,
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0194
-   :page: 187
+.. picture:: 0193.g1.svg
+   :alt: Geometric diagram on folio 0193 (figure 1)
 
-.. picture:: 0194.g1.png
-   :alt: Archival folio 0194 g1
+.. picture:: 0193.g2.svg
+   :alt: Geometric diagram on folio 0193 (figure 2)
 
 .. picture:: 0194.g1.svg
    :alt: Geometric diagram on folio 0194 (figure 1)
@@ -1030,30 +781,7 @@ into which if we multiply sagitta .eg., and multiply that whole by :math:`3\frac
 namely the ratio which sagitta .eg. has to semidiameter .ez., we shall have 440 for the area of this greater portion of the sphere:
 which area, if we multiply into the sixth of the diameter of the sphere, or if its third into half of the diameter, we shall have :math:`1026\frac{2}{3}`;
 to which if we add the pyramid of the aforesaid column, which is :math:`125\frac{5}{7}`, we shall have :math:`1152\frac{8}{21}` for the magnitude of that greater portion.
-And so that these things which have been said may be demonstrated geometrically. Let there lie before us hemisphere .bzd., whose base is circle .abgd., and let its pole be point
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0195
-   :page: 188
-
-.. picture:: 0195.g1.png
-   :alt: Archival folio 0195 g1
-
-.. picture:: 0195.g1.svg
-   :alt: Geometric diagram on folio 0195 (figure 1)
-
-.. picture:: 0195.g2.png
-   :alt: Archival folio 0195 g2
-
-.. picture:: 0195.g2.svg
-   :alt: Geometric diagram on folio 0195 (figure 2)
-
-.. picture:: 0195.g3.png
-   :alt: Archival folio 0195 g3
-
-.. picture:: 0195.g3.svg
-   :alt: Geometric diagram on folio 0195 (figure 3)
-
-.z.; and let there be marked upon hemisphere .bzd. great circle .azg., which stands orthogonally upon circle .abgd.; and their common section .ag. is a diameter of each circle; and let perpendicular .ze. descend from pole .z. along the surface of circle .azg. upon diameter .ag.; and point .e. will be the center of both circles: and let arc .az. be divided into any equal parts, which let be arcs .ai., .it., .tz.;
+And so that these things which have been said may be demonstrated geometrically. Let there lie before us hemisphere .bzd., whose base is circle .abgd., and let its pole be point .z.; and let there be marked upon hemisphere .bzd. great circle .azg., which stands orthogonally upon circle .abgd.; and their common section .ag. is a diameter of each circle; and let perpendicular .ze. descend from pole .z. along the surface of circle .azg. upon diameter .ag.; and point .e. will be the center of both circles: and let arc .az. be divided into any equal parts, which let be arcs .ai., .it., .tz.;
 and through points .i., .t. parallel to diameter .ag. let chords .ik., .tl. be drawn; and let chord .zt. be drawn beyond the circle to point .m.; to which point diameter .ga. will also come.
 Outside the circle, let it be extended: and let one of the two chords parallel to diameter .ag. be drawn outside circle .azg., until it meets line .mz.. Wherefore if we draw chord .ki., it will meet line .mz.
 at point .n.. And from pole .z., with the interval of the chord and arc .zti., let circle .ihkx. be drawn with compasses, which will be parallel to circle .abgd.; and its center will be .f.;
@@ -1072,23 +800,20 @@ then the surface of the body of altitude .zf. is likewise less than the surface 
 have one and the same ratio to the surface of the body whose altitude is .zf.: whence it is clear that the surface of the portion of sphere .hzx. is equal to surface .y.: and because as the surface of the body of altitude .ze.
 to the surface of hemisphere .dzb., so is the surface of the
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0196
-   :page: 189
+.. picture:: 0195.g1.svg
+   :alt: Geometric diagram on folio 0195 (figure 1)
 
-.. picture:: 0196.g1.png
-   :alt: Archival folio 0196 g1
+.. picture:: 0195.g2.svg
+   :alt: Geometric diagram on folio 0195 (figure 2)
+
+.. picture:: 0195.g3.svg
+   :alt: Geometric diagram on folio 0195 (figure 3)
 
 .. picture:: 0196.g1.svg
    :alt: Geometric diagram on folio 0196 (figure 1)
 
-.. picture:: 0196.g2.png
-   :alt: Archival folio 0196 g2
-
 .. picture:: 0196.g2.svg
    :alt: Geometric diagram on folio 0196 (figure 2)
-
-.. picture:: 0196.g3.png
-   :alt: Archival folio 0196 g3
 
 .. picture:: 0196.g3.svg
    :alt: Geometric diagram on folio 0196 (figure 3)
@@ -1112,27 +837,6 @@ Part II — The Five Regular Polyhedra Inscribed in a Sphere of Diameter 6
    :alt: The Five Regular Polyhedra Inscribed in Sphere Diameter 6
    :caption: Semicircle ( O A ) on sphere diameter AI = 6 (center O, AK = 2): tetrahedron edge / B I / (Q = 24), octahedron / A C / (Q = 18), cube / A B / (Q = 12), dodecahedron / A N / (Q = 18 - sqrt(180)), and icosahedron / M I / (Q = 18 - sqrt(64 4/5)).
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0196
-   :page: 189
-
-.. picture:: 0196.g1.png
-   :alt: Archival folio 0196 g1
-
-.. picture:: 0196.g1.svg
-   :alt: Geometric diagram on folio 0196 (figure 1)
-
-.. picture:: 0196.g2.png
-   :alt: Archival folio 0196 g2
-
-.. picture:: 0196.g2.svg
-   :alt: Geometric diagram on folio 0196 (figure 2)
-
-.. picture:: 0196.g3.png
-   :alt: Archival folio 0196 g3
-
-.. picture:: 0196.g3.svg
-   :alt: Geometric diagram on folio 0196 (figure 3)
-
 If in any sphere a cube and a pyramid of four triangular and equal-sided bases are constructed, the cube will be triple the pyramid. To demonstrate this, let the diameter .ab. of the given sphere lie before us, and let it be divided at point .c.; and let .bc. be double .ca.;
 and let the semicircle .adb. be drawn with compasses; and from point .c. upon straight line .ab. at right angles let straight line .cd. be drawn; and let straight lines .bd. and .ad. be joined; and straight line .ad. will be the side of the cube, and straight line .bd. the side of the triangles of the pyramid falling in the sphere
 whose diameter is straight line .ab.; and on account of the similarity of triangles .adb., .dcb., and .dac., the square of diameter .ab. will be triple the square of line .ad., and the square of line .bd. triple the square of line .dc., as Euclid shows; and also the square of line .db. will be double the square of line .ad.;
@@ -1145,24 +849,7 @@ to the square of line .ad. is compounded from the ratio of the square of line .b
 wherefore the square of line .bc. to the square of line .ba. is as 4 to 9: indeed the ratio of the square of .ba. to the square of .ad. is as 9 to 3, since the square of line .ba. is triple the square of line .ad.:
 therefore the ratio of the square of line .bc. to the square of line .ad. is compounded from that which 4 has to 9, and from that which 9 has to 3: wherefore it is clear that the ratio of the square of line .bc. to the square of line .ad. is as 4 to 3.
 With all these things thus understood, I shall set line .ef. equal to line .ad.; and I shall construct upon line .ef. the cube .efghiklmn.; and I shall set line .no. equal to line .cd.; and with distance .no. I shall describe with compasses the circle .opq., and I shall inscribe in circle .opq. the equilateral triangle
-.opq.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0197
-   :page: 190
-
-.. picture:: 0197.g1.png
-   :alt: Archival folio 0197 g1
-
-.. picture:: 0197.g1.svg
-   :alt: Geometric diagram on folio 0197 (figure 1)
-
-.. picture:: 0197.g2.png
-   :alt: Archival folio 0197 g2
-
-.. picture:: 0197.g2.svg
-   :alt: Geometric diagram on folio 0197 (figure 2)
-
-and I shall extend .on. to .r., and .or. will be the diameter of circle .opq.; and I shall join straight lines .pr. and .qr., and triangles .opr. and .oqr. will be equal and similar; wherefore angle .por. is equal to angle .qor.;
+.opq.; and I shall extend .on. to .r., and .or. will be the diameter of circle .opq.; and I shall join straight lines .pr. and .qr., and triangles .opr. and .oqr. will be equal and similar; wherefore angle .por. is equal to angle .qor.;
 wherefore as .po. is to .oq., so is .ps. to .sq. equal: .po. lies equal to .oq., therefore .ps. is equal to .sq.: let straight line .os. lie common; therefore the two straight lines .ps. and .os. are equal to the two .qs. and .os.; and base .op.
 is equal to base .oq.: wherefore triangles .osp. and .osq. are equal to one another; and angle .osp. is equal to angle .osq.: therefore .os. is perpendicular upon straight line .pq.: and because the square of the side of an equilateral triangle falling in a circle is triple the square of the semidiameter of its circle,
 therefore the square of line .op. will be triple the square of semidiameter .on.: for .on. is equal to straight line .dc.; therefore the squares of lines .op. and .bd. being equal will have the same ratio; wherefore .op. is equal to straight line .db.: then upon center .n.
@@ -1177,17 +864,14 @@ is as 4 to 3. But as 4 is to 3, so is the square of line .cb. to the square of l
 to the square of altitude .ei.: therefore as the ratio of the square of square .eg. to the square of triangle .opq., so is the square of perpendicular .tn. to the square of line .ei.: equally therefore it will be as square .eg. to triangle .opq., so is the perpendicular of pyramid .topq.
 to the altitude of cube .hmk., that is .tn. to .ei.. Wherefore the multiplication of triangle .opq. by perpendicular .tn. is as the multiplication of square .eg. by altitude .ei.. But from the multiplication of square .eg. by altitude .ei. comes the volume of cube .kmh.; and from the multiplication of triangle .opq. by perpendicular .tn. comes triple
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0198
-   :page: 191
+.. picture:: 0197.g1.svg
+   :alt: Geometric diagram on folio 0197 (figure 1)
 
-.. picture:: 0198.g1.png
-   :alt: Archival folio 0198 g1
+.. picture:: 0197.g2.svg
+   :alt: Geometric diagram on folio 0197 (figure 2)
 
 .. picture:: 0198.g1.svg
    :alt: Geometric diagram on folio 0198 (figure 1)
-
-.. picture:: 0198.g2.png
-   :alt: Archival folio 0198 g2
 
 .. picture:: 0198.g2.svg
    :alt: Geometric diagram on folio 0198 (figure 2)
@@ -1204,24 +888,13 @@ is triple this pyramid .topq.; and this is what I wished to demonstrate. And so 
 namely square .eg., will be 12: which being multiplied into altitude .ei., namely into the root of 12, there will come 12 roots of 12, which are one root of 1728 for the square of cube .hmk.: of which square if a ninth part is taken, there will come 192 for the square of pyramid .topq.. For example:
 of the square of side .op. let us take a fourth, and we shall have 6 for the square of line .ps.: which if we subtract from the square of side .op., namely from 24, there will remain 18 for the square of perpendicular .os.: which if we multiply into the square of line .ps., which is 6, there will come 108 for the square
 of triangle .opq.: which if we multiply by the square of a third of the altitude, namely by a ninth of the square of perpendicular .tn., which square is 16: or if we multiply a ninth of 108, which is 12, by 16, we shall likewise have 192 for the square of pyramid .topq.:
-which if we multiply by 9, we shall have 1728, as above, for the square of cube .hmk.; and
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0199
-   :page: 192
-
-.. picture:: 0199.g1.png
-   :alt: Archival folio 0199 g1
+which if we multiply by 9, we shall have 1728, as above, for the square of cube .hmk.; and this is what I wished to demonstrate. For 42 is a little more than the root of 1728; and 14, which is a third part of 42, is a little more than the root of 192; by which it is shown that the cube is triple the pyramid.
 
 .. picture:: 0199.g1.svg
    :alt: Geometric diagram on folio 0199 (figure 1)
 
-.. picture:: 0199.g2.png
-   :alt: Archival folio 0199 g2
-
 .. picture:: 0199.g2.svg
    :alt: Geometric diagram on folio 0199 (figure 2)
-
-this is what I wished to demonstrate. For 42 is a little more than the root of 1728; and 14, which is a third part of 42, is a little more than the root of 192; by which it is shown that the cube is triple the pyramid.
 
 If a square is described about a circle, all of whose sides touch the circle; and straight lines are joined at the points of contact, the quadrilateral which comes thence will be a square; and the outer square will be double the inner square. About circle .abcd. let there lie square .efgh. touching the circle at points .a., .b., .c., .d.,
 at which straight lines .ab., .bc., .cd., .ad. are joined. I say that quadrilateral .abcd. is a square; and that the outer square .eg. is double square .abcd.: let the center of circle .abcd. be taken, and let it be .i.; and let straight lines .ia., .ib., .ic., .id. be joined: and because straight line .eh. touches circle .abcd. at point .a.,
@@ -1234,21 +907,13 @@ are equal to one another; and angle .bia. is right: wherefore each of the angles
 wherefore angles .abc., .bcd., .cda., and .dab. are right: therefore quadrilateral .abcd. is rectangular: and it was also shown to be equilateral; therefore .abcd. is an equilateral square. I say again that square .eg. containing the circle is double square .abcd. contained by the circle:
 for each of the squares .ie., .if., .ig., .ih. is a parallelogram; and their diagonals, which are .ab., .bc., .cd., .da., cut them into equals: wherefore triangle .aib. is equal to triangle .eab.: in the same way triangle .bic. is equal to triangle .fbc., and triangle .icd. to triangle .gcd., and also triangle .aid. to triangle .adh..
 Wherefore triangles .aeb., .bfc., .cgd., and .ahd. with the remaining four triangles .aib., .bic., .cid., and .dia. containing the whole square .abcd. are equal. Whence it is clear that square .eg. is double square .abcd.. Otherwise, since .dab. is a semicircle, and in it is the angle which is under .dab.;
-the angle under .dab. is right: and because sides .ad. and .ab. are equal, each of the angles under .abd. and .adb. will be
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0200
-   :page: 193
-
-.. picture:: 0200.g1.png
-   :alt: Archival folio 0200 g1
-
-.. picture:: 0200.g1.svg
-   :alt: Geometric diagram on folio 0200 (figure 1)
-
-half of a right angle: for the angle under .iab. is also half a right angle; and the angle under .aib. is right: wherefore triangles .abd. and .abi.
+the angle under .dab. is right: and because sides .ad. and .ab. are equal, each of the angles under .abd. and .adb. will be half of a right angle: for the angle under .iab. is also half a right angle; and the angle under .aib. is right: wherefore triangles .abd. and .abi.
 are similar to one another: and they have one common angle, namely that which is under .dba.: wherefore proportionally it is as .db. to .ba., so .ba. to .bi.. Wherefore as the first .db. is to the third .bi., so is the square which is upon the first .db. to the square which is upon the second .ab.:
 for each side of square .efgh. is equal to diameter .db.; therefore as .db. is to .bi., so is the square upon straight line .ef. to the square upon straight line .ab.; for .db. is double .bi.; wherefore the square upon straight line .ef. is double that upon straight line .ab.. But the square upon straight line .ef.
 is square .efgh.; and the square upon straight line .ab. is square .abcd.; therefore square .eg. is double square .abcd.; which it was necessary to show.
+
+.. picture:: 0200.g1.svg
+   :alt: Geometric diagram on folio 0200 (figure 1)
 
 If in a cube a column of the same altitude is described, and in the column a sphere, and in the sphere a pyramid of two heads of the column, whose two extremities are at the centers
 of the circles of the base and top of the column; and let its belly be a circle cutting the column and sphere into two halves; and let that circle be parallel to the circles of the base and top of the column: and in that pyramid let there be described a solid of eight triangular bases, whose belly is a square falling on the surface of the aforesaid circle
@@ -1260,12 +925,7 @@ and let us understand square .ac. to be one of the six surfaces containing the c
 And because in order to have the magnitude of the cube it is necessary that square .ac. be multiplied into the altitude of the cube, namely into .ik.; and in order to have the magnitude of the column it is necessary that the area of circle .efgk. be likewise multiplied by .ik.; therefore the ratio of the cube,
 whose base is square .ac. and altitude .ik., to the column, whose base is circle .efgh. and altitude .ik., will be as square .ac. to circle .efgh.. But the ratio of square .ac. to circle .efgh. is as 14 to 11, as was shown above in the finding of the area of circles;
 or otherwise let semidiameter .if. be drawn from center .i., and .if. will be half of side .ab.; wherefore the square of line .if. is a fourth of the square of line .ab.. But from the square of line .ab. comes square .ac.; therefore from the square of line .if. will come a fourth of square .ac.:
-which square if multiplied by :math:`3\frac{1}{7}`, there will come three fourths and a seventh of a fourth, that is :math:`\frac{11}{14}` of square .ac.; and from the square of line .if. multiplied by :math:`3\frac{1}{7}` comes circle .efgh.; therefore the ratio
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0201
-   :page: 194
-
-of circle .efgh. to square .ac. is as 11 to 14: conversely therefore the ratio of the square to the circle is as 14 to 11, as I said before; and therefore the ratio of the cube to the column is as 14 to 11; and this is what I wished to demonstrate.
+which square if multiplied by :math:`3\frac{1}{7}`, there will come three fourths and a seventh of a fourth, that is :math:`\frac{11}{14}` of square .ac.; and from the square of line .if. multiplied by :math:`3\frac{1}{7}` comes circle .efgh.; therefore the ratio of circle .efgh. to square .ac. is as 11 to 14: conversely therefore the ratio of the square to the circle is as 14 to 11, as I said before; and therefore the ratio of the cube to the column is as 14 to 11; and this is what I wished to demonstrate.
 
 Again I shall understand straight line .ik. to be the diameter of the sphere falling in the said column; and I shall divide .ik. into two equal parts at .l.; and I shall understand point .l. to be the center of a great circle falling in the sphere, both equal and parallel to circle .efgh.; and the circle whose center is .l.
 will be cutting the column into two halves: and because the area of the surface of the sphere is quadruple that circle, which is equal to circle .efgd.; and from the multiplication of that surface into a sixth of the diameter of the sphere is had the magnitude of the sphere, which let be .im.; therefore if circle .efgh.
@@ -1279,18 +939,7 @@ But from the multiplication of the circle whose center is .l. into two thirds of
 but the ratio of two thirds of any thing to a third of the same thing is double; therefore also the ratio of the sphere to the pyramid of two heads falling in it is double: and because the ratio of the column to the sphere is as 3 to 2; of the sphere to the pyramid as 2 to 1,
 the ratio of the column to the pyramid will be triple; and this is what I wished to demonstrate. Again about the same center .l. I shall understand a circle to be described equal to the upper circle .efgh.; and in it I shall understand a square to be described equal to square .efgh.; and from the angular points of that square
 I shall draw four lines to each pole of the sphere, namely to points .i., .k.; and the solid of eight bases will be completed, which Euclid in the thirteenth book teaches to describe within a sphere: which solid is divided into two pyramids upon the square described in the circle whose center is .l., each of which has a square base:
-and upon it four equilateral triangles are raised; and the altitude of one pyramid is
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0202
-   :page: 195
-
-.. picture:: 0202.g1.png
-   :alt: Archival folio 0202 g1
-
-.. picture:: 0202.g1.svg
-   :alt: Geometric diagram on folio 0202 (figure 1)
-
-line .kl., and of the other .il.; which altitudes are equal to one another; for each of them is half of line .ik., that is of the diameter of the sphere, or axis of the column,
+and upon it four equilateral triangles are raised; and the altitude of one pyramid is line .kl., and of the other .il.; which altitudes are equal to one another; for each of them is half of line .ik., that is of the diameter of the sphere, or axis of the column,
 or altitude of the cube; the magnitudes of which pyramids, that is the magnitude of the whole solid of eight bases, you will have from the multiplication of the square described in the circle whose center is .l. into the third part of line .ik.. But the magnitude of the pyramid of two heads
 containing this solid of eight bases is had from the multiplication of the circle containing that square into the same third part of line .ik.; therefore the ratio of the pyramid of two heads to the solid of eight bases is as the circle to the square described within that circle;
 which ratio is as 11 to 7, since the ratio of the square containing the circle to the circle itself is as 14 to 11. And the outer square is double the inner: therefore the ratio of the pyramid of two heads to the solid of eight bases is as 11 to 7:
@@ -1303,6 +952,9 @@ and the pyramid of two heads and the solid of eight bases have to the cube, sure
 which if we multiply by 14, and divide by 11, there will come 216 for the magnitude of the cube: and if of :math:`169\frac{5}{7}` we take :math:`\frac{2}{3}`, which is the ratio of the sphere to the column, there will come :math:`113\frac{1}{7}` for the magnitude of the sphere: and if of :math:`169\frac{5}{7}` we take a third part,
 which is the ratio of the pyramid to the column, :math:`56\frac{4}{7}` will come for the magnitude of the pyramid: likewise if of :math:`169\frac{5}{7}` we take :math:`\frac{7}{33}`, namely the ratio of the octahedron to the column, there will come 36 for the magnitude of the octahedron.
 And in the same way you will be able to work if the magnitude of any of the remaining bodies is known.
+
+.. picture:: 0202.g1.svg
+   :alt: Geometric diagram on folio 0202 (figure 1)
 
 To find the magnitude of a dodecahedron constructed in a sphere, let the diameter of the sphere be known. I shall set pentagon .abcde., which let be one of the twelve equal pentagons
 containing that solid: and about this pentagon I shall describe circle .abcde., whose center let be .f.; and I shall draw in it diameter .ag., as well as chord .be., which is the chord of the pentagonal angle; and I shall set the center of the sphere to be point .h., and I shall join straight line .ah.,
@@ -1322,12 +974,6 @@ Part III — Extreme and Mean Ratio: Dodecahedron and Icosahedron
    :alt: Dividing the Cube Edge in Extreme and Mean Ratio for the Dodecahedron Edge
    :caption: Division of pentagon chord BE = sqrt(12) in extreme and mean ratio by perpendicular / E C / = sqrt(3), circle ( C E ) and arc ( B D ), giving dodecahedron edge / B G / = / A B / = / A E / = sqrt(15) - sqrt(3).
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0203
-   :page: 196
-
-.. picture:: 0203.g1.png
-   :alt: Archival folio 0203 g1
-
 .. picture:: 0203.g1.svg
    :alt: Geometric diagram on folio 0203 (figure 1)
 
@@ -1343,23 +989,15 @@ it is necessary that chord .be. be divided in mean and extreme ratio; because as
 
 .. rubric:: *The method of dividing a line in mean and extreme ratio.*
 
-For the method of dividing chord .be. in mean and extreme ratio is that upon
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0204
-   :page: 197
-
-.. picture:: 0204.g1.png
-   :alt: Archival folio 0204 g1
-
-.. picture:: 0204.g1.svg
-   :alt: Geometric diagram on folio 0204 (figure 1)
-
-its square, which is 12., we add a fourth of it, which will be 15.; from the root of which let half of line .be. be taken away, which is the root of three,
+For the method of dividing chord .be. in mean and extreme ratio is that upon its square, which is 12., we add a fourth of it, which will be 15.; from the root of which let half of line .be. be taken away, which is the root of three,
 and there will be had for the greater part the root of 15 minus the root of three; therefore the pentagonal side .ae., which is one of the sides of the pentagon, is the root of 15 minus the root of three. And because, as is had in the fourteenth book of Euclid,
 the squares of the chord and of the pentagonal side equal fivefold the square of the hexagonal side. And so that I may have the hexagonal side, I shall add the square of chord .be., which is 12., with the square of side .ae., which is 18 minus the root of 180., as I shall demonstrate below,
 and there will be 30 minus the root of 180.; a fifth part of which, which is 6 minus the root of :math:`7\frac{1}{5}`, is the square of the hexagonal side .af.. For the hexagonal side is equal to the semidiameter of the circle; which square if subtracted from the square of the semidiameter of the sphere .ah.,
 namely from 9., there will remain 3. and the root of :math:`7\frac{1}{5}` for the square of perpendicular .hf.. For triangle .ahf. is right-angled, since straight line .hf. stands perpendicularly upon the plane of circle .abgd.; because as is had in the book of Mileus and in the Almagest, when a surface cuts a sphere,
 their common section is a circle; and when a line is drawn from the center of the sphere to the center of the circle cutting the sphere, that line stands orthogonally upon the surface of the circle.
+
+.. picture:: 0204.g1.svg
+   :alt: Geometric diagram on folio 0204 (figure 1)
 
 With the knowledge indeed of semidiameter .af. and perpendicular .hf. obtained, let us show the method of measuring pyramid .habcde..
 First I shall divide .fg. into two equal parts at .o., and .ao. will be three quarters, that is three fourths of diameter .ag.; and I shall subtract from chord .be. a sixth of it, which let be .bn., and there will remain .en. the remainder, namely :math:`\frac{5}{6}` of chord .be.:
@@ -1368,18 +1006,7 @@ whose twelfth part is pyramid .habcde.. But because the ratio of three quarters 
 Likewise because the ratio of .be. to .en. is as 6. to 5., the surface from .af. by .be. multiplied into .fh. and multiplied into 5. will be as the surface from .fa. by .en. multiplied into .hf. and multiplied into 6.. But from the surface .fa. by .en. multiplied into .fh. and multiplied into 6. comes the magnitude of the whole dodecahedron;
 therefore from the surface .af. by .be. multiplied into .hf. and multiplied into 5. comes the magnitude of the same dodecahedron: wherefore I shall first multiply the square of .af., that is 6. minus the root of :math:`7\frac{1}{5}`, into 3. and the root of :math:`7\frac{1}{5}`, and there will come also :math:`10\frac{4}{5}` and three roots of :math:`7\frac{1}{5}`:
 for example: from the multiplication of 6. into 3. comes 18.; and from multiplying the root of :math:`7\frac{1}{5}` added into the root of :math:`7\frac{1}{5}` subtracted comes :math:`7\frac{1}{5}` subtracted; which subtracted from 18. leave :math:`10\frac{4}{5}`.: and from the multiplication of 3. into the root of :math:`7\frac{1}{5}` subtracted
-come three roots of :math:`7\frac{1}{5}` subtracted: and from the multiplication of 6. into the root of :math:`7\frac{1}{5}` added come six roots of :math:`7\frac{1}{5}` added: therefore when the three subtracted roots are extracted from
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0205
-   :page: 198
-
-.. picture:: 0205.g1.png
-   :alt: Archival folio 0205 g1
-
-.. picture:: 0205.g1.svg
-   :alt: Geometric diagram on folio 0205 (figure 1)
-
-the six added roots, there remain three roots of :math:`7\frac{1}{5}` added.
+come three roots of :math:`7\frac{1}{5}` subtracted: and from the multiplication of 6. into the root of :math:`7\frac{1}{5}` added come six roots of :math:`7\frac{1}{5}` added: therefore when the three subtracted roots are extracted from the six added roots, there remain three roots of :math:`7\frac{1}{5}` added.
 And thus we have 10 and :math:`\frac{4}{5}` and three roots of :math:`7\frac{1}{5}`, which are one root of :math:`64\frac{4}{5}`. After this I shall multiply the square of .be. into the square of .5., and there will come 300., into which I shall multiply :math:`10\frac{4}{5}` and the root of :math:`64\frac{4}{5}`.
 For from 300. multiplied by :math:`10\frac{4}{5}` comes 3240., and from 300. multiplied into the root of :math:`64\frac{4}{5}` comes the root of the number which is made from the square of three hundred, namely from 90000., into :math:`64\frac{4}{5}`: from which multiplication come 5832000.;
 therefore for the square of the magnitude of the whole dodecahedron are had 3240. and the root of 5832000.; and this square is a first binomial, since the greater name can exceed the lesser by the quantity of a squared number: wherefore its root is a binomial, as is had in the tenth book of Euclid,
@@ -1392,23 +1019,15 @@ we take away double the surface .ar. by .er., there will remain the square of li
 namely from the root of three into the root of 15., there will come one root of 45.: wherefore from double .ar. into .er. come two roots of 45.; which being subtracted from 18., there will remain 18. minus two roots of 45.; which two roots are one root of 180.; therefore the square of line .ae. is 18. minus the root of 180.,
 as we found above.
 
+.. picture:: 0205.g1.svg
+   :alt: Geometric diagram on folio 0205 (figure 1)
+
 .. rubric:: *On the magnitude of the solid of 20 triangular bases constructed in the same sphere, whose diameter let be 6.*
 
 To have indeed the magnitude of the icosahedron constructed in the given sphere. Let there lie before us an equilateral and equiangular triangle .abc.,
 which let be one of the 20 surfaces containing the solid: and about it I shall describe circle .abc., and in it I shall draw diameter .ad. cutting straight line .bc. at point .e., and let the center of the circle be .f.; and I shall set the center of the sphere to be point .g.,
 and I shall join straight line .ag., and I shall extend it to point .h., which let be a point on the surface of the sphere; and I shall mark upon the sphere the semicircle of great circle .aih., and I shall join straight lines .bg., .cg.; and .gabc. will be a pyramid,
-whose base is triangle .abc., and whose summit is .g.; which pyramid is :math:`\frac{1}{20}` of the whole icosahedron; because if from point
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0206
-   :page: 199
-
-.. picture:: 0206.g1.png
-   :alt: Archival folio 0206 g1
-
-.. picture:: 0206.g1.svg
-   :alt: Geometric diagram on folio 0206 (figure 1)
-
-.g., which is the center of the sphere, straight lines are drawn to all the angles of the 20 triangles containing that icosahedron,
+whose base is triangle .abc., and whose summit is .g.; which pyramid is :math:`\frac{1}{20}` of the whole icosahedron; because if from point .g., which is the center of the sphere, straight lines are drawn to all the angles of the 20 triangles containing that icosahedron,
 surely it will be divided into 20 equal pyramids, one of which is pyramid .gabc., whose magnitude if we multiply by 20., we shall certainly have the magnitude of the whole solid of 20. bases: and because, as is had in Euclid, the circle containing one of the triangles of the icosahedron
 is equal to the circle containing one of the pentagons of the dodecahedron, since both solids are constructed in the same sphere; on account of what we said above, the semidiameter of circle .abc. will be known; this square of .af. will be 6. minus the root of :math:`7\frac{1}{5}`,
 and the square of perpendicular .gf. will be 3. and the root of :math:`7\frac{1}{5}`. For the semidiameter of the sphere .ag. is 3., and its square is 9.: and because the square of the side of an equilateral triangle inscribed in a circle is triple the square of the semidiameter of that circle;
@@ -1422,11 +1041,8 @@ is triple; and .ae. therefore is triple .ed.. Wherefore it is clear that .ed. is
 is a sesquialteran ratio. It is demonstrated that straight line .ae. is perpendicular upon straight line .bc.. Wherefore from the multiplication of .ae. into .bc. comes double triangle .abc.; which if we multiply by .10., we shall have the area of the .20. equal triangles containing the solid of .20. bases.
 But because the ratio of .ae. to .af. is as .15. to .10., there will come from the multiplication of .af. into .bc. multiplied into .15. the surfaces of those same .20. triangles: which surface if we multiply into a third of perpendicular .gf.; which perpendicular is the altitude
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0207
-   :page: 200
-
-.. picture:: 0207.g1.png
-   :alt: Archival folio 0207 g1
+.. picture:: 0206.g1.svg
+   :alt: Geometric diagram on folio 0206 (figure 1)
 
 .. picture:: 0207.g1.svg
    :alt: Geometric diagram on folio 0207 (figure 1)
@@ -1446,9 +1062,6 @@ Wherefore it will be as .ha. to .ak., so the square of diameter .ah. to the squa
 and .a.i. is the semidiameter of the circle, the side of the pentagon falling in which circle is the side of the above-written triangle .abc., as is had in Euclid: which pentagonal side is thus had from the semidiameter of its circle if upon the square of its semidiameter,
 namely upon :math:`7\frac{1}{5}`, we add a fourth of it, and there will be .9.; from the root of which, which is .3., I shall take away half of the semidiameter, the square of which half is a fourth part of the square of the semidiameter; and that is :math:`1\frac{4}{5}`; and we shall have .3.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0208
-   :page: 201
-
 minus the root of :math:`1\frac{4}{5}`; and this is the decagonal side: upon the square of which, which is :math:`10\frac{4}{5}` minus the root of :math:`64\frac{4}{5}`, if we add the square of the semidiameter, namely :math:`7\frac{1}{5}`, there will be .18. minus the root of :math:`64\frac{4}{5}` for the square of one of the sides of triangle .abc.;
 which square, since it is triple the square of semidiameter .af., .18. minus the root of :math:`64\frac{4}{5}` must be divided by .3., and there will come .6. minus the root of :math:`7\frac{1}{5}`, for the square of semidiameter .af., as was found above.
 And because Euclid found that as the side of the cube, namely the chord of the pentagonal angle, is to the side of the equilateral triangle falling in the same circle, so is the ratio of the line whose square equals the whole line divided in mean and extreme ratio and its greater part to the line whose square equals the same divided line
@@ -1463,12 +1076,7 @@ and straight line .db. will be equal in square to straight lines .dg. and .gb.; 
 and its greater part; and the line whose square equals the same line .ab. and its lesser part is line .ag.; therefore as .db. is to .da., so is the solid of .12. bases to the solid of .20. bases; therefore also as the square of line .db. is to the square of line .da.,
 so is the square of the dodecahedron to the square of the icosahedron: and so that this may be put in numbers, I shall set .ab. 10.; and .bg. will be the root of fivefold the square of half of line .ab. minus that half itself; therefore .bg. will be the root of 125. minus 5.;
 and .ag. will be triple half of .ab. minus the root of fivefold the square of half of the same line; therefore .ag. will be 15. minus the root of .125.. We take therefore the square of .gb.; and it will be .150. minus ten roots of .125., which are one root of .12500.:
-and let us add to that square the square of line .dg., which is .100., since line .dg. is equal to line .ab., and there will be .250. minus the root of .12500. for the square of line .db.. Likewise upon the square of line .ag., which is
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0209
-   :page: 202
-
-.350. minus .30. roots of .125.
+and let us add to that square the square of line .dg., which is .100., since line .dg. is equal to line .ab., and there will be .250. minus the root of .12500. for the square of line .db.. Likewise upon the square of line .ag., which is .350. minus .30. roots of .125.
 let us add the square of line .gd., and there will be .450. minus the root of 12500. for the square of line .da.: and because each of the squares of lines .db. and .da. is an abscision or apotome, so that we may not have an unknown by an unknown,
 let us take the root as finely as we can of .12500. and of .112500.; and let us subtract them from the greater names which are in those very apotomes; and the ratio of the square of line .db. to the square of line .da. will be rationalized. For example: the root of 12500.
 is :math:`111\frac{4}{5}`.; which subtracted from 250., there remains a little less than :math:`138\frac{1}{5}` for the square of line .db.. Likewise the root of .112500. is a little more than :math:`335\frac{2}{5}`.; which subtracted from .450., there remains a little less than :math:`114\frac{3}{5}` for the square of line .da.;

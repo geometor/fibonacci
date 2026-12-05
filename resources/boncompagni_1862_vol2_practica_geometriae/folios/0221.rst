@@ -1,0 +1,32 @@
+:folio: 0221
+:page: 214
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0221.g1.svg
+   :alt: Equilateral triangle abg with inscribed rectangle
+
+.. picture:: 0221.g2.svg
+   :alt: Equilateral triangle abg with inscribed rectangles cdef and hikl
+
+rectarum .hd. et .cb. 10., minus re: et quia latera .ce. et .hf. sunt equalia, erunt quadrata linearum .cb. et .be. equalia quadratis linearum .hd. et .df. Sed .cb. equalis est .hd.,
+remanebit .be. equalis .fd.; relique .eg. et .gf. sibi inuicem equales erunt, cum latera .bg. et .gd. sunt equalia; et quia .ef. est res; si ducatur in se, producit censum. Vnde unaqueque rectarum .eg. et .gf. est radix 1/2 census;
+remanet ergo pro .df. 10. minus radice medietatis census; ducamus eam in se, uenient .100. et 1/2 census minus radice .200. censuum: et duc etiam .dh. in se, que est .10. minus re,
+uenient .100. et census minus .20. rebus; aggrega hec omnia, et erunt 200 et census 1/2 1., minus 20. rebus, et minus radice .200. censuum, que equantur censui, scilicet quadrato lineę .hf.:
+adde utrique parti .20. res, et radicem .200. censuum; et abice ab utraque parte censuum, remanebunt .200. et 1/2 census equales 20. rebus, et radici .200. censuum: reduc hec omnia ad censum,
+quod est ut duplices omnia que habes, et erunt census et 400. equales 40 rebus, et radici .800. censuum: dimidia ergo radices, que sunt .20., et radix .200.; et duc eas in se,
+uenient .600., et radix .320000.; de quibus abice .400., remanebunt .200., et radix 320000; quorum radicem extrahe de .20., et de radice .200., residuum erit res, scilicet latus penthagoni.
+
+Penthagoni equilateri et equianguli mensura est .50. dragme, quantum est quodlibet latus eius: pro ipso quidem penthagono ponam penthagonum .abgde., et .c. centrum circulj circundantis penthagonum; et protraham ab ipso centro lineas .ca. cb. cg. cd. ce.,
+et erit totus penthagonus .abgde. diuisus in quinque triangulis equalibus: ex quibus unus est triangulus .ace., cuius mensura est .10. Et iam scis quod quando latus penthagoni est .10., quod quadratum dyametri circulj circundantis ipsum penthagonum est .200., et radix .8000.
+Quod etiam potest haberi ex duplo quadrati lateris penthagoni, et ex radice 4/5 in quadrato eiusdem lateris. Vnde si ponamus latus penthagoni rem, uenient pro quadrato dyametri circulj circundantis penthagonum .2. census, et radix 4/5 censuum census;
+cuius dyametri medietas est unaqueque linearum .ca. et .ce.; et est quadratum uniuscuiusque earum quarta pars quadrati dicti dyametri; ergo quadratum lineę .ca. est 1/2 census, et radix 1/20 census census:
+de quo si auferamus quadratum lineę .af., quod est 1/4 census, remanebunt pro quadrato perpendicularis .cf. quarta census, et radix 1/20 census census: cadit enim perpendicularis super medium basis .ae., cum equalia sint latera .ac. et .ce.:
+multiplica ergo quadratum .cf. in quadratum .fa., hoc est 1/4 census, et radix 1/20 census census per 1/4 census, uenient 1/16 census census, et radix 1/320 census census census, que equantur quadrato trianguli .ace., quod est .100.
+Restaura ergo 1/16 census census, ubi sit census census, quod est ut ducas eum in .16.; et propter hoc duc omnia que habes in .16., et uenient census census, et radix 4/5 census census census, que equantur .1600.
+Reduc totum quod habes ad censum census; et est ut ducas totum quod habes in .5., diminuta radice .20., et prouenit census census equalis .8000., et radici .51200000.; radix eius est quodlibet latus penthagoni.
+
+Et si dicemus tibi: mensura decagoni equilateri et equianguli est .100., quanta est longitudo cuiuslibet lateris. Intelligamus, lineam .bg. esse unum ex lateribus ipsius decagoni, et .a. centrum circulj circundantis ipsum.
+Quare unaqueque linearum .ab. et .ag. est semidyameter ipsius circulj; et est triangulus .abg. 10.; quia est 1/10 totius decagoni.

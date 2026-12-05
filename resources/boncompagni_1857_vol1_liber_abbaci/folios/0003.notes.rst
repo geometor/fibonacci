@@ -1,0 +1,6 @@
+Folio 0003 (p. Flyleaf) — Philological & Structural Notes
+=========================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0003`` (printed page ``Flyleaf``).
+- **Classification**: ``blank`` · Unit: ``frontmatter`` · Language: ``it``.
+- **Summary**: Blank front flyleaf.

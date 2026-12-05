@@ -1,0 +1,39 @@
+:folio: 0162
+:page: 155
+:unit: dist_05
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0162.g1.svg
+   :alt: Plato moving-square construction for two mean proportionals (first variant)
+
+.. picture:: 0162.g2.svg
+   :alt: Plato moving-square construction for two mean proportionals (second variant)
+
+uetur .ze. sicut narrauimus, tunc .z. est extremitas eius ex linea .zg.; tunc linea .ze. est in illa dispositione, ut secundum rectitudinem sit ostendendum, quod est
+inter motum puncti extremitatis eius, et punctum .e., sicut linea .ze. Deinde signabo super lineam extensam secundum rectitudinem signum .k.; et in maginabo quod linea .mp. moueatur ex parte
+puncti .m. ad partem puncti .k.; et sit extremitas eius, que est apud .m. inseparabilis in motu suo in linea .dk.; et linea .mp. in motu suo non cesset ire super
+punctum .g. linee .ge., sicut narrauimus de motu linee .ze. Et in maginabo quod due linee .mp. .ze. in motu suo sint equidistantes: et in maginabo quod super extremitatem linee .ze.
+super punctum .e. sit linea erecta orthogonaliter super lineam .ze. sequens eam in omni motu suo: et non ponam huic linee finem determinatum; et hec linea non cesset abscidere lineam .mp.
+apud motum duarum linearum .ze. .mp. Cum ergo mouentur due linee .ze. .mp.; et sint in motibus suis equidistantes, adherent extremitates utrarumque duabus lineis .zd. .mk., sicut narrauimus: procul dubio linea
+erecta super lineam .ze. orthogonaliter, que mouetur cum ea, et secat lineam .mp., peruenit ad punctum .p.
+
+Quando ergo peruenit linea erecta super punctum .e. ad punctum .p., perueniunt
+illic due linee .ze. .mp.; et copulabimus duas lineas .ep. .zm. Et scitum quidem est, quod linea .ep. erigit unamquamque duarum linearum .ze. .mp. orthogonaliter. Quoniam est linea, quam posuimus in
+principio esse erectam orthogonaliter super lineam .ze., et mouetur cum ea, donec peruenit ad punctum .p. Dico ergo quod due linee .dm. .dz. sunt due quantitates, que iam ceciderunt inter duas
+quantitates .gd. et .de.; et proportio .gd. ad .dm. est sicut proportio .dm. ad .dz., et sicut proportio .dz. ad .de.; cuius demonstratio est. Quoniam due linee .ze. .mp. sunt equidistantes
+et equales; et duo anguli .zep. et .mpe. sunt recti; tunc linea .zm. est equalis linee .ep.; et unusquisque duorum angulorum .ezm. et .mpe. est rectus. Sed illa uero linea .md.
+est perpendicularis super lineam .zg.; et linea .zd. est perpendicularis super lineam .me. Ergo proportio linee .gd. ad .dm. est sicut proportio .dm. ad .dz., et sicut proportio .dz. ad .de.
+Verum linea .gd. est equalis quantitati .a.; et linea .de. est equalis quantitati .b.; ergo due linee .de. .dm. iam ceciderunt inter duas quantitates .a.b., et continuatur secundum proportionem unam; et
+illud est quod uolumus ostendere.
+
+.. rubric:: *Incipit de multiplicatione radicum cubicarum inter se.*
+
+Si uis multiplicare radicem cubicam de .40. per radicem cubicam de .60., multiplica .40. per .60., erunt
+.2400., quorum radix cubica est id quod queris. Et si uis .5. multiplicare per radicem cubicam de .90., cubica .5., erunt .125.: ergo uis multiplicare radicem cubicam de .125. per radicem
+cubicam de .90.; quare multiplicabis .125. per .90.; et eius quod prouenerit radix cubica est illud quod queris. Et si uis multiplicare duas cubicas radices de 20. per tres radices cubicas
+de .40., redige eas ad radicem cubicam unius numeri sic: pro duabus radicibus de .20. cubicabis .2., erunt .8.; que multiplica per .20., erunt .160., quorum radix cubica equatur duabus radicibus
+de .20.: similiter pro tribus radicibus de .40. cubica .3., erunt .27.; que multiplica per .40., erunt .1080., quorum radix cubica habetur pro tribus radicibus de 40.: multiplica ergo .160. per
+.1080.; et eius quod prouenerit radix cubica erit illud quod queris. Item si uis multiplicare radicem cubicam de .20. per aliquid, unde proueniat aliquis numerus datus, ut dicamus .10., cubica .10.,
+erunt .1000.; que diuide per .20., exibunt .50.,

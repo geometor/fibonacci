@@ -1,0 +1,2669 @@
+{
+  "edition": "boncompagni_1862_vol2_practica_geometriae",
+  "book_docsrc": "practica_geometriae",
+  "title": "Practica Geometriae (1220 / ed. Boncompagni, 1862)",
+  "author": "Leonardo Pisano (Fibonacci)",
+  "editor": "Baldassarre Boncompagni",
+  "publisher": "Tipografia delle Scienze Matematiche e Fisiche",
+  "location": "Roma",
+  "year": 1862,
+  "witness": "Scritti di Leonardo Pisano, Vol. II: Leonardi Pisani Practica Geometriae ed Opuscoli (Roma, 1862; Vatican Cod. Urb. Lat. 292; Internet Archive bub_gb_RUvn55EoS3AC)",
+  "total_scans": 294,
+  "content_folios": 235,
+  "non_content_folios": 59,
+  "folios": {
+    "0001": {
+      "kind": "archive_boilerplate",
+      "page": "Cover",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Front marbled binding cover of Biblioteca Nazionale Vittorio Emanuele Roma copy."
+    },
+    "0002": {
+      "kind": "archive_boilerplate",
+      "page": "Endpaper",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Inside front endpaper with Biblioteca Nazionale Vittorio Emanuele Roma shelfmark 201 36 I 5."
+    },
+    "0003": {
+      "kind": "blank",
+      "page": "Flyleaf",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Blank front flyleaf."
+    },
+    "0004": {
+      "kind": "frontmatter",
+      "page": "[i]",
+      "unit": "title-la",
+      "language": "it",
+      "notes": "Half-title leaf: La Practica Geometriae di Leonardo Pisano secondo la lezione del Codice Urbinate n. 292."
+    },
+    "0005": {
+      "kind": "blank",
+      "page": "[ii]",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Blank verso of half-title leaf bearing library shelfmark oval stamp 201 36 I 5."
+    },
+    "0006": {
+      "kind": "frontmatter",
+      "page": "[iii]",
+      "unit": "title-la",
+      "language": "it",
+      "notes": "Boncompagni Vol. II title page (Roma, Tipografia delle Scienze Matematiche e Fisiche, 1862)."
+    },
+    "0007": {
+      "kind": "blank",
+      "page": "[iv]",
+      "unit": "frontmatter",
+      "language": "it",
+      "notes": "Blank verso of title page preceding Practica Geometriae p. 1."
+    },
+    "0008": {
+      "kind": "body",
+      "page": "1",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 1; Practica Geometriae (dist_01)."
+    },
+    "0009": {
+      "kind": "body",
+      "page": "2",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 2; Practica Geometriae (dist_01)."
+    },
+    "0010": {
+      "kind": "body",
+      "page": "3",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 3; Practica Geometriae (dist_01)."
+    },
+    "0011": {
+      "kind": "body",
+      "page": "4",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 4; Practica Geometriae (dist_01)."
+    },
+    "0012": {
+      "kind": "body",
+      "page": "5",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 5; Practica Geometriae (dist_01)."
+    },
+    "0013": {
+      "kind": "body",
+      "page": "6",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 6; Practica Geometriae (dist_01)."
+    },
+    "0014": {
+      "kind": "body",
+      "page": "7",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 7; Practica Geometriae (dist_01)."
+    },
+    "0015": {
+      "kind": "body",
+      "page": "8",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 8; Practica Geometriae (dist_01)."
+    },
+    "0016": {
+      "kind": "body",
+      "page": "9",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 9; Practica Geometriae (dist_01)."
+    },
+    "0017": {
+      "kind": "body",
+      "page": "10",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 10; Practica Geometriae (dist_01)."
+    },
+    "0018": {
+      "kind": "body",
+      "page": "11",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 11; Practica Geometriae (dist_01)."
+    },
+    "0019": {
+      "kind": "body",
+      "page": "12",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 12; Practica Geometriae (dist_01)."
+    },
+    "0020": {
+      "kind": "body",
+      "page": "13",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 13; Practica Geometriae (dist_01)."
+    },
+    "0021": {
+      "kind": "body",
+      "page": "14",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 14; Practica Geometriae (dist_01)."
+    },
+    "0022": {
+      "kind": "body",
+      "page": "15",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 15; Practica Geometriae (dist_01)."
+    },
+    "0023": {
+      "kind": "body",
+      "page": "16",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 16; Practica Geometriae (dist_01)."
+    },
+    "0024": {
+      "kind": "body",
+      "page": "17",
+      "unit": "dist_01",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 17; Practica Geometriae (dist_01)."
+    },
+    "0025": {
+      "kind": "body",
+      "page": "18",
+      "unit": "dist_01, dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 18; mid-page unit break from dist_01 to dist_02."
+    },
+    "0026": {
+      "kind": "body",
+      "page": "19",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 19; Practica Geometriae (dist_02)."
+    },
+    "0027": {
+      "kind": "body",
+      "page": "20",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 20; Practica Geometriae (dist_02)."
+    },
+    "0028": {
+      "kind": "body",
+      "page": "21",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 21; Practica Geometriae (dist_02)."
+    },
+    "0029": {
+      "kind": "body",
+      "page": "22",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 22; Practica Geometriae (dist_02)."
+    },
+    "0030": {
+      "kind": "body",
+      "page": "23",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 23; Practica Geometriae (dist_02)."
+    },
+    "0031": {
+      "kind": "body",
+      "page": "24",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 24; Practica Geometriae (dist_02)."
+    },
+    "0032": {
+      "kind": "body",
+      "page": "25",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 25; Practica Geometriae (dist_02)."
+    },
+    "0033": {
+      "kind": "body",
+      "page": "26",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 26; Practica Geometriae (dist_02)."
+    },
+    "0034": {
+      "kind": "body",
+      "page": "27",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 27; Practica Geometriae (dist_02)."
+    },
+    "0035": {
+      "kind": "body",
+      "page": "28",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 28; Practica Geometriae (dist_02)."
+    },
+    "0036": {
+      "kind": "body",
+      "page": "29",
+      "unit": "dist_02",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 29; Practica Geometriae (dist_02)."
+    },
+    "0037": {
+      "kind": "body",
+      "page": "30",
+      "unit": "dist_02, dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 30; mid-page unit break from dist_02 to dist_03."
+    },
+    "0038": {
+      "kind": "body",
+      "page": "31",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 31; Practica Geometriae (dist_03)."
+    },
+    "0039": {
+      "kind": "body",
+      "page": "32",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 32; Practica Geometriae (dist_03)."
+    },
+    "0040": {
+      "kind": "body",
+      "page": "33",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 33; Practica Geometriae (dist_03)."
+    },
+    "0041": {
+      "kind": "body",
+      "page": "34",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 34; Practica Geometriae (dist_03)."
+    },
+    "0042": {
+      "kind": "body",
+      "page": "35",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 35; Practica Geometriae (dist_03)."
+    },
+    "0043": {
+      "kind": "body",
+      "page": "36",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 36; Practica Geometriae (dist_03)."
+    },
+    "0044": {
+      "kind": "body",
+      "page": "37",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 37; Practica Geometriae (dist_03)."
+    },
+    "0045": {
+      "kind": "body",
+      "page": "38",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 38; Practica Geometriae (dist_03)."
+    },
+    "0046": {
+      "kind": "body",
+      "page": "39",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 39; Practica Geometriae (dist_03)."
+    },
+    "0047": {
+      "kind": "body",
+      "page": "40",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 40; Practica Geometriae (dist_03)."
+    },
+    "0048": {
+      "kind": "body",
+      "page": "41",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 41; Practica Geometriae (dist_03)."
+    },
+    "0049": {
+      "kind": "body",
+      "page": "42",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 42; Practica Geometriae (dist_03)."
+    },
+    "0050": {
+      "kind": "body",
+      "page": "43",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 43; Practica Geometriae (dist_03)."
+    },
+    "0051": {
+      "kind": "body",
+      "page": "44",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 44; Practica Geometriae (dist_03)."
+    },
+    "0052": {
+      "kind": "body",
+      "page": "45",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 45; Practica Geometriae (dist_03)."
+    },
+    "0053": {
+      "kind": "body",
+      "page": "46",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 46; Practica Geometriae (dist_03)."
+    },
+    "0054": {
+      "kind": "body",
+      "page": "47",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 47; Practica Geometriae (dist_03)."
+    },
+    "0055": {
+      "kind": "body",
+      "page": "48",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 48; Practica Geometriae (dist_03)."
+    },
+    "0056": {
+      "kind": "body",
+      "page": "49",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 49; Practica Geometriae (dist_03)."
+    },
+    "0057": {
+      "kind": "body",
+      "page": "50",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 50; Practica Geometriae (dist_03)."
+    },
+    "0058": {
+      "kind": "body",
+      "page": "51",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 51; Practica Geometriae (dist_03)."
+    },
+    "0059": {
+      "kind": "body",
+      "page": "52",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 52; Practica Geometriae (dist_03)."
+    },
+    "0060": {
+      "kind": "body",
+      "page": "53",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 53; Practica Geometriae (dist_03)."
+    },
+    "0061": {
+      "kind": "body",
+      "page": "54",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 54; Practica Geometriae (dist_03)."
+    },
+    "0062": {
+      "kind": "body",
+      "page": "55",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 55; Practica Geometriae (dist_03)."
+    },
+    "0063": {
+      "kind": "body",
+      "page": "56",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 56; Practica Geometriae (dist_03)."
+    },
+    "0064": {
+      "kind": "body",
+      "page": "57",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 57; Practica Geometriae (dist_03)."
+    },
+    "0065": {
+      "kind": "body",
+      "page": "58",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 58; Practica Geometriae (dist_03)."
+    },
+    "0066": {
+      "kind": "body",
+      "page": "59",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 59; Practica Geometriae (dist_03)."
+    },
+    "0067": {
+      "kind": "body",
+      "page": "60",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 60; Practica Geometriae (dist_03)."
+    },
+    "0068": {
+      "kind": "body",
+      "page": "61",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 61; Practica Geometriae (dist_03)."
+    },
+    "0069": {
+      "kind": "body",
+      "page": "62",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 62; Practica Geometriae (dist_03)."
+    },
+    "0070": {
+      "kind": "body",
+      "page": "63",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 63; Practica Geometriae (dist_03)."
+    },
+    "0071": {
+      "kind": "body",
+      "page": "64",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 64; Practica Geometriae (dist_03)."
+    },
+    "0072": {
+      "kind": "body",
+      "page": "65",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 65; Practica Geometriae (dist_03)."
+    },
+    "0073": {
+      "kind": "body",
+      "page": "66",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 66; Practica Geometriae (dist_03)."
+    },
+    "0074": {
+      "kind": "body",
+      "page": "67",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 67; Practica Geometriae (dist_03)."
+    },
+    "0075": {
+      "kind": "body",
+      "page": "68",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 68; Practica Geometriae (dist_03)."
+    },
+    "0076": {
+      "kind": "body",
+      "page": "69",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 69; Practica Geometriae (dist_03)."
+    },
+    "0077": {
+      "kind": "body",
+      "page": "70",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 70; Practica Geometriae (dist_03)."
+    },
+    "0078": {
+      "kind": "body",
+      "page": "71",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 71; Practica Geometriae (dist_03)."
+    },
+    "0079": {
+      "kind": "body",
+      "page": "72",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 72; Practica Geometriae (dist_03)."
+    },
+    "0080": {
+      "kind": "body",
+      "page": "73",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 73; Practica Geometriae (dist_03)."
+    },
+    "0081": {
+      "kind": "body",
+      "page": "74",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 74; Practica Geometriae (dist_03)."
+    },
+    "0082": {
+      "kind": "body",
+      "page": "75",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 75; Practica Geometriae (dist_03)."
+    },
+    "0083": {
+      "kind": "body",
+      "page": "76",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 76; Practica Geometriae (dist_03)."
+    },
+    "0084": {
+      "kind": "body",
+      "page": "77",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 77; Practica Geometriae (dist_03)."
+    },
+    "0085": {
+      "kind": "body",
+      "page": "78",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 78; Practica Geometriae (dist_03)."
+    },
+    "0086": {
+      "kind": "body",
+      "page": "79",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 79; Practica Geometriae (dist_03)."
+    },
+    "0087": {
+      "kind": "body",
+      "page": "80",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 80; Practica Geometriae (dist_03)."
+    },
+    "0088": {
+      "kind": "body",
+      "page": "81",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 81; Practica Geometriae (dist_03)."
+    },
+    "0089": {
+      "kind": "body",
+      "page": "82",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 82; Practica Geometriae (dist_03)."
+    },
+    "0090": {
+      "kind": "body",
+      "page": "83",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 83; Practica Geometriae (dist_03)."
+    },
+    "0091": {
+      "kind": "body",
+      "page": "84",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 84; Practica Geometriae (dist_03)."
+    },
+    "0092": {
+      "kind": "body",
+      "page": "85",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 85; Practica Geometriae (dist_03)."
+    },
+    "0093": {
+      "kind": "body",
+      "page": "86",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 86; Practica Geometriae (dist_03)."
+    },
+    "0094": {
+      "kind": "body",
+      "page": "87",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 87; Practica Geometriae (dist_03)."
+    },
+    "0095": {
+      "kind": "body",
+      "page": "88",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 88; Practica Geometriae (dist_03)."
+    },
+    "0096": {
+      "kind": "body",
+      "page": "89",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 89; Practica Geometriae (dist_03)."
+    },
+    "0097": {
+      "kind": "body",
+      "page": "90",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 90; Practica Geometriae (dist_03)."
+    },
+    "0098": {
+      "kind": "body",
+      "page": "91",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 91; Practica Geometriae (dist_03)."
+    },
+    "0099": {
+      "kind": "body",
+      "page": "92",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 92; Practica Geometriae (dist_03)."
+    },
+    "0100": {
+      "kind": "body",
+      "page": "93",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 93; Practica Geometriae (dist_03)."
+    },
+    "0101": {
+      "kind": "body",
+      "page": "94",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 94; Practica Geometriae (dist_03)."
+    },
+    "0102": {
+      "kind": "body",
+      "page": "95",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 95; Practica Geometriae (dist_03)."
+    },
+    "0103": {
+      "kind": "body",
+      "page": "96",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 96; Practica Geometriae (dist_03)."
+    },
+    "0104": {
+      "kind": "body",
+      "page": "97",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 97; Practica Geometriae (dist_03)."
+    },
+    "0105": {
+      "kind": "body",
+      "page": "98",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 98; Practica Geometriae (dist_03)."
+    },
+    "0106": {
+      "kind": "body",
+      "page": "99",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 99; Practica Geometriae (dist_03)."
+    },
+    "0107": {
+      "kind": "body",
+      "page": "100",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 100; Practica Geometriae (dist_03)."
+    },
+    "0108": {
+      "kind": "body",
+      "page": "101",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 101; Practica Geometriae (dist_03)."
+    },
+    "0109": {
+      "kind": "body",
+      "page": "102",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 102; Practica Geometriae (dist_03)."
+    },
+    "0110": {
+      "kind": "body",
+      "page": "103",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 103; Practica Geometriae (dist_03)."
+    },
+    "0111": {
+      "kind": "body",
+      "page": "104",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 104; Practica Geometriae (dist_03)."
+    },
+    "0112": {
+      "kind": "body",
+      "page": "105",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 105; Practica Geometriae (dist_03)."
+    },
+    "0113": {
+      "kind": "body",
+      "page": "106",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 106; Practica Geometriae (dist_03)."
+    },
+    "0114": {
+      "kind": "body",
+      "page": "107",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 107; Practica Geometriae (dist_03)."
+    },
+    "0115": {
+      "kind": "body",
+      "page": "108",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 108; Practica Geometriae (dist_03)."
+    },
+    "0116": {
+      "kind": "body",
+      "page": "109",
+      "unit": "dist_03",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 109; Practica Geometriae (dist_03)."
+    },
+    "0117": {
+      "kind": "body",
+      "page": "110",
+      "unit": "dist_03, dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 110; mid-page unit break from dist_03 to dist_04."
+    },
+    "0118": {
+      "kind": "body",
+      "page": "111",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 111; Practica Geometriae (dist_04)."
+    },
+    "0119": {
+      "kind": "body",
+      "page": "112",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 112; Practica Geometriae (dist_04)."
+    },
+    "0120": {
+      "kind": "body",
+      "page": "113",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 113; Practica Geometriae (dist_04)."
+    },
+    "0121": {
+      "kind": "body",
+      "page": "114",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 114; Practica Geometriae (dist_04)."
+    },
+    "0122": {
+      "kind": "body",
+      "page": "115",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 115; Practica Geometriae (dist_04)."
+    },
+    "0123": {
+      "kind": "body",
+      "page": "116",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 116; Practica Geometriae (dist_04)."
+    },
+    "0124": {
+      "kind": "body",
+      "page": "117",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 117; Practica Geometriae (dist_04)."
+    },
+    "0125": {
+      "kind": "body",
+      "page": "118",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 118; Practica Geometriae (dist_04)."
+    },
+    "0126": {
+      "kind": "body",
+      "page": "119",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 119; Practica Geometriae (dist_04)."
+    },
+    "0127": {
+      "kind": "body",
+      "page": "120",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 120; Practica Geometriae (dist_04)."
+    },
+    "0128": {
+      "kind": "body",
+      "page": "121",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 121; Practica Geometriae (dist_04)."
+    },
+    "0129": {
+      "kind": "body",
+      "page": "122",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 122; Practica Geometriae (dist_04)."
+    },
+    "0130": {
+      "kind": "body",
+      "page": "123",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 123; Practica Geometriae (dist_04)."
+    },
+    "0131": {
+      "kind": "body",
+      "page": "124",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 124; Practica Geometriae (dist_04)."
+    },
+    "0132": {
+      "kind": "body",
+      "page": "125",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 125; Practica Geometriae (dist_04)."
+    },
+    "0133": {
+      "kind": "body",
+      "page": "126",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 126; Practica Geometriae (dist_04)."
+    },
+    "0134": {
+      "kind": "body",
+      "page": "127",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 127; Practica Geometriae (dist_04)."
+    },
+    "0135": {
+      "kind": "body",
+      "page": "128",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 128; Practica Geometriae (dist_04)."
+    },
+    "0136": {
+      "kind": "body",
+      "page": "129",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 129; Practica Geometriae (dist_04)."
+    },
+    "0137": {
+      "kind": "body",
+      "page": "130",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 130; Practica Geometriae (dist_04)."
+    },
+    "0138": {
+      "kind": "body",
+      "page": "131",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 131; Practica Geometriae (dist_04)."
+    },
+    "0139": {
+      "kind": "body",
+      "page": "132",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 132; Practica Geometriae (dist_04)."
+    },
+    "0140": {
+      "kind": "body",
+      "page": "133",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 133; Practica Geometriae (dist_04)."
+    },
+    "0141": {
+      "kind": "body",
+      "page": "134",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 134; Practica Geometriae (dist_04)."
+    },
+    "0142": {
+      "kind": "body",
+      "page": "135",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 135; Practica Geometriae (dist_04)."
+    },
+    "0143": {
+      "kind": "body",
+      "page": "136",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 136; Practica Geometriae (dist_04)."
+    },
+    "0144": {
+      "kind": "body",
+      "page": "137",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 137; Practica Geometriae (dist_04)."
+    },
+    "0145": {
+      "kind": "body",
+      "page": "138",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 138; Practica Geometriae (dist_04)."
+    },
+    "0146": {
+      "kind": "body",
+      "page": "139",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 139; Practica Geometriae (dist_04)."
+    },
+    "0147": {
+      "kind": "body",
+      "page": "140",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 140; Practica Geometriae (dist_04)."
+    },
+    "0148": {
+      "kind": "body",
+      "page": "141",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 141; Practica Geometriae (dist_04)."
+    },
+    "0149": {
+      "kind": "body",
+      "page": "142",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 142; Practica Geometriae (dist_04)."
+    },
+    "0150": {
+      "kind": "body",
+      "page": "143",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 143; Practica Geometriae (dist_04)."
+    },
+    "0151": {
+      "kind": "body",
+      "page": "144",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 144; Practica Geometriae (dist_04)."
+    },
+    "0152": {
+      "kind": "body",
+      "page": "145",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 145; Practica Geometriae (dist_04)."
+    },
+    "0153": {
+      "kind": "body",
+      "page": "146",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 146; Practica Geometriae (dist_04)."
+    },
+    "0154": {
+      "kind": "body",
+      "page": "147",
+      "unit": "dist_04",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 147; Practica Geometriae (dist_04)."
+    },
+    "0155": {
+      "kind": "body",
+      "page": "148",
+      "unit": "dist_04, dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 148; mid-page unit break from dist_04 to dist_05."
+    },
+    "0156": {
+      "kind": "body",
+      "page": "149",
+      "unit": "dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 149; Practica Geometriae (dist_05)."
+    },
+    "0157": {
+      "kind": "body",
+      "page": "150",
+      "unit": "dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 150; Practica Geometriae (dist_05)."
+    },
+    "0158": {
+      "kind": "body",
+      "page": "151",
+      "unit": "dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 151; Practica Geometriae (dist_05)."
+    },
+    "0159": {
+      "kind": "body",
+      "page": "152",
+      "unit": "dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 152; Practica Geometriae (dist_05)."
+    },
+    "0160": {
+      "kind": "body",
+      "page": "153",
+      "unit": "dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 153; Practica Geometriae (dist_05)."
+    },
+    "0161": {
+      "kind": "body",
+      "page": "154",
+      "unit": "dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 154; Practica Geometriae (dist_05)."
+    },
+    "0162": {
+      "kind": "body",
+      "page": "155",
+      "unit": "dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 155; Practica Geometriae (dist_05)."
+    },
+    "0163": {
+      "kind": "body",
+      "page": "156",
+      "unit": "dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 156; Practica Geometriae (dist_05)."
+    },
+    "0164": {
+      "kind": "body",
+      "page": "157",
+      "unit": "dist_05",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 157; Practica Geometriae (dist_05)."
+    },
+    "0165": {
+      "kind": "body",
+      "page": "158",
+      "unit": "dist_05, dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 158; mid-page unit break from dist_05 to dist_06."
+    },
+    "0166": {
+      "kind": "body",
+      "page": "159",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 159; Practica Geometriae (dist_06)."
+    },
+    "0167": {
+      "kind": "body",
+      "page": "160",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 160; Practica Geometriae (dist_06)."
+    },
+    "0168": {
+      "kind": "body",
+      "page": "161",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 161; Practica Geometriae (dist_06)."
+    },
+    "0169": {
+      "kind": "body",
+      "page": "162",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 162; Practica Geometriae (dist_06)."
+    },
+    "0170": {
+      "kind": "body",
+      "page": "163",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 163; Practica Geometriae (dist_06)."
+    },
+    "0171": {
+      "kind": "body",
+      "page": "164",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 164; Practica Geometriae (dist_06)."
+    },
+    "0172": {
+      "kind": "body",
+      "page": "165",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 165; Practica Geometriae (dist_06)."
+    },
+    "0173": {
+      "kind": "body",
+      "page": "166",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 166; Practica Geometriae (dist_06)."
+    },
+    "0174": {
+      "kind": "body",
+      "page": "167",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 167; Practica Geometriae (dist_06)."
+    },
+    "0175": {
+      "kind": "body",
+      "page": "168",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 168; Practica Geometriae (dist_06)."
+    },
+    "0176": {
+      "kind": "body",
+      "page": "169",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 169; Practica Geometriae (dist_06)."
+    },
+    "0177": {
+      "kind": "body",
+      "page": "170",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 170; Practica Geometriae (dist_06)."
+    },
+    "0178": {
+      "kind": "body",
+      "page": "171",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 171; Practica Geometriae (dist_06)."
+    },
+    "0179": {
+      "kind": "body",
+      "page": "172",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 172; Practica Geometriae (dist_06)."
+    },
+    "0180": {
+      "kind": "body",
+      "page": "173",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 173; Practica Geometriae (dist_06)."
+    },
+    "0181": {
+      "kind": "body",
+      "page": "174",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 174; Practica Geometriae (dist_06)."
+    },
+    "0182": {
+      "kind": "body",
+      "page": "175",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 175; Practica Geometriae (dist_06)."
+    },
+    "0183": {
+      "kind": "body",
+      "page": "176",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 176; Practica Geometriae (dist_06)."
+    },
+    "0184": {
+      "kind": "body",
+      "page": "177",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 177; Practica Geometriae (dist_06)."
+    },
+    "0185": {
+      "kind": "body",
+      "page": "178",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 178; Practica Geometriae (dist_06)."
+    },
+    "0186": {
+      "kind": "body",
+      "page": "179",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 179; Practica Geometriae (dist_06)."
+    },
+    "0187": {
+      "kind": "body",
+      "page": "180",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 180; Practica Geometriae (dist_06)."
+    },
+    "0188": {
+      "kind": "body",
+      "page": "181",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 181; Practica Geometriae (dist_06)."
+    },
+    "0189": {
+      "kind": "body",
+      "page": "182",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 182; Practica Geometriae (dist_06)."
+    },
+    "0190": {
+      "kind": "body",
+      "page": "183",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 183; Practica Geometriae (dist_06)."
+    },
+    "0191": {
+      "kind": "body",
+      "page": "184",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 184; Practica Geometriae (dist_06)."
+    },
+    "0192": {
+      "kind": "body",
+      "page": "185",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 185; Practica Geometriae (dist_06)."
+    },
+    "0193": {
+      "kind": "body",
+      "page": "186",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 186; Practica Geometriae (dist_06)."
+    },
+    "0194": {
+      "kind": "body",
+      "page": "187",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 187; Practica Geometriae (dist_06)."
+    },
+    "0195": {
+      "kind": "body",
+      "page": "188",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 188; Practica Geometriae (dist_06)."
+    },
+    "0196": {
+      "kind": "body",
+      "page": "189",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 189; Practica Geometriae (dist_06)."
+    },
+    "0197": {
+      "kind": "body",
+      "page": "190",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 190; Practica Geometriae (dist_06)."
+    },
+    "0198": {
+      "kind": "body",
+      "page": "191",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 191; Practica Geometriae (dist_06)."
+    },
+    "0199": {
+      "kind": "body",
+      "page": "192",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 192; Practica Geometriae (dist_06)."
+    },
+    "0200": {
+      "kind": "body",
+      "page": "193",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 193; Practica Geometriae (dist_06)."
+    },
+    "0201": {
+      "kind": "body",
+      "page": "194",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 194; Practica Geometriae (dist_06)."
+    },
+    "0202": {
+      "kind": "body",
+      "page": "195",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 195; Practica Geometriae (dist_06)."
+    },
+    "0203": {
+      "kind": "body",
+      "page": "196",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 196; Practica Geometriae (dist_06)."
+    },
+    "0204": {
+      "kind": "body",
+      "page": "197",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 197; Practica Geometriae (dist_06)."
+    },
+    "0205": {
+      "kind": "body",
+      "page": "198",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 198; Practica Geometriae (dist_06)."
+    },
+    "0206": {
+      "kind": "body",
+      "page": "199",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 199; Practica Geometriae (dist_06)."
+    },
+    "0207": {
+      "kind": "body",
+      "page": "200",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 200; Practica Geometriae (dist_06)."
+    },
+    "0208": {
+      "kind": "body",
+      "page": "201",
+      "unit": "dist_06",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 201; Practica Geometriae (dist_06)."
+    },
+    "0209": {
+      "kind": "body",
+      "page": "202",
+      "unit": "dist_06, dist_07",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 202; mid-page unit break from dist_06 to dist_07."
+    },
+    "0210": {
+      "kind": "body",
+      "page": "203",
+      "unit": "dist_07",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 203; Practica Geometriae (dist_07)."
+    },
+    "0211": {
+      "kind": "body",
+      "page": "204",
+      "unit": "dist_07",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 204; Practica Geometriae (dist_07)."
+    },
+    "0212": {
+      "kind": "body",
+      "page": "205",
+      "unit": "dist_07",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 205; Practica Geometriae (dist_07)."
+    },
+    "0213": {
+      "kind": "body",
+      "page": "206",
+      "unit": "dist_07",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 206; Practica Geometriae (dist_07)."
+    },
+    "0214": {
+      "kind": "body",
+      "page": "207",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 207; Practica Geometriae (dist_08)."
+    },
+    "0215": {
+      "kind": "body",
+      "page": "208",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 208; Practica Geometriae (dist_08)."
+    },
+    "0216": {
+      "kind": "body",
+      "page": "209",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 209; Practica Geometriae (dist_08)."
+    },
+    "0217": {
+      "kind": "body",
+      "page": "210",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 210; Practica Geometriae (dist_08)."
+    },
+    "0218": {
+      "kind": "body",
+      "page": "211",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 211; Practica Geometriae (dist_08)."
+    },
+    "0219": {
+      "kind": "body",
+      "page": "212",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 212; Practica Geometriae (dist_08)."
+    },
+    "0220": {
+      "kind": "body",
+      "page": "213",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 213; Practica Geometriae (dist_08)."
+    },
+    "0221": {
+      "kind": "body",
+      "page": "214",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 214; Practica Geometriae (dist_08)."
+    },
+    "0222": {
+      "kind": "body",
+      "page": "215",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 215; Practica Geometriae (dist_08)."
+    },
+    "0223": {
+      "kind": "body",
+      "page": "216",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 216; Practica Geometriae (dist_08)."
+    },
+    "0224": {
+      "kind": "body",
+      "page": "217",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 217; Practica Geometriae (dist_08)."
+    },
+    "0225": {
+      "kind": "body",
+      "page": "218",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 218; Practica Geometriae (dist_08)."
+    },
+    "0226": {
+      "kind": "body",
+      "page": "219",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 219; Practica Geometriae (dist_08)."
+    },
+    "0227": {
+      "kind": "body",
+      "page": "220",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 220; Practica Geometriae (dist_08)."
+    },
+    "0228": {
+      "kind": "body",
+      "page": "221",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 221; Practica Geometriae (dist_08)."
+    },
+    "0229": {
+      "kind": "body",
+      "page": "222",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 222; Practica Geometriae (dist_08)."
+    },
+    "0230": {
+      "kind": "body",
+      "page": "223",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 223; Practica Geometriae (dist_08)."
+    },
+    "0231": {
+      "kind": "body",
+      "page": "224",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 224; Practica Geometriae (dist_08)."
+    },
+    "0232": {
+      "kind": "frontmatter",
+      "page": "[225]",
+      "unit": "opuscoli-title",
+      "language": "it",
+      "notes": "Half-title divider for Opuscoli di Leonardo Pisano (Ambrosiana E. 75, Parte Superiore)."
+    },
+    "0233": {
+      "kind": "blank",
+      "page": "[226]",
+      "unit": "opuscoli-title",
+      "language": "it",
+      "notes": "Blank verso of Opuscoli half-title preceding Flos p. 227."
+    },
+    "0234": {
+      "kind": "body",
+      "page": "227",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 227; Flos (1225) edited alongside Distinctio VIII in dist_08."
+    },
+    "0235": {
+      "kind": "body",
+      "page": "228",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 228; Flos (1225) edited alongside Distinctio VIII in dist_08."
+    },
+    "0236": {
+      "kind": "body",
+      "page": "229",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 229; Flos (1225) edited alongside Distinctio VIII in dist_08."
+    },
+    "0237": {
+      "kind": "body",
+      "page": "230",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 230; Flos (1225) edited alongside Distinctio VIII in dist_08."
+    },
+    "0238": {
+      "kind": "body",
+      "page": "231",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 231; Flos (1225) edited alongside Distinctio VIII in dist_08."
+    },
+    "0239": {
+      "kind": "body",
+      "page": "232",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 232; Flos (1225) edited alongside Distinctio VIII in dist_08."
+    },
+    "0240": {
+      "kind": "body",
+      "page": "233",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 233; Flos (1225) edited alongside Distinctio VIII in dist_08."
+    },
+    "0241": {
+      "kind": "body",
+      "page": "234",
+      "unit": "dist_08",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 234; Flos (1225) edited alongside Distinctio VIII in dist_08."
+    },
+    "0242": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 235; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0243": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 236; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0244": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 237; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0245": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 238; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0246": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 239; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0247": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 240; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0248": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 241; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0249": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 242; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0250": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 243; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0251": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 244; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0252": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 245; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0253": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 246; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0254": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 247; bound-with opusculum outside Practica Geometriae codex (Flos (remainder, pp. 235–247))."
+    },
+    "0255": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 248; bound-with opusculum outside Practica Geometriae codex (Epistola ad Magistrum Theodorum (pp. 247–252))."
+    },
+    "0256": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 249; bound-with opusculum outside Practica Geometriae codex (Epistola ad Magistrum Theodorum (pp. 247–252))."
+    },
+    "0257": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 250; bound-with opusculum outside Practica Geometriae codex (Epistola ad Magistrum Theodorum (pp. 247–252))."
+    },
+    "0258": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 251; bound-with opusculum outside Practica Geometriae codex (Epistola ad Magistrum Theodorum (pp. 247–252))."
+    },
+    "0259": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 252; bound-with opusculum outside Practica Geometriae codex (Epistola ad Magistrum Theodorum (pp. 247–252))."
+    },
+    "0260": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 253; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0261": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 254; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0262": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 255; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0263": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 256; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0264": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 257; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0265": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 258; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0266": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 259; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0267": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 260; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0268": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 261; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0269": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 262; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0270": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 263; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0271": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 264; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0272": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 265; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0273": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 266; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0274": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 267; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0275": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 268; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0276": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 269; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0277": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 270; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0278": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 271; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0279": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 272; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0280": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 273; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0281": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 274; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0282": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 275; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0283": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 276; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0284": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 277; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0285": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 278; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0286": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 279; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279))."
+    },
+    "0287": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 280; bound-with opusculum outside Practica Geometriae codex (Boncompagni Vol. II Indice & apparatus (pp. 280–283))."
+    },
+    "0288": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 281; bound-with opusculum outside Practica Geometriae codex (Boncompagni Vol. II Indice & apparatus (pp. 280–283))."
+    },
+    "0289": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 282; bound-with opusculum outside Practica Geometriae codex (Boncompagni Vol. II Indice & apparatus (pp. 280–283))."
+    },
+    "0290": {
+      "kind": "bound_with",
+      "page": "",
+      "unit": "bound_with",
+      "language": "la",
+      "notes": "Boncompagni Vol. II, p. 283; bound-with opusculum outside Practica Geometriae codex (Boncompagni Vol. II Indice & apparatus (pp. 280–283))."
+    },
+    "0291": {
+      "kind": "archive_boilerplate",
+      "page": "[284]",
+      "unit": "backmatter",
+      "language": "la",
+      "notes": "Ecclesiastical Imprimatur leaf (Fr. Hieron. Gigli / Fr. A. Ligi-Bussi) with Biblioteca Nazionale stamp."
+    },
+    "0292": {
+      "kind": "blank",
+      "page": "[285]",
+      "unit": "backmatter",
+      "language": "la",
+      "notes": "Blank verso of Imprimatur leaf."
+    },
+    "0293": {
+      "kind": "archive_boilerplate",
+      "page": "Endpaper",
+      "unit": "backmatter",
+      "language": "it",
+      "notes": "Back paste-down endpaper."
+    },
+    "0294": {
+      "kind": "archive_boilerplate",
+      "page": "Back Cover",
+      "unit": "backmatter",
+      "language": "it",
+      "notes": "Back marbled binding cover."
+    }
+  },
+  "collections": [
+    {
+      "path": "",
+      "layout": "book",
+      "type": "book",
+      "navigation": "header",
+      "order": 1,
+      "nav_title": "Practice of Geometry",
+      "breadcrumb_title": "Practice of Geometry",
+      "title": "Practice of Geometry",
+      "book_title": "Practice of Geometry",
+      "book_subtitle": "Practica Geometriae (1220 / ed. Boncompagni, 1862) — Leonardo Pisano",
+      "author": "Leonardo Pisano (Fibonacci)",
+      "year": 1220,
+      "edition_year": 1862,
+      "tracks": "English: index | Latin: title-la | Summary: summary",
+      "folios": "boncompagni_1862_vol2_practica_geometriae:0004, boncompagni_1862_vol2_practica_geometriae:0006",
+      "excerpt": "Leonardo Pisano's 1220 medieval masterwork on practical geometry, field divisions, circle measurement, and Euclidean regular polyhedra.",
+      "kicker": "Latin & English Edition · 1220 (ed. Boncompagni, 1862) · 8 Distinctions · 370 Calibrated Vector Figures · 4 Tracks",
+      "description": "Practice of Geometry (Practica Geometriae) — Fibonacci's complete eight-distinction treatise on Pisan metrology, Heron's incenter proof, 96-gon circle bounds, field divisions (De divisione figurarum), and regular polyhedra.",
+      "card_image": "_static/figures/dodecahedron_golden_chord.svg",
+      "media_style": "vector",
+      "anchors": [
+        "fibonacci-index",
+        "practica-geometriae-index"
+      ],
+      "rubric": "*Practica Geometriae* — Leonardo Pisano / Fibonacci (1220 / ed. Boncompagni, 1862)",
+      "title_page_lines": [
+        ":person:`Leonardo Pisano (Fibonacci) <fibonacci>`",
+        "*(c. 1170 – c. 1245 · Citizen & Mathematician of Pisa)*",
+        "|",
+        "**First Edition (1220):** Dedicated to Master Dominicus",
+        "**Critical Edition:** Baldassarre Boncompagni (*Scritti di Leonardo Pisano*, Vol. II, Roma, 1862)"
+      ],
+      "separator_before_collection": true,
+      "collection_heading": "Table of Distinctions",
+      "collection": {
+        "sort": "order"
+      },
+      "extra_blocks": [
+        ".. _table-of-contents:\n\nScholarly Apparatus\n-------------------\n\n* :ref:`Concordance — Cross-Corpus Geometric Concordance <concordance>`\n* :ref:`Bibliography — Critical Editions & Classical Sources <bibliography>`\n* :ref:`People — Biographical Register of Geometers, Translators & Patrons <persons>`\n* :ref:`Glossary — Pisan Metrology, Scholastic Geometry & Algebraic Lexicon <glossary>`",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Apparatus & Concordance\n\n   concordance\n   people/index\n   glossary",
+        ".. toctree::\n   :maxdepth: 1\n   :hidden:\n   :caption: Title & Summary\n\n   title-la\n   summary"
+      ]
+    }
+  ],
+  "units": [
+    {
+      "slug": "dist_01",
+      "order": 1,
+      "canonical_id": "Distinctio I",
+      "breadcrumb_title": "Distinctio I",
+      "pages": "1–18",
+      "folios": [
+        "0008",
+        "0009",
+        "0010",
+        "0011",
+        "0012",
+        "0013",
+        "0014",
+        "0015",
+        "0016",
+        "0017",
+        "0018",
+        "0019",
+        "0020",
+        "0021",
+        "0022",
+        "0023",
+        "0024",
+        "0025"
+      ],
+      "title_en": "DISTINCTIO I — PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS",
+      "rubric_en": "*Here Begins the Practice of Geometry Composed by Leonardo of Pisa, of the Sons of Bonaccio, in the Year 1220*",
+      "source_text_en": "**Source Text**: :cite:`fibonacci:pg-prol`, :cite:`fibonacci:pg-1` (*Boncompagni Vol. II, pp. 1–18 · Cod. Urb. Lat. 292, fol. 1r–11v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-01-la>` · :ref:`Summary <dist-01-summary>` · :ref:`GEOMETOR Notes <dist-01-notes>`",
+      "excerpt_en": "Epistle to Master Dominicus, introductory definitions, Pisan metrology, and multiplication of rectangular fields.",
+      "anchors_en": [
+        "dist-01-en",
+        "unit-1-en"
+      ],
+      "title_la": "DISTINCTIO I — PROLOGUS, MENSURAE PISANAE & DISTINCTIO PRIMA",
+      "rubric_la": "*Incipit Practica Geometriae Composita a Leonardo Pisano de Filiis Bonaccii Anno M.CC.XX*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 1–18 · Cod. Urb. Lat. 292, fol. 1r–11v*) · :ref:`English Translation <dist-01-en>` · :ref:`Summary <dist-01-summary>` · :ref:`GEOMETOR Notes <dist-01-notes>`",
+      "excerpt_la": "Epistola ad Magistrum Dominicum, Introductoria, De Pertica Pisana, et Distinctio prima de multiplicatione latitudinum camporum.",
+      "anchors_la": [
+        "dist-01-la",
+        "unit-1-la"
+      ],
+      "title_summary": "SUMMARY — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS",
+      "rubric_summary": "*Mathematical Apparatus, Metrological Tables, and Theorem Decompositions*",
+      "excerpt_summary": "Structured mathematical decomposition of Pisan agrarian metrology, the 6x6 pertica lattice, and Euclidean geometric algebra.",
+      "anchors_summary": [
+        "dist-01-summary",
+        "unit-1-summary"
+      ],
+      "title_notes": "NOTES — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS",
+      "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
+      "excerpt_notes": "Philological and mathematical commentary on Fibonacci's prologue, Dominicus, Pisan metrology, and SymPy verification.",
+      "anchors_notes": [
+        "dist-01-notes",
+        "unit-1-notes"
+      ]
+    },
+    {
+      "slug": "dist_02",
+      "order": 2,
+      "canonical_id": "Distinctio II",
+      "breadcrumb_title": "Distinctio II",
+      "pages": "18–30",
+      "folios": [
+        "0025",
+        "0026",
+        "0027",
+        "0028",
+        "0029",
+        "0030",
+        "0031",
+        "0032",
+        "0033",
+        "0034",
+        "0035",
+        "0036",
+        "0037"
+      ],
+      "title_en": "DISTINCTIO II — ON THE FINDING OF ROOTS",
+      "rubric_en": "*Second Distinction: Here Begins the Chapter on Finding Square Roots*",
+      "source_text_en": "**Source Text**: :cite:`fibonacci:pg-2` (*Boncompagni Vol. II, pp. 18–30 · fol. 11v–18v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-02-la>` · :ref:`Summary <dist-02-summary>` · :ref:`GEOMETOR Notes <dist-02-notes>`",
+      "excerpt_en": "Second Distinction: here begins the chapter on finding square roots, both in integers and in fractions.",
+      "anchors_en": [
+        "dist-02-en",
+        "unit-1-dist2-en"
+      ],
+      "title_la": "DISTINCTIO II — DE INVENTIONE RADICUM",
+      "rubric_la": "*Distinctio Secunda: Incipit Capitulum de Inuentione Radicum*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 18–30 · Cod. Urb. Lat. 292, fol. 11v–18v*) · :ref:`English Translation <dist-02-en>` · :ref:`Summary <dist-02-summary>` · :ref:`GEOMETOR Notes <dist-02-notes>`",
+      "excerpt_la": "Distinctio secunda, Incipit capitulum de inuentione radicum quadratarum tam in integris quam in ruptis.",
+      "anchors_la": [
+        "dist-02-la",
+        "unit-1-dist2-la"
+      ],
+      "title_summary": "SUMMARY — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS",
+      "rubric_summary": "*Mathematical Apparatus and Algorithmic Root Formulations*",
+      "excerpt_summary": "Mathematical decomposition of Hindu-Arabic square-root extraction, rational convergents, and agrarian root calculations.",
+      "anchors_summary": [
+        "dist-02-summary"
+      ],
+      "title_notes": "NOTES — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS",
+      "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
+      "excerpt_notes": "Philological and mathematical commentary on square root algorithms, Heronian convergence, and SymPy exact rational evaluation.",
+      "anchors_notes": [
+        "dist-02-notes",
+        "unit-1-s4-notes"
+      ]
+    },
+    {
+      "slug": "dist_03",
+      "order": 3,
+      "canonical_id": "Distinctio III",
+      "breadcrumb_title": "Distinctio III",
+      "pages": "30–110",
+      "folios": [
+        "0037",
+        "0038",
+        "0039",
+        "0040",
+        "0041",
+        "0042",
+        "0043",
+        "0044",
+        "0045",
+        "0046",
+        "0047",
+        "0048",
+        "0049",
+        "0050",
+        "0051",
+        "0052",
+        "0053",
+        "0054",
+        "0055",
+        "0056",
+        "0057",
+        "0058",
+        "0059",
+        "0060",
+        "0061",
+        "0062",
+        "0063",
+        "0064",
+        "0065",
+        "0066",
+        "0067",
+        "0068",
+        "0069",
+        "0070",
+        "0071",
+        "0072",
+        "0073",
+        "0074",
+        "0075",
+        "0076",
+        "0077",
+        "0078",
+        "0079",
+        "0080",
+        "0081",
+        "0082",
+        "0083",
+        "0084",
+        "0085",
+        "0086",
+        "0087",
+        "0088",
+        "0089",
+        "0090",
+        "0091",
+        "0092",
+        "0093",
+        "0094",
+        "0095",
+        "0096",
+        "0097",
+        "0098",
+        "0099",
+        "0100",
+        "0101",
+        "0102",
+        "0103",
+        "0104",
+        "0105",
+        "0106",
+        "0107",
+        "0108",
+        "0109",
+        "0110",
+        "0111",
+        "0112",
+        "0113",
+        "0114",
+        "0115",
+        "0116",
+        "0117"
+      ],
+      "title_en": "DISTINCTIO III — MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS",
+      "rubric_en": "*Scalene Altitudes, the Euclidean Incenter Proof of Heron's Formula, Quadrilaterals, and the 96-gon Circle Measurement*",
+      "source_text_en": "**Source Text**: :cite:`fibonacci:pg-3` (*Boncompagni Vol. II, pp. 30–110 · fol. 18v–67v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-03-la>` · :ref:`Summary <dist-03-summary>` · :ref:`GEOMETOR Notes <dist-03-notes>`",
+      "excerpt_en": "Scalene altitudes, the Euclidean incenter proof of Heron's formula, quadrilaterals, and the small-number 96-gon circle measurement.",
+      "anchors_en": [
+        "dist-03-en",
+        "unit-2-en"
+      ],
+      "title_la": "DISTINCTIO III — IN MENSURATIONE OMNIUM CAMPORUM",
+      "rubric_la": "*Distinctio Tertia: In Mensuratione Omnium Camporum Superficialium*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 30–110 · Cod. Urb. Lat. 292, fol. 18v–67v*) · :ref:`English Translation <dist-03-en>` · :ref:`Summary <dist-03-summary>` · :ref:`GEOMETOR Notes <dist-03-notes>`",
+      "excerpt_la": "Distinctio tertia: in mensuratione omnium camporum, demonstratio regulae Heronis per inscriptum circulum, et mensuratio circulorum.",
+      "anchors_la": [
+        "dist-03-la",
+        "unit-2-la"
+      ],
+      "title_summary": "SUMMARY — DISTINCTIO III: MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS",
+      "rubric_summary": "*Geometric Decompositions, Incenter Trigonometry, and Archimedean Circle Bounds*",
+      "excerpt_summary": "Mathematical decomposition of Heron's incenter proof, triangle cathetus calculations, quadrilateral formulas, and the 96-gon circle bounds.",
+      "anchors_summary": [
+        "dist-03-summary",
+        "unit-2-summary"
+      ],
+      "title_notes": "NOTES — DISTINCTIO III: MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS",
+      "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
+      "excerpt_notes": "Scholarly commentary on Heron's formula, the Banu Musa Arabic transmission, Archimedes' circle quadrature, and SymPy verification.",
+      "anchors_notes": [
+        "dist-03-notes",
+        "unit-2-notes"
+      ]
+    },
+    {
+      "slug": "dist_04",
+      "order": 4,
+      "canonical_id": "Distinctio IV",
+      "breadcrumb_title": "Distinctio IV",
+      "pages": "110–148",
+      "folios": [
+        "0117",
+        "0118",
+        "0119",
+        "0120",
+        "0121",
+        "0122",
+        "0123",
+        "0124",
+        "0125",
+        "0126",
+        "0127",
+        "0128",
+        "0129",
+        "0130",
+        "0131",
+        "0132",
+        "0133",
+        "0134",
+        "0135",
+        "0136",
+        "0137",
+        "0138",
+        "0139",
+        "0140",
+        "0141",
+        "0142",
+        "0143",
+        "0144",
+        "0145",
+        "0146",
+        "0147",
+        "0148",
+        "0149",
+        "0150",
+        "0151",
+        "0152",
+        "0153",
+        "0154",
+        "0155"
+      ],
+      "title_en": "DISTINCTIO IV — DIVISION OF PLANAR FIGURES AMONG CONSORTS",
+      "rubric_en": "*Euclid's Lost Treatise On Divisions Transmitted & Expanded: Triangles, Centroids, Parallels, Trapezoids, and Circles*",
+      "source_text_en": "**Source Text**: :cite:`fibonacci:pg-4`, :cite:`euclid:divisions` (*Boncompagni Vol. II, pp. 110–148 · fol. 67v–92v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-04-la>` · :ref:`Summary <dist-04-summary>` · :ref:`GEOMETOR Notes <dist-04-notes>`",
+      "excerpt_en": "Division of triangles, quadrilaterals, polygons, and circles among partners and co-heirs, transmitting Euclid's lost On Divisions of Figures.",
+      "anchors_en": [
+        "dist-04-en",
+        "unit-3-en"
+      ],
+      "title_la": "DISTINCTIO IV — DE DIVISIONE CAMPORUM INTER CONSORTES",
+      "rubric_la": "*Liber Divisionum Euclidis Latinitate Donatus et Ampliatus: Trigoni, Quadrilatera, Trapezia et Circuli*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 110–148 · Cod. Urb. Lat. 292, fol. 67v–92v*) · :ref:`English Translation <dist-04-en>` · :ref:`Summary <dist-04-summary>` · :ref:`GEOMETOR Notes <dist-04-notes>`",
+      "excerpt_la": "Liber Divisionum Euclidis Latinitate donatus et ampliatus: trigoni, quadrilatera, trapezia et circuli.",
+      "anchors_la": [
+        "dist-04-la",
+        "unit-3-la"
+      ],
+      "title_summary": "SUMMARY — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS",
+      "rubric_summary": "*Mathematical Apparatus and Exact Symbolic Decompositions*",
+      "excerpt_summary": "Mathematical decomposition of Euclid's On Divisions, side-point bisection, semicircle mean proportional, and centroid partition.",
+      "anchors_summary": [
+        "dist-04-summary",
+        "unit-3-summary"
+      ],
+      "title_notes": "NOTES — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS",
+      "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
+      "excerpt_notes": "Scholarly commentary on Euclid's lost On Divisions, Savasorda's Hebrew treatise, Archimedes' statics, and SymPy verification.",
+      "anchors_notes": [
+        "dist-04-notes",
+        "unit-3-notes"
+      ]
+    },
+    {
+      "slug": "dist_05",
+      "order": 5,
+      "canonical_id": "Distinctio V",
+      "breadcrumb_title": "Distinctio V",
+      "pages": "148–158",
+      "folios": [
+        "0155",
+        "0156",
+        "0157",
+        "0158",
+        "0159",
+        "0160",
+        "0161",
+        "0162",
+        "0163",
+        "0164",
+        "0165"
+      ],
+      "title_en": "DISTINCTIO V — EXTRACTION OF CUBE ROOTS",
+      "rubric_en": "*On the Finding of Cube Roots (De Radicibus Cubicis Inveniendis) in Theory and Practice*",
+      "source_text_en": "**Source Text**: :cite:`fibonacci:pg-5` (*Boncompagni Vol. II, pp. 148–158 · fol. 92v–100r*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-05-la>` · :ref:`Summary <dist-05-summary>` · :ref:`GEOMETOR Notes <dist-05-notes>`",
+      "excerpt_en": "Positional cube-root extraction from (a + b)^3 and rational approximation formulas for surd cube roots.",
+      "anchors_en": [
+        "dist-05-en",
+        "unit-4-dist5-en"
+      ],
+      "title_la": "DISTINCTIO V — DE RADICIBUS CUBICIS INVENIENDIS",
+      "rubric_la": "*Explicit Distinctio Quarta; Incipit Quinta de Radicibus Cubicis Inueniendis*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 148–158 · Cod. Urb. Lat. 292, fol. 92v–100r*) · :ref:`English Translation <dist-05-en>` · :ref:`Summary <dist-05-summary>` · :ref:`GEOMETOR Notes <dist-05-notes>`",
+      "excerpt_la": "Explicit distinctio quarta, incipit quinta de radicibus cubicis inueniendis tam in integris quam in surdis.",
+      "anchors_la": [
+        "dist-05-la",
+        "unit-4-dist5-la"
+      ],
+      "title_summary": "SUMMARY — DISTINCTIO V: EXTRACTION OF CUBE ROOTS",
+      "rubric_summary": "*Mathematical Apparatus and Algorithmic Cube-Root Formulations*",
+      "excerpt_summary": "Mathematical decomposition of cube root extraction, spatial partition of (a+b)^3, and rational bounds for surd cube roots.",
+      "anchors_summary": [
+        "dist-05-summary"
+      ],
+      "title_notes": "NOTES — DISTINCTIO V: EXTRACTION OF CUBE ROOTS",
+      "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
+      "excerpt_notes": "Philological and mathematical commentary on cube-root algorithms, the Liber Abaci connection, and SymPy evaluation.",
+      "anchors_notes": [
+        "dist-05-notes",
+        "unit-4-s1-notes"
+      ]
+    },
+    {
+      "slug": "dist_06",
+      "order": 6,
+      "canonical_id": "Distinctio VI",
+      "breadcrumb_title": "Distinctio VI",
+      "pages": "158–202",
+      "folios": [
+        "0165",
+        "0166",
+        "0167",
+        "0168",
+        "0169",
+        "0170",
+        "0171",
+        "0172",
+        "0173",
+        "0174",
+        "0175",
+        "0176",
+        "0177",
+        "0178",
+        "0179",
+        "0180",
+        "0181",
+        "0182",
+        "0183",
+        "0184",
+        "0185",
+        "0186",
+        "0187",
+        "0188",
+        "0189",
+        "0190",
+        "0191",
+        "0192",
+        "0193",
+        "0194",
+        "0195",
+        "0196",
+        "0197",
+        "0198",
+        "0199",
+        "0200",
+        "0201",
+        "0202",
+        "0203",
+        "0204",
+        "0205",
+        "0206",
+        "0207",
+        "0208",
+        "0209"
+      ],
+      "title_en": "DISTINCTIO VI — SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA",
+      "rubric_en": "*Prisms, Pyramids, Cones, Spheres, and the Inscription of the Five Platonic Solids in Sphere Diameter 6*",
+      "source_text_en": "**Source Text**: :cite:`fibonacci:pg-6` (*Boncompagni Vol. II, pp. 158–202 · fol. 100r–130v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-06-la>` · :ref:`Summary <dist-06-summary>` · :ref:`GEOMETOR Notes <dist-06-notes>`",
+      "excerpt_en": "Mensuration of prisms, pyramids, cones, and spheres, and the inscription of the five Platonic solids inside a sphere of diameter 6.",
+      "anchors_en": [
+        "dist-06-en",
+        "unit-4-en"
+      ],
+      "title_la": "DISTINCTIO VI — IN DIMENSIONE CORPORUM ET QUINQUE CORPORIBUS",
+      "rubric_la": "*Incipit Distinctio VI in Dimensione Corporum et Quinque Corporibus Regularibus*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 158–202 · Cod. Urb. Lat. 292, fol. 100r–130v*) · :ref:`English Translation <dist-06-en>` · :ref:`Summary <dist-06-summary>` · :ref:`GEOMETOR Notes <dist-06-notes>`",
+      "excerpt_la": "Incipit distinctio sexta in dimensione corporum: pyramidum, columne, spere, et quinque corporum regularium in spera descriptorum.",
+      "anchors_la": [
+        "dist-06-la",
+        "unit-4-la"
+      ],
+      "title_summary": "SUMMARY — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA",
+      "rubric_summary": "*Mathematical Apparatus and Exact Metric Decompositions in Sphere Diameter 6*",
+      "excerpt_summary": "Mathematical table of the five Platonic solids in a sphere of diameter 6, edge quadrances, and volumes.",
+      "anchors_summary": [
+        "dist-06-summary",
+        "unit-4-summary"
+      ],
+      "title_notes": "NOTES — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA",
+      "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
+      "excerpt_notes": "Philological commentary on Euclid Book XIII, Piero della Francesca, Luca Pacioli, and SymPy exact verification.",
+      "anchors_notes": [
+        "dist-06-notes",
+        "unit-4-notes"
+      ]
+    },
+    {
+      "slug": "dist_07",
+      "order": 7,
+      "canonical_id": "Distinctio VII",
+      "breadcrumb_title": "Distinctio VII",
+      "pages": "202–206",
+      "folios": [
+        "0209",
+        "0210",
+        "0211",
+        "0212",
+        "0213"
+      ],
+      "title_en": "DISTINCTIO VII — SURVEYING WITH THE QUADRANS",
+      "rubric_en": "*On Finding the Heights of Elevated Things, Depths, and Planar Lengths*",
+      "source_text_en": "**Source Text**: :cite:`fibonacci:pg-7` (*Boncompagni Vol. II, pp. 202–206 · fol. 131r–133v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-07-la>` · :ref:`Summary <dist-07-summary>` · :ref:`GEOMETOR Notes <dist-07-notes>`",
+      "excerpt_en": "Optical surveying of heights, depths, and planar distances with rods, strings, wooden triangles, and the quadrans.",
+      "anchors_en": [
+        "dist-07-en",
+        "unit-5-dist7-en"
+      ],
+      "title_la": "DISTINCTIO VII — DE ALTITUDINIBUS ET QUADRANTE",
+      "rubric_la": "*Incipit Septima Distinctio de Inuentione Altitudinum Rerum Eleuatarum*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 202–206 · Cod. Urb. Lat. 292, fol. 131r–133v*) · :ref:`English Translation <dist-07-en>` · :ref:`Summary <dist-07-summary>` · :ref:`GEOMETOR Notes <dist-07-notes>`",
+      "excerpt_la": "Incipit septima distinctio de inuentione altitudinum rerum eleuatarum, et profunditatum atque longitudinum planitierum.",
+      "anchors_la": [
+        "dist-07-la",
+        "unit-5-dist7-la"
+      ],
+      "title_summary": "SUMMARY — DISTINCTIO VII: SURVEYING WITH THE QUADRANS",
+      "rubric_summary": "*Mathematical Apparatus and Altimetric Formulations*",
+      "excerpt_summary": "Mathematical decomposition of the 12x12 shadow square, optical triangle similarity, and altimetric surveying.",
+      "anchors_summary": [
+        "dist-07-summary"
+      ],
+      "title_notes": "NOTES — DISTINCTIO VII: SURVEYING WITH THE QUADRANS",
+      "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
+      "excerpt_notes": "Philological and mathematical commentary on the medieval quadrans, shadow scales, and optical triangle similarity.",
+      "anchors_notes": [
+        "dist-07-notes",
+        "unit-5-s1-notes"
+      ]
+    },
+    {
+      "slug": "dist_08",
+      "order": 8,
+      "canonical_id": "Distinctio VIII",
+      "breadcrumb_title": "Distinctio VIII",
+      "pages": "207–234",
+      "folios": [
+        "0214",
+        "0215",
+        "0216",
+        "0217",
+        "0218",
+        "0219",
+        "0220",
+        "0221",
+        "0222",
+        "0223",
+        "0224",
+        "0225",
+        "0226",
+        "0227",
+        "0228",
+        "0229",
+        "0230",
+        "0231",
+        "0234",
+        "0235",
+        "0236",
+        "0237",
+        "0238",
+        "0239",
+        "0240",
+        "0241"
+      ],
+      "title_en": "DISTINCTIO VIII — SUBTILITATES GEOMETRICAE & FLOS (1225)",
+      "rubric_en": "*Geometrical Subtleties of the Pentagon and Decagon, Al-Jabr Quartic, and the Flos Imperial Cubic*",
+      "source_text_en": "**Source Text**: :cite:`fibonacci:pg-8`, :cite:`fibonacci:flos` (*Boncompagni Vol. II, pp. 207–234 · fol. 134r–148v & Flos*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-08-la>` · :ref:`Summary <dist-08-summary>` · :ref:`GEOMETOR Notes <dist-08-notes>`",
+      "excerpt_en": "Subtilitates Geometricae, pentagon and decagon in circle d=10, Abu Kamil's quartic, and the Flos imperial cubic and congruum.",
+      "anchors_en": [
+        "dist-08-en",
+        "unit-5-en"
+      ],
+      "title_la": "DISTINCTIO VIII — DE SUBTILITATIBUS GEOMETRICIS & FLOS (1225)",
+      "rubric_la": "*Incipit Distinctio Octaua de Quibusdam Subtilitatibus Geometricis, et Flos (1225)*",
+      "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 207–234 · Cod. Urb. Lat. 292, fol. 134r–148v & Flos*) · :ref:`English Translation <dist-08-en>` · :ref:`Summary <dist-08-summary>` · :ref:`GEOMETOR Notes <dist-08-notes>`",
+      "excerpt_la": "Incipit distinctio octaua de quibusdam subtilitatibus geometricis, et Flos super solutionibus quarumdam questionum.",
+      "anchors_la": [
+        "dist-08-la",
+        "unit-5-la"
+      ],
+      "title_summary": "SUMMARY — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)",
+      "rubric_summary": "*Mathematical Apparatus, Algebraic Equations, and Imperial Challenge Solutions*",
+      "excerpt_summary": "Mathematical decomposition of the regular decagon and pentagon, Abu Kamil's quartic, and the Flos cubic equation.",
+      "anchors_summary": [
+        "dist-08-summary",
+        "unit-5-summary"
+      ],
+      "title_notes": "NOTES — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)",
+      "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
+      "excerpt_notes": "Philological commentary on Abu Kamil's algebra, Ptolemy's theorem, Euclid Book X irrationals, and the imperial court contest of 1225.",
+      "anchors_notes": [
+        "dist-08-notes",
+        "unit-5-notes"
+      ]
+    }
+  ]
+}

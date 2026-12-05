@@ -1,0 +1,35 @@
+:folio: 0215
+:page: 208
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0215.g1.svg
+   :alt: Regular decagon inscribed in circle with center a
+
+.. picture:: 0215.g2.svg
+   :alt: Pentagon abgde inscribed in circle with diagonals ag, gd, zi
+
+uenient pro quadrato linee .ba. 1/2 62. minus radice de 1/4 781., quorum radix est latus penthagonicum .ab., et est radix residui, quod est a radice 1/4 781. usque in 1/2 62.;
+quorum residuum est parum plus de 1/2 34., cuius residui, secundum propinquitatem, radix est .6. minus 1/8; et hec est quantitas .ab. secundum propinquitatem.
+
+Et si uis habere notitiam
+lateris decagoni cadentis in circulo, cuius dyameter sit .10. Et diuidatur arcus semicirculj .abcf. in quinque portiones equales, que sint .ab. bc. cd. de. ef.; et protrahantur in eis recte .ab. bc.
+cd. de. ef., et erit unaqueque ipsarum latus decagoni; et copulentur recte .ac. et .df., et erit unaqueque ipsarum latus penthagoni; et producantur recte .ad. et .cf.: et quoniam equalis est arcus .ac.
+arcus .fd., comuniter adiaceat arcus .cd., erit tunc arcus .acd. equalis arcui .cdf.: quare recta .ad. equalis est recte .cf.: in circulo quidem .abg. constitutum est quadrilaterum .cafd., et in ipso
+protrecti (sic) sunt duo dyametri ipsius quadrilateri .cf. et .ad. Quare multiplicatio .af. in .cd. cum .ac. in .fd. est sicut .cf. in .ad.: sed .cf. in .ad. est sicut .cf. in se:
+his itaque intellectis, propone rectam .cd., que est latus decagoni rem, et multiplica eam in .af., scilicet in .10., uenient .10. res; quibus adde id quod prouenit ex .ca. in .df.,
+hoc est .ca. in se; quod inuenimus superius esse 1/2 62. minus radice de 1/4 781.; erunt .10. res et dragme 1/2 62. minus radice 1/4 781., que equantur quadrato linee .cf.;
+cui superadde quadratum lateris .ca., quod est 1/2 62. minus radice 1/4 781., erunt .10. res et 125 dragme minus .2. radicibus de 1/4 781., que sunt una radix de 3125.,
+que equantur .100. dragmis, scilicet quadrato dyametri .af., cum angulus .fca. sit rectus: est enim angulus .fca. in semicirculo .abf.: adde ergo utrique parti radicem de 3125., et tolle ab utraque parte
+.125., remanebunt .10. res equales radici .3125. minus .25. dragmis. Quare radicem .3125. minus .25. diuide per .10., et uenient radix 1/4 31. minus dragmis 1/2 2. pro quantitate rei, scilicet pro latere .cd. decagonico.
+
+Aliter inueniam latus decagoni: et penthagoni per dyametrum notum. Sit rursus dyameter circulj .abg. 10.; et accipiatur centrum eius, quod sit .i. et ad rectos angulos trahatur recta .ig.
+et diuidetur .if. in duo equa ad punctum .h. et protrahatur recta .gh., cui iaceat equalis recta .hl.; et copuletur recta .gl. Dico .il. esse latus decagoni, et .gl. latus penthagoni
+cadentium in circulo .abfg. Quod sic probatur: Quoniam recta .fi. diuisa est in duo equa in puncto .h., et .ei. addita est recta .il., erit multiplicatio .il. in .fl. cum quadrato linee .hi.
+in se sicut .hl. in se. Sed recte .hl. equalis est recta .gh.; ergo .li. in .fl. cum .hi. in se est sicut .hg. in se. Sed .hg. in se est sicut .gi.
+in se et .ih. in se; ergo .il. in .fl. cum quadrato linee .hi. est sicut quadrata linearum .gi. et .ih.: comuniter auferatur quadratum linee .ih., remanebit .il. in .fl. sicut quadratum linee .gi.
+Sed recte .gi. equalis est recta .fi.; ergo superficies .il. in .fl. est sicut .fi. in se. Quare proportionaliter est ut .lf. ad .fi., ita .fi. ad .il.: linea ergo .fl.
+diuisa est media et extrema proportione; et est maior pars, scilicet .fi. latus scilicet exagonicum. Quare minor pars .il. erit latus decagonicum, ut in Evclide habetur: et quia latus penthagonicum potest
+super latus exagoni et decagoni; et est .g.i. latus exagonicum., et .il. latus decagonicum, erit quippe recta .gl. latus penthagonicum. Et ut hec operentur in numeris, sit dyameter .af. 10.; quare .gi. erit .5. et .ih. erit 1/2 2.; et ducamus .gi. in se, et .ih. in se,

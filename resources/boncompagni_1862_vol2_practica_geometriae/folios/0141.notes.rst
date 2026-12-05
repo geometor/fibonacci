@@ -1,0 +1,7 @@
+Folio 0141 (p. 134) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0141`` (printed page ``134``).
+- **Classification**: ``body`` · Unit: ``dist_04`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 134; Practica Geometriae (dist_04).
+- **Calibrated Diagrams (2)**: ``0141.g1.svg`` (bbox ``[86, 188, 194, 162]``, ``publish_png: false``), ``0141.g2.svg`` (bbox ``[90, 468, 194, 242]``, ``publish_png: false``).

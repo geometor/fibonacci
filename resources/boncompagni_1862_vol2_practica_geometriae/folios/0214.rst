@@ -1,0 +1,49 @@
+:folio: 0214
+:page: 207
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. _dist-08-subtilitates-la:
+.. _unit-5-dist8-la:
+
+.. picture:: 0214.g1.svg
+   :alt: Pentagon acefh inscribed in square abgd
+
+.. picture:: 0214.g2.svg
+   :alt: Regular pentagon abgde inscribed in circle with center c
+
+Incipit Distinctio Octaua de Quibusdam Subtilitatibus Geometricis
+-----------------------------------------------------------------
+
+*Versio Anglica*: :ref:`Distinctio VIII — Pentagon, Decagon & Al-Jabr (pp. 207–226) <dist-08-subtilitates-en>` · *Commentarius*: :ref:`Notae ad Censum Census <dist-08-s2-notes>`
+
+.. enunciation::
+
+   Incipit distinctio octaua de quibusdam subtilitatibus geometricis.
+
+**CIRCULI**, cuius dyameter sit .10., uolo latus penthagonicum inuenire. Adiaceat circulus .abgde., et in ipso sit penthagonum equilaterum et equiangulum .abgde.; et protrahatur in ipso corda anguli penthagonici .ag., nec non et dyameter .bf.
+
+secans cordam .ag. in duo equa ad punctum .c. Quare angulus .bca. est rectus: et proponam dyametrum .fb. 10., et latus penthagonicum .ab. rem; et protraham lineam .af.;
+
+.. picture:: /_static/figures/pentagon_decagon_circle.svg
+   :alt: Descriptio Pentagoni et Decagoni in Circulo Dyametri X
+   :caption: Circulus ( I A ) dyametri CA = 10 cum centro I, catheto / I D / = 5, medietate H = 5/2, chorda / H D / = rad. 31 1/4, latere decagoni / I K / = rad. 31 1/4 minus 2 1/2, et latere pentagoni / D K / = rad. (62 1/2 minus rad. 781 1/4).
+
+et erit triangulus .baf. orthogonium, cum sit in semicirculo .baf.; et est ab angulo recto in basim cathetus ducta .ac. Quare multiplicatio .fb. in .cb. est sicut .ba. in se:
+multiplicemus ergo .ba. in se, scilicet rem, ueniet census; quem diuidamus per .fb., scilicet per .10., ueniet pro .cb. 1/10 census: auferamus ergo quadratum 1/10 census ex quadrato lateris .ba., scilicet ex censu
+quadratum ex .cb., remanebit pro quadrato linee .ac. census, diminuta 1/100 census census: et quia .ag. dupla est ex .ac., erit quadratum ex .ag. quadruplum quadrati ex .ac. Quare quadruplicemus quadratum linee .ac.,
+et habebimus .4. census minus 1/25 census census pro quadrato corde .ag.: et quia in circulo .abgd. protractum est quadrilaterum .agde., erit multiplicatio .de. in .ga. cum multiplicatione .gd. in .ea.,
+sicut multiplicatio unius dyametrorum ipsius quadrilateri in alium; et est unus illorum dyametrorum .ge., et alter .da.; et est unusquisque eorum equalis linee .ag., cum unusquisque eorum sit corda anguli penthagonici:
+ergo multiplicatio .de. in .ag. cum .gd. in .ae. est sicut .ag. in se. Sed ex .ag. in se proueniunt .4. census minus 1/25 census census; ergo ex .de. in .ga.,
+et ex .gd. in .ea. proueniunt .4. census minus 1/25 census census: de quibus si tollamus censum, qui prouenit ex .gd. in .ae., scilicet ex re in rem, remanebunt .3. census minus 1/25
+census census pro multiplicatione .de. in .ag. Quare si diuiserimus .3. census minus 1/25 census census per rem, scilicet per .de., exibunt .3. res minus 1/25 cubi pro quantitate corde .ga.:
+multiplicemus ergo .3. res minus 1/25 cubi in se, uenient .9. census et 1/625 cubum cubi minus 6/25 census census, que equantur .4. censibus minus 1/25 census census. Addamus ergo
+utrique parti 6/25 census census, et tollamus ab utraque parte .4. census, remanebunt .5. census et 1/625 cubi cubi equales 5ª census census: diuidamus nunc hec omnia per censum, et uenient .5. dragme,
+et 1/625 census census equales 5ª census: reducamus itaque hec omnia ad censum census; et est ut multiplicemus ea per 625, et erunt census census, et 3125 dragme equales .125. censibus:
+multiplica ergo medietatem censuum, que est 1/2 62., in se, uenient 1/4 3906.; de quibus abice .3125., remanebunt 1/4 781.; quorum radicem abice de 1/2 62., remanebunt 1/2 62. minus radice de
+1/4 781. pro quantitate census, radix quorum est res, scilicet latus penthagonicum. Aliter a dyametro .bf. accipiamus centrum .h., et addamus super semidyametrum .bh. quartam eius, que sit .hi., et erit tota .bi.
+1/4 6.; et sicut in tertio decimo Euclidis demonstratum est, erit sicut .bi. ad .ic., ita .ic. ad .ih. Quare est sicut prima .bi. ad tertiam .ih., ita quadratum linee .bi. ad quadratum linee
+.ci.: est enim .bi. quincuplum ex .ih. Quare quadratum ex .bi., quod est 1/16 39., est quincuplum quadrati .ci. Ergo .ci. est radix de 13/16 7.; qua ablata ex .bi. remanent
+1/4 6. minus radice de 13/16 7. pro quantitate linee .bc.: et quia est sicut .fb. ad .ba., ita .ba. ad .bc.; erit multiplicatio .ba. in se sicut multiplicatio .fb. in .bc.: est enim .bf. 10.; que si duxerimus in .bc., scilicet in 1/4 6. minus radice de 13/16 7.,

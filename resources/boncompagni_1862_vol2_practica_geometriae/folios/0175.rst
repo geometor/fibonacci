@@ -1,0 +1,31 @@
+:folio: 0175
+:page: 168
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0175.g1.svg
+   :alt: Geometric diagram on folio 0175 (figure 1)
+
+resolui in tres, uel plures cunos habentes bases triangulas, cum quelibet figura plana rectilinea resoluatur in duos triangulos minus numero laterum ipsius, ut penthagonum quod resoluitur in tres triangulos,
+exagonum in .iiij.or etc. Vnde cum areas omnium triangulorum cadentium infra basem similium corporum: hoc est aream eiusdem basis per altitudinem corporis multiplicaueris, nimirum embadum ipsius corporis habere non dubites.
+Sed quia inuentione embadorum multilaterum figurarum cadentium in circulis alia, preter ea que dicta sunt, dicere possumus; ut hoc opus perfectum sit, aliqua inde dicere presentialiter procuraui.
+Habetur quidem embadum exagoni equilateri et equianguli cadentis in circulo ex multiplicatione dyametri in tres quartas cordis anguli exagonici; que corda est latus trianguli equilateris cadentis in eodem circulo,
+cuius quadratum est triplum quadrati semidyametri circuli, hoc est lateris exagonici. Ad cuius rei euidentiam, in circulo .agd. esto exagonum .abgdez.; et protrahatur in ipso corda .ag., que secetur in duo
+equa per dyametrum .be. super punctum .k.; erit ergo triangulus .iab. sexta pars exagoni .abgdez.; et corda .ag. est latus trianguli equilateri cadentis in circulo .agd., cum arcus .abg. sit tertia circumferentie
+circuli; et diuidatur .kg. in duo equa super punctum .l.; erit ergo .ak. duplum .kl.: ex ductu quidem .ak. in .b.i. prouenit duplum embadi trianguli .abi.; quare ex ductu .al. in .bi.
+prouenit triplum embadi trigoni .abi. Sed dyameter .be. duplos est ex .b.i.; quare ex ducto dyametro .be. in .al. prouenit sextuplum embadi trianguli .abi. Quod sexcuplum embadi trianguli .abi. est embadum totius
+exagoni. Est enim .al. medietas et quarta, hoc est 3/4 corde .ag.: ergo ex dyametro circuli ducto in tres quartas corde anguli exagonici habetur embadum exagoni, ut predixi.
+Quod etiam habebitur ex multiplicatione trium quartarum dyametri in totam cordam anguli exagonici. Et cum simili inuentione inueni embadum tetragoni prouenire ex multiplicatione dyametri circuli continentis ipsum
+in septem octauas corde anguli exagonici. Embadum quoque octogoni prouenit ex multiplicatione dyametri circuli continentis ipsum in totam cordam anguli octogonici; que corda est latus quadrati cadentis in ipso circulo:
+et sic secundum hanc inuestigationem possunt inueniri embada figurarum plurium laterum cadentium in circulis.
+
+Et si columnam metiri desideras, cuius dyameter basis sit pedum .7.; et altitudo uero,
+scilicet axis eius, sit pedum .20., aream circuli sue basis, que est 1/2 38, per altitudinem suam multiplica, et habebis pedes .770. pro embado ipsius columne.
+Et notandum, quod omnia corpora cuiuscumque sint forme, cum sibi inuicem fuerint similia, erit proportio embadi unius ad embadum alterius, sicut proportio triplicata similis lateris unius ad simile latus alterius.
+Verbi gratia: si alicuius solidi longitudo fuerit pedum .2., et alterius longitudo sit pedum .3., erit proportio minoris solidi ad maius sicut proportio binarij ad ternarium triplicata.
+Nam proportio triplicata binarij ad ternarium est sicut cubus, qui fit a binario ad eum, qui fit a ternario, hoc est sicut .8. ad .27. Est enim sicut sicut (sic) .2 ad 3,
+ita 8 ad 12., et 12 ad 18, et 18 ad 27.; et sicut proportio de .8 ad 27 est triplicata proportio binarij ad ternarium. Vnde si embadum minoris corporis sciueris, et eum per 27 multiplicaueris,
+et summam per 8 diuiseris, nimirum embadum maioris solidi proueniet, et cet.. Et notandum, quod quicquid dictum est superius de solidis, uel columna, hoc idem intellige de cisternis, et puteis,
+cum in eis intelligatur esse latum, longum, et altum.

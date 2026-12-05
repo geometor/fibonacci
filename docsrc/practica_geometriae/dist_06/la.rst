@@ -1,8 +1,13 @@
 :type: la
 :title: DISTINCTIO VI — IN DIMENSIONE CORPORUM ET QUINQUE CORPORIBUS
 :layout: book
+:canonical_id: Distinctio VI
+:breadcrumb_title: Distinctio VI
 :order: 6
+:language: la
 :folio: boncompagni_1862_vol2_practica_geometriae:0165
+:folios: pg:0165, pg:0166, pg:0167, pg:0168, pg:0169, pg:0170, pg:0171, pg:0172, pg:0173, pg:0174, pg:0175, pg:0176, pg:0177, pg:0178, pg:0179, pg:0180, pg:0181, pg:0182, pg:0183, pg:0184, pg:0185, pg:0186, pg:0187, pg:0188, pg:0189, pg:0190, pg:0191, pg:0192, pg:0193, pg:0194, pg:0195, pg:0196, pg:0197, pg:0198, pg:0199, pg:0200, pg:0201, pg:0202, pg:0203, pg:0204, pg:0205, pg:0206, pg:0207, pg:0208, pg:0209
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Incipit distinctio sexta in dimensione corporum: pyramidum, columne, spere, et quinque corporum regularium in spera descriptorum.
 
 .. _dist-06-la:
@@ -25,9 +30,6 @@ Incipit Distinctio .VI. in Dimensione Corporum
 
 *Versio Anglica*: :ref:`Solids & Spheres (pp. 158–189) <dist-06-solids-en>` · *Commentarius*: :ref:`Notae ad Stereometriam <dist-06-s2-notes>`
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0165
-   :page: 158
-
 .. rubric:: *Incipit distinctio .VI. in dimensione corporum.*
 
 **CORPORVM QVIDEM GENERA** sunt plura, ex quibus sunt hec: SOLIDI. SERATILIA. PIRAMIDES. COLVMNE. SPERE., et eorum partes, nec non et CORPORA, que multorum basium nuncupantur, et describuntur circa speras:
@@ -35,9 +37,6 @@ proprie quidem **SOLIDVM** est, quod latum longum et altum habet; et constat ex 
 
 **SERATILE** quoque est dimidium solidi
 constans ex tribus paralillominis, et duobus triangulis; quod habetur, cum superficies secat solidum sex basium super dyametros eius, soluens ipsum in duas portiones equales, quarum unaqueque Seratile, siue cunus nuncupatur.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0166
-   :page: 159
 
 **PIRAMIS** quidem est figura a base, cuiusque sit forme, ad unum punctum deducta. **COLVMNA** uero est figura orthogonaliter eleuata super basem circularem terminata in circulo, qui equalis est sue basi;
 uel est illud quod ambit paralilogramum rectiangulum circa latus unum immobiliter fixum ad idem punctum reductum; que etiam uocatur figura teres: piramis columne est, quam triangulus rectiangulus ambit circa unum
@@ -60,12 +59,7 @@ et reliquis sequentibus libris **EVCLIDIS** probata apertissime proponantur, ex 
 sunt superficie. Et omne trigonum in una superficie est. Et cum due plane superficies sese inuicem secant, comunis eorum sectio est linea recta. Et cum super sectionem duarum rectarum
 recta aliqua perpendiculariter steterit, toti superficiei orthogonaliter stabit. Et cum steterit linea recta supra comunem sectionem trium linearum cum unaquaque rectum continens angulum, hee tres linee in una
 superficie sunt linee recte; si eidem superficiei perpendiculares fuerint, equidistantes sunt. Inter duas lineas equidistantes utcumque recta linea continuetur, in earum superficie est. Linearum equidistantium cuicumque superficiei altera
-perpendiculares fuerit, eidem perpendicularis est. Linee cuiuslibet uni equidistantes, licet non omnes in eadem superficie sunt, et sibi inuicem equidistantes. Linee due continentes angulum, si equidistent lineis
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0167
-   :page: 160
-
-duabus alium angulum continentibus; nec ipse in una superficie anguli tantum equales ab uno cuiuscumque superficiei puncto duas eidem superficiei perpendiculares in eandem partem erigi impossibile.
+perpendiculares fuerit, eidem perpendicularis est. Linee cuiuslibet uni equidistantes, licet non omnes in eadem superficie sunt, et sibi inuicem equidistantes. Linee due continentes angulum, si equidistent lineis duabus alium angulum continentibus; nec ipse in una superficie anguli tantum equales ab uno cuiuscumque superficiei puncto duas eidem superficiei perpendiculares in eandem partem erigi impossibile.
 Si linee due superficiem continentes duabus lineis aliam superficiem continentibus equidistent; nec ipse linee in una superficie, hee superficies equidistantes sunt. Cum superficies duas superficies equidistantes secat, comunes sectiones
 earum equidistantes sunt. Lineas duas, si superficies equidistantes secant, proportionaliter secari necesse est. Ex perpendiculari supra quamlibet superficiem stante quecumque superficies educte fuerint, super eandem superficiem orthogonaliter stabunt.
 Quecumque superficies supra quamlibet superficiem orthogonaliter stantes sese inuicem secant, comunis earum sectio subiecte superficiei perpendicularis est. Angulus solidus, si tres planos contineat, eorumque duo simul accepti maius sunt reliquo.
@@ -80,12 +74,7 @@ Solida similia dicuntur que angulos habent equales, et circa equales angulos lat
 contineant, equales duobus angulis, quos altera similiter hinc inde cum lineis angularibus continet. Cum a punctis in lineis in altum erectis quacumque designatis descendant perpendiculares due inter superficies linearum angularium,
 tum et puncta in que perpendiculares incidunt recte linee cum ipsis angulis continent: hee quoque linee cum lineis erectis equales angulos continebunt. Inter solida duorum laterum equidistantium, quorum alterum continent tres
 linee proportionales: alterum latera equalia, singula medie trium proportionalium, tum et anguli eorum equales fiunt, et ipsa equalia. Si super lineas proportio solida laterum equidistantium similia, eademque informatione construantur,
-fiunt et ipsa proportionalia: quod si solida laterum equidistantium similia proportionalia fuerint, linee quoque, super quas constructa sunt, proportionaliter esse
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0168
-   :page: 161
-
-conuertitur. Si duarum cubi superficierum oppositarum cunctis lateribus per medium diuisis inter puncta diuisionum due describantur superficies, et cubum sese inuicem secantes, comunis eorum sectio dyametron cubi media mediam secat.
+fiunt et ipsa proportionalia: quod si solida laterum equidistantium similia proportionalia fuerint, linee quoque, super quas constructa sunt, proportionaliter esse conuertitur. Si duarum cubi superficierum oppositarum cunctis lateribus per medium diuisis inter puncta diuisionum due describantur superficies, et cubum sese inuicem secantes, comunis eorum sectio dyametron cubi media mediam secat.
 Si cunei duorum, quorum alterius paralilograma, alterius basi triangule dupla, eque alti fuerint, equales necesse est. Omnium piramidum eiusdem altitudinis, quibus triangule ubi fuerint in piramidis binas equales totis similes ad
 cuneos binos equales erunt, proportio basis ad basem, que cuneorum unius ad cuneos alterius. Omnium piramidum, quibus bases triangule, si eque alte fuerint, proportio ad inuicem, que basis ad basem.
 Omnis cuneus diuidi potest in tres piramides equales basium triangularum. Omnium piramidum, quibus bases triangule, si equales fuerint, fiunt bases, et altitudines earum mutue proportionis. Quod si bases, et altitudines
@@ -101,12 +90,7 @@ equum partis maioris, tota quoque linea proportione medij et extremorum diuisa e
 triplus est tetragono partis maioris. Omni linea rationali proportione medij et extremorum diuisa, pars utraque residuum est. In penthagono equilatero si tres anguli fuerint equales, erunt omnes anguli equales. In circulo
 describitur triangulus equilaterus, lateris eius tetragonus triplus est tetragono dimidij dyametri. In circulo descripto lateri decagonico intrinsecus continuetur latus exigonicum tota linea proportione medij et extremorum diuisa est, cuius pars maior
 latus exigonicum. In circulo descripto penthagono equilatero latus penthagonicum potest super latus exigonicum, ac latus decanonicum. In circulo descripto penthagono equilatero duorum eius angulorum corde sese inuicem secent, utraque secari necesse est.
-Ad idem punctum proportione medij et extremorum maior utriusque pars equalis lateri penthagonico
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0169
-   :page: 162
-
-in omni circulo, cuius dyametrum rationali penthagoni equilateri latus inrationale est, cui nomen linea minor. In spera, cuius dyametros longitudine rationalis, si construatur solidum .xx. basium triangulorum equilaterum,
+Ad idem punctum proportione medij et extremorum maior utriusque pars equalis lateri penthagonico in omni circulo, cuius dyametrum rationali penthagoni equilateri latus inrationale est, cui nomen linea minor. In spera, cuius dyametros longitudine rationalis, si construatur solidum .xx. basium triangulorum equilaterum,
 latus eius inrationale est, cui nomen linearum minor. In spera, cuius dyametrum potentia rationale, si construatur solidum .xij. basium penthagonorum, latus eius in rationale est, cui nomen est residuum.
 
 .. rubric:: *Incipiunt theoremata quartidecimi libri.*
@@ -126,17 +110,8 @@ Inter duos circulos, qui sunt ab uno centro, describere superficiem multiangulam
 minorem speram. Et infra datam speram solidi .iiij.or, et sex., et .viij., et .xij., et .xx. basium construere: nec non et latera ipsarum quinque figurarum infra unam speram insimul collocare:
 et quedam ex suprascriptis quinque solidis infra quedam eorum aptare: ut in quintodecimo libro fieri docetur.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0170
-   :page: 163
-
-.. picture:: 0170.g1.png
-   :alt: Archival folio 0170 g1
-
 .. picture:: 0170.g1.svg
    :alt: Geometric diagram on folio 0170 (figure 1)
-
-.. picture:: 0170.g2.png
-   :alt: Archival folio 0170 g2
 
 .. picture:: 0170.g2.svg
    :alt: Geometric diagram on folio 0170 (figure 2)
@@ -160,12 +135,6 @@ est .144. Et si proponatur, dyametrum solidi equidistantium laterum esse radicem
 et ipsius solidi embadum, ut in solido .aei., cuius dyameter sit linea .tb.; ponam latus .ab. radicem, et addam quadratum linee .ab. cum quadrato linee .ad., et uenient duo census
 pro quadrato linee .db.: et signabo punctum .c. in rectam .dt., et sit .ct. duo; remanebit ergo .dc. equalis recte .da.; quare .dc.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0171
-   :page: 164
-
-.. picture:: 0171.g1.png
-   :alt: Archival folio 0171 g1
-
 .. picture:: 0171.g1.svg
    :alt: Geometric diagram on folio 0171 (figure 1)
 
@@ -187,18 +156,7 @@ linearum .ba., et .ad., et .dh., quorum summa est 365. Et si in simili modo pona
 duobus additis; quare ex quadrato linee .ab., hoc ex .ab. in se, prouenit census; et ex .ad. in se prouenit census, et due radices, uno addito; et ex .dh. prouenit census, et .iiij.or radices,
 et quatuor; et sic habebimus tres census, et sex radices, quinque additis, pro quadrato dyametri .hb., quod est .365.: comuniter si auferantur .5., remanebunt .360., que equantur tribus quadratis, et sex radicibus:
 quare census, et due radices equantur .120.; quare dimidium radicum multiplicauerimus in se, ueniet unum; quo addito cum .120., erunt .121.; de quorum radice auferatur .1., remanebunt .10. pro .ba.;
-quare .ad. est .11., et .dh. est 12. Similiter dicatur: addidi quadrata linearum .ab., et .ad., et .dh. cum quadrato dyametri .hb.; et fuit totum illud quod
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0172
-   :page: 165
-
-.. picture:: 0172.g1.png
-   :alt: Archival folio 0172 g1
-
-.. picture:: 0172.g1.svg
-   :alt: Geometric diagram on folio 0172 (figure 1)
-
-aggregatum est .730.; dimidiabo siquidem ea, et uenient .365. pro quadrato dyametri .hb., cum quibus operandum est ut supra. Sed si dictum fuerit: agregaui altitudinem .dh. cum quadrato dyametri .hb.,
+quare .ad. est .11., et .dh. est 12. Similiter dicatur: addidi quadrata linearum .ab., et .ad., et .dh. cum quadrato dyametri .hb.; et fuit totum illud quod aggregatum est .730.; dimidiabo siquidem ea, et uenient .365. pro quadrato dyametri .hb., cum quibus operandum est ut supra. Sed si dictum fuerit: agregaui altitudinem .dh. cum quadrato dyametri .hb.,
 et habui .377.; et fuit .dh. uno plus ex .da., et .da. uno plus ex .ab.; ponam similiter .ba. rem; quare et .ad. erit res, uno addito, et .dh. erit res, duobus additis;
 et erunt quadrata earum trium linearum, secundum quod demonstratum est superius, tres census, et sex radices, et 5, que equantur quadrato dyametri .hb.: cui si addatur altitudo .dh., que est radix,
 duobus additis, erunt tres census, et septem radices: septem additis, que equantur .377.: de quibus comuniter diminutis .7., remanebunt tres census, et septem radices, que equantur .370.; quare census, et radices
@@ -210,6 +168,9 @@ ergo quoniam multiplex est altitudo cuiuscumque solidi unius pedis, tam multipli
 ut dictum est. Et quamuis non eleuetur aliquod solidum a lineis orthogonaliter erectis supra basem, tamen solida, que super equas bases, et sub eadem altitudine sunt, sibi inuicem equentur;
 erit utique illud idem in eo, uidelicet quod ex ducta base in eius altitudinem procreabitur embadum solidi; hoc idem intelligi potest de quoque corpore huius prime partis.
 
+.. picture:: 0172.g1.svg
+   :alt: Geometric diagram on folio 0172 (figure 1)
+
 **ADIACEAT** rursus solidum equidistantium superficierum .dhf., cuius basis .abcd. sit orthogonia, super quam sint erecte recte .ae. bf. cg. dh. minime orthogonaliter stantes, ita ut anguli .abf. et .dcg. sint acuti;
 quare anguli .eab. et .hdc. sunt otusi; et erunt superficies .af. et .dg. ambo rumbi, uel rumboides: relique uero due superficies .fc. et .ed. erunt aliquando rectiangule, aliquando non:
 sed qualescumque sint, si altitudinem ipsius solidi inueniremus, et eam per basis embadum multiplicauerimus, ipsius solidi embadum incontanter habebimus. Nam qualiter ipsam altitudinem habere debeamus, breuiter indicabo:
@@ -217,29 +178,18 @@ a puncto quidem .f. super lineam .ab. cathetum protraham .fi.; linea uero .fi. a
 si uero cathetus non est linea .if., protraham per punctum .i. rectam .ko. ad rectos angulos super rectam .ab.; super quam protraham cathetum a puncto .f., et habebo altitudinem ipsius corporis;
 uel aliter, secundum uulgarem modum, eiciam a puncto .f. super planum .ac. plumbum cum filo cadere faciam; et sic inueniam cathetum eius, si a puncto .f. ceciderit super latus .ab., uel extra.
 Nam si infra corpus ceciderit super basem .ac., et corpus densatum fuerit, ita ut non possit plumbum orthogonaliter cadere a puncto .f. infra basem .ac., faciam ipsum cadere a puncto .h.,
-uel etiam a puncto .e., ut cadat extra figuram. Sed si
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0173
-   :page: 166
-
-.. picture:: 0173.g1.png
-   :alt: Archival folio 0173 g1
-
-.. picture:: 0173.g1.svg
-   :alt: Geometric diagram on folio 0173 (figure 1)
-
-.. picture:: 0173.g2.png
-   :alt: Archival folio 0173 g2
-
-.. picture:: 0173.g2.svg
-   :alt: Geometric diagram on folio 0173 (figure 2)
-
-secundum artem operari uolumus, oportebit nos uti arundinum instrumento: sic erigam arundinem orthogonaliter a puncto .b. supra basem .ac., que sit .bm., cuius longitudo sit nota; et aptabo super eam
+uel etiam a puncto .e., ut cadat extra figuram. Sed si secundum artem operari uolumus, oportebit nos uti arundinum instrumento: sic erigam arundinem orthogonaliter a puncto .b. supra basem .ac., que sit .bm., cuius longitudo sit nota; et aptabo super eam
 arundinem .mn. faciens angulum rectum, qui ad .m.; et ponamus rectam .of. cathetum esse solidi .dhf.; et erit proportio .bm. ad .of., sicut .bn. ad .bf.: ergo si nota erit longitudo recte .bf.,
 et habebitur similiter et cathetum .fo. notum; que etiam omnia ostendamus cum numeris: esto latus .ab. 18; latus quoque .bc. 12; unum quodque laterum .ae. bf. cg. dh. sit 20;
 et uolumus inuenire cathetum .fo.: sit quidem arundo .bm. .4., et arundo .mn. .3.; quare .bn. erit .5.; et copulabo rectam .bo., et erit triangulus .fob. similis triangulo .bmn.;
 quare erit sicut .fb. ad .bn., ita .fo. ad .mb., quadrupla est .fb. ex .bn.; quadrupla ergo erit .fo. ex .mn.; quare .fo. erit .16.; ex ductu .ab. in .bc. proueniunt 216;
 quibus ductis in .fo., scilicet in .16., ueniunt 3456 pro embado solidi .dhf.
+
+.. picture:: 0173.g1.svg
+   :alt: Geometric diagram on folio 0173 (figure 1)
+
+.. picture:: 0173.g2.svg
+   :alt: Geometric diagram on folio 0173 (figure 2)
 
 **ET** si **SERATILE** aliquod, quod secundum quosdam cunus appellatur, metiri uolumus, basem, que trigona est,
 in eius altitudinem ducemus, secundum quod fit in solidis sex basium: ad cuius rei euidentiam esto cunus .abgdez., cuius basis esto trigonum .abg.; et sint linee .ad. bc. gz. equales sibi inuicem,
@@ -257,17 +207,8 @@ pro embado seratilis .abgdez. Et si recte .da., et .eb., et .zg. non sint orthog
 in solido antecedente. Et si ex cuno .abgdez. iaceat in plano basis .ebgz., multiplicabo embadum ipsius per dimidium catheti .al., et habebo propositum. Verbi gratia: quia orthogonium est quadrilaterum .eg.,
 multiplicabo .bg. per .be., scilicet .14.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0174
-   :page: 167
-
-.. picture:: 0174.g1.png
-   :alt: Archival folio 0174 g1
-
 .. picture:: 0174.g1.svg
    :alt: Geometric diagram on folio 0174 (figure 1)
-
-.. picture:: 0174.g2.png
-   :alt: Archival folio 0174 g2
 
 .. picture:: 0174.g2.svg
    :alt: Geometric diagram on folio 0174 (figure 2)
@@ -293,18 +234,7 @@ erunt 5520 pro embado totius corporis.
 **ETSI** basis alicuius corporis huius prime partis quadrilatera, sed non rectiangula fuerit, non etiam latera sint equidistantia, cum in simili superficie, et equali, et equidistanti basi
 terminetur. Nimirum habebitur embadum eius, si area basis in altitudinem corporis ducatur; quod manifeste uidebitur, si per dyametros basis, et superficiei sibi equidistanti superficiem transire fecerimus secantem ipsum
 corpus in duo seratilia, quorum embadum habebitur, ut demonstratum est, per multiplicationem basis uniuscuiusque: que triangula erunt in eorum altitudine, que est eadem. Simili quoque modo si basis
-alicuius corporis huius partis fuerit penthagona, uel plurium laterum, poterunt
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0175
-   :page: 168
-
-.. picture:: 0175.g1.png
-   :alt: Archival folio 0175 g1
-
-.. picture:: 0175.g1.svg
-   :alt: Geometric diagram on folio 0175 (figure 1)
-
-resolui in tres, uel plures cunos habentes bases triangulas, cum quelibet figura plana rectilinea resoluatur in duos triangulos minus numero laterum ipsius, ut penthagonum quod resoluitur in tres triangulos,
+alicuius corporis huius partis fuerit penthagona, uel plurium laterum, poterunt resolui in tres, uel plures cunos habentes bases triangulas, cum quelibet figura plana rectilinea resoluatur in duos triangulos minus numero laterum ipsius, ut penthagonum quod resoluitur in tres triangulos,
 exagonum in .iiij.or etc. Vnde cum areas omnium triangulorum cadentium infra basem similium corporum: hoc est aream eiusdem basis per altitudinem corporis multiplicaueris, nimirum embadum ipsius corporis habere non dubites.
 Sed quia inuentione embadorum multilaterum figurarum cadentium in circulis alia, preter ea que dicta sunt, dicere possumus; ut hoc opus perfectum sit, aliqua inde dicere presentialiter procuraui.
 Habetur quidem embadum exagoni equilateri et equianguli cadentis in circulo ex multiplicatione dyametri in tres quartas cordis anguli exagonici; que corda est latus trianguli equilateris cadentis in eodem circulo,
@@ -317,6 +247,9 @@ Quod etiam habebitur ex multiplicatione trium quartarum dyametri in totam cordam
 in septem octauas corde anguli exagonici. Embadum quoque octogoni prouenit ex multiplicatione dyametri circuli continentis ipsum in totam cordam anguli octogonici; que corda est latus quadrati cadentis in ipso circulo:
 et sic secundum hanc inuestigationem possunt inueniri embada figurarum plurium laterum cadentium in circulis.
 
+.. picture:: 0175.g1.svg
+   :alt: Geometric diagram on folio 0175 (figure 1)
+
 Et si columnam metiri desideras, cuius dyameter basis sit pedum .7.; et altitudo uero,
 scilicet axis eius, sit pedum .20., aream circuli sue basis, que est 1/2 38, per altitudinem suam multiplica, et habebis pedes .770. pro embado ipsius columne.
 Et notandum, quod omnia corpora cuiuscumque sint forme, cum sibi inuicem fuerint similia, erit proportio embadi unius ad embadum alterius, sicut proportio triplicata similis lateris unius ad simile latus alterius.
@@ -326,23 +259,11 @@ ita 8 ad 12., et 12 ad 18, et 18 ad 27.; et sicut proportio de .8 ad 27 est trip
 et summam per 8 diuiseris, nimirum embadum maioris solidi proueniet, et cet.. Et notandum, quod quicquid dictum est superius de solidis, uel columna, hoc idem intellige de cisternis, et puteis,
 cum in eis intelligatur esse latum, longum, et altum.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0176
-   :page: 169
-
-.. picture:: 0176.g1.png
-   :alt: Archival folio 0176 g1
-
 .. picture:: 0176.g1.svg
    :alt: Geometric diagram on folio 0176 (figure 1)
 
-.. picture:: 0176.g2.png
-   :alt: Archival folio 0176 g2
-
 .. picture:: 0176.g2.svg
    :alt: Geometric diagram on folio 0176 (figure 2)
-
-.. picture:: 0176.g3.png
-   :alt: Archival folio 0176 g3
 
 .. picture:: 0176.g3.svg
    :alt: Geometric diagram on folio 0176 (figure 3)
@@ -366,30 +287,7 @@ linee .ai.: ergo quadratum linee .ei. est .12.; cui si addatur quadratum linee .
 48., scilicet 4/9 ex quadrato linee .ai.: quod si auferatur ex quadrato linee .db., remanebit quadratum catheti .de. 96.: ex ductu quidem .ai. in .bi. prouenit radix de .3888. pro area trianguli
 .abg.: quod si ducatur in tertiam .de., hoc est in nonam quadrati eius, que est 2/3 10., uenient 41472. pro quadrato embadi pyramidis .abgd., cuius radix est 2/3 203., et aliquantulum plus;
 quod plus est minus de 1/20, et plus de 1/21. Ex hoc quidem erit manifestum quod in omni pyramide equilatera quadratum sue altitudinis est 2/3 quadrati unius laterum eius; nec non et
-quadratum recte procedentes ab unoquoque angulorum ad casum altitudinis pyramidis est tertia quadrati eiusdem lateris: quod possumus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0177
-   :page: 170
-
-.. picture:: 0177.g1.png
-   :alt: Archival folio 0177 g1
-
-.. picture:: 0177.g1.svg
-   :alt: Geometric diagram on folio 0177 (figure 1)
-
-.. picture:: 0177.g2.png
-   :alt: Archival folio 0177 g2
-
-.. picture:: 0177.g2.svg
-   :alt: Geometric diagram on folio 0177 (figure 2)
-
-.. picture:: 0177.g3.png
-   :alt: Archival folio 0177 g3
-
-.. picture:: 0177.g3.svg
-   :alt: Geometric diagram on folio 0177 (figure 3)
-
-inuestigare hoc modo. Est enim .bi. dimidium ex .bg.; quare quadratum ex .bi. est quarta quadrati ex .ab.; quare quadratum ex .ai. est 3/4 ex quadrato, quod fit a recta .ab.:
+quadratum recte procedentes ab unoquoque angulorum ad casum altitudinis pyramidis est tertia quadrati eiusdem lateris: quod possumus inuestigare hoc modo. Est enim .bi. dimidium ex .bg.; quare quadratum ex .bi. est quarta quadrati ex .ab.; quare quadratum ex .ai. est 3/4 ex quadrato, quod fit a recta .ab.:
 est enim recta .ae. 2/3 ex .a.i.; quare quadratum ex .ae. est 4/9 ex quadrato recte .ai.; ergo quadratum ex .ae., hoc est ex .be., uel ex .ge., est 4/9 de 3/4 quadrati lateris .ab.
 Sed 4/9 de 3/4 alicuius rei est quantum 3/4 de 4/9 eiusdem rei, hoc est 1/3; ergo quadratum uniuscuiusque rectarum .ae. be. ge. est tertia quadrati lateris .ba.; hoc est ex latere .da.
 Vnde si ex quadrato lateris .da. auferatur quadratum linee .ae., remanebunt pro quadrato altitudinis .de. 2/3 ex quadrato lateris .da., ut predixi. Et notandum quod in omni pyramide, cuius basis triangula
@@ -407,30 +305,7 @@ Quoniam in trigono .dbg. duo latera .db. et .dg. alternis equalia sunt; si a pun
 Similiter quia trianguli .abg. latera .ab. et .ag. equalia sunt; si a puncto .e. recta protrahatur .ea., erit utique .ae. recta cathetus super basem .bg.: producatur quidem .ae. in utramque partem
 in infinitum in punctis .f.c.; deinde super rectam .f.c. producam cathetum a puncto .d., qui erit altitudo pyramidis .dabg., cuius altitudinis casus quandoque cadet inter .ae., quando cadet extra triangulum
 inter puncta .a.f., uel .e.c., uel aliquando in puncto .a., uel in puncto .e.; que omnia ostendamus cum numeris. Esto unumquodque laterum .ab. et .ag. 10; latus quoque .bg. .12.;
-et unumquodque laterum .db. et .dg. .14.; latus quoque .da. sit .12.: inueniam primum cathetum .de., qui erit radix de .160., cum quadratum casus .be. ablatum sit ex quadrato lateris .db. Similiter
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0178
-   :page: 171
-
-.. picture:: 0178.g1.png
-   :alt: Archival folio 0178 g1
-
-.. picture:: 0178.g1.svg
-   :alt: Geometric diagram on folio 0178 (figure 1)
-
-.. picture:: 0178.g2.png
-   :alt: Archival folio 0178 g2
-
-.. picture:: 0178.g2.svg
-   :alt: Geometric diagram on folio 0178 (figure 2)
-
-.. picture:: 0178.g3.png
-   :alt: Archival folio 0178 g3
-
-.. picture:: 0178.g3.svg
-   :alt: Geometric diagram on folio 0178 (figure 3)
-
-cathetus .ae. erit .8.: deinde inueniam casum trigoni .dae. super basem .ae. sic: ex quadrato quidem, quod fit ex .de., auferam quadratum ex .da., scilicet 144 de 160., remanebunt .16.;
+et unumquodque laterum .db. et .dg. .14.; latus quoque .da. sit .12.: inueniam primum cathetum .de., qui erit radix de .160., cum quadratum casus .be. ablatum sit ex quadrato lateris .db. Similiter cathetus .ae. erit .8.: deinde inueniam casum trigoni .dae. super basem .ae. sic: ex quadrato quidem, quod fit ex .de., auferam quadratum ex .da., scilicet 144 de 160., remanebunt .16.;
 quibus diuisis per .ae., uenient .2.; quibus additis cum .ae., erunt .10.; cuius dimidium, scilicet .5., est maior casus a latere maiori .de.: quare ponam .h. super punctum casus, ut sit .eh. 5,
 remanebunt pro .ah. .3.: ergo si quadratum linee .ah. auferatur ex quadrato linee .da.; uel ex quadrato linee .de. auferatur quadratum linee .eh., erit illud quod remanebit, scilicet 135., quadratum catheti .dh.
 Et notandum, quod si angulus .dah. esset rectus, tunc .da. esset cathetus descendens a puncto .d.; et si angulus .dah. esset maior recto, tunc cathetus descendens a puncto .d. caderet extra triangulum
@@ -448,32 +323,27 @@ cum quo si addatur quadratum linee .hg., quod est 4/9 69., erunt 1/3 158.. pro q
 scilicet 49 de .100., remanebunt .51. pro quadrato linee .af.; ergo linea .af. est radix de .51.; et linea .ag. est radix de 1/3 158.; linea quoque .fg. est 1/3 9.:
 et postquam habemus latera trigoni .afg. nota, possumus notitiam catheti descendentis ab .a. super lineam .fg. habere per doctrinam, quam docuimus in dimenetione embadorum triangulorum.
 
+.. picture:: 0177.g1.svg
+   :alt: Geometric diagram on folio 0177 (figure 1)
+
+.. picture:: 0177.g2.svg
+   :alt: Geometric diagram on folio 0177 (figure 2)
+
+.. picture:: 0177.g3.svg
+   :alt: Geometric diagram on folio 0177 (figure 3)
+
+.. picture:: 0178.g1.svg
+   :alt: Geometric diagram on folio 0178 (figure 1)
+
+.. picture:: 0178.g2.svg
+   :alt: Geometric diagram on folio 0178 (figure 2)
+
+.. picture:: 0178.g3.svg
+   :alt: Geometric diagram on folio 0178 (figure 3)
+
 **RVRSVS** adiaceat pyramis .a.b.g.d., cuius basis est trigonum .abg. diuersilaterum; latera uero descendentia a puncto .d. in puncta .a.b.c. sint similiter diuersa, et inequalia; quare aliquando erit unum ex eis
 orthogonaliter erectum super trigonum .abg., et quandoque erunt omnia latera declinantia. Verbi gratia: sit latus .ab. 10., et .ag. 9., et .bg. 5., et .da. 15.; latus quoque .db. 13., et .gd.
-sit .12.; in hoc pyramide recta
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0179
-   :page: 172
-
-.. picture:: 0179.g1.png
-   :alt: Archival folio 0179 g1
-
-.. picture:: 0179.g1.svg
-   :alt: Geometric diagram on folio 0179 (figure 1)
-
-.. picture:: 0179.g2.png
-   :alt: Archival folio 0179 g2
-
-.. picture:: 0179.g2.svg
-   :alt: Geometric diagram on folio 0179 (figure 2)
-
-.. picture:: 0179.g3.png
-   :alt: Archival folio 0179 g3
-
-.. picture:: 0179.g3.svg
-   :alt: Geometric diagram on folio 0179 (figure 3)
-
-.dg. est cathetus ipsius, cum quadrata linearum .bg. et .gd. equentur quadrato linee .db.; nec non et quadrata linearum .dg. et .ga. equentur quadrato linee .ad.; ergo si tertia ex .dg.
+sit .12.; in hoc pyramide recta .dg. est cathetus ipsius, cum quadrata linearum .bg. et .gd. equentur quadrato linee .db.; nec non et quadrata linearum .dg. et .ga. equentur quadrato linee .ad.; ergo si tertia ex .dg.
 ducatur per embadum trianguli .abg., habebitur embadum pyramidis .a.b.g.d. Sed non sit cathetus pyramidis aliqua ex lineis descendentibus a summitate eius, ut in pyramide .abcd., cuius latus .ab. sit .13.,
 .bc. 14., .ac. 15.; latus quoque .bd. 13., et .dc. 15., et .da. 14. Primum in triangulo .abc. protraham cathetum .ae.; et in trigono .dbc. protraham cathetum .df.;
 et per punctum .f. protraham lineam .fh. equidistantem catheto .ae., ut sit angulus .hfc. rectus: deinde in trigono .dac. protraham cathetum .dg. super rectam .ac.; ex quibus omnibus habebitur nota linea .dh.;
@@ -493,24 +363,7 @@ et simile trigono .abe.: quare erit sicut .be. ad .ea., ita .bf. ad .fh.; quare 
 uenient .2250. pro quadrato linee .bh. Vel quia est sicut .be. ad .bf., ita ba ad bh.; si multiplicauerimus quadratum ex .bf. per quadratum ex .ba., hoc est 225 per 160,
 et diuiserimus summam per quadratum ex .be., quod est 16, uenient similiter .2250. pro quadrato linee .bh.: deinde ut perueniamus ad notitiam linee .dh., inueniam cathetum trigoni .dba.
 cadentem a puncto .d. super latus .ba.; quod sic fit: ex quadrato, quod fit ex .da., auferam quadratum ex .db., scilicet 289 de 361, remanebunt .72. diuidenda per latus .ba.,
-quod est radix de .160.; quare quadratum de .72., quod est 5184, diuidam per 160, et ueniet 2/5 32.; quibus additis cum 160, uenient 2/5 192.: de quibus si auferatur
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0180
-   :page: 173
-
-.. picture:: 0180.g1.png
-   :alt: Archival folio 0180 g1
-
-.. picture:: 0180.g1.svg
-   :alt: Geometric diagram on folio 0180 (figure 1)
-
-.. picture:: 0180.g2.png
-   :alt: Archival folio 0180 g2
-
-.. picture:: 0180.g2.svg
-   :alt: Geometric diagram on folio 0180 (figure 2)
-
-duplum radicis multiplicationis de 2/5 32 in 160.; quod duplum est .144., remanebunt 2/5 48. pro quadrato dupli minoris casus, qui sit .bk.; quare quadratum ex .bk. erit 1/10 12,
+quod est radix de .160.; quare quadratum de .72., quod est 5184, diuidam per 160, et ueniet 2/5 32.; quibus additis cum 160, uenient 2/5 192.: de quibus si auferatur duplum radicis multiplicationis de 2/5 32 in 160.; quod duplum est .144., remanebunt 2/5 48. pro quadrato dupli minoris casus, qui sit .bk.; quare quadratum ex .bk. erit 1/10 12,
 scilicet quartum de 2/5 48; quibus 1/10 12 extractis de quadrato linee .db., remanebunt 9/10 276 pro quadrato catheti .dk.: deinde ut habeamus notitiam linee .kh., addam quadratum
 ex .bk. cum quadrato, quod fit a .bh., scilicet 1/10 12 cum 2250, erunt 1/10 2262; ex quibus auferam duplum radicis eius, quod fit ex 1/10 12 in 2250;
 quod duplum est .330., remanebunt 1/10 1932 pro quadrato linee .kh.: cui si addatur quadratum ex .dk., scilicet 9/10 276, uenient .2209. pro quadrato linee .dh.; quare .dh. est .47.:
@@ -529,18 +382,7 @@ aliqua per superficiem equidistantem sue basi; et uolueris scire embadum residui
 erit embadum decurtate pyramidis. Verbi gratia: si ex pyramide .dabg., cuius basis est trigonum .abg., auferatur pyramis .dezi., cuius basis, scilicet trigonum .ezi., sit equidistans basi .abg.;
 et uolumus embadum curte pyramidis .abgezi. inuenire. Ex embado quidem pyramidis .dabg. tollemus embadum pyramidis .dezi.; et quod residuum fuerit, erit embadum decurtate pyramidis .abgezi.:
 uel aliter, quoniam trigonum .ezi. equidistans est trigono .abg.; et sunt latera trigoni .ezi. secantia superficies .dab. et .dbg. et .dga., erunt etiam et latera
-ipsorum trigonorum equidistantia; latus quidem .ez. lateri .ab., et latus .ei. lateri .ag.: similiter et latus .zi. lateri .bg.: et quoniam
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0181
-   :page: 174
-
-.. picture:: 0181.g1.png
-   :alt: Archival folio 0181 g1
-
-.. picture:: 0181.g1.svg
-   :alt: Geometric diagram on folio 0181 (figure 1)
-
-in trigonis .dab. et .dag. et .dbg. protracte sunt recte .ez. ei. zi. equidistantes basibus .ab. ag. bg., erunt anguli exteriores equales oppositis et interioribus angulis, siquidem
+ipsorum trigonorum equidistantia; latus quidem .ez. lateri .ab., et latus .ei. lateri .ag.: similiter et latus .zi. lateri .bg.: et quoniam in trigonis .dab. et .dag. et .dbg. protracte sunt recte .ez. ei. zi. equidistantes basibus .ab. ag. bg., erunt anguli exteriores equales oppositis et interioribus angulis, siquidem
 qui sub .dez. angulo qui sub .dab., nec non et anguli qui sub .dze. et .dzi. et .diz. et .die. et .dei. angulis qui sub .dba. et .dbg. et .dgb. et .dga. et .dag. sunt equales.
 Sunt enim et anguli .zei. et .eiz. et .ize. equales angulis .bag. et .agb. et .gba., cum superficies .ezi. equidistet superficiei .abg.
 Quare anguli solidi qui ad .e. et .z. et .i. pyramidis .dezi. equantur angulis solidis, qui sunt ad .a. et .b. et .g.
@@ -558,22 +400,31 @@ Est enim .h. septuplum ex .y.; quare decurtata pyramis .abgezi. est septuplum py
 qui est .21. Quare si multiplicauerimus .84. per .7., habebimus .588. pro embado curte pyramidis .abgezi.: uel si ex tota pyramide .dabg., que est 672.; que proueniunt ex ductu tertie partis altitudinis .dk.,
 que est .8., in triangulum .abg., qui est .84., extraxerimus .84., scilicet pyramidem .dezi., remanebunt similiter 588 pro pyramide .abgezi.
 
+.. picture:: 0179.g1.svg
+   :alt: Geometric diagram on folio 0179 (figure 1)
+
+.. picture:: 0179.g2.svg
+   :alt: Geometric diagram on folio 0179 (figure 2)
+
+.. picture:: 0179.g3.svg
+   :alt: Geometric diagram on folio 0179 (figure 3)
+
+.. picture:: 0180.g1.svg
+   :alt: Geometric diagram on folio 0180 (figure 1)
+
+.. picture:: 0180.g2.svg
+   :alt: Geometric diagram on folio 0180 (figure 2)
+
+.. picture:: 0181.g1.svg
+   :alt: Geometric diagram on folio 0181 (figure 1)
+
 **ADIACEAT** rursus pyramis .dabg., cuius summitas sit .d.; et auferatur a pyramide .dabg. pyramis .dezi. cum superficie .ezi. equidistante basi .abg.; et protrahatur in ea a puncto .d. cathetus .dtk.
 Dico quod embadum curte pyramidis .abgezi. prouenit ex ductu tertie partis altitudinis ipsius, que est .ek., in summam arearum basis, et capitis illius, et superficiei, que est in proportione media
 inter superficiem basis, et superficiem capitis. Quod sic probatur: super rectam quidem .bg. ordinabo superficiem rectiangulam .bm. equalem superficiei trianguli .abg.; et ponam lineam .ng.
 equalem linee .z.i.; et applicabo super rectam .ng. superficiem rectiangulam .nopg.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0182
-   :page: 175
-
-.. picture:: 0182.g1.png
-   :alt: Archival folio 0182 g1
-
 .. picture:: 0182.g1.svg
    :alt: Geometric diagram on folio 0182 (figure 1)
-
-.. picture:: 0182.g2.png
-   :alt: Archival folio 0182 g2
 
 .. picture:: 0182.g2.svg
    :alt: Geometric diagram on folio 0182 (figure 2)
@@ -598,12 +449,6 @@ et ex .dt. in superficiem .R. et S. pro area tripli curte pyramidis .eg.: his it
 Quare est sicut .bd. ad .zd., ita .kd. ad .dt. Sed sicut .bd. ad .zd., ita .bg. ad .ng., et .mg. ad .pg.: quare diuisim erit sicut .bn. ad .ng., uel sicut .mp. ad .pg., ita .kt. ad .dt.
 Sed sicut .mp. ad .pg., ita superficies .qm. ad superficiem .bp.; quare multiplicatio .tk. in superficiem .bp.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0183
-   :page: 176
-
-.. picture:: 0183.g1.png
-   :alt: Archival folio 0183 g1
-
 .. picture:: 0183.g1.svg
    :alt: Geometric diagram on folio 0183 (figure 1)
 
@@ -625,18 +470,7 @@ que proueniunt ex ducta tertia catheti .dt. in triangulum .ezi., scilicet de .2.
 si basis alicuius curte pyramidis fuerit quadrilatera, uel multilatera, uel circularis, ex eis omnia que dicta sunt euenire; tamen ut hoc opus magis perfectum sit, quandam curtam pyramidem habentem basem, et caput circulares proponamus.
 
 **ESTO** quidem pyramis curta .ec., cuius basis sit circulus .abcd., et eius caput sit circulus .efgh., et altitudo eius sit linea .ik., cuius termini sunt centra circulorum predictorum;
-et protrahantur dyametri ipsorum .bd. et .fh.; et sint ipsi circulj sibi inuicem equidistantes. Quare multiplicabitur tertia ex .ik. in summam superficierum circulorum .abcd. et .efgh.; et eius superficiei, que est media in proportione utriusque
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0184
-   :page: 177
-
-.. picture:: 0184.g1.png
-   :alt: Archival folio 0184 g1
-
-.. picture:: 0184.g1.svg
-   :alt: Geometric diagram on folio 0184 (figure 1)
-
-circulj. Verbi gratia: semi .bd. pone inter utrumque in proportione media semidyametrum .bk. et .i.f.l.m. lineam, cuius spatio circinetur circulus .mno. Dico primum, circulum .mno. cadere in proportione media inter circulum .abc.,
+et protrahantur dyametri ipsorum .bd. et .fh.; et sint ipsi circulj sibi inuicem equidistantes. Quare multiplicabitur tertia ex .ik. in summam superficierum circulorum .abcd. et .efgh.; et eius superficiei, que est media in proportione utriusque circulj. Verbi gratia: semi .bd. pone inter utrumque in proportione media semidyametrum .bk. et .i.f.l.m. lineam, cuius spatio circinetur circulus .mno. Dico primum, circulum .mno. cadere in proportione media inter circulum .abc.,
 et circulum .efg. Probatio. Quoniam est sicut .bk. recta ad rectam .lm., ita recta .lm. ad rectam .if. Quare erit sicut .bk. ad .fi., ita quadratum ex .bk. ad quadratum ex .lm.
 Sed sicut quadratum ex .bk. ad quadratum ex .ml., ita quadratum dyametri .bd. ad quadratum dyametri .pm. Est enim sicut quadratum dyametri .bd. ad quadratum dyametri .pm., ita circulus .abcd. ad circulum .mnpo.:
 ergo est sicut quadratum semidyametri .bk. ad quadratum semidyametri .ml., ita circulus .abc. ad circulum .mno.; et quia est sicut .bk. ad .lm., ita .lm. ad .if. erit sicut quadratum ex .bk.
@@ -651,33 +485,13 @@ cathetus trianguli .qbd.; in quo si protrahamus lineam .fr. equidistantem linee 
 et trigona .qif. et .frb. erunt sibi inuicem similia. Vnde si extraxerimus .kr., hoc est .if. ex .kb., remanebit .br. 3.: et quia est sicut .br. ad .rf., ita .fi. ad .iq.:
 si multiplicamus .rf. per .if., et diuiserimus per .br., uenient .5. pro catheto .qi. Quare tota .qk. est 20., que est altitudo pyramidis .qabcd.
 
+.. picture:: 0184.g1.svg
+   :alt: Geometric diagram on folio 0184 (figure 1)
+
 **DEMONSTRABO** rursus aliter quomodo ex ductu altitudinis cuiuscumque pyramidis decurtate in summam superficierum basis et capitis ipsius, et eius superficiei, que media est in proportione inter utramque,
 egrediatur triplum ipsius pyramidis decurtate. Ad quod demonstrandum, adiaceat pyramis decurtata .abgdez., cuius basis sit .q., triangulus .abg. maior; et eius caput sit triangulus .dez. minor equidistans basi.
 Iaceat quidem inter .ab. et .de. in proportione media recta .it., et triangulus .kit. similis unicuique triangulorum .abg. et .dez.; et erit sicut .ab. prima ad .de. tertiam, ita trigonum .abg. ad trigonum .kit.
-Sit rursus sicut .it. ad .de., hoc est sicut .ab. ad .it., ita .de. ad .i.: permutatim erit sicut .bg. ad .de., ita .it. ad .i. Sed sicut .it. ad .b., ita trigonum .kit. ad trigonum .dez.; ergo equale est sicut trigonum .abg. ad trigonum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0185
-   :page: 178
-
-.. picture:: 0185.g1.png
-   :alt: Archival folio 0185 g1
-
-.. picture:: 0185.g1.svg
-   :alt: Geometric diagram on folio 0185 (figure 1)
-
-.. picture:: 0185.g2.png
-   :alt: Archival folio 0185 g2
-
-.. picture:: 0185.g2.svg
-   :alt: Geometric diagram on folio 0185 (figure 2)
-
-.. picture:: 0185.g3.png
-   :alt: Archival folio 0185 g3
-
-.. picture:: 0185.g3.svg
-   :alt: Geometric diagram on folio 0185 (figure 3)
-
-.kit., ita trigonum .kit. ad trigonum .dez.; ergo trigonum .kit. est in proportione media inter trigonum .abg., et trigonum .dez. Eleuetur siquidem super trigonum .kit. cathetus .km. equalis catheto cadenti inter triangulum .daz., et triangulum .abg.;
+Sit rursus sicut .it. ad .de., hoc est sicut .ab. ad .it., ita .de. ad .i.: permutatim erit sicut .bg. ad .de., ita .it. ad .i. Sed sicut .it. ad .b., ita trigonum .kit. ad trigonum .dez.; ergo equale est sicut trigonum .abg. ad trigonum .kit., ita trigonum .kit. ad trigonum .dez.; ergo trigonum .kit. est in proportione media inter trigonum .abg., et trigonum .dez. Eleuetur siquidem super trigonum .kit. cathetus .km. equalis catheto cadenti inter triangulum .daz., et triangulum .abg.;
 et copulentur recte .mi. et .mt.; et erit altitudo pyramidis .mkit. equalis altitudini pyramidis decurtate .abgdez. De inde protrahantur recte .ae. et .eg. et .dg.; et fient in dicta pyramide decurtata tres pyramides continue proportionales,
 quarum maior est pyramis .abge., media .agde., minor uero .dgze. Quod sic probatur. Quoniam linee .de. et .ab. equidistantes sunt; et in eis sunt trigona .abe. et .ade., erit altitudo utriusque trianguli una;
 quare erit sicut .ab. ad .de., ita trigonum .abe. ad trigonum .ade.; ita pyramis .gabe. maior ad pyramidem .gade. mediam. Sunt enim ambe pyramides sub altitudine una, que est a .g. puncto;
@@ -691,6 +505,15 @@ ita pyramis .eabg. ad pyramidem .mkit. Demonstratum est etiam sicut .ab. ad .de.
 Quare erit sicut pyramis .gdae. ad pyramidem .gdez., hoc est sicut .ab. ad .de., ita pyramis .mkit. ad pyramidem .gdez.: pyramides ergo .eabg. et .mkit. et .gdez. continue proportionales sunt, et sub equali altitudine, nec non et toti pyramidi .abgdez. equantur.
 Vnde si ducatur altitudo eorum in bases ipsorum, scilicet in trigona .abg.kit.dez., nimirum triplum ipsorum pyramidum, hoc est totius decurtate pyramidis .abgdez. deueniet; et hoc est quod uolui demonstrare.
 
+.. picture:: 0185.g1.svg
+   :alt: Geometric diagram on folio 0185 (figure 1)
+
+.. picture:: 0185.g2.svg
+   :alt: Geometric diagram on folio 0185 (figure 2)
+
+.. picture:: 0185.g3.svg
+   :alt: Geometric diagram on folio 0185 (figure 3)
+
 .. rubric:: *Explicatis his que ad areas cubicas pyramidum, et earum partium pertinent.*
 
 .. rubric:: *Nunc tractemus de his que spectant ad mensurationem, et earum partium.*
@@ -698,17 +521,8 @@ Vnde si ducatur altitudo eorum in bases ipsorum, scilicet in trigona .abg.kit.de
 **SI** infra speram sumatur punctus, a quo quatuor recte sibi inuicem equales ad superficiem spere concurrant: et termini ipsarum non sint in una superficie plana; punctus erit centrum spere.
 Verbi gratia: sit spera .ab.; et in ipsa sit punctus .z., a quo protracte sint quatuor recte .zb. zg. zd. ze. sibi inuicem equales; et non sint puncta .b.g.d.e. in una superficie plana. Dico, punctum .z. esse centrum spere .ab.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0186
-   :page: 179
-
-.. picture:: 0186.g1.png
-   :alt: Archival folio 0186 g1
-
 .. picture:: 0186.g1.svg
    :alt: Geometric diagram on folio 0186 (figure 1)
-
-.. picture:: 0186.g2.png
-   :alt: Archival folio 0186 g2
 
 .. picture:: 0186.g2.svg
    :alt: Geometric diagram on folio 0186 (figure 2)
@@ -730,24 +544,7 @@ que protrahi possunt ab .a. ad lineam circumferentem .bgd., equantur linee .ab. 
 usque ad summitatem eius: si non fuerit ita, tunc sit multiplicatio linee .ab. in quantitatem longiorem, aut breuiorem medietate circumferentie circuli .bgd. ipsum embadum superficiei pyramidis .abgd.; et sit quantitas .iz.;
 et duplum .iz. est longius circulo .bgd. Ergo faciam super circulum .bgd. figuram rectilineam habentem latera, et angulos equales continentem ipsum; et sint latera eius aggregata, minus duplo linee .iz.,
 que sit figura .tkl.: et protraham lineas .at. ak. al.; et ostendam, lineam .ab. perpendicularem esse super lineam .bk.
-hoc modo: protraham lineam .et., et erunt quadrata linearum .eb. et .bt. equalia quadrato linee .et. Comune adiaceat quadratum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0187
-   :page: 180
-
-.. picture:: 0187.g1.png
-   :alt: Archival folio 0187 g1
-
-.. picture:: 0187.g1.svg
-   :alt: Geometric diagram on folio 0187 (figure 1)
-
-.. picture:: 0187.g2.png
-   :alt: Archival folio 0187 g2
-
-.. picture:: 0187.g2.svg
-   :alt: Geometric diagram on folio 0187 (figure 2)
-
-perpendicularis .ae., erunt quadrata linearum .ae. et .et., hoc est quadratum .at. equalia quadratis linearum .ae. eb. bt.,
+hoc modo: protraham lineam .et., et erunt quadrata linearum .eb. et .bt. equalia quadrato linee .et. Comune adiaceat quadratum perpendicularis .ae., erunt quadrata linearum .ae. et .et., hoc est quadratum .at. equalia quadratis linearum .ae. eb. bt.,
 hoc est quadratis linearum .ab. et .bt. Quare angulus .abt. rectus est; perpendicularis ergo est .ab. super lineam .tk.::
 similiter ostendetur, lineam .ag. perpendicularem esse super .k. akl., et .ad. super lineam .ti.: et quia recte .ab. ag. ad. sibi inuicem equales sunt,
 ueniet ex multiplicatione unius earum, ut dicatur ex .ab., in medietatem laterum trigoni .tkl. embadum superficiei pyramidis .atkl.
@@ -767,15 +564,15 @@ per longiorem, aut breuiorem lineam circunferentie circulj .bgd., ut proueniat i
 prouenit area superficiei pyramidis .abgd., que est inter summitatem capitis eius, et circulum .bgd.; et hoc est quod uolui demonstrare. Vnde si ponamus perpendicularem .ae. 24.,
 et semidyametrum .eb. 7., erit utique linea .ab. 25.; quam si duxerimus in medietatem circunferentie circulj .bgd., que est .22., uenient 550 pro area superficiei pyramidis .abgd.
 
+.. picture:: 0187.g1.svg
+   :alt: Geometric diagram on folio 0187 (figure 1)
+
+.. picture:: 0187.g2.svg
+   :alt: Geometric diagram on folio 0187 (figure 2)
+
 **SI** superficies secat pyramidem columne ad equidistantem basis ipsius, comunis sectio superficiei et pyramidis erit linea continens circulum, per cuius centrum transibit axis pyramidis,
 que est linea recta ducta a sumitate pyramidis ad centrum circuli sue basis. Ad quod demonstrandum: Esto pyramis .abcd., cuius summitas est .a., et cuius basis est circulus .bcde.,
 cuius centrum est .f.; et secet ipsam pyramidem superficies .hikl., que sit equidistans circulo .bcde. Dico, comunem sectionem pyramidis .abcd., et superficiei .hikl. circulum esse. Probatio. Signabo super circulum .bcd.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0188
-   :page: 181
-
-.. picture:: 0188.g1.png
-   :alt: Archival folio 0188 g1
 
 .. picture:: 0188.g1.svg
    :alt: Geometric diagram on folio 0188 (figure 1)
@@ -803,18 +600,7 @@ cuius basis sit circulus .abg., et eius caput sit circulus .dez.; qui circulj si
 et producantur duo dyametri .bg. et .ez. sibi inuicem equidistantes: et copulentur extremitates eorum cum lineis .be. et .gz.
 Dico quod ex multiplicatione unius linearum .be. gz. in medietatem circunferentie circulorum .abg. dez. prouenit area superficiei,
 que est inter circulum .abg., et circulum .dez. Quod sic probatur. Compleatur pyramis .mabg.; et protrahantur recte .be. gz. in punctum .m.,
-et erunt recte .mb. et .mg. equales sibi inuicem: nec non et recte .me. et .mz. sibi inuicem equantur. Quare recta .be. recte .gz. equalis est. Et quoniam omnis circulus addit super suum dyametrum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0189
-   :page: 182
-
-.. picture:: 0189.g1.png
-   :alt: Archival folio 0189 g1
-
-.. picture:: 0189.g1.svg
-   :alt: Geometric diagram on folio 0189 (figure 1)
-
-triplum eius, et septimam, erit sicut circulus .abg. ad suum dyametrum .bg., ita circulus .dez. ad suum dyametrum .ez.:
+et erunt recte .mb. et .mg. equales sibi inuicem: nec non et recte .me. et .mz. sibi inuicem equantur. Quare recta .be. recte .gz. equalis est. Et quoniam omnis circulus addit super suum dyametrum triplum eius, et septimam, erit sicut circulus .abg. ad suum dyametrum .bg., ita circulus .dez. ad suum dyametrum .ez.:
 et propter hoc erit sicut arcus .bag., qui est medietas circulj .abg. ad dyametrum .bg., ita arcus .edz., qui est medietas circulj .dez. ad dyametrum .ez.:
 permutatim ergo est arcus .bag. ad arcum .edz., sicut .bg. ad .ez. Sed sicut .bg. ad .ez., ita .mb. ad .me., cum in triangulo .mbg. recta .ez. equidistans sit basi .bg.:
 abscidam quidem ex arcu .bag. arcum .ag. equalem arcui .edz.; et erit proportio arcus .bag. ad arcum .ag., sicut recta .mb. ad rectam .me.:
@@ -841,11 +627,8 @@ scilicet in 15. faciunt .462. pro area superficiei contente inter circulos .abg.
 que prouenit ex .mb. in arcu .bag., scilicet de .25. in .22. tollatur area superficiei pyramidis .mez., que prouenit ex .me. in arcu .dz., scilicet de .10.
 in 4/5 8., remanebunt similiter .462. pro area contenta inter circulum .edz. et circulum .bag.; et hoc uolui declarare.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0190
-   :page: 183
-
-.. picture:: 0190.g1.png
-   :alt: Archival folio 0190 g1
+.. picture:: 0189.g1.svg
+   :alt: Geometric diagram on folio 0189 (figure 1)
 
 .. picture:: 0190.g1.svg
    :alt: Geometric diagram on folio 0190 (figure 1)
@@ -874,24 +657,7 @@ erit .na. equalis recte .gl. Item quia equidistantes .kn. et .fm. copulant duas 
 Rursus quia recte .im. et .dh. copulant equidistantes .mk. et .id., erit .mh. equalis recte .id. Quare tota .ah. equatur rectis .gl. fk. di. coniunctis.
 Comuniter addatur semidyametrum .ea., erit semidyametrum .ea. cum rectis .lg. kf. id. equalis toti .eh.; et hoc est quod uolui demonstrare.
 
-**SI** in medietate spere componatur corpus ex quotcumque portionibus pyramidum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0191
-   :page: 184
-
-.. picture:: 0191.g1.png
-   :alt: Archival folio 0191 g1
-
-.. picture:: 0191.g1.svg
-   :alt: Geometric diagram on folio 0191 (figure 1)
-
-.. picture:: 0191.g2.png
-   :alt: Archival folio 0191 g2
-
-.. picture:: 0191.g2.svg
-   :alt: Geometric diagram on folio 0191 (figure 2)
-
-columnarum: et superior harum sit pyramis perfecta habens summitatem eius in alio super polum spere (sic) super polum circulj basis semispere;
+**SI** in medietate spere componatur corpus ex quotcumque portionibus pyramidum columnarum: et superior harum sit pyramis perfecta habens summitatem eius in alio super polum spere (sic) super polum circulj basis semispere;
 et circulus basis ipsius sit caput sequentis portionis, cuius basis etiam sit caput sequentis portionis pyramidis; et hoc semper fiat, donec basis inferioris portionis
 sit circulus maior cadens in spera; et sint omnes circulj portionum equidistantes circulo maiori; et perpendicularis cadens a polo ipsius maioris circuli,
 scilicet ab eo super quo cadit punctus summitatis superioris portionis ad centrum spere, transeat per centra omnium circulorum: et linee recte cadentes in terminis dyametrorum
@@ -913,24 +679,7 @@ et dyametris .mn. kl. it. coniunctis: et protrahatur .hz. cathetus .ec., qui cad
 et quia in trigono .hez. orthogonio protracta est perpendicularis .ec. super latus subtendens angulum rectum; erit proportio .hz. ad .ze., sicut .ez. ad .zc.
 Quare multiplicatio .hz. in .zc. est equalis quadrato linee .ez. Sed linea .ez. equalis est semidyametro .ea.; ergo multiplicatio .zh. in .zc.
 est sicut quadratum semidyametri .ae.: sed ex .zc. dupla est .zi.; quare multiplicatio .hz. in .zi. erit sicut duplum quadrati semidyametri .ae.:
-quod duplum si ducatur in 1/7 3., reddit duplum aree circulj .abgd.; ergo duplum aree circulj .abgd. prouenit ex multiplicatione .zh. in .zi. ducta in 1/7 3.: maior enim
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0192
-   :page: 185
-
-.. picture:: 0192.g1.png
-   :alt: Archival folio 0192 g1
-
-.. picture:: 0192.g1.svg
-   :alt: Geometric diagram on folio 0192 (figure 1)
-
-.. picture:: 0192.g2.png
-   :alt: Archival folio 0192 g2
-
-.. picture:: 0192.g2.svg
-   :alt: Geometric diagram on folio 0192 (figure 2)
-
-recta .hz. quam .hi. Quare ex ductu .zi. in .he. et in 1/7 3. prouenit minus duplo aree circulj .abgd.: est enim .he. equalis rectis .ae. mn. kl. it. coniunctis:
+quod duplum si ducatur in 1/7 3., reddit duplum aree circulj .abgd.; ergo duplum aree circulj .abgd. prouenit ex multiplicatione .zh. in .zi. ducta in 1/7 3.: maior enim recta .hz. quam .hi. Quare ex ductu .zi. in .he. et in 1/7 3. prouenit minus duplo aree circulj .abgd.: est enim .he. equalis rectis .ae. mn. kl. it. coniunctis:
 quare ex multiplicatione .zi. in coniunctum rectarum .ae. mn. kl. it. ducta in 1/7 3. prouenit minus duplo aree circulj .abgd.: ex quibus multiplicationibus
 ostendam prouenire aream superficiei totius compositi corporis: primum quidem area superficiei prime portionis pyramidis columne, cuius basis est circulus .abgd.,
 et eius superior est circulus, cuius dyameter est .mn., prouenit ex multiplicatione semidyametrorum .ae. et .am. in 1/7 3. ducta in .am. he. mzi.;
@@ -951,23 +700,26 @@ prouenit area superficiei corporis continentis semisperam, ut superius demonstra
 scilicet circulj .rsv.; ergo superficies, idest corporis compositi ex portionibus pyramidum columnarum continentis semisperam, est maior duplo aree circuli semispere contente ab ipso corpore;
 et est minor duplo aree circulj semispere continentis ipsum corpus, ut superius demonstratum est; et illud est quod uolui demonstrare.
 
+.. picture:: 0191.g1.svg
+   :alt: Geometric diagram on folio 0191 (figure 1)
+
+.. picture:: 0191.g2.svg
+   :alt: Geometric diagram on folio 0191 (figure 2)
+
+.. picture:: 0192.g1.svg
+   :alt: Geometric diagram on folio 0192 (figure 1)
+
+.. picture:: 0192.g2.svg
+   :alt: Geometric diagram on folio 0192 (figure 2)
+
 .. rubric:: *De embado, et superficie rotunde spere.*
 
 Et quia hec que demonstrata sunt, liquida sint et aperta; colligitur quod area superficiei medietatis cuiuscumque spere est dupla aree maioris circulj cadentis in spera,
 cuius dyameter est dyameter spere. Quare area superficiei totius spere erit quadrupla aree ipsius circulj; que demonstrentur cum numeris.
 Si superficiei spere, cuius dyameter est .7., aream colligere uis: aream maioris circuli cadentis in ipsa, que est 1/2 38.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0193
-   :page: 186
-
-.. picture:: 0193.g1.png
-   :alt: Archival folio 0193 g1
-
 .. picture:: 0193.g1.svg
    :alt: Geometric diagram on folio 0193 (figure 1)
-
-.. picture:: 0193.g2.png
-   :alt: Archival folio 0193 g2
 
 .. picture:: 0193.g2.svg
    :alt: Geometric diagram on folio 0193 (figure 2)
@@ -994,21 +746,13 @@ cuius bases non contingant superficiem spere .zh. Quare erit unaqueque perpendic
 que est linea .ag.: erit ergo multiplicatio .ag. in tertiam cuiusque superficiei eorum maior embado pyramidis, cuius basis est illa superficies, et cuius caput est centrum .g.:
 multiplicatio igitur linee .ag. in tertiam cuiusque superficiei spere .ab. est maior plurimum embado corporis. Iam ante posita fuit equalis embado spere .zh.;
 ergo spera .zh. est multo maior corpore: et ipsa est inter ipsum; hoc uero impossibile est: non igitur multiplicatio linee .ag., que est medietas dyametri spere .ab.,
-in tertiam superficiei sue est maior corpore eius; ipsa igitur est equalis corpori eius; et id est cuius uolumus declarationem. Et cum hoc declaratum sit; et uolumus habere medietatem alicuius spere,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0194
-   :page: 187
-
-.. picture:: 0194.g1.png
-   :alt: Archival folio 0194 g1
-
-.. picture:: 0194.g1.svg
-   :alt: Geometric diagram on folio 0194 (figure 1)
-
-multiplicabimus aream superficiei ipsius in sextam sui dyametri, uel medietatem dyametri eius ducemus in tertiam partem sue superficiei: verbi gratia:
+in tertiam superficiei sue est maior corpore eius; ipsa igitur est equalis corpori eius; et id est cuius uolumus declarationem. Et cum hoc declaratum sit; et uolumus habere medietatem alicuius spere, multiplicabimus aream superficiei ipsius in sextam sui dyametri, uel medietatem dyametri eius ducemus in tertiam partem sue superficiei: verbi gratia:
 sit dyameter date spere .10.; quam si multiplicamus per medietatem eius, uenient .50.; quibus ductis per 1/7 3., uenient 1/7 157.,
 que sunt area superficiei semispere: quam si duxerimus per sextam dyametri, scilicet per 2/3 1.; uel si tertiam de 1/7 157. ducemus in .5., scilicet in medietatem dyametri,
 habebimus 1/3 6/7 261 pro embado semispere.
+
+.. picture:: 0194.g1.svg
+   :alt: Geometric diagram on folio 0194 (figure 1)
 
 **ET** si oportuerit nos metiri portionem aliquam spere, que sit minor uel maior medietate spere,
 ut sunt fontes rotundi, et alia quelibet uasa similia; altitudinem ipsius corporis, que est linea, que extenditur a centro circulj oris ipsius ad punctum poli eiusdem circuli,
@@ -1031,30 +775,7 @@ in quam si multiplicauerimus sagittam .eg.; et illud totum duxerimus per 1/7 3.;
 scilicet proportionem, quam habet sagitta .eg. ad semidyametrum .ez., habebimus 440. pro area huius maioris portionis spere:
 quam aream, si in sextam dyametri spere: uel si tertiam eius in medietatem dyametri duxerimus, habebimus 2/3 1026;
 quibus si addiderimus pyramidem columne supradicte, que est 5/7 125, habebimus 2/3 2/7 1152 pro magnitudine ipsius maioris portionis.
-Et ut hec que dicta sunt geometrice demonstrentur. Adiaceat semisfera .bzd., cuius basis sit circulus .abgd., et eius polus sit punctus
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0195
-   :page: 188
-
-.. picture:: 0195.g1.png
-   :alt: Archival folio 0195 g1
-
-.. picture:: 0195.g1.svg
-   :alt: Geometric diagram on folio 0195 (figure 1)
-
-.. picture:: 0195.g2.png
-   :alt: Archival folio 0195 g2
-
-.. picture:: 0195.g2.svg
-   :alt: Geometric diagram on folio 0195 (figure 2)
-
-.. picture:: 0195.g3.png
-   :alt: Archival folio 0195 g3
-
-.. picture:: 0195.g3.svg
-   :alt: Geometric diagram on folio 0195 (figure 3)
-
-.z.; et signetur super semisfera .bzd. circulus magnus .azg., qui stet orthogonaliter super circulum .abgd.; et comunis eorum sectio .ag. est dyameter utriusque circulj; et descendat a polo .z. per superficiem circulj .azg. perpendicularis .ze. super dyametrum .ag.;
+Et ut hec que dicta sunt geometrice demonstrentur. Adiaceat semisfera .bzd., cuius basis sit circulus .abgd., et eius polus sit punctus .z.; et signetur super semisfera .bzd. circulus magnus .azg., qui stet orthogonaliter super circulum .abgd.; et comunis eorum sectio .ag. est dyameter utriusque circulj; et descendat a polo .z. per superficiem circulj .azg. perpendicularis .ze. super dyametrum .ag.;
 et erit .e. punctus centrum utriusque circulj: et diuidatur arcus .az. in quotlibet partes equales, que sint arcus .ai. it. tz.;
 et per puncta .i.t. equidistantes dyametro .ag. protrahantur corde .ik. tl.; et protrahatur corda .zt. extra circulum in puncto .m.; ad quem punctum proueniat etiam dyameter .ga.
 Extra circulum protracta: et protrahatur una ex duabus cordis equidistantibus dyametro .ag. extra circulum .azg., donec concurrat linee .mz. Quare si protraxerimus cordam .ki.,
@@ -1075,34 +796,29 @@ Sed superficies corporis, cuius altitudo est .ze., cum est infra semisperam, est
 maior superficie semispere: Vnde quando superficies corporis altitudinis .zf. erit minor superficie .y.; et cum fuerit maior: maior. Sed cum superficies corporis altitudinis .ze.
 est minor superficie semispere .dzb., tunc superficies corporis altitudinis .zf. est similiter minor superficie portionis spere .hzx.; et cum est maior: maior.
 Et propter hoc superficies .y., et superficies portionis spere ad superficiem corporis, cuius altitudo est .zf., habent unam et eandem portionem:
-Vnde patet, superficiem portionis spere .hzx. equalem esse superficiei .y.: et quia est sicut superficies corporis altitudinis .ze. ad superficiem semispere .dzb., ita superficies cor
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0196
-   :page: 189
-
-.. picture:: 0196.g1.png
-   :alt: Archival folio 0196 g1
-
-.. picture:: 0196.g1.svg
-   :alt: Geometric diagram on folio 0196 (figure 1)
-
-.. picture:: 0196.g2.png
-   :alt: Archival folio 0196 g2
-
-.. picture:: 0196.g2.svg
-   :alt: Geometric diagram on folio 0196 (figure 2)
-
-.. picture:: 0196.g3.png
-   :alt: Archival folio 0196 g3
-
-.. picture:: 0196.g3.svg
-   :alt: Geometric diagram on folio 0196 (figure 3)
-
-poris altitudinis .zf. ad superficiem .y.: erit propter hoc sicut superficies corporis altitudinis .ze. ad superficiem semispere .dzb., ita superficies corporis altitudinis .zf.
+Vnde patet, superficiem portionis spere .hzx. equalem esse superficiei .y.: et quia est sicut superficies corporis altitudinis .ze. ad superficiem semispere .dzb., ita superficies corporis altitudinis .zf. ad superficiem .y.: erit propter hoc sicut superficies corporis altitudinis .ze. ad superficiem semispere .dzb., ita superficies corporis altitudinis .zf.
 ad superficiem portionis spere .hzx.: et cum permutabitur, erit proportio portionis .hzx. ad superficiem semispere .bzd. sicut proportio superficiei corporis altitudinis .zf.
 ad superficiem corporis altitudinis .ze. Sed proportio horum duorum corporum est sicut linea .nf. ad lineam .me.; et proportio linee .nf. ad lineam .me.
 est sicut sagitta .zf. ad semidyametrum spere .ze.; ergo proportio superficiei portionis .hzx. ad superficiem semispere .dzb. est sicut .zf., que est altitudo ipsius portionis,
 ad semidyametrum .ze.; et hoc est quod uolui demonstrare.
+
+.. picture:: 0195.g1.svg
+   :alt: Geometric diagram on folio 0195 (figure 1)
+
+.. picture:: 0195.g2.svg
+   :alt: Geometric diagram on folio 0195 (figure 2)
+
+.. picture:: 0195.g3.svg
+   :alt: Geometric diagram on folio 0195 (figure 3)
+
+.. picture:: 0196.g1.svg
+   :alt: Geometric diagram on folio 0196 (figure 1)
+
+.. picture:: 0196.g2.svg
+   :alt: Geometric diagram on folio 0196 (figure 2)
+
+.. picture:: 0196.g3.svg
+   :alt: Geometric diagram on folio 0196 (figure 3)
 
 ----
 
@@ -1118,27 +834,6 @@ De Quinque Corporibus Regularibus in Spera Cuius Dyameter Sit VI
    :alt: Descriptio Laterum Quinque Corporum Regularium in Spera Dyametri VI
    :caption: Semicirculus ( O A ) super dyametrum spere AI = 6 (centrum O, AK = 2): latus pyramidis / B I / (Q = 24), octaedri / A C / (Q = 18), cubi / A B / (Q = 12), dodecaedri / A N / (Q = 18 - rad. 180) et icosaedri / M I / (Q = 18 - rad. 64 4/5).
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0196
-   :page: 189
-
-.. picture:: 0196.g1.png
-   :alt: Archival folio 0196 g1
-
-.. picture:: 0196.g1.svg
-   :alt: Geometric diagram on folio 0196 (figure 1)
-
-.. picture:: 0196.g2.png
-   :alt: Archival folio 0196 g2
-
-.. picture:: 0196.g2.svg
-   :alt: Geometric diagram on folio 0196 (figure 2)
-
-.. picture:: 0196.g3.png
-   :alt: Archival folio 0196 g3
-
-.. picture:: 0196.g3.svg
-   :alt: Geometric diagram on folio 0196 (figure 3)
-
 **SI** in spera aliqua construatur cubus et pyramis quatuor basium triangularium et equalium laterum, erit cubus triplus pyramidis. Ad quod demonstrandum adiaceat dyameter date spere .ab., et diuidatur in .c. punctum;
 et sit .bc. duplum ex .ca.; et circinetur semicirculus .adb.; et a puncto .c. super rectam .ab. ad rectos angulos trahatur recta .cd.; et copulentur recte .bd. et .ad.;
 et erit recta .ad. latus cubi, et recta .bd. latus trigonorum pyramidis cadentium in spera, cuius dyameter est recta .ab.; et erit propter similitudinem trigonorum .adb. et .dcb. et .dac. quadratum dyametri .ab. triplum
@@ -1152,24 +847,7 @@ quadrati linee .bc. ad quadratum linee .ad. componitur ex proportione quadrati l
 quare quadratum linee .bc. ad quadratum linee .ba. est sicut .4. ad .9.: proportio uero quadrati .ba. ad quadratum .ad. est sicut .9. ad .3., cum quadratum linee .ba. triplum sit quadrati linee .ad.:
 ergo proportio quadrati linee .bc. ad quadratum linee .ad. componitur ex ea quam habet .4. ad .9., et ex ea quam habet .9. ad .3.: quare patet quod proportio quadrati linee .bc. ad quadratum linee .ad. est sicut .4. ad .3.
 His itaque omnibus intellectis, ponam lineam .ef. equalem linee .ad.; et costituam super lineam .ef. cubum .efghiklmn.; et ponam lineam .no. equalem linee .cd.; et spatio .no. circinabo circulum .opq.,
-et inscribam in circulo .opq. trigonum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0197
-   :page: 190
-
-.. picture:: 0197.g1.png
-   :alt: Archival folio 0197 g1
-
-.. picture:: 0197.g1.svg
-   :alt: Geometric diagram on folio 0197 (figure 1)
-
-.. picture:: 0197.g2.png
-   :alt: Archival folio 0197 g2
-
-.. picture:: 0197.g2.svg
-   :alt: Geometric diagram on folio 0197 (figure 2)
-
-equilaterum .opq.; et protraham .on. in .r., et erit .or. dyameter circuli .opq.; et copulabo rectas .pr. et .qr.,
+et inscribam in circulo .opq. trigonum equilaterum .opq.; et protraham .on. in .r., et erit .or. dyameter circuli .opq.; et copulabo rectas .pr. et .qr.,
 et erunt trigona .opr. et .oqr. equalia et similia; quare angulus .por. equalis est angulo .qor.; quare est sicut .po. ad .oq., ita .ps. ad .sq. equalis .po. ex .oq., ergo .ps. equalis est .sq.: communis adiaceat
 recta .os.; due ergo recte .ps. et .os. duabus .qs. et .os. sunt equales; basis uero .op. basi .oq. iacet equalis: quare trigona .osp. et .osq. sibi inuicem equalia sunt; et angulus .osp. angulo .osq. est equalis: cathetus ergo est .os. super rectam .pq.:
 et quia quadratum lateris trigoni equilateri cadentis in circulo triplum est quadrati semidyametri sui circuli, erit ergo quadratum linee .op. quadrati semidyametri .on. triplum: est enim .on. equalis recte .dc.; quadrata ergo linearum .op. et .bd. ad equalia eandem habent proportionem; quare .op. equalis est recte .db.:
@@ -1185,24 +863,7 @@ que proportio dicitur sesquitertia: ergo quadratum tetragoni .eg. ad quadratum t
 est enim perpendicularis .tn. equalis .cb., et .ei., scilicet altitudo cubi, equalis est recte .ad.: per equale ergo erit sicut .4. ad .3., ita quadratum perpendicularis .tn. ad quadratum altitudinis .ei.:
 ergo sicut proportio quadrati tetragoni .eg. ad quadratum trigoni .opq., ita quadratum perpendicularis .tn. ad quadratum linee .ei.: per equale ergo erit sicut tetragonum .eg. ad trigonum .opq., ita perpendicularis pyramidis .topq. ad altitudinem cubi .hmk.,
 hoc est .tn. ad .ei.. Quare multiplicatio trigoni .opq. in perpendicularem .tn. est sicut multiplicatio tetragoni .eg. in altitudinem .ei.. Sed ex multiplicatione tetragoni .eg. in altitudinem .ei. prouenit area cubi .kmh.;
-et ex multiplicatione trigoni .opq. in perpendicularem .tn. prouenit triplum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0198
-   :page: 191
-
-.. picture:: 0198.g1.png
-   :alt: Archival folio 0198 g1
-
-.. picture:: 0198.g1.svg
-   :alt: Geometric diagram on folio 0198 (figure 1)
-
-.. picture:: 0198.g2.png
-   :alt: Archival folio 0198 g2
-
-.. picture:: 0198.g2.svg
-   :alt: Geometric diagram on folio 0198 (figure 2)
-
-aree pyramidis .topq.; ergo cubus .eil. constructus in spera, cuius dyameter est .ab., triplum est pyramidis .topq.
+et ex multiplicatione trigoni .opq. in perpendicularem .tn. prouenit triplum aree pyramidis .topq.; ergo cubus .eil. constructus in spera, cuius dyameter est .ab., triplum est pyramidis .topq.
 in eadem spera constructe: et hoc est quod uolui demonstrare. Aliter in cubo .eil. protraham rectas .if. ih. fh. fl. lh. et .il.; et erit in cubo .hmk. constructa pyramis .lhif. quatuor superficierum triangularium et equalium laterum,
 quorum unumquodque est dyameter unius sex quadratorum continentium cubum. Quare quadratum unius cuiusque ipsorum laterum est duplum quadrilateris cubi; est enim quadratum unius cuiusque lateris pyramidis .topq. duplum quadrati lateris cubi,
 ut superius ostensum est. Quare latera pyramidis .lhif. equalia sunt lateribus pyramidis .topq.. Vnde patet, pyramidem .lhif. equalem esse pyramidi .topq.: ablata siquidem pyramide .lhif. ex cubo .hmk., remanebunt ex ipso cubo quatuor pyramides sibi inuicem similes
@@ -1219,25 +880,26 @@ et erit latus cubi, scilicet .ef., radix de .12.; et latus pyramidis, scilicet .
 de quo quadrato si accipiatur nona pars, uenient .192. pro quadrato pyramidis .topq.. Verbi gratia: de quadrato lateris .op. accipiamus quartam,
 et habebimus .6. pro quadrato linee .ps.: quod si extraxerimus ex quadrato lateris .op., scilicet de .24., remanebunt .18. pro quadrato catheti .os.: quod si multiplicauerimus in quadratum linee .ps., quod est .6.,
 uenient .108. pro quadrato trigoni .opq.: quod si duxerimus in quadratum tertie altitudinis, scilicet in nonum quadrati perpendicularis .tn.; quod quadratum est .16.: uel si nonum de .108., quod est .12., duxerimus per .16.,
-habebimus similiter .192. pro quadrato pyramidis .topq.: quod si duxerimus per .9., habebimus .1728., ut supra, pro quadrato cubi .hmk.; et
+habebimus similiter .192. pro quadrato pyramidis .topq.: quod si duxerimus per .9., habebimus .1728., ut supra, pro quadrato cubi .hmk.; et hoc uolui demonstrare.
+Est enim .42. parum plus radicis de .1728.; et .14., que sunt tertia pars de .42., sunt parum plus radicis de .192.; per que ostenditur, cubum esse triplum pyramidis.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0199
-   :page: 192
+.. picture:: 0197.g1.svg
+   :alt: Geometric diagram on folio 0197 (figure 1)
 
-.. picture:: 0199.g1.png
-   :alt: Archival folio 0199 g1
+.. picture:: 0197.g2.svg
+   :alt: Geometric diagram on folio 0197 (figure 2)
+
+.. picture:: 0198.g1.svg
+   :alt: Geometric diagram on folio 0198 (figure 1)
+
+.. picture:: 0198.g2.svg
+   :alt: Geometric diagram on folio 0198 (figure 2)
 
 .. picture:: 0199.g1.svg
    :alt: Geometric diagram on folio 0199 (figure 1)
 
-.. picture:: 0199.g2.png
-   :alt: Archival folio 0199 g2
-
 .. picture:: 0199.g2.svg
    :alt: Geometric diagram on folio 0199 (figure 2)
-
-hoc uolui demonstrare.
-Est enim .42. parum plus radicis de .1728.; et .14., que sunt tertia pars de .42., sunt parum plus radicis de .192.; per que ostenditur, cubum esse triplum pyramidis.
 
 **SI** circa circulum describatur tetragonum, cuius latera omnia contingant circulum; et in contactis copulentur recte, quadrilaterum quod inde prouenerit, tetragonum erit; et exterius tetragonum duplum erit interioris tetragoni. Circa circulum
 .abcd. adiaceat tetragonum .efgh. contingens circulum in punctis .a. b. c. d., in quibus copulentur recte .ab. bc. cd. ad. Dico quadrilaterum .abcd. tetragonum esse; et exterius
@@ -1255,12 +917,6 @@ continenti a circulo: est enim paralilogramum unumquodque tetragonorum .ie. if. 
 equale est trigono .fbc., et trigonum .icd. trigono .gcd., nec non et trigonum .aid. trigono .adh.. Quare trigona .aeb. et .bfc. et .cgd. et .ahd. reliquis quatuor trigonis .aib. et .bic. et .cid. et .dia.
 continentibus totum tetragonum .abcd. equalia sunt. Vnde patet, tetragonum .eg. duplum esse tetragono .abcd.. Aliter quoniam semicirculus est sectio .dab., et in ipso angulus est qui sub .dab.; angulus ergo qui sub .dab. est rectus:
 et quia latera .ad. et .ab. equalia sunt, erit unusquisque angulorum qui sub .abd. et .adb.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0200
-   :page: 193
-
-.. picture:: 0200.g1.png
-   :alt: Archival folio 0200 g1
 
 .. picture:: 0200.g1.svg
    :alt: Geometric diagram on folio 0200 (figure 1)
@@ -1282,12 +938,7 @@ et circulum .efgh. esse basem columne: et altitudinem utriusque corporis esse se
 ut quadratum .ac. ducatur in altitudinem cubi, scilicet in .ik.; et ad habendam magnitudinem columne oportet ut area circuli .efgk. multiplicetur similiter per .ik.; erit ergo proportio cubi, cuius basis est tetragonum .ac., et altitudo .ik. ad columnam,
 cuius basis est circulus .efgh., et altitudo .ik. sicut tetragonum .ac. ad circulum .efgh.. Sed proportio tetragoni .ac. ad circulum .efgh. est sicut .14. ad .11., ut superius in inuentione embadi circulorum monstratum est; uel aliter protrahatur a centro .i. semidyameter .if.,
 et erit .if. medietas lateris .ab.; quare quadratum linee .if. quarta est quadrati linee .ab.. Sed ex quadrato linee .ab. prouenit tetragonum .ac.; ergo ex tetragono linee .if. prouenerit quarta tetragoni .ac.: quod quadratum si multiplicetur in 1/7 3,
-prouenient tres quarte et septimam quarte, hoc est 11/14 tetragoni .ac.; et ex quadrato linee .if. ducto in 1/7 3. prouenit circulus .efgh.; ergo
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0201
-   :page: 194
-
-proportio circuli .efgh. ad tetragonum .ac. est sicut .11. ad .14.:
+prouenient tres quarte et septimam quarte, hoc est 11/14 tetragoni .ac.; et ex quadrato linee .if. ducto in 1/7 3. prouenit circulus .efgh.; ergo proportio circuli .efgh. ad tetragonum .ac. est sicut .11. ad .14.:
 conuersim ergo proportio tetragoni ad circulum est sicut .14. ad .11., ut predixi; et proportio ergo cubi ad columnam est sicut .14. ad .11.; et hoc uolui demonstrare.
 
 Rursus intelligam, rectam .ik. esse dyameter spere cadentis in dicta columna; et diuidam .ik. in duo equa super .l.; et intelligam, punctum .l. esse centrum circuli magni cadentis in spera et equalis et equidistantis
@@ -1304,18 +955,7 @@ linee .ik.. Sed ex multiplicatione circuli, cuius centrum est .l., in duas terti
 ad ipsum corpus duorum capitum est sicut proportio duarum tertiarum dyametri spere ad tertiam eiusdem dyametri: Sed proportio duarum tertiarum cuiusque rei ad tertiam eiusdem rei est dupla: ergo et proportio spere
 ad pyramidem duorum capitum cadentem in ipsa est dupla: et quia proportio columne ad speram est sicut .3. ad .2.; spere ad pyramidem sicut .2. ad .1., erit proportio columne ad pyramidem tripla; et hoc uolui demonstrare. Rursus circa idem centrum .l. intelligam
 circulum equalem circulo superiori .efgh.; et in eo intelligam, tetragonum esse descriptum equale tetragono .efgh.; et a punctis angulorum ipsius tetragoni lineabo quatuor lineas ad unum quemque polum spere, scilicet ad puncta .i. k.; et perficietur solidum octo basium,
-quod **EVCLIDES** in tertio decimo libro infra speram describere docet: quod solidum diuiditur in duas pyramides super tetragonum descriptum in circulo, cuius centrum .l., quarum unaqueque habet basem tetragonam: et super ipsam eleuantur quatuor trigona equilatera;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0202
-   :page: 195
-
-.. picture:: 0202.g1.png
-   :alt: Archival folio 0202 g1
-
-.. picture:: 0202.g1.svg
-   :alt: Geometric diagram on folio 0202 (figure 1)
-
-et altitudo unius pyramidis est
+quod **EVCLIDES** in tertio decimo libro infra speram describere docet: quod solidum diuiditur in duas pyramides super tetragonum descriptum in circulo, cuius centrum .l., quarum unaqueque habet basem tetragonam: et super ipsam eleuantur quatuor trigona equilatera; et altitudo unius pyramidis est
 linea .kl., et alterius .il.; que altitudines sibi inuicem sunt equales; est enim unaqueque earum medietas linee .ik., hoc est dyametri spere, uel axis columne, seu altitudinis cubi; quarum pyramidum magnitudines, hoc est magnitudinem
 totius solidi octobasium habebis ex multiplicatione tetragoni descripti in circulo, cuius centrum est .l., in tertiam partem linee .ik.. Sed magnitudo pyramidis duorum capitum continentis hoc solidum octobasium habetur ex multiplicatione circuli continentis ipsum
 tetragonum in eandem tertiam partem linee .ik.; ergo proportio pyramidis duorum capitum ad solidum octobasium est sicut circulus ad quadratum descriptum infra ipsum circulum; que proportio est sicut .11. ad .7., cum proportio tetragoni continentis circulum ad ipsum
@@ -1329,6 +969,9 @@ si de .216. acceperimus 11/14, scilicet proportionem, quam habet columna ad cubu
 et pro magnitudine solidi octobasium .36. Item sit nota magnitudo columne, que est 5/7 169.; quam si multiplicauerimus per .14., et diuiserimus per .11., uenient .216. pro magnitudine cubi: et si de 5/7 169.
 acceperimus 2/3, que sunt proportio spere ad columnam, uenient 1/7 113. pro magnitudine spere: et si de 5/7 169. acceperimus tertiam partem, que est proportio pyramidis ad columnam 4/7 56., uenient pro magnitudine pyramidis:
 item si de 5/7 169 acceperimus 7/33, scilicet proportionem octaedri ad columnam, uenient .36. pro magnitudine octaedri. Eodemque modo poteris operari si magnitudo alicuius reliquorum corporum fuerit nota.
+
+.. picture:: 0202.g1.svg
+   :alt: Geometric diagram on folio 0202 (figure 1)
 
 **AD** inueniendum magnitudinem duodecaedri in spera constructi, cuius spere dyameter sit nota. Ponam penthagonum .abcde., quod sit unum ex duodecim penthagonis equalibus continentibus ipsum solidum: et circa ipsum penthagonum describam circulum .abcde., cuius centrum sit .f.;
 et protraham in eo dyametrum .ag., nec non et cordam .be., que est corda anguli penthagonici; et ponam centrum spere punctum .h., et copulabo rectam .ah., et circinabo super speram semicirculum magni circuli .ali.,
@@ -1348,12 +991,6 @@ Modus Dividendi Lineam Media et Extrema Proportione: Dodecaedrum et Ycosaedrum
    :alt: Modus Dividendi Lineam BE Media et Extrema Proportione
    :caption: Divisio corde pentagoni BE = rad. 12 media et extrema proportione per perpendicularem / E C / = rad. 3, circulum ( C E ) et arcum ( B D ), efficiens latus dodecaedri / B G / = / A B / = / A E / = rad. 15 minus rad. 3.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0203
-   :page: 196
-
-.. picture:: 0203.g1.png
-   :alt: Archival folio 0203 g1
-
 .. picture:: 0203.g1.svg
    :alt: Geometric diagram on folio 0203 (figure 1)
 
@@ -1369,23 +1006,15 @@ et ut inueniamus unum ex lateribus penthagoni .abcde., oportet ut corda .be. med
 
 .. rubric:: *Modus diuidendi lineam media et extrema proportione.*
 
-Nam modus diuidendi cordam .be. media et extrema proportione est ut super quadratum eius, quod est .12., addamus quartam eius, erunt .15.;
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0204
-   :page: 197
-
-.. picture:: 0204.g1.png
-   :alt: Archival folio 0204 g1
-
-.. picture:: 0204.g1.svg
-   :alt: Geometric diagram on folio 0204 (figure 1)
-
-de quorum radice auferatur medietas linee .be., que est radix trium,
+Nam modus diuidendi cordam .be. media et extrema proportione est ut super quadratum eius, quod est .12., addamus quartam eius, erunt .15.; de quorum radice auferatur medietas linee .be., que est radix trium,
 et habebitur pro maiori parte radix de .15. minus radice trium; ergo latus penthagonicum .ae., quod est unum ex lateribus penthagoni, est radix de .15. minus radice trium. Et quia, ut in quartodecimo **EVCLIDIS** habetur, quadrata corde et lateris penthagonici
 possunt quincuplum lateris exagonici. Et ut habeam latus exagonicum, addam quadratum corde .be., quod est .12., cum quadrato lateris .ae., quod est .18., minus radice de .180., ut inferius demonstrabo,
 erunt 30 minus radice de 180.; quorum quinta, que est .6., minus radice de 1/5 7, est quadratum lateris exagonici .af.. Nam exagonicum latus equale est semidyametro circuli; quod quadratum si auferatur ex quadrato semidyametri spere .ah., scilicet de .9.,
 remanebunt .3. et radix de 1/5 7 pro quadrato perpendicularis .hf.. Est enim trigonum .ahf. rectiangulum, cum recta .hf. stet orthogonaliter super planum circuli .abgd.; quia ut
 habetur in libro **MILEI** et in **ALMAIESTI**., cum superficies secat speram, comunis eorum sectio est circulus; et cum a centro spere ad centrum circuli secantis speram linea protrahitur, illa linea stat orthogonaliter super superficiem circuli.
+
+.. picture:: 0204.g1.svg
+   :alt: Geometric diagram on folio 0204 (figure 1)
 
 Habita quidem notitia semidyametri .af. et perpendicularis .hf., ostendamus modum mensurandi pyramidem .habcde.. Diuidam primum .fg. in duo equa super .o., et erit .ao. dodrans, hoc est tres quarte dyametri .ag.; et auferam ex corda .be. sextam eius,
 que sit .bn., remanebit .en. destans, scilicet 5/6 corde .be.: et quia ut in quartodecimo libro habetur, ex dodrante .ao. in destantem .en. peruenit planum penthagoni .abcde.;
@@ -1396,18 +1025,7 @@ sicut superficies ex .fa. in .en. ducta in .hf. et producta in .6.. Sed ex super
 quare ducam primum quadratum ex .af., hoc est .6. minus radice de 1/5 7. in 3, et radicem de 1/5 7., ueniet etiam 4/5 10. et tres radices de 1/5 7.:
 uerbi gratia: ex ductu .6. in .3. ueniunt .18.; et ex ducta radice de 1/5 7. addita in radicem de 1/5 7. diminutam ueniunt 1/5 7 diminuta; quibus extractis de .18. remanent 4/5 10.:
 et ex multiplicatione de .3. in radicem de 1/5 7. diminutam ueniunt tres radices de 1/5 7. diminute: et ex multiplicatione de .6. in radicem de 1/5 7. additam ueniunt sex radices de 1/5 7. addite: extractis ergo
-tribus radicibus diminutis de sex
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0205
-   :page: 198
-
-.. picture:: 0205.g1.png
-   :alt: Archival folio 0205 g1
-
-.. picture:: 0205.g1.svg
-   :alt: Geometric diagram on folio 0205 (figure 1)
-
-radicibus additis, remanent tres radices de 1/5 7. addite. Et sic habemus 10 et 4/5 et radices tres de 1/5 7., que sunt una radix de 4/5 64.
+tribus radicibus diminutis de sex radicibus additis, remanent tres radices de 1/5 7. addite. Et sic habemus 10 et 4/5 et radices tres de 1/5 7., que sunt una radix de 4/5 64.
 Post hec ducam quadratum ex .be. in quadratum de .5., uenient .300., in quibus multiplicabo 4/5 10. et radicem de 4/5 64. Nam ex .300. ductis in 4/5 10. ueniunt .3240., et ex ductis .300. in radicem de 4/5 64.
 uenit radix numeri, qui fit ex quadrato trecentorum, scilicet de .90000. in 4/5 64: de qua multiplicatione proueniunt 5832000.; ergo pro quadrato magnitudinis totius dodecaedri habentur .3240. et radix de 5832000.;
 et hoc quadratum est binomium primum, cum maius nomen possit plus minore secundum quantitatem quadrati numeri: quare radix eius est binomia, ut in .X.mo **EVCLIDIS** habetur, que radix est radix de 2700. et radix de 540.;
@@ -1421,23 +1039,15 @@ est enim .er. radix de .15.; quare quadratum eius est .15., et .ar. est radix de
 scilicet ex radice trium in radicem de .15. uenerit una radix de .45.: quare ex duplo .ar. in .er. ueniunt due radices de .45.; quibus extractis de .18. inuentis, remanent .18. minus duabus radicibus
 de .45.; que due radices sunt una radix de .180.; ergo quadratum linee .ae. est .18. minus radice de .180., ut superius inuenimus.
 
+.. picture:: 0205.g1.svg
+   :alt: Geometric diagram on folio 0205 (figure 1)
+
 .. rubric:: *De magnitudine solidi 20 basium triangularium constructi in eadem spera, cuius dyameter sit .6.*
 
 **AD** habendam siquidem magnitudinem ycosaedri constructi in spera data Adiaceat trigonum .abc. equilaterum et equiangulum,
 quod sit una ex .20. superficiebus continentibus solidum: et circa ipsum describam circulum .abc., et in ipso protraham dyametrum .ad. secans rectam .bc. super punctum .e., et centrum circuli sit .f.;
 et ponam centrum spere punctum .g., et copulabo rectam .ag., et producam eam in puncto .h., qui sit punctus in superficie spere; et signabo super speram
-semicirculum circuli magni .aih., et copulabo rectas .bg. cg.; et erit .gabc. pyramis, cuius basis est trigonum .abc., et eius summitas est .g.; que pyramis est 1/20 totius ycosaedri; quia si a puncto
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0206
-   :page: 199
-
-.. picture:: 0206.g1.png
-   :alt: Archival folio 0206 g1
-
-.. picture:: 0206.g1.svg
-   :alt: Geometric diagram on folio 0206 (figure 1)
-
-.g., qui est centrum spere, lineentur recte ad omnes angulos .20. triangulorum continentium ipsum ycosaedron, nimirum ipsum in .20. pyramides equales diuidetur, quarum una est pyramis .gabc., cuius magnitudinem si in .20. duxerimus, habebimus utique magnitudinem
+semicirculum circuli magni .aih., et copulabo rectas .bg. cg.; et erit .gabc. pyramis, cuius basis est trigonum .abc., et eius summitas est .g.; que pyramis est 1/20 totius ycosaedri; quia si a puncto .g., qui est centrum spere, lineentur recte ad omnes angulos .20. triangulorum continentium ipsum ycosaedron, nimirum ipsum in .20. pyramides equales diuidetur, quarum una est pyramis .gabc., cuius magnitudinem si in .20. duxerimus, habebimus utique magnitudinem
 totius solidi .20. basium: et quia ut in **EVCLIDE** habetur, circulus continens unum ex trigonis ycosaedri est equalis circulo continenti unum ex penthagonis dodecaedri, cum ambo solida sint in eadem spera constructa; erit propter hoc quod diximus superius, semidyameter circuli
 .abc. nota; hoc quadratum ex .af. erit .6. minus radice de 1/5 7., et quadratum perpendicularis .gf. erit .3. et radix de 1/5 7. Est enim semidyameter spere .ag. 3., et eius quadratum est .9.:
 et quia quadratum lateris trianguli equilateri descripti in circulo est triplum quadrati semidyametri ipsius circuli; si triplicauerimus quadratum semidyametri .af., quod est .6. minus radice de 1/5 7., habebimus .18. minus tribus radicibus
@@ -1450,18 +1060,7 @@ et .eb. quadrupla sunt quadrato linee .eb.. Quare quadratum linee .ae. triplum e
 Quare est sicut quadratum lateris .ae. ad quadratum lateris .eb., ita .ae. ad .ed.. Sed quadratum lateris .ae. ad quadratum lateris .ed. est triplum; et .ae. ergo ex .ed. tripla est. Quare patet .ed. totius dyametri .ad. quartam esse.
 Est enim et .af. medietas dyametri .ad.; reliqua .ef. est alia quarta pars ex tota .ae. continent tres quartas totius dyametri .ad.. Quare .ae. ad .af. est proportio sexqualtera. Demonstratum est recta .ae. cathetum esse super rectam .bc..
 Quare ex ductu .ae. in .bc. prouenit duplum trigoni .abc.; quod si multiplicauerimus per .10., habebimus aream .20. triangulorum equalium continentium solidum .20. basium. Sed quia proportio ex .ae. ad .af. est sicut .15. ad .10., ueniet ex multiplicatione .af. in .bc. ducta in .15.
-superficies eorumdem .20. triangulorum: quam superficiem si duxerimus in tertiam perpendicularis .gf.; que perpendicularis est altitudo
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0207
-   :page: 200
-
-.. picture:: 0207.g1.png
-   :alt: Archival folio 0207 g1
-
-.. picture:: 0207.g1.svg
-   :alt: Geometric diagram on folio 0207 (figure 1)
-
-pyramidarum continentium totum solidum ycosaedri;
+superficies eorumdem .20. triangulorum: quam superficiem si duxerimus in tertiam perpendicularis .gf.; que perpendicularis est altitudo pyramidarum continentium totum solidum ycosaedri;
 ergo si multiplicauerimus .af. in .bc.; et illud totum in .5.; et quod prouenerit, duxerimus in .gf., habebimus utique magnitudinem totius solidi: ergo si multiplicauerimus quadratum ex .af. in quadratum ex .bc.;
 et illud totum duxerimus per quadratum de .5., scilicet per .25.; et hoc totum produxerimus in quadratum ex .gf., habebimus ex hoc toto quadratum magnitudinis solidi. Nam ex multiplicatione quadrati linee .af. in quadratum ex .fg.,
 scilicet ex multiplicatione de .6. minus radice de 1/5 7. in tres et radicem de 1/5 7., uenient 4/5 10. et radix de 4/5 64., ut superius inuenimus; que multiplicanda sunt per quadratum lateris trianguli .bc.,
@@ -1480,8 +1079,11 @@ et .a.i. est semidyametrum circuli, cuius penthagoni latus cadentis in ipso circ
 si super quadratum ipsius semidyametri, scilicet super 1/5 7., addemus quartam eius, et erunt .9.; de quorum radice, que est .3., tollam medietatem semidyametri, cuius medietatis quadratum est quarta pars quadrati semidyametri;
 et illud est 4/5 1.; et habebimus .3.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0208
-   :page: 201
+.. picture:: 0206.g1.svg
+   :alt: Geometric diagram on folio 0206 (figure 1)
+
+.. picture:: 0207.g1.svg
+   :alt: Geometric diagram on folio 0207 (figure 1)
 
 minus radice de 4/5 1.; et hoc est latus dacagonicum: super cuius quadratum, quod est 4/5 10 minus radice de 4/5 64.,
 si addiderimus quadratum semidyametri, scilicet 1/5 7., erunt .18. minus radice de 4/5 64. pro quadrato unius laterum trigoni .abc.; quod quadratum cum sit triplum quadrati semidyametri .af., diuidenda
@@ -1501,12 +1103,7 @@ et maiorem partem eius, que est linea .ag.; ergo est et sicut .db. ad .da., ita 
 ita quadratum dodecaedri ad quadratum ycosaedri: et ut hec ponantur in numeris, ponam .ab. 10.; et erit .bg. radix quincupli quadrati medietatis linee .ab. minus ipsa medietate;
 ergo .bg. erit de .125. minus 5.; et .ag. erit tripla medietatis .ab. minus radice quincupli quadrati medietatis eiusdem linee; ergo erit .ag. 15. minus radice de
 .125. Accipiamus ergo quadratum ex .gb.; et erit .150. minus decem radicibus de .125., que sunt una radix de .12500.: et addamus ipsi quadrato quadratum linee .dg.,
-quod est .100., cum linea .dg. sit equalis linee .ab., erunt .250. minus radice de .12500. pro quadrato linee .db.. Item super quadratum linee .ag., quod est
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0209
-   :page: 202
-
-.350. minus .30. radicibus de .125. addamus quadratum linee .gd., erunt .450. minus radice de 12500. pro quadrato linee .da.: et quia unumquodque quadratorum linearum .db. et .da. est abscisio aut recisum,
+quod est .100., cum linea .dg. sit equalis linee .ab., erunt .250. minus radice de .12500. pro quadrato linee .db.. Item super quadratum linee .ag., quod est .350. minus .30. radicibus de .125. addamus quadratum linee .gd., erunt .450. minus radice de 12500. pro quadrato linee .da.: et quia unumquodque quadratorum linearum .db. et .da. est abscisio aut recisum,
 ut non habeamus ignotius per ignotum, accipiamus radicem quam subtilius poterimus de .12500. et de 112500.; et auferamus eas de nominibus maioribus, que sunt in ipsis recisis; et erit proportio quadrati linee .db.
 ad quadratum linee .da. raciocinata. Verbi gratia: radix de 12500. est 4/5 111.; qua extracta de 250., remanet parum minus de 1/5 138. pro quadrato linee .db. Item radix de .112500. est parum plus de 2/5 335.;
 qua extracta de .450., remanet parum minus de 3/5 114. pro quadrato linee .da.; ergo est sicut 1/5 138. ad 3/5 114., ita quadratum solidi .12. basium ad quadratum solidi .20. basium. Et est hec proportio equalis

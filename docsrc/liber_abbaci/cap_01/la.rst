@@ -1,8 +1,13 @@
 :type: la
 :title: CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM
 :layout: book
+:canonical_id: Capitulum I
+:breadcrumb_title: Cap. I
 :order: 1
+:language: la
 :folio: boncompagni_1857_vol1_liber_abbaci:0008
+:folios: la:0008, la:0009, la:0010, la:0011, la:0012, la:0013, la:0014
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Prologus ad Michaelem Scotum, tabula quindecim capitulorum, et de cognitione novem figurarum Yndorum cum zephiro.
 
 .. _cap-01-la:
@@ -18,9 +23,6 @@ CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM
 ----
 
 .. _cap-01-prologue-la:
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0008
-   :page: 1
 
 Prologus ad Michaelem Scotum
 ----------------------------
@@ -41,9 +43,6 @@ Cum genitor meus a patria publicus scriba in duana :term:`bugee <Bugia>` pro pis
 Vbi ex mirabili magisterio in arte per nouem figuras indorum introductus, scientia artis in tantum mihi pre ceteris placuit, et intellexi ad illam, quod quicquid studebatur ex ea apud egyptum, syriam, greciam, siciliam et prouinciam cum suis uariis modis, ad que loca negotiationis tam postea peragraui per multum studium et disputationis didici conflictum.
 Sed hoc totum etiam et algorismum atque arcus pictagore quasi errorem computaui respectu modi indorum. Quare amplectens strictius ipsum modum indorum, et attentius studens in eo, ex proprio sensu quedam addens, et quedam etiam ex subtilitatibus :person:`euclidis <euclid>` geometrice artis apponens, summam huius libri, quam intelligibilius potui, in .xv. capitulis distinctam componere laboraui,
 fere omnia que inserui, certa probatione ostendens, ut extra, perfecto pre ceteris modo, hanc scientiam appetentes instruantur, et gens latina de cetero, sicut hactenus, absque illa minime inueniatur. Si quid forte minus aut plus iusto uel necessario intermisi, mihi deprecor indulgeatur; cum nemo sit qui uitio careat, et in omnibus undique sit circumspectus.
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0009
-   :page: 2
 
 *Explicit prologus. Incipiunt capitula.*
 
@@ -88,12 +87,7 @@ Quartus fit ex millenis que sunt a mille usque in decem milia, et sic sequentium
 Figura itaque que in primo reperitur gradu se ipsam representat, hoc est: si in primo gradu fuerit figura unitatis, unum representat; si binarii, duo; si ternarij, tria, et ita per ordinem que secuntur, usque si nouenarij: nouem figure quidem que in secundo gradu fuerint, tot decenas representant, quot in primo unitates;
 hoc est si figura unitatis secundum occupat gradum, denotat decem; si binarij, uiginti; si ternarij, triginta; si nouenarij, nonaginta.
 
-Figura namque que in tertio fuerit gradu, tot centenas denotat, quot in secundo decenas, uel in primo unitates, ut si figura unitatis centum; si binarij, ducenta; si ter-
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0010
-   :page: 3
-
-narij, trecenta, et nouenarij, nongenta.
+Figura namque que in tertio fuerit gradu, tot centenas denotat, quot in secundo decenas, uel in primo unitates, ut si figura unitatis centum; si binarij, ducenta; si ternarij, trecenta, et nouenarij, nongenta.
 Ipsa igitur que fuerit in quarto gradu tot millenas quot in tertio centenas, aut in secundo decenas, uel in primo unitates denotat; et sic semper mutando gradum, numerus decuplando ascendit. Et ut hoc quod dictum est lucidius declarescat, ipsum cum figuris ostendatur. Si figura septenarij fuerit in primo gradu,
 et ternarij in secundo, ambe insimul 37 denotant; uel econtra: figura ternarij in primo, et septenarij in secundo, 73 denotabunt. Item si figura quaternarij fuerit in primo, et unitatis in secundo sic 14, nimirum .xiiij. denotabunt: uel si figura unitatis fuerit in primo, et quaternarij in secundo sic 41, denotabunt xlj.
 Rursus in primo 7, 2, et in secundo faciunt 27; contrarium enim facit 72. Si autem septuaginta tantum scribere uoluerit, ponat in primo gradu 0, et post ipsum ponat figuram septenarii, sic 70; si octuaginta sequatur zephyrum figuram octonarij sic 80: hac itaque demonstratione quemlibet numerum a decem usque in centum cum duabus figuris scribere potes.
@@ -127,9 +121,6 @@ ut si in primo fuerit figura nouenarij, et in secundo zephyrum, et in tertio bin
 
 Et sic in reliquis numeris est procedendum. Cum quinque namque figuris scribuntur omnes numeri, incipiendo a decem milia usque ad centum milia. Cum sex uero, a centum milibus usque in mille milia, et sic deinceps, addendo figuram figuris, numerus gradatim in decuplum ascendit. Vnde si contigerit quod aliquem numerum multarum figurarum propter multitudinem figurarum, quis legere uel intelligere nequeat, qualiter legere et intelligere ipsum debeat, ostendere procurabo.
 
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0011
-   :page: 4
-
 De prima itaque figura, hoc est de figura primi gradus, dicat unum.
 
 De secunda que est in secundo gradu, dicat decem.
@@ -156,12 +147,7 @@ que adcententur in inferiori parte, ut in prescripto numero ostenditur. De quina
 de octonario qui est in ultimo gradu, dicet decem milia: ergo habetur in supradicto numero octuaginta septem milia milium, propter duo inferiora adcenta, quorum unum est sub 7 et aliud sub 4, et insuper sexcenta quinquaginta quattuor miliaria, et insuper .cccxxi. Item proponamus alium numerum de nouem figuris 257604813,
 que pro ordine adcentato cognoscitur quod continetur in ipso ducenta quinquaginta septem milia miliaria, et sexcenta quattuor miliaria, et octingenta tredecim. Item alius numerus de tredecim figuris proponatur 1007543289081, pro cuius adcentis cognoscitur ipsum esse mille, septem milia milia miliaria, et quingenta quadraginta tria milia miliaria, et ducenta octuaginta nouem miliaria, et insuper octuaginta unum.
 Possumus enim aliam tradere regulam leuiam que (*sic*) poteris citissime legere numerum plurium figurarum. Verbi gratia: proponamus numerum 15 figurarum 678935784105296, dimissis tribus primis figuris, scilicet 296, super quibuslibet aliis tribus protrahe uirgulam in modum arcus ut in premisso exemplo; et pro qualibet uirgula dices;
-et illas tres figuras, quas in principio dimisistis, leges sicut stant; et sic dices sexcenta septuaginta octo milia milia milia milium, cum quattuor sint uirgule, et noningenta et triginta quinque milia milia milium, cum super sint tantum tres uirgule et septingenta octuaginta quattuor milia milium, cum
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0012
-   :page: 5
-
-due super sint linee et 105 milia, cum una tantum sit uirgula, et 296 pro illis tribus quas in principio dimisisti:
+et illas tres figuras, quas in principio dimisistis, leges sicut stant; et sic dices sexcenta septuaginta octo milia milia milia milium, cum quattuor sint uirgule, et noningenta et triginta quinque milia milia milium, cum super sint tantum tres uirgule et septingenta octuaginta quattuor milia milium, cum due super sint linee et 105 milia, cum una tantum sit uirgula, et 296 pro illis tribus quas in principio dimisisti:
 et si per ultimum cum remanent una figura uel due, pone ipsas sub ultima uirgula, et leges eas omnes .iiij.\ :sup:`or` uel omnes quinque simul, et sic poteris legere numerum quot cumque poteris figurarum.
 
 Predictis figuris earumque gradibus secundum materiam descriptam cum frequenti usu bene cognitis,
@@ -170,9 +156,6 @@ cum quibus curuatur medius tria. Curuatio autem anularis et medii 4 super mediam
 Cum pollex et index sunt extensi et tangunt se 20. Cum ab extremitate eorumdem sit circulus 30. Cum ponitur pollex super indicem in exteriori parte indicis 40. Curuatio pollicis super principium indicis 50. Curuatio indicis super curuatum pollicem 60. Curuatio indicis super extremitatem extensi pollicis 70. Curuatio itaque indicis super uirgulam extensi pollicis 80. Item curuatio totius indicis in se 90.
 Centenaria quoque et miliaria fiunt in dextera manu eodem ordine, scilicet signum unitatis facit 100 in dextera manu; binarii quidem 200; decenarii autem mille, et signum nonagesimum facit 9000, ut in sequenti pagina pictis (*sic*) manibus demonstratur. Componuntur itaque in manibus cum his signis omnes reliqui numeri qui sunt a decem usque in decem milia hoc modo:
 ex signo uigenarij, et ex signo ternarij componuntur 23; et ex signo trium milium et ex signo quingentarum componuntur in dextera manu tria milia quingenta, et sic intelligas in reliquis.
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0013
-   :page: 6
 
 *Introductiones in ac ditione (sic) et multiprichatione numerorum*
 
@@ -225,9 +208,6 @@ ex signo uigenarij, et ex signo ternarij componuntur 23; et ex signo trium miliu
      - 10 uices 10 fiunt 100 · 10×20=200
 
 *Expliciunt multiplicationes.*
-
-.. folio:: boncompagni_1857_vol1_liber_abbaci:0014
-   :page: 7
 
 .. qed::
 

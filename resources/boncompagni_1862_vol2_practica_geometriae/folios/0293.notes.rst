@@ -1,0 +1,6 @@
+Folio 0293 (p. Endpaper) — Philological & Structural Notes
+==========================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0293`` (printed page ``Endpaper``).
+- **Classification**: ``archive_boilerplate`` · Unit: ``backmatter`` · Language: ``it``.
+- **Summary**: Back paste-down endpaper.

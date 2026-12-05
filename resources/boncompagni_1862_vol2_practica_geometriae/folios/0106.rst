@@ -1,0 +1,35 @@
+:folio: 0106
+:page: 99
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0106.g1.svg
+   :alt: Geometric diagram on folio 0106 (figure 1)
+
+.. picture:: 0106.g2.svg
+   :alt: Geometric diagram on folio 0106 (figure 2)
+
+unciarum .9., ut superius inuentum est. Et ex his omnibus uolumus inuenire quantitatem arcus .ei.
+Sed nos scimus ex premissis, quod proportio arcus .ez. ad cordam .ez. est minor proportione arcus .ei. ad cordam .ei.: sed si ponamus proportiones arcus .ei. ad cordam
+.ei. eam quam habet arcus .ez. ad cordam .ez., erit arcus .ei. perticarum .22, et pedum .3, et unciarum .12., que proueniunt ex diuisa multiplicatione corde .ez. in cordam .ei.
+per arcum .ez. Sed proportio arcus .ei. ad cordam .ei. est maior proportione arcus .ez. ad cordam .ez.; ergo arcus .ei. est plus inuentarum perticarum 22, et pedum 3,
+et unciarum 12. Item si ponamus arcum .ei. ad cordam .ei. in proportione arcus .et. ad cordam.et., erit arcus .ei. perticarum .22, et pedum .4, et unciarum .4., et punctorum 13.
+Sed proportio arcus .ei. ad cordam .ei. est minor proportione arcus .et. ad cordam .et.; ergo arcus .ei. est minor perticarum 22, et pedum 4, et unciarum 4, et punctorum .13.:
+et superius inuentum est, arcum .ei. esse plus perticarum 22, et pedum 3, et unciarum .12. Vnde si dimidiauerimus differentiam que est á perticis 22, et pedibus .3,
+et unceis .12 usque in perticas 22, et pedes .4., et uncias 4, et puncta .13.; et illam medietatem que prouenit addemus super perticas 22, et pedes 3, et uncias .12, habebimus
+secundum propinquitatem quantitatem arcus .ei. Vel aliter agregemus arcus .ez. et .et., erit .45.; et agregemus cordas .ez. et .et., erunt pertice .42., et pedes .5, et uncie .2.,
+et puncta .16.; in quibus diuidamus multiplicationem de .45. in cordam .ei., scilicet in perticas .21, et pedes 3, et uncias .9., et habebimus perticas .22, et pedes .4., et
+unciam .1., et puncta .6. pro arcu .ei. Vel aliter abscindamus ex cordis .ei. et .et. quantitatem corde .ez.; et remaneat ex corda .ei. quantitas .oi., que est pedum 1/2 3;
+et ex corda .et. remaneat quantitas .nt., que est pedum .5., et unciarum .2., et punctorum .16.: et ponamus arcum .zi. ad arcum .zt., scilicet ad perticam unam, sicut
+.oi. ad .nt., hoc est multiplicabimus arcum .tz., qui est unius perticę, scilicet .2160 punctorum per .oi., scilicet per puncta .1260., et diuidemus sumam per .nt., scilicet
+per puncta 1856., habebimus pro arcu .zi. pedes .4., et uncia una (sic), et puncta .6.: quibus additis cum arcu .ez., qui est perticarum .22., habebimus perticas 22, pedes
+.4., et unciam .1., et puncta .6. pro arcu .ezi., qui est similis arcui quesito .ad. superioris figurę. Quare si multiplicauerimus ipsum per sextam dyametrj .ag., scilicet per
+.2., et diuiserimus per sextam dyametrj tabularum, scilicet per .7., uenient pertice 6, et pedes .2, et uncie .15, et puncta .15 pro arcu .ad. ET si arcum .abd., qui est maior
+semicirculo, per cordam .ad habere uis, extrahes cordam .e.i. ex corda .et., remanebunt puncta .596.; que multiplica per arcum .tz., scilicet per puncta .2160.; et quod peruenerit,
+diuide per .nt., scilicet per .1856., extrahe puncta .596, que sunt pes .1., et uncie .16, et puncta .14. pro arcu .ti.; que si addideris arcum maiorem tabularum, cuius
+corda est linea .et.; et ipse arcus est .109. perticarum, habebimus perticas .109, et pedem .1., et uncias .16., et puncta .14. pro arcu tabularum: que si multiplicauerimus per 12,
+et diuides per 42.; aut si multiplicaueris ipsum per sextam de .12., et diuiseris summam per sextam de .42, habebis perticas .31, et pedem .1., et uncias .7., et puncta 6/7 6 pro arcu
+.abd. ET si per arcum .afd notum cordam .ad. ignotam habere uis, multiplica arcum .afd. per dyametrum tabularum, et sumam diuide per dyametrum .ag., et habebis
+perticas .22, et pedes .4., et unciam .1., et puncta .6. pro arcu suprascripto .ezi., qui est arcus cadens in tabulis inter arcum .ez., et arcum .ezt. Vnde ut inueniamus cordam ipsius

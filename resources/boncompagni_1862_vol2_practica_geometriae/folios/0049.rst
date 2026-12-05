@@ -1,0 +1,41 @@
+:folio: 0049
+:page: 42
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0049.g1.svg
+   :alt: Geometric diagram on folio 0049 (figure 1)
+
+.. picture:: 0049.g2.svg
+   :alt: Geometric diagram on folio 0049 (figure 2)
+
+.. picture:: 0049.g3.svg
+   :alt: Geometric diagram on folio 0049 (figure 3)
+
+.. picture:: 0049.g4.svg
+   :alt: Geometric diagram on folio 0049 (figure 4)
+
+trigoni .abg., ut oportebat ostendere. Et si in trigono aliquo duo tantum latera proponantur nota; et uolueris per ea habere embadi, et alterius lateris notitiam, ut in trigono .abg., 
+cuius latera .ab. et .bg. sint nota; considerandum est primum, utrum angulus contentus a notis lateribus, scilicet angulus .abg. sit rectus, uel minor, aut maior recto. Esto primum rectus; 
+quare recta .ab. super rectam .bg. cathetus est. Ex ductu ergo .ab. in .bg. dimidium prouenit area trigoni .abg.; et si acceperimus in unum quadrata linearum .ab. et .bg. notarum, 
+proueniet notum quadratum linee .ag., cuius radix habebitur pro linea .ag. Sed si angulus qui sub .abg. est minor recto, tunc accipies in lineam .ab. punctum aliquod, quod sit .d.; 
+a quo super lineam .bg. cathetus trahatur .de. et mensurabis latera trianguli .deb.; et si proportio .be. ad .bg. est equalis proportionij .bd. ad .ba., angulus qui ad .g. erit rectus; 
+quia linea .ed. equidistans erit lateri .ag.: quare si ex quadrato lateris .ab. auferatur quadratum lateris .bg., remanebit quadratum lateris .ag. notum: uel quia linea .de. equidistans est linee .ag., 
+erit proportionaliter sicut .bd. ad .ba., ita .ed. ad .ga.: quare si multiplicauerimus latus .ba. in .ed.; et diuiserimus sumam per .db., proueniet utique latus .ag. notum. 
+Verbi gratia: sit latus .ab. .20., et .bg. .12.; et sit angulus qui sub .abg. minor recto; et sit .bd. perticarum .5., et .de. sit .4., et .eb. tres: erit ergo sicut .bd. ad .ba., 
+scilicet sicut .5. ad .20., ita .3. ad .12., hoc est .be. ad .bg.: quare recta .de. equidistat recte .ag.; quare angulus qui sub .agb. est rectus, cum rectus est qui sub .deb.: 
+quare si ex quadrato lateris .ab. auferatur quadratum lateris .bg., scilicet .144. ex .400., remanebunt .256. pro quadrato lateris .ag.; quorum radix, scilicet .16., est longitudo lateris .ag.: 
+uel si multiplicauerimus .ba. in .ed., scilicet .20. per .4.; et diuiserimus sumam per .db., scilicet per .5., prouenient utique .16. pro latere .ag.; quorum dimidio ducto per .gb., scilicet .8. per .12., 
+uenient .96. pro embado trianguli. Et si proportio .be. ad .bg. fuerit minor proportione .bd. ad .ba., ut in hoc alio trigono cernitur; tunc angulus qui sub .agb. erit minor recto: 
+quare oxigonium erit trigonum .abg.; et a puncto .a. cathetus cadat inter .bg.; unde ut habeamus casum ipsius, fiat sicut .bd. ad .ba., ita .be. ad .bf.; et copuletur .af., 
+quia ipsa erit cathetus super .bg. rectam. Verbi gratia : sit iterum .ab. .20., et .bg. .17., et erit .bf. .12.; cum sit sicut .bd. ad .ba., ita .be. ad .bf.: 
+quare per ea que dicta sunt, inuenies, cathetum .af. esse .16.; cuius quadratum, scilicet .256., si addiderimus cum quadrato linee .fg., scilicet cum .25., habebuntur .281. pro quadrato linee .ag.: 
+et si multiplicauerimus dimidium catheti .af. in totam .gb., uenient .136. pro embado trianguli .abg. **ET** si proportio .be. ad .bg. fuerit maior proportione .bd. ad .ba., erit angulus 
+qui sub .agb. maior recto; unde cathetus a puncto .a. cadet extra trigonum .abg. Quare protrahatur linea .bg. in puncto .h.; et sit .be. ad .bh. sicut .bd. ad .ba.; 
+et copuletur .ah., qui erit cathetus, super lineam .hb. Verbi gratia: sit latus .ab. .20., et .bg. sit .7., et .bd. .5., et .be. sit .3., et .de. sit .4.; 
+quare .bh. erit .12.: que reperies si multiplicationem ex .be. in .ba. diuiserimus per .db.; cum sit .be. ad .bh. sicut .bd. ad .ba.: et erit iterum .ed. ad .ah., sicut .bd. ad .ba. 
+Quare diuisa multiplicatione .de. in .ba. per .db. prouenient .16. pro catheto .ah.: et si ex .bh., scilicet ex 12, auferatur .bg., scilicet 7, remanebunt 5 pro casu .gh.; 
+cuius quadratum, scilicet .25., si addatur quadrato linee .ah., habebuntur .281. pro quadrato linee .ag.: quare latus .ag. est radix de .281.; et ex ducto dimidio .ah. in .gb. proueniunt .56. pro embado 
+trigoni

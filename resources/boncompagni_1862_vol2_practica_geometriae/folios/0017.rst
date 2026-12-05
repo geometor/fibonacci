@@ -1,0 +1,29 @@
+:folio: 0017
+:page: 10
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+uirgula, exibunt :math:`7\frac{1}{3}`; uel sextam unciarum .12. multiplica per .11.; et quod prouenerit diuide per sextam de 18, exibunt similiter :math:`7\frac{1}{3}`, que sunt :math:`\frac{\mathrm{mo}}{18}` unius denarij; seruabis .7.
+in manu, et fractiones seruabis in tabula, uel in corde; et multiplicabis uncias .11. in pedes .5.; et uncias .12. in pedes .4. in cruce;
+et adde has duas multiplicationes cum .7. seruatis, erunt .110., que sunt :math:`\frac{\mathrm{mo}}{18}` unius denarij; quia ex multiplicatione unciarum in pedes egrediuntur :math:`\frac{\mathrm{mo}}{18}` unius denarij: quare diuisis :math:`110\frac{1}{3}` per 18, faciunt denarios .6.,
+et :math:`\frac{1\ 2}{3\ 18}`; seruabis denarios .6 in manu, et fractiones in tabula, uel in corde; super quos addes multiplicationem tertię partis unciarum .11. in perticas 46., uel tertiam partem de perticis .46. in .11.;
+quia multiplicatio uncię in perticam facit :math:`\frac{1}{3}` unius denarij, erunt denari :math:`174\frac{2}{3}`, qui sunt soldi .14., et denari :math:`6\frac{2}{3}`; super quos adde iterum multiplicationem tertię partis unciarum .12. in perticas .20.;
+et multiplicationem de pedibus .4. in pedes .5, erunt in summa soldi .22., et denari :math:`10\frac{2}{3}`: addes :math:`\frac{2}{3}` unius denari cum :math:`\frac{1\ 2}{3\ 18}` seruatis,
+faciunt :math:`\frac{2\ 14}{3\ 18}` unius denari; et de soldis .22., et denaris 10. seruabis in manu dextra panorum unum, et in sinistra soldos .0., et in pedibus denarios .4.;
+super que addes multiplicationem medietatum pedum in perticas in cruce: et perticarum in perticas, ut in antecedentibus fecimus; et habebis in summa stariora .14., et panora .9., et soldos 4., et denarios :math:`4\frac{1\ 14}{3\ 18}`.
+Rursus si uis multiplicare perticas .21 per perticas 47, et pedes 2., et uncias .10, collocabis uncias .10 sub zefiro, et pedes .2 sub alio zefiro, et perticas 47. sub perticis 21.,
+ut hic ostenditur; et multiplicabis uncias per uncias, scilicet zefirum per 10, facit zefirum: quod relinques, et multiplicabis .0. per 2., et .10 per 0. in cruce, faciunt zefirum;
+quod relinques iterum, et multiplicabis zefirum, quod est in loco unciarum, per :math:`\frac{1}{3}` de perticis 47., et 10 per :math:`\frac{1}{3}` de .21;
+et zefirum, quod est in loco pedum, per pedes .2., facient soldos .5., et denarios 10. Et multiplicabis zefirum, quod est in loco pedum, per :math:`\frac{1}{2}` de perticis 47.,
+et :math:`\frac{1}{2}` duorum peduum in perticas .21., faciunt soldos 21.; et sic habes soldos 26, et denarios .10., hoc est panorum unum, et soldos 10, et denarios .4.:
+super quos adde multiplicationem de perticis .21. in perticas .47.; et habebis pro summa quesitę multiplicationis stariora .15., et panorum unum, et soldum .1., et denarios .4. mensurę.
+Et sic studeas semper cum zefiris supplere gradus laterum multiplicantium; ut quot sunt gradus in uno latere, tot sunt in alio: dicimus enim primum gradum uncias: secundum pedes: tertium perticas.
+Verbi gratia: uolumus multiplicare perticas 13, et uncias .11. per perticas .28., et uncias .14.; collocabis perticas sub perticis in tertio gradu, et uncias sub unciis in primo;
+et suppleatur secundus gradus, ponendo zefira inter uncias, et pedes, scilicet in secundo gradu, ut hic ostenditur: et multiplicabis numeros, secundum quod docuimus,
+et habebis in summa stariora .5, et panora .7., et denarios :math:`1\frac{5\ 14}{9\ 18}`. Item uolumus multiplicare perticas 14, et pedes .2. in perticas .31, et uncias .15.; scribes eos sic.
+Et multiplicabis zefirum unciarum per uncias .15, faciet .0.; quo .0. diuiso per 18., facit iterum .0.; quod relinques, cum nihil sit: et multiplicabis .0. unciarum per .0. pedum,
+et uncias .15. per pedes .2., faciunt .30.; quibus diuisis per .18., facit denarium :math:`1\frac{2}{3}`: et multiplicabis :math:`\frac{1}{3}` de zefiro unciarum per perticas 31., et :math:`\frac{1}{3}` unciarum .15. per perticas .14.,
+et pedes .2 per .0. peduum; et addes cum denario :math:`1\frac{2}{3}`., et facient soldos .6., minus :math:`\frac{1}{3}` unius denarij. et multiplicabis dimidium pedum .2. per perticas .31., et dimidium zefiri per perticas .14.;
+et addes cum soldis .6. seruatis, facient soldos .37., minus :math:`\frac{1}{3}` unius denarij, qui sunt panora .2., et soldi 4., minus :math:`\frac{1}{3}` unius denarij: et de perticis .14. accipe perticas .11.; et

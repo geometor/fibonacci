@@ -1,0 +1,30 @@
+:folio: 0013
+:page: 6
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0013.g1.svg
+   :alt: Rectangle abgd partitioned into 33 + 8 by 19 + 16 1/2
+
+super puncta .ez.; et copuletur recta .ez.; et diuidatur utraque rectarum .ab. et .g.d. in tria equalia super puncta .i.t. et .k.l.; et copulentur recte .it. et kl; tunc ostendetur per supradicti quadratj doctrinam, totum quadrilaterum
+.abgd. in sex quadrilatera equalia et ortogonia esse diuisum, quorum unumquodque continet in singulis lateribus perticam unam: denique his per demonstrationes ostensis, qualiter latitudines dictorum camporum per longitudinem multiplicarj debeant, ostendamus.
+Si uoluerimus multiplicare perticas .7. in latitudinem per perticas .23. in longitudinem, multiplica primum perticas .7. per perticas .22., scilicet per panora .4., egredientur inde panora .28. suprascripta ratione: deinde
+multiplica unam perticam, que remanet de .23., per .7., erunt pertice quadrate .7.; ex quibus pertice :math:`5\frac{1}{2}` sunt panorum unum; et pertica :math:`1\frac{1}{2}` que remanet, est soldi :math:`4\frac{1}{2}`; et sic habemus in summa
+panora .29., et soldos :math:`4\frac{1}{2}` mensure, hoc est stariora .2., et panora .5., et soldos :math:`4\frac{1}{2}`.
+
+Item si uolueris multiplicare perticas .13. per perticas .31., multiplica primum perticas .11., scilicet panora .2.,
+per perticas .31., erunt panora .62., scilicet duplum de .31.: deinde perticas .2., que remanent ex ipsis perticis .13., multiplica per perticas .31., erunt pertice 62. quadrate, que sunt panora .11., et denari .18.;
+que adde cum panoris .62. inuentis, erunt panora .73., et denari .18.; que diuide per .12.: ideo quia stariorum est panora .12., exibunt stariora .6., et panorum unum, et denari .18. mensure.
+Item si uolueris multiplicare perticas .19. per perticas .41., multiplica primum perticas .19. per perticas .33., erunt media stariora .19., scilicet stariora :math:`9\frac{1}{2}`: deinde multiplica .8., que remanent
+de .41., per perticas :math:`16\frac{1}{2}`, erunt panora .24.; quibus additis cum starioris :math:`9\frac{1}{2}`, erunt stariora :math:`11\frac{1}{2}`. Item quia remanent pertice :math:`2\frac{1}{2}`, extractis perticis :math:`16\frac{1}{2}` de perticis .19.,
+multiplicabis ipsas perticas :math:`2\frac{1}{2}` iterum per suprascriptas perticas .8., erunt pertice .20. superficiales; ex quibus pertice :math:`16\frac{1}{2}` sunt panora .3.; et relique pertice :math:`3\frac{1}{2}` sunt soldi :math:`10\frac{1}{2}`;
+quibus panori .3., et soldis :math:`10\frac{1}{2}` additis cum starioris :math:`11\frac{1}{2}`, faciunt in summa stariora .11., et panora .9., et soldos :math:`10\frac{1}{2}`. Cuius multiplicationis causam uolo demonstrationibus declarare.
+Esto quadrilaterum longum .a.b.g.d. continens in unoquoque capite, que sunt .a.b. et .g.d., perticas .19.; et in uno quoque longiorum laterum, que sunt ag. et bd., perticas .41.; accipiatur ex latere .ag. linea .ae. constans
+ex perticis .33., remanebit .eg. perticarum .8. Similiter ex linea .bd. accipiatur linea .bz. equalis linee .ae.; et copuletur recta .ez., eritque .ez. perticarum .19., cum sit equalis et equidistans utrique linee .ab. et gd.
+Et zd quidem est equalis linee .eg., scilicet perticis .8. Rursus ex lineis .ez. et gd. accipiantur recte .ei. et gt., quarum unaqueque sit perticarum :math:`16\frac{1}{2}`; et copuletur recta .it., eritque linea .it
+equalis utrique linee eg et zd. Cumque ex lineis .ez. et gd. auferantur linee .ei et gt., quarum unaqueque est perticarum :math:`16\frac{1}{2}`, remanebit unaqueque rectarum .iz. et td. perticarum :math:`2\frac{1}{2}`: cum itaque multiplicauimus
+superius perticas .19. in .33; tunc habuimus embadum quadrilateri .az, et remansit nobis quadrilaterum .ez.dg. ex toto quadrilatero a.b.g.d.; et fuit area quadrilateri .e.a.b.z. stariora :math:`9\frac{1}{2}`: deinde cum multiplicauimus .8. in perticas :math:`16\frac{1}{2}`,
+scilicet in panora .3., habuimus stariora .2. pro embado quadrilateri .e.i.t.g. Rursus cum multiplicauimus perticas :math:`2\frac{1}{2}` in perticas .8., tunc habuimus perticas .20. quadratas,
+scilicet panora .3., et soldos :math:`10\frac{1}{2}` mensure pro embado quadrilateri .i.z.d.t. Nam tria quadrilatera .az. et .e.t. et .tz. toti quadrilatero .a.b.g.d equantur; et hoc uoluimus demonstrare. Item si

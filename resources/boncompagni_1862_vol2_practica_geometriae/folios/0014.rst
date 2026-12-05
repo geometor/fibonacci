@@ -1,0 +1,28 @@
+:folio: 0014
+:page: 7
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+uis multiplicare perticas .25. per perticas .52., multiplica primum perticas .22. ex ipsis perticis 25., scilicet panora .4., per perticas .52., erunt tertie unius stariori .52. propter panora .4.,
+que sunt tertia pars unius stariori. Sunt enim tertie .52. stariori stariora :math:`17\frac{1}{3}`: deinde perticas .3., que remanent á 22 usque in .25., multiplica per perticas :math:`49\frac{1}{2}` ex illis perticis .52, scilicet per panora .9., erunt panora .27.;
+quibus additis cum starioris :math:`17\frac{1}{3}`, reddent stariora 19., et panora .7.: post hoc multiplica ipsas perticas .3. per perticas :math:`2\frac{1}{2}`, que sunt á :math:`49\frac{1}{2}` usque in .52., erunt pertice :math:`7\frac{1}{2}`,
+scilicet panorum unum, et soldi .6.; et sic habebis in summa stariora .19., et panora .8., et soldos .5.: uel aliter multiplica 25 per 52, erunt pertice 1300.,
+que sunt stariora 13 cum totidem medijs starioris, et insuper pertice .13., scilicet stariora .19., et panora .8., et soldi .6., ut predixi. Item si uis multiplicare perticas .31. per perticas .69., multiplica primum perticas .31. per perticas .66.,
+scilicet per stariorum unum, erunt stariora .31. Item multiplica 3, que remanent á 66 usque in .69., per perticas .31., erunt pertice 93, que sunt panora .17, minus denari .18.;
+et sic habemus in summa stariora .32., et panora .5., minus denari .18. Item si uis multiplicare perticas 43. per perticas 85., multiplica primum perticas 43. per perticas :math:`82\frac{1}{2}`, scilicet per panora .15., erunt panora quindecies .43.,
+scilicet stariora 43. cum totidem quartis, hoc est stariora :math:`53\frac{3}{4}`: deinde multiplica perticas :math:`2\frac{1}{2}`, que remanent ab :math:`82\frac{1}{2}` usque in .85., per perticas .43.; tamen multiplicabis primum ipsas perticas :math:`2\frac{1}{2}` per perticas .33., scilicet per panora .6.,
+erunt panora .15.; que adde cum starioris :math:`53\frac{3}{4}`, erunt stariora .55.: et multiplicabis iterum ipsas perticas :math:`2\frac{1}{2}` per perticas .10.,
+que remanent a 33 usque in .43., erunt pertice 25., que sunt panora .4., et soldi .9.; et sic habebis pro quesita multiplicatione stariora 55., et panora 4 et soldos 9.
+Item si uis multiplicare perticas .54. per perticas .113., multiplica primum perticas .54. per perticas .110., scilicet per panora 20., erunt panora 1080.; quibus diuisis per .12. reddunt stariora .90.:
+deinde multiplicabis perticas .3., que remanent á 110. usque in .113., per perticas .54., hoc est per panora 9 et perticas :math:`4\frac{1}{2}`, erunt panora .27., et pertice :math:`13\frac{1}{2}`, hoc est panora .29., et soldi :math:`7\frac{1}{2}`;
+quibus additis cum starioris 90, faciunt stariora 92., et panora .5., et soldos :math:`7\frac{1}{2}`. Item si uis multiplicare perticas .72 per perticas 149., multiplica primum perticas .66. per perticas .149.,
+erunt stariora .149.: deinde multiplica perticas .6., que remanent á 66 usque in .72, per perticas 149.; tamen primum per perticas 132, scilicet per stariora .2, et postea per perticas .17,
+que remanent á 132 usque in .149., erunt stariora .12., et pertice .102., hoc est stariora .13., et panora 6, et soldi 9.; quibus additis cum starioris .149., faciunt stariora 162, et panora 6, et soldos .9.
+
+Nunc satis dictum est de multiplicatione perticarum integrarum in integras, modo de multiplicatione earumdem cum pedibus dicere uolumus: et quia cum multiplicatur pes in perticas quotlibet, ut dictum est, ueniunt tot medij soldi, quot sunt ille pertice:
+si duo pedes multiplicantur in perticas, uenient tot soldi, quot sunt ille pertice. Et si pedes .3. multiplicantur in perticas, ueniunt tot soldi, quot sunt pertice, et insuper totidem dimidij soldi. Et si pedes .4. multiplicantur in perticas, uenient duplicati soldi.
+Et ex pedibus .5. multiplicatis in perticas ueniunt item duplicati soldi ipsarum perticarum, et insuper totidem dimidij. Et ex multiplicatione pedum in pedes ueniunt denari, ut supra diximus.
+
+Sivis multiplicare perticas .12 et pedem .1. per perticas .25. et pedes .2., multiplica

@@ -1,0 +1,40 @@
+:folio: 0101
+:page: 94
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0101.g1.svg
+   :alt: Geometric diagram on folio 0101 (figure 1)
+
+.. picture:: 0101.g2.svg
+   :alt: Geometric diagram on folio 0101 (figure 2)
+
+lineę .ef. equatur quadrato lineę .fb. Sed quadratum lineę .fb. equale est duobus quadratis linearum .be. et .ef.; ergo multiplicatio .ae. in .ec.
+cum quadrato lineę .ef. equalis est duobus quadratis linearum .be. et .ef.: quare si comuniter auferantur quadrata lineę .ef., remanebit multiplicatio .ae. in .ec.
+equalis quadrato lineę .be.: quare si extraxerimus quadratum lineę .be. ex quadrato lineę .bf., scilicet .16 de 25., remanebunt .9 pro quadrato lineę .ef.:
+quare .ef. est .3.; quibus additis cum .cf., erunt 8. pro sagipta .ce.: similiter extracta .fe. ex .af., remanebunt .2. pro linea .ae.:
+est enim multiplicatio .ae. in .ec., scilicet de .2 in .8., equalis quadrato lineę .be. Vnde recte .ae. et .eb. et .ec. continue proportionales sunt:
+est enim ut .ae. ad .eb., ita .be. ad .ec. inuenta est; ergo notitia sagiptarum .ae. et .ec. per notitiam cordę .bd.
+Sed sint .ae. et .ec. sagitte note; quare .ae. sit .2, et .ec. 8; et uolumus inuenire cordam .bd.: quia multiplicatio .ae. in .ec.
+equatur quadrato lineę .be.; si multiplicauerimus .ae. in .ec., scilicet .2 per 8, habebimus .16 pro quadrato lineę .be.; quorum radice, scilicet .4.,
+duplicata, habebimus .8. pro corda .bd. Sed sit corda .bd nota, nec non et sagitta .ea., et ignotus dyameter .ac., multiplicabis dimidium cordę .bd.
+in se, erunt .16.; que diuide per sagittam .ae., scilicet per 2., uenient 8 pro sagitta .ec.: quare dyameter .ac. erit 10.:
+similiter si diuiserimus quadratum lineę .be. per sagittam .ec., proueniet sagitta .ae. Notandum quia in semicirculo .abc. recta .be. uocatur sinus rectus utriusque arcus .ab.
+et .bc.; et recta .ae. uocatur sinus uersus arcus .ab.; et recta .ec uocatur sinus uersus arcus .bc., ut in arte Astrologię reperitur:
+his itaque demonstratis redeamus ad causam: protrahamus cordas duorum arcuum .ba. et .ad., que sunt recte .ba et .ad; quarum notitiam habebimus,
+si coniunxerimus quadrata linearum .ae et .ed., uel .ae. et .eb., erit quadratum unius cuiusque linearum .ab. et .ad. radix de .20:
+quare si dimidiauerimus cordam .ad. in puncto .g.; et per puncta .gf. duxerimus dyametrum .hi., inueniemus per ea que dicta sunt
+notitiam sagittarum .ig. et .gh.: cumque quadrata linearum .ag. et .gi. coniunxerimus, habebimus quadratum cordę .ai., que est corda arcus .ai.,
+que est quarta pars totius arcus .bad.: cumque frequenter sic fecerimus, poterimus secundum propinquitatem totius arcus .bad. notitiam habere;
+cumque ipsum ex linea circumferente, scilicet ex .adbg. periferia scilicet de 3/7 31 extraxerimus, remanebit arcus .b.c.d notus.
+**EST** enim alius modus reperiendi cordas semiarcuum, ex quibus arcubus corde sunt note; et quem Tholomeus posuit in almagesto.
+Sit quidem in circulo .abgd. dyameter .bd. notus, nec non et corda .ad. nota; uolo inuenire cordam medietatis arcus .ad.:
+protraham cordam .ab., et erit nota, cum corda .ad. sit nota; cum angulus .dab sit rectus. Quare quadratum dyametrj .bd.
+equatur quadratis duarum cordarum .da et ab.; et adiaceat recta .be. equalis recte .ba; et diuidam angulum, qui sub .abe. in duo media
+á linea .bz.; et copulabo rectas .zd. et .ze. et .za.; et á puncto .z. super dyametrum .bd. protraham cathetum .zi.;
+equalis est recta .ab. recte .be.: si comuniter adiaceat recta .bz., erunt due recte .ab. et .bz duabus rectis .zb. et .be. equales;
+et angulus qui sub .abz. angulo qui sub .zbe. est equalis; quare basis .az. basi .ze. est equalis. Sed recta .az. recte .zd. est equalis,
+cum equales sint sibi inuicem periferie .az. et .zd.; quia equales angulj super equales periferias consistunt, siue ad centrum, siue ad periferiam fuerint anguli constitutj:
+sunt enim anguli qui ad .b. sibi inuicem

@@ -1,0 +1,39 @@
+{
+  "folio": "0235",
+  "page": "228",
+  "source_image": "0235.png",
+  "width": 1250,
+  "height": 1684,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        146,
+        846,
+        192,
+        575
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0235.g1.png",
+      "image": "0235.g1.png",
+      "svg_file": "0235.g1.svg",
+      "svg": "0235.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.55,
+      "caption": "Flos cubic proof rectangle at=20 (a, e, b, d)"
+    }
+  ]
+}

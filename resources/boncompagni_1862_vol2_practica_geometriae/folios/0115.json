@@ -1,0 +1,89 @@
+{
+  "folio": "0115",
+  "page": "108",
+  "source_image": "0115.png",
+  "width": 926,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        462,
+        354,
+        146,
+        72
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0115.g1.png",
+      "image": "0115.g1.png",
+      "svg_file": "0115.g1.svg",
+      "svg": "0115.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 11.08,
+      "caption": "Geometric diagram on folio 0115 (figure 1)"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        100,
+        376,
+        170,
+        150
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0115.g2.png",
+      "image": "0115.g2.png",
+      "svg_file": "0115.g2.svg",
+      "svg": "0115.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 4.47,
+      "caption": "Geometric diagram on folio 0115 (figure 2)"
+    },
+    {
+      "id": "g3",
+      "label": "Fig. 3",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        114,
+        794,
+        166,
+        200
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0115.g3.png",
+      "image": "0115.g3.png",
+      "svg_file": "0115.g3.svg",
+      "svg": "0115.g3.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 5.18,
+      "caption": "Geometric diagram on folio 0115 (figure 3)"
+    }
+  ]
+}

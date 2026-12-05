@@ -1,0 +1,40 @@
+:folio: 0124
+:page: 117
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0124.g1.svg
+   :alt: Geometric diagram on folio 0124 (figure 1)
+
+.. picture:: 0124.g2.svg
+   :alt: Geometric diagram on folio 0124 (figure 2)
+
+perducatur recta .ab. in .z.. Et quia recta .be. maior est medietate lateris .bg., rectiangula superficies .ab. in .be. est plus medietate rectiangule superficiei .ab. in .bg.; 
+multo plus superficies .ab. in .zd. est plus medietate superficiei .ab. in .bg., cum maior sit .zd. quam .be. Adiaceat siquidem superficies .ib. in .zd. 
+equalis dimidio superficiei, que fit ex .ab. in .bg.; et quoniam maior est superficies .ab. in .be. superficiei .ib. in .zd.; erit proportio .zd. ad .be. minor proportione .ba. ad .bi. 
+Sed proportio .zd. ad .be. equalis est proportioni .za. ad .ab. Disiunctim quidem erit proportio .zb. ad .ba. minor proportione .ai. ad .ib.; 
+quare superficies .zb. in .bi. minor est superficiei .ba. in .ai.: adiungatur quidem recte .bi. paralilogramum superhabundans figura tetragona equale superficiei .zb. in .bi.; 
+hoc est quod recte .bi. adiungatur quedam linea, que multiplicata in se et in .bi. faciat equale multiplicationi .zb. in .bi.; 
+quod paralilogramum sit superficies .kb. in .bt.; et copuletur recta .tkd.; et quia superficies .zb. in .bi. equa est superficiei .bt. in .ti., 
+proportionaliter erit ut .zb. ad .bt., ita .ti. ad .ib.; coniunctim ergo sicut .zt. ad .bt., ita .bt. ad .bi. Sed sicut .zt. ad .bt., ita .zd. ad .bk.; 
+ergo sicut .zd. ad .bk., ita .bt. ad .bi.; quare superficies .kb. in .bt. equa est superficiei .zd. in .bi. Sed superficies .zd. in .bi. equalis est dimidio superficiei .ab. in .bg.; 
+quare trigonum .tbk. dimidium est trigonj .abg. Diuisum est ergo trigonum .abg. a linea egrediente a puncto .d., que est recta .dkt. in duas medietates, 
+quarum una est trigonum .tbk., et alia est quadrilaterum .tkga.; quod oportebat facere. Que etiam operabor cum numeris. Sit latus .ab. 13., et .ag. 15., et .bg. 14., 
+et .dz. 2/5 10, et .bz. 3/7 1.; et diuidam dimidium superficiei .ab. in .bg., scilicet .91. per .zd., hoc est per 2/5 10.; et uenient 3/4 8 pro linea .bi.: 
+et multiplicabo .zb. in .bi., scilicet 3/7 1., per 3/4 8., uenient 1/2 12; quibus superaddam quadratum dimidij linee .bi., scilicet multiplicationem de 3/8 4 in se; 
+que multiplicatio est 11/64 19, erunt 41/64 31.; quorum radix, que est 5/8 5, est linea .lt.; cui si addatur .lb., que est 3/8 4, habebuntur .10. pro linea .tb.: 
+et quia est sicut .zt. ad .bt., ita .zd. ad .bk.; multiplicabo .zd. in .bt., scilicet 2/5 10, per 10., erunt .104.; 
+que diuidam per 3/7 11., hoc est per lineam .zt., et uenient 1/10 9 pro linea .bk.; uel 91, que sunt medietas superficiei .ab. in .bg.; diuidam per .bt., hoc est per .10., 
+exibunt similiter 1/10 9 pro linea .bk.; et sic erit trigonum .btk. dimidium trigoni .abg., ut oportet.
+
+Et si unum ex lateribus trigoni extra trigonum protractum fuerit; 
+et in ipso protractu punctus ille ceciderit, a quo recta egredi oporteat, que diuidat triangulum in duo equa; ut si in trigono .abg. extra trigonum educatur latus .ab. super punctum .z.; 
+et sit .z. punctus datus a quo recta egredi oporteat diuidens triangulum .abg. in duo equa, eodem supradicto modo a puncto .z. producam rectam .ze. equidistantem recte .bg.; 
+et educam latus .ag. in punctum .e.; et ponam superficiem .ze. in .gi. equalem dimidio superficiei .ag. in .gb.; et applicabo recte .gi. paralilogramum, 
+cui superhabundet tetragonum equale eius, quod sit ex .eg. in .gi.; sitque .gt. in .ti.; et copulabo .tlz. 
+Dico diuisum esse trigonum .abg. in duo equa a linea .tz. egrediente a puncto .z., et est una ipsarum partium trigonum .tgl., et alia est quadrilaterum .tabl. 
+Quod sic probatur: Quoniam superficies .gt. in .ti. equa est superficiei .eg. in .gi., est sicut .eg. ad .gt., ita .ti. ad .ig.: 
+coniunctim ergo sicut tota .et. ad .tg., ita tota .tg. ad .ig. Sed sicut .et. ad .tg., ita .ez. ad .gl.: per equale ergo erit sicut .ze. ad .lg., ita recta .gt. ad rectam .ig.; 
+quare superficies .lg. in .gt. equa est superficiei

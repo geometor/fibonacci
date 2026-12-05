@@ -1,0 +1,37 @@
+:folio: 0063
+:page: 56
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+proportiones composite ex tribus quantitatibus societatis prime ad tres quantitates societatis secunde: eodemque modo egredientur alie nouem compositiones proportionis ex quantitatibus societatis secunde ad tres societates quantitatis prime;
+et quelibet ipsarum compositionum proueniet combinata; et sic erunt inter omnes decem et octo combinationes proportionum in ipsis sex quantitatibus: et quanuis mutentur proportiones, tantum non uocantur societates predicte:
+quare multiplicatum unius cuiusque societatis erit 720, ut superius inuenimus; et est illud quod procedit ex antecedente composite proportionis in consequentes compositionum.
+Non enim aliqua ex sex quantitatibus predictis proportionem compositam habere poterit ad aliquam ex sua societate ex proportione reliquarum quatuor quantitatum, uidelicet proportio quantitatis .a. ad quantitatem .d.,
+uel ad quantitatem .z. componi non potest ex proportionibus reliquarum quatuor quantitatum; nec etiam proportio quantitatis .d. ad quantitatem .z.; uel ad quantitatem .z. componitur;
+neque proportio quantitatis .z. ad quantitatem .d.a. componi poterunt ex reliquis quatuor quantitatibus.
+
+Similiter non componetur proportio quantitatum .b.g.e. inter se, cum sint unius societatis;
+et sic erunt duodecim proportiones in his sex quantitatibus, que non componentur ex duabus proportionibus reliquarum quatuor quantitatum. His itaque explicatis, ueniamus ad mentionem quadrilaterorum camporum.
+
+----
+
+.. _dist-03-quad-la:
+.. _unit-2-quad-la:
+
+Incipit Pars Secunda Tertie Distinctionis de Campis Quadrilateris
+-----------------------------------------------------------------
+
+*Versio Anglica*: :ref:`Quadrilaterals & Polygons (pp. 56–87) <dist-03-quad-en>` · *Commentarius*: :ref:`Notae ad Quadrilateros <dist-03-s3-notes>`
+
+.. rubric:: *Incipit pars secunda tertię distinctionis de mensuratione quadrilaterorum.*
+
+**AREE** quidem camporum quadrilaterorum rectos angulos habentium colliguntur, secundum quod superius in alia distinctione docuimus. Qui cum habent latera equalia, multiplicatur unum ex lateribus in se;
+et cum habent latera inequalia, multiplicantur longitudines ipsorum per latitudines; et sic habemus embadum ipsorum. Reliqua uero quadrilatera in quatuor differentias diuiduntur; in prima quarum sunt rumbi, in secunda rumboides, in tertia capita abscissa,
+in quarta sunt diuersilatera, quorum nullum laterum reliquis equidistat; quorum omnium mensurationes aperte in suo loco monstrabuntur. Sed antequam ad dimensiones ipsorum quadrilaterorum ueniamus, quedam super prescriptis quadrilateribus, que ad notitiam huius artis
+animum introducunt, proposui demonstrare. Que pertinent ad solutionem sex regularum, que ueniunt ex tribus essentijs, que sunt in numeris. Sunt enim numeri et fractiones eorum, aut radices quadratorum, aut quadrati, aut numeri simplices.
+Quando numeri in se multiplicantur radices dicuntur facti ex multiplicatione quadrati, seu census appellantur. Cum autem numeri non habent respectum ad radices uel ad quadratos numeros, tunc simpliciter numeri uocantur.
+Quare secundum hanc distinctionem omnis numerus est quandoque radix, uel quadratus, uel simplex. Nam ex hiis tribus essentijs tres regule simplices, totidemque composite proueniunt. Simplices enim sunt quando in questionibus arithmeticis uel geometricis
+inueniuntur, radices equari quadratis, uel numero quadrati, uel partes unius quadrati equari radicibus, uel numero. Vel cum numerus equatur radicibus, uel quadratis et econuerso. Composite quidem sunt quando inueniuntur, radices equari quadratis
+et numero, uel quadrati radicibus et numero, aut numerus radicibus et censibus. Quadratum autem quod radicibus equatur est ac si dicas. Quadratum equatur quatuor radicibus; radix ergo

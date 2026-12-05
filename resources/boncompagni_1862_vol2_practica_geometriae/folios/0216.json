@@ -1,0 +1,64 @@
+{
+  "folio": "0216",
+  "page": "209",
+  "source_image": "0216.png",
+  "width": 1250,
+  "height": 1688,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        870,
+        455,
+        250,
+        245
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0216.g1.png",
+      "image": "0216.g1.png",
+      "svg_file": "0216.g1.svg",
+      "svg": "0216.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 7.35,
+      "caption": "Decagon inscribed in circle with center a and radial triangles"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        935,
+        768,
+        100,
+        145
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0216.g2.png",
+      "image": "0216.g2.png",
+      "svg_file": "0216.g2.svg",
+      "svg": "0216.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 8.71,
+      "caption": "Auxiliary triangle for decagon chord"
+    }
+  ]
+}

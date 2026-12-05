@@ -1,0 +1,6 @@
+Folio 0232 (p. [225]) — Philological & Structural Notes
+=======================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0232`` (printed page ``[225]``).
+- **Classification**: ``frontmatter`` · Unit: ``opuscoli-title`` · Language: ``it``.
+- **Summary**: Half-title divider for Opuscoli di Leonardo Pisano (Ambrosiana E. 75, Parte Superiore).

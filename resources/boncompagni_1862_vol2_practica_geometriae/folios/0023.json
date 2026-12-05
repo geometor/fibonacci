@@ -1,0 +1,64 @@
+{
+  "folio": "0023",
+  "page": "16",
+  "source_image": "0023.png",
+  "width": 1250,
+  "height": 1688,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        145,
+        315,
+        210,
+        58
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0023.g1.png",
+      "image": "0023.g1.png",
+      "svg_file": "0023.g1.svg",
+      "svg": "0023.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 7.24,
+      "caption": "Line segment agbd (5, 5, 3)"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        148,
+        848,
+        205,
+        40
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0023.g2.png",
+      "image": "0023.g2.png",
+      "svg_file": "0023.g2.svg",
+      "svg": "0023.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 7.73,
+      "caption": "Line segment gbad"
+    }
+  ]
+}

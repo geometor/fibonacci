@@ -1,8 +1,12 @@
 :type: notes
 :title: NOTES — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS
 :layout: book
+:canonical_id: Distinctio IV (Notes)
+:breadcrumb_title: Notes
 :order: 4
 :folio: boncompagni_1862_vol2_practica_geometriae:0117
+:folios: pg:0117, pg:0118, pg:0119, pg:0120, pg:0121, pg:0122, pg:0123, pg:0124, pg:0125, pg:0126, pg:0127, pg:0128, pg:0129, pg:0130, pg:0131, pg:0132, pg:0133, pg:0134, pg:0135, pg:0136, pg:0137, pg:0138, pg:0139, pg:0140, pg:0141, pg:0142, pg:0143, pg:0144, pg:0145, pg:0146, pg:0147, pg:0148, pg:0149, pg:0150, pg:0151, pg:0152, pg:0153, pg:0154, pg:0155
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Scholarly commentary on Euclid's lost On Divisions, Savasorda's Hebrew treatise, Archimedes' statics, and SymPy verification.
 
 .. _dist-04-notes:
@@ -30,8 +34,8 @@ Distinctio IV is Leonardo's most historically significant transmission. :person:
 .. _dist-04-s2-notes:
 .. _unit-3-s2-notes:
 
-Section 2: Semicircle Mean Proportional & Euclid VI. 19
--------------------------------------------------------
+Section 2: Semicircle Mean Proportional & :ref:`Euclid VI.19 <euclid:vi.19>`
+----------------------------------------------------------------------------
 
 To divide a triangle parallel to its base in ratio :math:`p : q`, Leonardo relies on [VI. 19]: similar plane figures have areas in the duplicate ratio of corresponding sides. The semicircle chord construction :math:`AL = \sqrt{AM \cdot AB}` solves the mean proportional :math:`AB : AL = AL : AM` mechanically using compass and straightedge, producing quadratic irrationals (:math:`\sqrt{50}, \sqrt{72}, \sqrt{98}`) with zero numerical floating-point error.
 
@@ -57,3 +61,9 @@ Section 3: Centroid Partition & Archimedes' Statics
 ---------------------------------------------------
 
 The concurrency of the three medians at :math:`X(2)` and the resulting three equal area shares (:math:`\Delta_1 = \Delta_2 = \Delta_3 = \frac{1}{3} \Delta`) connects Euclidean geometry directly to :person:`Archimedes <archimedes>`' *On the Equilibrium of Planes* I. 14. Leonardo proves concurrency purely through planar Euclidean transformations, without requiring the center of gravity apparatus.
+
+----
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0117``–``0155`` (pp. 110–148) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/fibonacci/tree/main/resources/boncompagni_1862_vol2_practica_geometriae/folios>`_ · `Edit this unit <https://github.com/geometor/fibonacci/tree/main/docsrc/practica_geometriae/dist_04>`_.

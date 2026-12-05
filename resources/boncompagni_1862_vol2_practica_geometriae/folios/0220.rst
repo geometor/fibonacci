@@ -1,0 +1,34 @@
+:folio: 0220
+:page: 213
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0220.g1.svg
+   :alt: Completing-the-square rectangle io (ik + mo)
+
+.. picture:: 0220.g2.svg
+   :alt: Equilateral triangle abg with inscribed rectangle cdef and hikl
+
+.. picture:: 0220.g3.svg
+   :alt: Equilateral triangle abg with inscribed rectangle and altitude
+
+pro quadrato .cm. .25., et radix .500.; quorum quadruplum, quod est .100., et radix .8000. est quadratum dyametri circulj contencti á penthagono .abcde. Et si uolueris ex quadrato dyametri continentis penthagonum,
+quod est .20., et radix .8000. penthagoni, remanebunt similiter .100., et radix .8000. pro quadrato quesiti dyametri. Quia quadratum omnis dyametri circulj continentis figuram equilateram et equiangulam equatur quadrato lateris ipsius figurę:
+et quadrato dyametri circulj contencti ab ipsa figura. Et ad hoc demonstrandum adiaceat circulus .abc.; et in ipso scribatur triangulus .abc. equilaterus et equiangulus; et á centro .d. protrahantur recte .da. db. dc.;
+et diuidantur latera trianguli in duo equa in punctis .e.f.g.; et producantur á centro recte .de.df.dg.; et erit unaqueque ipsarum cathetus super latera trianguli .abc., et equabuntur sibi inuicem;
+nec non et recte .da.db.dc. sibi inuicem sunt equales; et est unaqueque ipsarum semidyameter circulj .abc.: et quia recte .de.df.dg. sibi inuicem sunt equales, est unaqueque ipsarum semidyameter circulj circundati á triangulo .abc.:
+et quia quadrata linearum .de. et .eb. equantur quadrato lineę .db., quadruplum quadratorum .de. et .eb. equatur quadruplo quadrati .db. Sed quadruplum quadrati .de. est quadratum dupli .de.,
+hoc dyametri circundati á triangulo .abc.; nec non et quadruplum quadrati lineę .eb. est quadratum lineę .ab.; et quadruplum quadrati semidyametri .db. est quadratum dyametri circulj .abc. continentis triangulum .abc.;
+ergo quadratum dyametri circulj circundati á figura triangula et equilatera cum quadrato lateris trianguli circundantis ipsum circulum equatur quadrato dyametri circulj circundantis ipsum triangulum.
+Et ita esse ostendetur ex qualibet figura multilatera et equilatera et equiangula circundante circulum, et circundata á circulo; et hoc est quod uolui demonstrare. Rursus si habere uis notitiam dyametri circulj circundati á decagono equilatero et equiangulo,
+cum dyameter circulj circundantis ipsum decagonum sit radix .500. et 10.; si multiplicauerimus ipsum in se, et ex ipsa multiplicatione extraxerimus quadratum lateris decagoni, quod est .100., remanebunt .500., et radix .200000. pro quadrato dyametri quesiti.
+Et si dicemus tibi: trianguli equilateri cum sua perpendiculari est .10. ex numeris; et queratur quanta sit perpendicularis, faciamus triangulum .abg., cuius perpendicularis .ad. cum triangulo .abg. sit .10.;
+et uis scire quanta est .ad., pone ipsam rem, et erit .db. radix 1/3 census; et unaqueque linearum .ab. bg. ag. erit radix census 1/3 1. Vnde si multiplicauerimus .ad. in .db., scilicet in radicem 1/3 census,
+ueniet pro triangulo .abg. radix 1/3 census census; cui si addatur perpendicularis .ad., erit res et Radix 1/3 census census equalis .10. dragmis: restaura radicem 1/3 census census, ut sit radix census census,
+quod est ut multiplices illud in radicem .3.: ergo multiplica totum quod habes in radicem .3., et ueniet radix census census, que est census, et radix .3. censuum, et quales (sic) radici .300.:
+dimidia igitur radicem .3. censuum, et exibit radix 3/4; quam duc in se, et proueniunt 3/4; quos adde ad radicem .300., erunt 3/4, et radix .300.; quorum accipe radicem, et prohice 3/4,
+et residuum est linea .ad., que est perpendicularis trianguli .abg.; et hoc est quod uoluimus exponere.
+
+In quadrato quidem equilatero et equiangulo .abgd., cuius unumquodque latus est .10., protractum est penthagonum .acefh. equilaterum. Volo scire longitudinem uniuscuiusque lateris penthagoni. Ponam pro uno quoque ipsorum rem, remanebit unaqueque

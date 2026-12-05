@@ -1,0 +1,37 @@
+:folio: 0040
+:page: 33
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0040.g1.svg
+   :alt: Geometric diagram on folio 0040 (figure 1)
+
+.. picture:: 0040.g2.svg
+   :alt: Geometric diagram on folio 0040 (figure 2)
+
+sunt equicruria, alia diuersilatera. 
+Oxigoniorum quidem, alia sunt equilatera, alia equicruria, alia uero diuersilatera. Vnde, ut doctrinam mensurandi omnia genera trigonorum perfecte habeamus, hanc partem, scilicet primam huius tertie distinctionis, in tres differentias diuidimus. 
+In prima quarum mensurabimus trigona orthogonia : in secunda oxigonia : in tertia ampligonia.
+
+.. rubric:: *Incipit differentia prima.*
+
+**AREA** *omnium trigonorum orthogoniorum colligitur ex multiplicatione unius lateris* 
+*in dimidium alterius continentibus angulum rectum.* Exempli causa: Sit trigonum orthogonium et equicrurium .abc. habens in singulis lateribus .ab. et .bc. perticas .10.; latus quoque .ac. sit radix de perticis .200.; 
+multiplicabis dimidium lateris .ab. in totum latus .bc., uel e conuerso, scilicet .5. per .10.; et sic reddet pro area totius trigoni perticas .50. superficiales: et hoc probabitur, si a puncto .a. 
+super lineam .ba., secundum rectum angulum, lineam .ad. equalem linee .bc. protraxeris; et copulaueris lineam .dc., que erit equalis linee .ab. Ideo quia quadrilaterum est .abcd. equilaterum, 
+et orthogonium, ex quo trigonum .abc. dimidium continere in suprascripta figura aperte declaratur: totum ergo quadratum .abcd. est perticarum .100., que colliguntur ex multiplicatione de .10. in .10., 
+scilicet ex uno latere in se ipso: quare trigonum .abc. cum sit dimidium ipsius quadrati, perticas 50 continere necesse est. Item est trigonum orthogonium diuersilaterum .bcd., 
+cuius latus .bc. est perticarum .6.; latus quoque .cd. est perticarum .8.; latus uero .bd. perticarum .10.; et angulus rectus est, qui ad .c. Quare multiplicabis dimidium .bc. per totam .cd., 
+hoc est .4. per .6.; uel dimidium .cd. in totam .cb., scilicet .3. per .8., et habebis perticas .24. pro area trigoni .bcd.; quod esse uerum cognoscitur suprascripti trigonj doctrina: 
+uel aliter diuidatur .bc. in duo equalia supra punctum .e.; et a puncto .e. equidistans et equalis linee .cd. protrahatur linea .ef.; et copuletur .df. Et quoniam linea .cd. equidistans est et equalis linee .df., 
+erit linea .fd. equalis, et equidistans linee .ce., ut in geometria aperte declaratur. Quare linea .df. est pertice .4., et est equalis linee .eb.; et .bh. est equalis .hd.; 
+et angulus .ebh. angulo .hdf. est equalis: unde recta .eh. recte .hf. equatur. Quare trigonum .hfd. equalis trigono .beh.: totum ergo trigonum .bcd. equalis est quadrilatero .ecfd. orthogonio, 
+quod continetur ex multiplicatione linee .ec. in lineam .cd., scilicet de .4. in .6. Quare trigonum .bcd. continetur ex multiplicatione dimidij .bc., scilicet ex .ec. in .cd., ut prediximus.
+
+SImiliter ostendetur, si a puncto .i., scilicet dimidio .cd., protrahatur linea .ia. equidistans et equalis linee .cb.; et copuletur recta .ba.; et erit triangulus .abh. equalis triangulo .hid.: 
+comuniter si addatur quadrilaterum .bcih., erit totum quadrilaterum .abci. equale triangulo .bcd.; cuius quadrilateri area habetur ex .ic. in .cb., hoc est de .3. in .8., ut supradiximus. 
+Nam si latus .bd. per reliqua latera inuenire uolueris, multiplica latus .bc. in se, scilicet per .8., erunt .64.; cui superadde multiplicationem lateris .cd. in se, scilicet .36., erunt .100.; 
+cuius radix, que est .10., est longitudo .bd. ypotenuse. Sit ypotenusa .bd. pertice .10., et basis .cd. pertice .6.; et queratur longitudo catheti .bc.; multiplicabis ypotenusam in se, 
+scilicet .10. per .10., erunt .100.; de quibus tolle multiplicationem basis in se, scilicet .36., remanent .64.; quorum radix, scilicet .8., est longitudo catheti .bc. Item ypotenusa sit .10., et cathetus sit .8.;

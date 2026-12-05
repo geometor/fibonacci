@@ -1,0 +1,6 @@
+Folio 0147 (p. 141) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0147`` (printed page ``141``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 141; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope.

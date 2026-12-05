@@ -1,0 +1,31 @@
+:folio: 0219
+:page: 212
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0219.g1.svg
+   :alt: Equilateral triangle abc with parallel de and quadrilateral dbce
+
+.. picture:: 0219.g2.svg
+   :alt: Equilateral triangle abc with inscribed quadrilateral and altitude af
+
+in .cf., hoc est quadrato linee .cf.; cui quadrato si addatur quadratum linee .ac., quod est census et .100., habebuntur siquidem .2. census, et .20. res, et .200. dragme, que equantur .4. censibus, scilicet quadrato dyametri:
+abice ergo ab utraque parte .2. census, et reliquum dimidia, ueniet census equalis .10. rebus, et .100. dragmis: age in his secundum algebram, et erit res, scilicet medietas dyametri .af., radix .125., et .5. dragme,
+quorum duplum, scilicet radix .500., et .10. dragme, erit longitudo dyametri quesiti, ut superius inuenimus. Aliter in eodem circulo a centro .h. super dyametrum .af. super rectos angulos protraham lineam .gh.; et ponam .hi. medietatem ex .fh.,
+et copulabo .gi.; et ponam .ik. equalem .gi., et copulabo .gk., et erit .gk. latus penthagonicum in circulo .a.c.f., secundum quod superius demonstratum est; et .hk. erit latus decagoni, et .gh. erit latus exagonicum: et ponam .gh. rem.
+Quare .ih. erit medietas rei: et ducam .gh. in se, et ueniet census; et .ih. in se, et ueniet quarta census; et sic pro quadrato linee .gi., hoc est pro quadrato linee .ik., habetur census 1/4 1.;
+ergo .ik. est radix unius census et 1/4; ex qua si auferatur .ih., remanebit .hk. radix census 1/4 1 minus 1/2 radix, hec est .hi., que equantur .10. dragmis, cum latus decagonicum ponatur esse .10.
+Vnde si addatur 1/2 rei utrique parti, erit radix census 1/4 1 equalis .10., et medietati rei: que omnia si multiplicemus in se, erit census 1/4 1. equalis .10. rebus et .100. dragmis, et 1/4 census.
+Vnde si ab utraque parte tollatur 1/4 census, remanebit census equalis .100. et .10. rebus; et sic res, que est medietas dyametri circulj .adg., erit .5., et radix de .125. dragmis; quorum duplum, scilicet .10. et radix .500. dragmarum,
+est longitudo dyametri .af.: et ex hoc modo inuenitur quod omnis dyameter cuiuscumque circulj addit super latus decagonicum cadentis in ipso radicem quincupli quadrati lateris decagonici: ut si latus decagonicum fuerit .6., erit dyameter circulj similiter .6.,
+et radix quincupli quadrati senarij, que radix est de .180.; et ita intelligas in omnibus similibus euenire. Possumus etiam per hanc figuram per latus penthagoni dyametrum circulj inuenire. Verbi gratia: quod eiusdem circulj .agd.
+est latus penthagoni cadentis in ipso recta .gk., quam ponamus esse .10.; et quadratum eius, quod est .100., equatur duobus quadratis linearum .gh. et .hk.; et est .gh. semidyameter; et latus .hk. est corda 1/10 circulj.
+Ponamus lineam .gh. rem, et ducamus eam in se, et ueniet census: et ducamus .hk. in se, que est radix census 1/4 1. minus 1/2 rei, ueniet census 1/2 1. minus radice censuum census 1/4 1.;
+que adde cum censu, scilicet cum quadrato lineę .gh., uenient census 1/2 2 minus radice census census 1/4 1., que equantur .100. dragmis. Reduc hec omnia ad censum, quod est ut multiplices omnia que habes per 2/5,
+et per radicem 1/20 dragmę, uenient .50., et radix .500. dragmarum equales censui, hoc est quadrato medietatis dyametri; quorum quadruplum, scilicet .200., et radix .8000. erit longitudo dyametri.
+Et nota quia cum in quolibet circulo latus penthagonicum fuerit notum, si quadratum ipsius lateris multiplicabitur per 2/5, et per radicem 1/20 unius dragmę: et illud quod prouenerit est quadratum medietatis dyametri.
+
+Et si uis habere notitiam dyametri circulj circundati á penthagono equilatero et equiangulo .abgde., cuius quodlibet latus est .10. ex numero, et centrum circulj .m., et medietas dyametri circulj continentis penthagonum linea .am.,
+quod est 1/4 dyametri eius .50., et radix .500., prohice ex eo quadratum .ac., quod est .25., remanebunt

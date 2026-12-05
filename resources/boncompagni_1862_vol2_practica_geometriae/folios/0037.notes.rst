@@ -1,0 +1,6 @@
+Folio 0037 (p. 30) — Philological & Structural Notes
+====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0037`` (printed page ``30``).
+- **Classification**: ``body`` · Unit: ``dist_02, dist_03`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 30; mid-page unit break from dist_02 to dist_03.

@@ -1,0 +1,6 @@
+Folio 0294 (p. Back Cover) — Philological & Structural Notes
+============================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0294`` (printed page ``Back Cover``).
+- **Classification**: ``archive_boilerplate`` · Unit: ``backmatter`` · Language: ``it``.
+- **Summary**: Back marbled binding cover.

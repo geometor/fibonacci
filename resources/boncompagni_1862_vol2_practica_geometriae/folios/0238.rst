@@ -1,0 +1,24 @@
+:folio: 0238
+:page: 231
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+est .IIII. Per secundam uero intelligitur compositio radicis et numeri, cuius radicis quadratus potest super quadratum ipsius numeri secundum quantitatem alicuius numeri habentis proportionem ad quadratum ipsius radicis,
+eam quam habet quadratus numerus ad quadratum numerum: ut si maius nomen sit radix de .CXII., minus sit .VII., tunc residuum quod est á quadrato septenarij, scilicet á XLVIIII. in .CXII.,
+idest LXIII., habet proportionem ad .CXII., sicut quadratus numerus .VIIII. ad quadratum numerum .XVI. Per tertiam quoque intelligitur compositio duarum radicum diuersorum numerorum non habentium proportionem adinuicem sicut quadratus numerus ad quadratum numerum;
+et maius nomen potest plus minore, quod a commensurabili sibi longitudine, hoc est quod differentia, que est inter utrumque quadratum ipsarum radicum, habeat proportionem ad quadratum maioris radicis, sicuti quadratus numerus ad quadratum numerum:
+ut si primum nomen fuerit radix de .XVIII., secundum de .X., differentia, que est a .XVIII. usque in .X., scilicet .VIII., habet proportionem ad XVIII., eam quam habet quadratus numerus .IIII. ad quadratum numerum .VIIII.
+
+Per quartam siquidem intelligitur compositum ex numero et radice, qui numerus potest plus ipsa radice, eo quod ab incommensurabili sibi longitudine, hoc est quod differentia, que est inter quadratum ipsius numeri
+et quadratum radicis, non sit quadratus numerus, ut accidit de quaternario et radice sexnarij. Per quintum autem intelligitur compositum ex radice alicuius numeri non quadrati, et ex aliquo numero,
+in quo quadratus radicis potest plus quadrato illius numeri secundum quantitatem numeri non habentis proportionem ad quadratum radicis, sicuti quadratus numerus ad quadratum numerum, ut compositum ex radice sexnarij et ex binario.
+Per sextum namque intelligitur compositum ex duabus radicibus diuersis, quarum maior potest plus minore secundum quantitatem numeri non habentis proportionem ad quadratum maioris radicis, sicuti quadratus numerus ad quadratum numerum,
+ut est compositum ex radice octonarij et radice quinarij: horum quippe sex binomiorum radices habentur ex ordine sic. Primi quidem binomij radix est aliqua ex predictis sex lineis binomijs;
+quia cum multiplicatur numerus binomialis inse, nimirum ex ipsa multiplicatione primum binomium surgit. Radix quippe secundi binomij dicitur bimedialis prima, que componitur ex duabus radicibus radicis potentia solum commensurabilibus
+numerum continentibus: hoc est cum multiplicatur una earum in aliam, prouenit inde numerus ratiocinatus: ut si prima fuerit radix radicis de .VIII., et alia radix radicis duorum, prouenit ex earum multiplicatione
+radix radicis de .XVI., scilicet II. Tertij autem binomij radix est linea, que dicitur bimedialis secunda, que componitur ex duabus radicibus radicis potentia solum commensurabilibus medium, scilicet radicem numeri continentibus:
+hoc est cum multiplicatur una earum in aliam, id quod prouenit, est radix numeri non quadrati: ut si prima fuerit radix radicis .XII. Secunda radix radicis trium, ex quarum multiplicatione surgit
+in radicem sexnarij, scilicet in radicem radicis de .XXXVI. Quarti quoque binomij radix est linea, que dicitur maior, que componitur ex duabus lineis potentia incommensurabilibus, quarum quadrati insimul coniuncti
+faciunt numerum ratiocinatum; et ex multiplicatione unius in aliam prouenit numerus inratiocinatus, scilicet radix numeri. Vt si prima fuerit radix de .IIII. et ex radice de .XIII., et alia fuerit radix de .IIII. minus radice de XIII. Quinti siquidem binomij radix

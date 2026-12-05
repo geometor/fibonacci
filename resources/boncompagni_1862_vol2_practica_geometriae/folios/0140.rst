@@ -1,0 +1,37 @@
+:folio: 0140
+:page: 133
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0140.g1.svg
+   :alt: Geometric diagram on folio 0140 (figure 1)
+
+.. picture:: 0140.g2.svg
+   :alt: Geometric diagram on folio 0140 (figure 2)
+
+.. picture:: 0140.g3.svg
+   :alt: Geometric diagram on folio 0140 (figure 3)
+
+fuit sicut .ms. ad .ls., ita trigonum .tbg. ad trigonum .tad. Vnde si permutauerimus, erit sicut numerus .ms. ad trigonum .tbg., ita numerus .ls. ad trigonum .tad.,
+et numerus .ns. ad trigonum .thk.: ergo numeri .ls., et .ns. ad trigonum .tad., et .thk. sunt in una proportione; in ea uidelicet quam habet numerus .ms. ad superficiem .tbg.,
+in qua etiam est numerus .nm. ad quadrilaterum .hg.: quare disiunctim erit sicut .sl. ad .ln., ita trigonum .tad. ad quadrilaterum .ak.; et erit etiam sicut .sn. ad .nm.,
+ita quadrilaterum .ak. ad quadrilaterum .hg.: ergo diuisum est quadrilaterum .ag. datum per lineam .hk. equidistantem basi .bg. in proportione etiam data numeri .ln. ad numerum .nm.;
+quod oportebat facere: quod etiam operemur cum numeris: est enim, ut diximus superius, quadratum linee .tb. 400, et linee .ta. 64, quorum proportio in minimis est sicut .25 ad .4:
+quare ponam .ms. 25., et .ls. 4., remanebit .ml. 21.; quibus diuisis in proportione data, scilicet in ea quam habet .4. ad .3. super punctum .n., erit .ln. 12. et .n.m. 9:
+quare si acceperimus quadratum linee .th. ad quadratum linee .tb., sicut .sn. ad .sm., hoc est sicut 16 ad .25., inueniemus rursus, quadratum linee .th. esse .256.; quare .th. erit .16.,
+sicut superius inuenimus. Vel aliter quadratum linee .ta. auferam ex quadrato linee .tb., remanent .336.; super quatuor septimas quorum, scilicet super .192, si addiderimus quadratum linee .ta.,
+erunt similiter .256. pro quadrato linee .th. Et si per rectam protractam super duo latera equidistantia quadrilaterum caput abscisum in data aliqua proportione diuidere uis,
+ipsa latera in eadem proportione diuide, et in puncta diuisionum lineam protrahe. Verbi gratia: uolumus quadrilaterum .abgd. super latera .ad. et .bg. equidistantia in data proportione .ez. ad .zi. secare.
+Ponam inter .ad. et .bg. puncta .t.k., et sit sicut .ez. ad .zi., ita .at. ad .td., et .bk. ad .kg.; et copulabo .tk.
+Dico, quadrilaterum .ak. ad quadrilaterum .tg. esse sicut .ez. ad .zi.; quod sic probatur: producam a puncto .t. in punctis .bg. rectas .tb. et .tg., et erunt trigona .tbk. et .tkg. sub altitudine una;
+quare est sicut .bk. ad .kg., ita trigonum .tbk. ad trigonum .tkg. Rursus quia trigona .bat. et .gtd. sunt sub altitudine una, cum sint inter duas equidistantes, est sicut .at. ad .td.,
+hoc est .bk. ad .kg., ita trigonum .bat. ad trigonum .gtd.: ergo sicut .bk. ad .kg., hoc est sicut .ez. ad .zi., ita quadrilaterum .ak. ad quadrilaterum .tg.:
+diuisum est ergo quadrilaterum .abgd. in proportione data a recta .tk. protracta super latera equidistantia; quod oportebat facere. Et si diuisionem in eadem proportione ab angulis .a. et .d. habere uolumus,
+ponemus super latus .bg. puncta .n.l.; et iaceat recta .kl. equalis recte .ta., et recta .gn. equalis recte .bl., ut in hac alia ostenditur figura;
+et copulabimus rectas .dn. et .al.; et probabitur per ea que dicta sunt, trigonum .abl. equale esse quadrilatero .a.k.: quare erit sicut .ez. ad .zi., ita trigonum .abl. ad quadrilaterum .algd.
+Rursus quia trigona .abl. et .dgn. sunt super equas bases .bl. et .gn.; et in eisdem equidistantibus .ad. et .bg. erunt sibi inuicem equalia. Quare trigonum .dgn. equale est quadrilatero .abkt.;
+quare residuum, scilicet quadrilaterum .nbad., equale erit quadrilatero .tkgd. Vnde erit sicut quadrilaterum .abkt. ad quadrilaterum .tkgd., hoc est sicut .ez. ad .zi., ita .dgn. trigonum ad quadrilaterum .nbad.:
+diuisum est ergo quadrilaterum .abgd. ab angulis .a. et .d. in data proportione .ez. ad .zi.; quod oportebat facere.
+Et si ab aliquo angulorum .b. et .g. rectam protrahere uis diuidentem quadrilaterum .abgd. in ea proportione quam habet .ez. ad .zi., hoc dupliciter facere potes:

@@ -1,0 +1,34 @@
+:folio: 0024
+:page: 17
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0024.g1.svg
+   :alt: Line segment agbd
+
+si linea .ab. in duo equalia diuisa fuerit super .g.; et apponatur ei in directo linea .bd. Dico quod tetragonum linee .ad. cum tetragono linee bd.
+duplum est tetragonorum linee .ag. et linee .g.d. Quoniam linea .ad. in duo utlibet diuisa est super .b.; erit itaque quadratus linee .ad cum quadrato linee .bd
+equalis quadrato .ab. et duplo bd. in .ad. Sed duplum .bd iu .ad est sicut duo quadrati linee .bd cum duplo .bd. in .ba.; ergo tetragonum .ab.
+cum duobus quadratis linee .bd., et cum duplo .bd. in .ba. equantur quadratis linearum .ad. et bd. Verum multiplicatio .bd. in .ab. dupla est multiplicationj .bd.
+in gb., cum dimidia sit .bg. ex ab. Quare duplum .bd in .ab. est quadruplum ex bd. in .gb.; ergo tetragonum .ab. cum duobus quadratis linee bd,
+et cum quadruplo .bd. in .gb. equatur duobus quadratis linearum .ad et bd.
+
+Sed tetragonum linee .ab. quadruplum est tetragoni, quod á media .ab. describitur, scilicet á linea .gb.;
+ergo quadruplum tetragoni .gb. cum duobus tetragonis linee .bd., et cum quadruplo multiplicationis .bd. in .gb. equatur duobus quadratis linearum ad. et bd.
+Rursus quoniam linea gd in duo diuisa est super .b., erunt duo quadrati portionum .gb. et bd. cum duplo .bd. in .bg. equales quadrato linee .gd.
+Quare duplum quadrati linee gb. cum duobus quadratis linee .bd., et cum quadruplo .bd. in .gb., erit duplum quadrati linee .gd. Reliquum uero duplum quadrati linee .gb.
+duplum est quadrati linee .ga. Ergo quadruplum quadrati linee gb., et duo quadrati linee .bd. cum quadruplo .bd. in gb. dupli sunt tetragonorum portionum .ab. et bd.
+Sed quadruplum quadrati linee .gb., et duo quadrati linee .bd. cum quadruplo .bd. in .gb. ostensi sunt equales duobus quadratis linearum ad et bd.
+Quare et quadrati linearum ad. et bd. dupli sunt quadratorum portionum .ag. et gb.; quod oportebat ostendere. Que etiam ostendamus cum numeris. Sit linea .ab. 10.
+diuisa super punctum .g. in .5 et 5.; cui addatur in directo linea .bd. trium ulnarum, erit tota .ad. 13., et gd. .8.: quadratus quidem linee .ad.
+est 169., et bd. est .9; qui insimul iuncti surgunt in .178., scilicet in duplo de 89., que sunt summa quadratorum .ag et gd., scilicet de 25 et 64.
+Quoniam superfluum uidetur nostris demonstrationibus demonstrare omnia, que Euclides super ostensionibus assignauit. Idcirco quedam ex ipsius libro huic operi uecessaria sine demonstratione proponere procuramus.
+Si tres numeri, uel tres quantitates proportionales fuerint, ita quod sicut primus numerus fuerit ad secundum, ita secundus sit ad tertium; tunc multiplicatio primi numeri in tertium
+equatur quadrato secundi numeri, scilicet multiplicationi eius in se. Exempli causa: sunt .4., et 6., et 9. in una proportione; quia sicut .4. sunt ad .6.,
+ita .6. sunt ad .9.: uel sicut .9. sunt ad .6., ita .6. sunt ad .4. Quare multiplicatio de .4. in .9. surgit in multiplicatione de .6. in 6.
+Vnde quando ex tribus datis numeris multiplicatio primi in tertium facit quadratum secundi numeri; tunc illi tres numeri continue proportionales sunt. Item cum quatuor numeri proportiones (sic) sunt;
+fueritque sicut primus ad secundum, ita tertius ad quartum; tunc multiplicatio primi in quartum equatur multiplicationi secundi in tertium. Verbi gratia: sicuti primus numerus .6.
+est ad secundum .8., ita tertius .9. est ad quartum .12.; erit quidem multiplicatio de .6. in .12. equalis multiplicationi de .8. in .9.
+Surgit enim utraque multiplicatio in .72.: ex hoc uero comprehenditur, quod cum multiplicatio primi numeri in quartum est equalis multiplicationi secundi in tertium; tunc illi quatuor numeri proportionales sunt, in ipsa uidelicet proportione, in qua

@@ -1,0 +1,41 @@
+:folio: 0135
+:page: 128
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0135.g1.svg
+   :alt: Geometric diagram on folio 0135 (figure 1)
+
+.. picture:: 0135.g2.svg
+   :alt: Geometric diagram on folio 0135 (figure 2)
+
+.. picture:: 0135.g3.svg
+   :alt: Geometric diagram on folio 0135 (figure 3)
+
+.. picture:: 0135.g4.svg
+   :alt: Geometric diagram on folio 0135 (figure 4)
+
+eritque inter .bz., uel inter .zf., siue inter .fa., uel erit unus ex ipsis; unde si datus punctus fuerit .b., diuidetur utique quadrilaterum .abgd. in duo equa a linea .bc.:
+similiter si datus punctus fuerit .z., recta quidem .zi. diuidit quadrilaterum .abgd., ut dictum est. Et si .f. fuerit punctus datus, nimirum recta .fg. secabit quadrilaterum .abgd. in duo equa,
+ut ostensum est: et si .a. fuerit, secabitur a recta .al. in duo eque secundum ea que premisimus. Sed sit datus punctus .h. inter .b.z. puncta, copulabo lineam .hi.;
+et per punctum .z. protraham rectam .zc. equidistantem recte .ih., et copulabo rectam .hc. Dico, quadrilaterum .abgd. sectum esse in duo equa a linea .hc. protracta a puncto .h.;
+quod sic probatur. Quoniam inter equidistantes .hi. et .zc., et super basim .hi. sunt trigona .hic. et .hiz., ipsa trigona sibi inuicem sunt equalia; quare si addiderimus unicuique eorum in comune
+quadrilaterum .igbh., erit quadrilaterum .cgbh. equale quadrilatero .izbg., quod est dimidium totius quadrilateri .abgd., ut ostensum est. Et si a puncto .p. posito inter .zf. recta sit protrahenda,
+copulabitur recta .pi., et ei equidistans erit recta .zq.; et copulabitur recta .pq., que diuidit quadrilaterum .abgd. in duo equa; quod probatione non indiget, cum per ea que dicta sunt liquide patefiat:
+et si punctus datus fuerit inter .a. et .f., sit .r., copulabo rectam .rg., et ei equidistantem ponam rectam .fs., et copulabo rectam .rs., que diuidet quadrilaterum .abgd. in duo equa:
+uerbi gratia: trigona .fsg. et .sfr. sibi inuicem equalia sunt; quibus addito in comune trigono .sbf., erit trigonum .rbs. equale trigono .fbg.
+Sed trigonum .fbg. est dimidium quadrilateri .abgd.; quare et trigonum .rbs. erit dimidium eiusdem quadrilateri. Simili quoque modo operandum est, si punctus datus fuerit super latus .dg.
+
+**DEMONSTRABO** rursus alio modo qualiter quadrilatera duorum laterum equidistantium diuidi debeant ab angulis ipsius. Sit quadrilaterum .abgd. caputascisum, cuius .ad. et .bg. latera sint equidistantia,
+et minus eorum sit .ad.; et protraham in eo dyametros .ag. et .bd. sese inuicem secantes super punctum .m.;
+et quia latera .ad. et .bg. sunt equidistantia, erunt trigona .amd. et .bmg. similia: quare est sicut .bg. ad .ad., ita .bm. ad .md., et .gm. ad .ma.:
+maior enim .bg. quam .ad.; maior ergo et .bm. quam .md., et .gm. quam .ma.: diuidantur ergo dyametri .ag. et .db. in duo equa super puncta .e.z.,
+et per punctum .e. equidistans dyametro .bd. trahatur recta .ec., et copuletur recta .bc. Dico, quadrilaterum .abcd. diuisum esse ab angulo .b. a linea .bc.;
+quod sic probatur: copulabo rectas .be. et .ed.; et quia punctus .e. est in medio dyametri .ag., erunt trigona .ade. et .deg. sibi inuicem equalia,
+nec non et trigonum .abe. trigono .bge. est equale; quare quadrilaterum .edab. dimidium totius quadrilateri .abgd. continet: et quia trigona .bdc. et .bde. sunt inter equidistantes .bd. et .ec.
+et super basim .bd., erunt sibi inuicem equalia: quibus addito in comune trigono .abd., erit quadrilaterum .abcd. equale quadrilatero .abed. Sed quadrilaterum .abed. dimidium est quadrilateri .abgd.;
+quare et quadrilaterum .abgd. dimidium est quadrilateri .abgd. Similiter si protraxerimus lineam .zf. equidistantem dyametro .ag., et copulauerimus rectam .gf., erit quadrilaterum .abgd. diuisum in duo equa
+a linea .gf. protracta ab angulo .g. Deinde ut diuisio proueniat a reliquis angulis, accipiam rectas .bl. et .gn. equales dimidio laterum .ad. et .bg.;
+uel lineas .ce. et .fz. producam, et cadent necessario super puncta .l.n.; quia superius protracta fuit .ne. equidistans dyametro .bd.

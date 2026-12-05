@@ -1,0 +1,40 @@
+:folio: 0021
+:page: 14
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0021.g1.svg
+   :alt: Line segment agb divided at g (3, 7)
+
+.. picture:: 0021.g2.svg
+   :alt: Auxiliary line segment d
+
+.. picture:: 0021.g3.svg
+   :alt: Line segment abg divided at b (3, 7)
+
+in numero .db., totiens oritur numerus .ab. ex multiplicatione .db. in totum .ab. Quare quotiens unitas est in numero ab., scilicet in portionibus ag. gd.
+et .db., totiens coadunabitur numerus .ab. ex multiplicationibus ag. et gd. et db. in .ab. Verum quotiens unitas est in .ab., totiens numerus .ab. surgit
+ex multiplicatione .ab. in se. Quare summa multiplicationum .ag. et gd. et db. in .ab. equatur multiplicationi .ab. in se, quod oportebat ostendere. Nam ut hec clarius
+uideantur, esto recta .ab. .10. ulnarum; et portio .ag. sit .2.; .gd. uero .3; .db. quoque .5.; si autem multiplicentur 2. in .10., et 3 in .10., et .5. in .10.,
+hoc est .ag, et gd., et db. in tota .ab.; et coniungantur multiplicationes in unum numerum .100. ex earum congregatione procreabuntur, que equantur multiplicationi de 10. in .10.
+Item si recta linea diuidatur in quantaslibet portiones; et unaqueque multiplicabitur per aliam quamlibet lineam, omnes multiplicationes in unum coniuncte equabuntur multiplicationi totius linee diuisę
+in aliam lineam. Quod ostendamus cum numeris. Sit linea .10. ulnarum diuisa in .2., et 3., et 5.; et alia quelibet linea sit .12. ulnarum. Siquidem si multiplicentur 2,
+et 3, et 5. in 12, et iungantur eorum multiplicationes in unum, nimirum equabuntur multiplicationi de 10. in .12., scilicet 120. Rursus si recta diuidatur ubilibet
+in duas portiones, erit multiplicatio unius portionis in se cum multiplicatione eiusdem portionis in aliam, equalis multiplicationi eiusdem portionis in totam lineam:
+ut si linea .ab. diuidatur super punctum .g., erit multiplicatio .ag. in se cum .ag. in .gb. equalis multiplicationi .ag. in tota .ab.:
+adiaceat itaque quedam recta .d. equalis recte .ag.; et erit multiplicatio linee .d. in .ag., et in .gb. equalis multiplicationi .d. in totam .ab.:
+uerum multiplicatio .d. in .ag. est sicut multiplicatio .ag. in se ipsam, cum recta .d. sit equalis recte .ag.; et multiplicatio recte .d. in .gb.
+est sicut multiplicatio recte .ag. in rectam .gb. Quare multiplicatio ag in se cum .ag. in .gb. equatur multiplicationi .ag. in .ab., ut oportebat ostendere.
+Vel si hoc cum numeris demonstrare uolumus, sit ag. 3, et bg. .7; quare tota .ab. erit .10.: multiplicatio quidem ag. in se, scilicet de 3 in .3
+cum multiplicatione de 3. in .7., scilicet de .ag. in .gb., surgunt in .30., que equantur multiplicationi .ag. in .ab., scilicet de 3. in .10. ut dictum est.
+Adhuc si recta linea diuidatur ut accidat in duas portiones, erunt duo quadrati utriusque portionis cum duplo multiplicationis unius portionis in aliam, equales quadrato,
+scilicet multiplicationi totius linee in se. Vt si linea .ag. diuidatur in duas portiones, que sunt .ab. et .bg. Dico quod multiplicatio .ab. in se
+cum multiplicatione .bg. in se, et cum duplo multiplicationis .ab. in .bg., equatur multiplicationi totius .ag. in se ipsam. Quoniam linea .ag. diuisa est in duo in puncto .b.,
+erit multiplicatio .ab. in se cum .ab. in bg., sicut multiplicatio .ab. in tota .ag.
+
+Similiter et multiplicatio .bg. in se cum multiplicatione .gb. in .ba. est sicut multiplicatio .gb. in totam .ga.: ergo multiplicatio .ab. in se cum .bg. in se,
+et cum duplo multiplicationis .ab. in .bg. equantur duabus multiplicationibus, que sunt .ab. in .ag., et bg. in .ag. Verum multiplicatio ab. in .ag. cum .bg. in .ag.
+equatur multiplicationi .ag. in se. Quare quadratum .ab. cum quadrato .bg., et cum duplo multiplicationis .ab. in .bg. equatur quadrato linee .ag., quod oportebat ostendere.
+Quod etiam demonstrabimus cum numeris. Sit linea .ab. 3., et .bg. 7.; quare tota linea .ag. erit .10. Vnde si acceperimus quadratum linee .ab., scilicet .9.; et quadratum

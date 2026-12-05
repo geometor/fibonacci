@@ -1,0 +1,36 @@
+:folio: 0108
+:page: 101
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0108.g1.svg
+   :alt: Geometric diagram on folio 0108 (figure 1)
+
+.. picture:: 0108.g2.svg
+   :alt: Geometric diagram on folio 0108 (figure 2)
+
+.. picture:: 0108.g3.svg
+   :alt: Geometric diagram on folio 0108 (figure 3)
+
+.. picture:: 0108.g4.svg
+   :alt: Geometric diagram on folio 0108 (figure 4)
+
+punctum .e.; et sit proportio recte .de. ad rectam .da. sicut .da. ad .db.; quare .ed. erit .16, scilicet duplum linee .da.; cum .da. sit duplum linee .db.
+Vel aliter multiplicetur .ad. in .dg., scilicet .8 per 8., erunt 64; que diuidantur per rectam .bd., scilicet per .4., uenient .16 pro linea .de., ut diximus; erit ergo tota dyameter .be. 20.;
+et sumatur centrum circulj punctus .f.; et copulentur .fa. fg., et erit sector .fabg.: quare si multiplicauerimus .fb. in dimidium arcus .abg., scilicet in arcu .bg., ueniet area sectoris
+.fabg.; de qua si abstulerimus aream trigoni rectilinei .fag., que colligitur ex .fd. in .dg., remanebit utique area sectionis contente sub .ag. recta, et arcu .abd.
+Et si aream relique portionis circulj, que continetur sub recta .ag., et arcu .aeg., habere desideras, semidyametrum, scilicet .fe., in medietatem arcus .aeg. multiplica, et
+prouenienti sume aream trigoni .fag. superadde, et habebis embadum sectionis .aeg.; et sic studeas operari in similibus.
+
+ET si occurreret tibi metiendi campum habentem figuram sectoris, uidelicet quod sit composita ex triangulo, et circulj portione, ut campum .abgd., qui componitur
+ex triangulo .abd., et sectione circulj .bgd., que cognoscitur, sectorem non esse si linee .ab. et .ad. inequales sibi inuicem sint; uel si protracta recta infra figuram,
+ut linea .ag. inequalis fuerit uni rectarum .ab. et .ad.; cuius embadum habebis, si areas sectionis .bgd., et triangulj .abd in unum coniunxeris. ITEM si uolueris
+mensurare campum habentem figuram piscis. Videlicet que sit composita ex duabus circulj sectionibus, ut figuram .ezit., que componitur ex duabus sectionibus circulj,
+que sunt .ezi. et .e.t.i., accipies siquidem embadum unius cuiusque sectionis; et quod ex ipsa coniunctione prouenit, erit embadum figure .e.z.i.t. RVRSVS
+est campus, cui figura elana, uel obliqua dicitur, que circundatur ab una tantum linea minime circulum faciente, cuius duo dyametri .ag. et .bd. se se secundum rectum angulum
+secantes sibi inuicem sunt inequales: hanc itaque poteris mensurare, si eam in figuris rectilineis soluere procuraueris; ex quibus prima, et maior erit quadrilaterum rectilineum
+contentum sub rectis .ba. et .bg. et .da. et .dg., et remanebunt ex ipsa figura pectora quatuor, quorum unum continetur sub recta .ab., et curua .aeb. Aliud namque est contentum
+á recta .bg., et curua .bzg. Tertium uero est sub recta .gd., et curua .gid. Quartum quidem continetur sub rectis .da. et curua .dta.; in quibus quatuor pectoribus
+si protraxerimus triangulos .eab. et .zbg. et .igd. et .tad. rectilineos, non remanebit ex tota figura nisi parum quod continetur sub pectoribus .8.: et si in quolibet ipsorum

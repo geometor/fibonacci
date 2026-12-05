@@ -1,0 +1,31 @@
+:folio: 0052
+:page: 45
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0052.g1.svg
+   :alt: Geometric diagram on folio 0052 (figure 1)
+
+Volumus inuenire quantitatem linee protracte, et terminate in notis terminis duorum laterum trigoni, que non sit equidistans reliquo lateri. Sit idem trigonum .bag.; et protracta sit linea .ez.
+et sit .eb. due tertie linee .ba. et .z. sit in medio .bg.: ergo .be. est 2/3 8., remanet .ea. 1/3 4.: uolumus ergo scire quantitatem .ez.:
+protrahatur cathetus .bd., quam esse .12. superius demonstrauimus; et est minor casus .ad. 5.; maior quoque .dg. est .9.; et per punctum .e. basi .ag. equidistans ducatur .ei.;
+et per punctum .z. equidistans catheto .bd. protrahatur .ztk. Et quoniam linea .zk. equidistans est linee .bd., est sicut .zg. ad .gb., ita .gk. ad .gd., et .zk. ad .bd.:
+sed .gz. ex .gb. est medietas. Quare .gk. ex .gd. et .zk. ex .bd. sunt medietas.
+
+Ergo .gk. est 1/2 4., et remanet .kd. totidem, et .zk. est .6.
+Rursus protrahatur .ef. equidistans catheto .bd.; eritque sicut .ae. ad .ab., ita .af. ad .ad., et .ef. ad .bd. Quare .af. est 2/3 1., remanet .fd. 1/3 3.,
+et .ef. est .4., scilicet tertia pars ex .bd. Et quoniam equidistantes sunt linee .ef. et .tk. catheto .bd.; et sibi inuicem equidistantes sunt, et copulant equidistantes .et. et .fk.;
+quare .tk. est equalis .ef., et .et. linee .fk. Sed .fk. equatur duabus, que sunt .kd. et .df., hoc est 1/2 4. et 1/3 3. Quare tota .kf. est 5/6 7.
+Ergo .te. est 5/6 7. Similiter .tk. est 4, cum sit equa .ef., remanet .tz. 2. Et quoniam in duabus equidistantibus .ei. et .ag. recta incidit .zk.;
+exterior angulus .zte. equalis est opposito, et interiori .zkf. Sed rectus .zkf., cum rectus sit qui sub .bdk., rectus quoque qui sub .zte. Orthogonium ergo est trigonum .zte.;
+et sunt duo latera nota, illa uidelicet que continent angulum rectum. Quare tertium latus, scilicet .ez., notum erit, ut prediximus; cum quadratus eius equetur duobus quadratis linearum .zt. et .te.
+Nam quadratus ex .zt. est .4., et ex .te. est .61., et tertia, et trigesima sexta pars unius; quibus additis cum .4., reddent 13/36 65. pro quadrato linee .ez.;
+quorum radix, que est parum amplius ex 1/12 8., est quantitas linee .ez.; quod oportebat ostendere. Possumus autem aliter ad notitiam linearum .zt. et .te. deuenire.
+Est enim trigonum .zti. simile trigono .bdg. propter rectam .ti., que est equidistans linee .dg. et .zt. linee .bd.: est enim latus .zi. lateri .bg. simile;
+et .it. lateri .gd.; reliquum .zt. reliquo .bd. est simile: est ergo sicut .zi. ad .bg., ita .it. ad .gd., et .zt. ad .bd.: est enim .gi. tertia pars ex .gb.;
+et .gz. est medietas ex .gb. Quare .iz. est sexta pars ex .gb., scilicet 1/6. Ergo .zt. est sexta ex .bd., scilicet .2.; et .it. est sexta ex .gd., scilicet 1/2 1.;
+quo extracto ex .ie., que est 1/3 9., remanet .te. 5/6 7, ut prediximus.
+
+Aliter protrahatur .ic. equidistans linee .bd.; et erit trigonum .icg. simile trigonis

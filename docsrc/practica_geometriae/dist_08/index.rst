@@ -1,7 +1,11 @@
 :title: DISTINCTIO VIII — SUBTILITATES GEOMETRICAE & FLOS (1225)
 :layout: book
+:canonical_id: Distinctio VIII
+:breadcrumb_title: Distinctio VIII
 :order: 8
 :folio: boncompagni_1862_vol2_practica_geometriae:0214
+:folios: pg:0214, pg:0215, pg:0216, pg:0217, pg:0218, pg:0219, pg:0220, pg:0221, pg:0222, pg:0223, pg:0224, pg:0225, pg:0226, pg:0227, pg:0228, pg:0229, pg:0230, pg:0231, pg:0234, pg:0235, pg:0236, pg:0237, pg:0238, pg:0239, pg:0240, pg:0241
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Subtilitates Geometricae, pentagon and decagon in circle d=10, Abu Kamil's quartic, and the Flos imperial cubic and congruum.
 
 .. _dist-08-en:
@@ -19,17 +23,8 @@ DISTINCTIO VIII — SUBTILITATES GEOMETRICAE & FLOS (1225)
 .. _dist-08-subtilitates-en:
 .. _unit-5-dist8-en:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0214
-   :page: 207
-
-.. picture:: 0214.g1.png
-   :alt: Archival folio 0214 g1
-
 .. picture:: 0214.g1.svg
    :alt: Pentagon acefh inscribed in square abgd
-
-.. picture:: 0214.g2.png
-   :alt: Archival folio 0214 g2
 
 .. picture:: 0214.g2.svg
    :alt: Regular pentagon abgde inscribed in circle with center c
@@ -57,24 +52,13 @@ Adding :math:`\frac{6}{25}` *census census* to both sides and subtracting :math:
 Multiply half the *census*, :math:`62\frac{1}{2}`, by itself, giving :math:`3906\frac{1}{4}`; cast out :math:`3125`, leaving :math:`781\frac{1}{4}`. Subtract its root from :math:`62\frac{1}{2}`, leaving :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}` for the *census*, whose root is the *res*, namely the pentagonal side.
 
 Otherwise: on diameter *bf*, let us take center *h* and add to radius *bh* its fourth part *hi*, so *bi* is :math:`6\frac{1}{4}`. As proved in Euclid's Thirteenth Book, *bi* is to *ic* as *ic* is to *ih*; hence *bi* is to *ih* as the square on *bi* to that on *ci*. 
-For *bi* is five times *ih*, so the square on *bi*, :math:`39\frac{1}{16}`, is five times the square on *ci*; thus *ci* is :math:`\sqrt{7\frac{13}{16}}`. Subtracting this from *bi* leaves :math:`6\frac{1}{4} - \sqrt{7\frac{13}{16}}` for *bc*. Since *fb* is to *ba* as *ba* to *bc*, *ba* squared equals *fb* (:math:`10`) times *bc*, that is, :math:`10` times :math:`6\frac{1}{4} - \sqrt{7\frac{13}{16}}`,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0215
-   :page: 208
-
-.. picture:: 0215.g1.png
-   :alt: Archival folio 0215 g1
+For *bi* is five times *ih*, so the square on *bi*, :math:`39\frac{1}{16}`, is five times the square on *ci*; thus *ci* is :math:`\sqrt{7\frac{13}{16}}`. Subtracting this from *bi* leaves :math:`6\frac{1}{4} - \sqrt{7\frac{13}{16}}` for *bc*. Since *fb* is to *ba* as *ba* to *bc*, *ba* squared equals *fb* (:math:`10`) times *bc*, that is, :math:`10` times :math:`6\frac{1}{4} - \sqrt{7\frac{13}{16}}`, giving :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}` for the square on *ba*, whose root is pentagonal side *ab*—the root of the remainder between :math:`\sqrt{781\frac{1}{4}}` and :math:`62\frac{1}{2}`. That remainder slightly exceeds :math:`34\frac{1}{2}`, whose approximate root is :math:`6 - \frac{1}{8}`; and this is *ab* by approximation.
 
 .. picture:: 0215.g1.svg
    :alt: Regular decagon inscribed in circle with center a
 
-.. picture:: 0215.g2.png
-   :alt: Archival folio 0215 g2
-
 .. picture:: 0215.g2.svg
    :alt: Pentagon abgde inscribed in circle with diagonals ag, gd, zi
-
-giving :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}` for the square on *ba*, whose root is pentagonal side *ab*—the root of the remainder between :math:`\sqrt{781\frac{1}{4}}` and :math:`62\frac{1}{2}`. That remainder slightly exceeds :math:`34\frac{1}{2}`, whose approximate root is :math:`6 - \frac{1}{8}`; and this is *ab* by approximation.
 
 And if you wish to know the side of a decagon in a circle of diameter :math:`10`, divide semicircle arc *abcf* into five equal parts *ab*, *bc*, *cd*, *de*, *ef*; draw chords *ab*, *bc*, *cd*, *de*, *ef*, each a decagon side; and join *ac* and *df*, each a pentagon side. 
 Draw lines *ad* and *cf*. Since arc *ac* equals arc *fd*, adding common arc *cd* makes arc *acd* equal to arc *cdf*; hence *ad* equals *cf*. In circle *abg*, quadrilateral *cafd* has diagonals *cf* and *ad*; thus *af* times *cd* plus *ac* times *fd* equals *cf* times *ad*, that is, *cf* squared. 
@@ -86,25 +70,14 @@ Otherwise I shall find the decagon and pentagon sides from a known diameter. Let
 This is proved thus: since *fi* is bisected at *h* and *il* is added to it, *il* times *fl* plus *hi* squared equals *hl* squared. Since *gh* equals *hl*, *li* times *fl* plus *hi* squared equals *hg* squared, which equals the squares on *gi* and *ih*. 
 Subtracting the square on *ih* in common leaves *il* times *fl* equal to *gi* squared. Since *fi* equals *gi*, *il* times *fl* equals *fi* squared; hence *lf* is to *fi* as *fi* is to *il*. 
 Thus line *fl* is divided in extreme and mean ratio, with greater part *fi* the hexagon side and lesser part *il* the decagon side, as in Euclid. Since the pentagon side equals in square the hexagon and decagon sides (*gi* and *il*), *gl* is the pentagon side. 
-To work this out in numbers, let diameter *af* be :math:`10`; then *gi* is :math:`5` and *ih* is :math:`2\frac{1}{2}`. Squaring *gi* and *ih*,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0216
-   :page: 209
-
-.. picture:: 0216.g1.png
-   :alt: Archival folio 0216 g1
+To work this out in numbers, let diameter *af* be :math:`10`; then *gi* is :math:`5` and *ih* is :math:`2\frac{1}{2}`. Squaring *gi* and *ih*, gives :math:`25` and :math:`6\frac{1}{4}`, whose sum is :math:`31\frac{1}{4}` for the square on *gh*, and hence on *hl*. Therefore *hl* is :math:`\sqrt{31\frac{1}{4}}`. Subtracting *hi*, which is :math:`2\frac{1}{2}`, leaves :math:`\sqrt{31\frac{1}{4}} - 2\frac{1}{2}` for *il*, the decagon side, as we found above. 
+And if we square *il* and *gi*, we obtain :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}` for the square of *gl*, the pentagon side, as we said above.
 
 .. picture:: 0216.g1.svg
    :alt: Decagon inscribed in circle with center a and radial triangles
 
-.. picture:: 0216.g2.png
-   :alt: Archival folio 0216 g2
-
 .. picture:: 0216.g2.svg
    :alt: Auxiliary triangle for decagon chord
-
-gives :math:`25` and :math:`6\frac{1}{4}`, whose sum is :math:`31\frac{1}{4}` for the square on *gh*, and hence on *hl*. Therefore *hl* is :math:`\sqrt{31\frac{1}{4}}`. Subtracting *hi*, which is :math:`2\frac{1}{2}`, leaves :math:`\sqrt{31\frac{1}{4}} - 2\frac{1}{2}` for *il*, the decagon side, as we found above. 
-And if we square *il* and *gi*, we obtain :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}` for the square of *gl*, the pentagon side, as we said above.
 
 And when you wish to know the side of a pentagon circumscribing a known circle, make known circle *thm* of diameter :math:`10`; let pentagon *abcdf* circumscribe it. From center *e* join *ea*, *eb*, *eh*, and draw chord *th*, the inscribed pentagon side, bisected by *eb* at right angles at *l*. 
 The square of chord *th* is :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}`; hence the square of its half *tl* is one fourth, :math:`15\frac{5}{8} - \sqrt{48\frac{53}{64}}`. Subtracting this from the square of radius *et* (:math:`25`) leaves :math:`9\frac{3}{8} + \sqrt{48\frac{53}{64}}` for the square on *el*. 
@@ -117,29 +90,17 @@ Otherwise, more readily: since in right triangle *etb* perpendicular *tl* is dra
 Therefore I set *be* as *res*, square it to *census*, and multiply by *el* squared (:math:`9\frac{3}{8} + \sqrt{48\frac{53}{64}}`), giving :math:`9\frac{3}{8}` *census* plus the root of :math:`48\frac{53}{64}` *census census*, equal to :math:`625` drachmae. Reducing to one *census*—multiplying :math:`625` by :math:`\frac{6}{25} - \sqrt{\frac{4}{125}}`—yields :math:`150 - \sqrt{12500}` for the *census*, *be* squared. 
 Subtracting the square on *et* (:math:`25`) leaves :math:`125 - \sqrt{12500}` for the square on *tb*; four times this, :math:`500 - \sqrt{200000}`, is the square of the whole *ab*, as found above.
 
-And if you wish to find the measure of the side of a decagon circumscribing a circle of diameter :math:`10`, upon circle *def* of diameter :math:`10` let there be described two sides *ab* and *bg* of a decagon circumscribing it and tangent to circle
-
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0217
-   :page: 210
-
-.. picture:: 0217.g1.png
-   :alt: Archival folio 0217 g1
-
-.. picture:: 0217.g1.svg
-   :alt: Pentagon chord construction
-
-.. picture:: 0217.g2.png
-   :alt: Archival folio 0217 g2
-
-.. picture:: 0217.g2.svg
-   :alt: Pentagon abgde with diagonal be and center z
-
-*def* at points *d* and *e*; join *de*, *ha*, *hb*, and *hd*, *h* being the center. By what was said in the preceding figure, *ab* is to *dh* as *de* is to *hl*. 
+And if you wish to find the measure of the side of a decagon circumscribing a circle of diameter :math:`10`, upon circle *def* of diameter :math:`10` let there be described two sides *ab* and *bg* of a decagon circumscribing it and tangent to circle *def* at points *d* and *e*; join *de*, *ha*, *hb*, and *hd*, *h* being the center. By what was said in the preceding figure, *ab* is to *dh* as *de* is to *hl*. 
 Hence *ab* squared times *hl* squared equals *de* squared times *dh* squared. Chord *de* is the inscribed decagon side in *def*, found as :math:`\sqrt{31\frac{1}{4}} - 2\frac{1}{2}`; its half is :math:`\sqrt{7\frac{13}{16}} - 1\frac{1}{4}`, whose square is :math:`9\frac{3}{8} - \sqrt{48\frac{53}{64}}`. 
 Subtracting this from *dh* squared (:math:`25`) leaves :math:`15\frac{5}{8} + \sqrt{48\frac{53}{64}}` for *hl* squared. Multiplying this by *ab* squared (*census*) gives :math:`15\frac{5}{8}` *census* plus the root of :math:`48\frac{53}{64}` *census census*, equal to *dh* squared (:math:`25`) times *dl* squared, which product is :math:`937\frac{1}{2} - \sqrt{488281\frac{1}{4}}`. 
 Reduce all to one *census* by multiplying by :math:`\frac{2}{25} - \sqrt{\frac{4}{3125}}`: multiplying this into :math:`15\frac{5}{8}` *census* plus the root of :math:`48\frac{53}{64}` *census census* yields one *census*; and multiply :math:`937\frac{1}{2} - \sqrt{488281\frac{1}{4}}` by :math:`\frac{2}{25} - \sqrt{\frac{4}{3125}}`, 
 and the *census* will equal :math:`75 + \sqrt{625} - \sqrt{3125} - \sqrt{1125}` drachmae, all which is :math:`100 - \sqrt{8000}`, whose root is side *ab*, one of the sides of the decagon circumscribing the circle of diameter :math:`10`.
+
+.. picture:: 0217.g1.svg
+   :alt: Pentagon chord construction
+
+.. picture:: 0217.g2.svg
+   :alt: Pentagon abgde with diagonal be and center z
 
 Otherwise, make *hb* a *res*, square it to *census*, and multiply by *hl* squared (:math:`15\frac{5}{8} + \sqrt{48\frac{53}{64}}`), giving :math:`15\frac{5}{8}` *census* plus the root of :math:`48\frac{53}{64}` *census census*, equal to *dh* squared squared, namely :math:`625` drachmae. 
 Multiply all by :math:`\frac{2}{25} - \sqrt{\frac{4}{3125}}`, so the *census* equals :math:`50 - \sqrt{500}` drachmae, the square on *hb*. Subtracting *hd* squared (:math:`25`) leaves :math:`25 - \sqrt{500}` for *db* squared; four times this, :math:`100 - \sqrt{8000}`, is the square on *ab*, as found above.
@@ -148,26 +109,15 @@ Having shown how from a known diameter to find the inscribed and circumscribed s
 Set pentagon *abgde* with each side :math:`10`; circumscribe it with a circle of diameter *dc*, and join *ge*, *eb*, *bd*. Quadrilateral *ebgd* lies in circle *abgd*; hence *eb* times *dg* plus *gb* times *de* equals *eg* times *db*, or *eg* squared. 
 Set *eb* as *res* and multiply by *dg*, giving :math:`10` *res*; add *bg* times *de* (:math:`100`), giving :math:`100` plus :math:`10` *res* equal to *eg* squared (since *eg* equals *eb*, a *res*); thus :math:`100` plus :math:`10` *res* equals a *census*. Hence *res* is :math:`\sqrt{125} + 5` drachmae, the length of *ge*. 
 Its half is *gl*, :math:`\sqrt{31\frac{1}{4}} + 2\frac{1}{2}` drachmae; squaring it gives :math:`37\frac{1}{2} + \sqrt{781\frac{1}{4}}`. Subtracting this from *gd* squared (:math:`100`) leaves :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}` for *dl* squared. 
-Hence *cd* times *dl* equals *de* squared, since in triangle *ced* perpendicular *el* is drawn from the right angle to the base. Setting diameter *cd* as *res*, multiplying its *census* by *dl* squared gives :math:`62\frac{1}{2}` *census* minus the root of :math:`781\frac{1}{4}` *census census*, equal to *de* squared squared, :math:`10000` drachmae—an equation we can
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0218
-   :page: 211
-
-.. picture:: 0218.g1.png
-   :alt: Archival folio 0218 g1
+Hence *cd* times *dl* equals *de* squared, since in triangle *ced* perpendicular *el* is drawn from the right angle to the base. Setting diameter *cd* as *res*, multiplying its *census* by *dl* squared gives :math:`62\frac{1}{2}` *census* minus the root of :math:`781\frac{1}{4}` *census census*, equal to *de* squared squared, :math:`10000` drachmae—an equation we can also reach otherwise. Since in a circle of diameter :math:`10` the inscribed pentagon side is :math:`\sqrt{62\frac{1}{2} - \sqrt{781\frac{1}{4}}}`, and I want the pentagon side to be :math:`10` and seek its diameter, :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}` is to :math:`100` (its diameter squared) as :math:`100` (the given side squared) to the unknown diameter squared. 
+Hence if we set the unknown diameter as *res* and multiply its *census* by :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}`, we likewise get :math:`62\frac{1}{2}` *census* minus the root of :math:`781\frac{1}{4}` *census census*, equal to :math:`100` times :math:`100`, namely :math:`10000` drachmae, as found above. 
+Reducing this to one *census*—multiplying all you have by :math:`\frac{1}{50} + \sqrt{\frac{1}{12500}}` drachma—gives :math:`200 + \sqrt{8000}` for the square on diameter *cd*. Hence its root, about :math:`17`, will be the sought diameter *dc*.
 
 .. picture:: 0218.g1.svg
    :alt: Decagon abgdeihc inscribed in circle with center m
 
-.. picture:: 0218.g2.png
-   :alt: Archival folio 0218 g2
-
 .. picture:: 0218.g2.svg
    :alt: Decagon abgdeihtc with chord ch and center m
-
-also reach otherwise. Since in a circle of diameter :math:`10` the inscribed pentagon side is :math:`\sqrt{62\frac{1}{2} - \sqrt{781\frac{1}{4}}}`, and I want the pentagon side to be :math:`10` and seek its diameter, :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}` is to :math:`100` (its diameter squared) as :math:`100` (the given side squared) to the unknown diameter squared. 
-Hence if we set the unknown diameter as *res* and multiply its *census* by :math:`62\frac{1}{2} - \sqrt{781\frac{1}{4}}`, we likewise get :math:`62\frac{1}{2}` *census* minus the root of :math:`781\frac{1}{4}` *census census*, equal to :math:`100` times :math:`100`, namely :math:`10000` drachmae, as found above. 
-Reducing this to one *census*—multiplying all you have by :math:`\frac{1}{50} + \sqrt{\frac{1}{12500}}` drachma—gives :math:`200 + \sqrt{8000}` for the square on diameter *cd*. Hence its root, about :math:`17`, will be the sought diameter *dc*.
 
 Otherwise: since the pentagonal-angle chord and the one-fifth chord equal in square five times the hexagon side (the radius), as in Euclid's Fourteenth Book, square *eg* (:math:`\sqrt{125} + 5` drachmae), giving :math:`150 + \sqrt{12500}`. 
 Add the square of side *gd* (:math:`100`), giving :math:`250 + \sqrt{12500}`, five times the radius squared; its fifth part is :math:`50 + \sqrt{500}` for the radius squared; and four times that, :math:`200 + \sqrt{8000}`, is the diameter squared, as found above.
@@ -179,25 +129,14 @@ Subtract :math:`6\frac{1}{4}` *census* and add :math:`500` *res* to both sides, 
 
 Otherwise: let circle *abcdefg* be drawn, and in its half draw :math:`5` equal chords *ab*, *bc*, *cd*, *de*, *ef*, each a one-tenth chord of circle *acg*. Let diameter be *af*, and from its ends draw *ac* and *fd*, each an inscribed pentagon side, subtending a decagonal angle. 
 Draw also *ad* and *cf*; let each decagon chord be :math:`10`. I set diameter *af* as two *res* and multiply by chord *cd* (:math:`10`), giving :math:`20` *res*; and I multiply *ac* by *fd*—the pentagon side squared—giving *census* plus :math:`100` drachmae. 
-This holds because the pentagon side equals in square the hexagon and decagon sides: the hexagon side is *res* (square *census*), and the decagon side :math:`10` (square :math:`100`). Adding *census* and :math:`100` to :math:`20` *res* gives *census* plus :math:`100` plus :math:`20` *res* from *af* times *cd* and *ac* times *fd*, equal to *ad* multiplied
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0219
-   :page: 212
-
-.. picture:: 0219.g1.png
-   :alt: Archival folio 0219 g1
+This holds because the pentagon side equals in square the hexagon and decagon sides: the hexagon side is *res* (square *census*), and the decagon side :math:`10` (square :math:`100`). Adding *census* and :math:`100` to :math:`20` *res* gives *census* plus :math:`100` plus :math:`20` *res* from *af* times *cd* and *ac* times *fd*, equal to *ad* multiplied by *cf*, that is, *cf* squared. Adding the square on *ac* (*census* plus :math:`100`) gives :math:`2` *census* plus :math:`20` *res* plus :math:`200` drachmae, equal to :math:`4` *census*, the diameter squared. Subtracting :math:`2` *census* and halving gives *census* equal to :math:`10` *res* plus :math:`100` drachmae. 
+Solve this by algebra, and *res*—half of diameter *af*—is :math:`\sqrt{125} + 5` drachmae; twice this, :math:`\sqrt{500} + 10` drachmae, is the sought diameter, as found above.
 
 .. picture:: 0219.g1.svg
    :alt: Equilateral triangle abc with parallel de and quadrilateral dbce
 
-.. picture:: 0219.g2.png
-   :alt: Archival folio 0219 g2
-
 .. picture:: 0219.g2.svg
    :alt: Equilateral triangle abc with inscribed quadrilateral and altitude af
-
-by *cf*, that is, *cf* squared. Adding the square on *ac* (*census* plus :math:`100`) gives :math:`2` *census* plus :math:`20` *res* plus :math:`200` drachmae, equal to :math:`4` *census*, the diameter squared. Subtracting :math:`2` *census* and halving gives *census* equal to :math:`10` *res* plus :math:`100` drachmae. 
-Solve this by algebra, and *res*—half of diameter *af*—is :math:`\sqrt{125} + 5` drachmae; twice this, :math:`\sqrt{500} + 10` drachmae, is the sought diameter, as found above.
 
 Otherwise: in the same circle, from center *h* I draw *gh* perpendicular to diameter *af*, make *hi* half of *fh*, join *gi*, make *ik* equal to *gi*, and join *gk*; *gk* is the pentagon side in circle *acf* as proved above, *hk* the decagon side, and *gh* the hexagon side. Set *gh* as *res*. 
 Hence *ih* is half a *res*; squaring *gh* gives *census* and squaring *ih* gives :math:`\frac{1}{4}` *census*, so *gi* squared (*ik* squared) is :math:`1\frac{1}{4}` *census*. Thus *ik* is the root of :math:`1\frac{1}{4}` *census*; subtracting *ih* leaves *hk* as that root minus :math:`\frac{1}{2}` *res* (*hi*), equal to :math:`10` drachmae, the decagon side. 
@@ -209,35 +148,21 @@ and square *hk*, which is the root of :math:`1\frac{1}{4}` *census* minus :math:
 Reduce all this to one *census*—multiplying all you have by :math:`\frac{1}{2} + \sqrt{\frac{1}{20}}` drachma—giving :math:`50 + \sqrt{500}` drachmae equal to the *census* (the radius squared); four times this, :math:`200 + \sqrt{8000}`, will be the length of the diameter. 
 And note that in any circle, when the pentagon side is known, if its square is multiplied by :math:`\frac{1}{2} + \sqrt{\frac{1}{20}}` drachma, what results is the square of half the diameter.
 
-And if you wish to know the diameter of the circle inscribed in equilateral equiangular pentagon *abgde*, each side :math:`10` and center *m*, with *am* half the circumscribing diameter (whose square is :math:`50 + \sqrt{500}`), subtract *ac* squared (:math:`25`), and there
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0220
-   :page: 213
-
-.. picture:: 0220.g1.png
-   :alt: Archival folio 0220 g1
-
-.. picture:: 0220.g1.svg
-   :alt: Completing-the-square rectangle io (ik + mo)
-
-.. picture:: 0220.g2.png
-   :alt: Archival folio 0220 g2
-
-.. picture:: 0220.g2.svg
-   :alt: Equilateral triangle abg with inscribed rectangle cdef and hikl
-
-.. picture:: 0220.g3.png
-   :alt: Archival folio 0220 g3
-
-.. picture:: 0220.g3.svg
-   :alt: Equilateral triangle abg with inscribed rectangle and altitude
-
-will remain :math:`25 + \sqrt{500}` for *cm* squared; four times this, :math:`100 + \sqrt{8000}`, is the square of the inscribed circle's diameter. Subtracting the pentagon side squared from the circumscribing diameter squared (:math:`200 + \sqrt{8000}`) likewise leaves :math:`100 + \sqrt{8000}` for the sought diameter squared. 
+And if you wish to know the diameter of the circle inscribed in equilateral equiangular pentagon *abgde*, each side :math:`10` and center *m*, with *am* half the circumscribing diameter (whose square is :math:`50 + \sqrt{500}`), subtract *ac* squared (:math:`25`), and there will remain :math:`25 + \sqrt{500}` for *cm* squared; four times this, :math:`100 + \sqrt{8000}`, is the square of the inscribed circle's diameter. Subtracting the pentagon side squared from the circumscribing diameter squared (:math:`200 + \sqrt{8000}`) likewise leaves :math:`100 + \sqrt{8000}` for the sought diameter squared. 
 For the square of the diameter of any circle circumscribing an equilateral equiangular figure equals the square of its side plus the square of the inscribed circle's diameter. To prove this, take circle *abc*, inscribe equilateral equiangular triangle *abc*, from center *d* draw *da*, *db*, *dc*, and bisect the sides at *e*, *f*, *g*; 
 draw *de*, *df*, *dg*, each perpendicular to the sides of triangle *abc* and equal to each other. Lines *da*, *db*, *dc* are equal radii of circle *abc*; and since *de*, *df*, *dg* are equal, each is a radius of the circle inscribed in triangle *abc*. 
 Since the squares on *de* and *eb* equal *db* squared, four times the squares on *de* and *eb* equals four times *db* squared. Now four times *de* squared is the square of twice *de*—the diameter of the circle inscribed in *abc*—and four times *eb* squared is *ab* squared, 
 and four times the square of radius *db* is the square of the diameter of circle *abc* circumscribing triangle *abc*; therefore the square of the inscribed circle's diameter together with the square of the circumscribing triangle's side equals the square of the circumscribing circle's diameter. 
 The same is shown for any equilateral equiangular polygon circumscribing a circle and circumscribed by a circle; and this is what I wished to prove.
+
+.. picture:: 0220.g1.svg
+   :alt: Completing-the-square rectangle io (ik + mo)
+
+.. picture:: 0220.g2.svg
+   :alt: Equilateral triangle abg with inscribed rectangle cdef and hikl
+
+.. picture:: 0220.g3.svg
+   :alt: Equilateral triangle abg with inscribed rectangle and altitude
 
 Again, if you wish to know the diameter of the circle inscribed in an equilateral equiangular decagon, since the circumscribing circle's diameter is :math:`\sqrt{500} + 10`, squaring it and subtracting the decagon side squared (:math:`100`) leaves :math:`500 + \sqrt{200000}` for the sought diameter squared.
 
@@ -246,28 +171,17 @@ Multiplying *ad* by *db* (the root of :math:`\frac{1}{3}` *census*) gives the ro
 multiply all you have by :math:`\sqrt{3}`, giving the root of *census census* (which is *census*) plus the root of :math:`3` *census*, equal to :math:`\sqrt{300}`. Halve the root of :math:`3` *census*, giving :math:`\sqrt{\frac{3}{4}}`; square it to get :math:`\frac{3}{4}`; 
 add this to :math:`\sqrt{300}`, giving :math:`\frac{3}{4} + \sqrt{300}`; take its root and subtract :math:`\sqrt{\frac{3}{4}}`, and the remainder is line *ad*, the perpendicular of triangle *abg*; and this is what we wished to expound.
 
-In an equilateral equiangular square *abgd*, each side of which is :math:`10`, an equilateral pentagon *acefh* is inscribed. I wish to know the length of each side of the pentagon. Setting each of them as *res*, there will remain
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0221
-   :page: 214
-
-.. picture:: 0221.g1.png
-   :alt: Archival folio 0221 g1
-
-.. picture:: 0221.g1.svg
-   :alt: Equilateral triangle abg with inscribed rectangle
-
-.. picture:: 0221.g2.png
-   :alt: Archival folio 0221 g2
-
-.. picture:: 0221.g2.svg
-   :alt: Equilateral triangle abg with inscribed rectangles cdef and hikl
-
-for each of *hd* and *cb* :math:`10` minus *res*. Since *ce* and *hf* are equal, *cb* squared plus *be* squared equals *hd* squared plus *df* squared. Since *cb* equals *hd*, *be* equals *fd*; and *eg* equals *gf*, since *bg* equals *gd*. 
+In an equilateral equiangular square *abgd*, each side of which is :math:`10`, an equilateral pentagon *acefh* is inscribed. I wish to know the length of each side of the pentagon. Setting each of them as *res*, there will remain for each of *hd* and *cb* :math:`10` minus *res*. Since *ce* and *hf* are equal, *cb* squared plus *be* squared equals *hd* squared plus *df* squared. Since *cb* equals *hd*, *be* equals *fd*; and *eg* equals *gf*, since *bg* equals *gd*. 
 Since *ef* is *res*, its square is *census*; hence *eg* and *gf* are each the root of :math:`\frac{1}{2}` *census*, leaving :math:`10` minus that root for *df*. Squaring *df* gives :math:`100` plus :math:`\frac{1}{2}` *census* minus the root of :math:`200` *census*; squaring *dh* (:math:`10` minus *res*) gives :math:`100` plus *census* minus :math:`20` *res*. 
 Adding all gives :math:`200` plus :math:`1\frac{1}{2}` *census* minus :math:`20` *res* minus the root of :math:`200` *census*, equal to *census* (*hf* squared). Add :math:`20` *res* and the root of :math:`200` *census*, and subtract *census*, leaving :math:`200` plus :math:`\frac{1}{2}` *census* equal to :math:`20` *res* plus the root of :math:`200` *census*. 
 Reduce all these to one *census* by doubling all you have, giving *census* plus :math:`400` equal to :math:`40` *res* plus the root of :math:`800` *census*. Halve the roots, giving :math:`20 + \sqrt{200}`, and square them, giving :math:`600 + \sqrt{320000}`; 
 cast out :math:`400`, leaving :math:`200 + \sqrt{320000}`; subtract its root from :math:`20 + \sqrt{200}`, and the remainder will be *res*, namely the pentagon side.
+
+.. picture:: 0221.g1.svg
+   :alt: Equilateral triangle abg with inscribed rectangle
+
+.. picture:: 0221.g2.svg
+   :alt: Equilateral triangle abg with inscribed rectangles cdef and hikl
 
 The area of an equilateral equiangular pentagon is :math:`50` drachmae; find each side. Set pentagon *abgde* with circumscribing center *c*, and draw *ca*, *cb*, *cg*, *cd*, *ce*, dividing *abgde* into five equal triangles, one being *ace* of area :math:`10`. 
 You already know that when the pentagon side is :math:`10`, the circumscribing diameter squared is :math:`200 + \sqrt{8000}`, namely twice the side squared plus the root of :math:`\frac{4}{5}` of its fourth power. Setting the side as *res* gives :math:`2` *census* plus the root of :math:`\frac{4}{5}` *census census* for the circumscribing diameter squared. 
@@ -275,35 +189,21 @@ Each of *ca* and *ce* is half this diameter, so *ca* squared is :math:`\frac{1}{
 Multiply *cf* squared by *fa* squared, giving :math:`\frac{1}{16}` *census census* plus the root of :math:`\frac{1}{320}` *census census census*, equal to triangle *ace* squared (:math:`100`). Restore :math:`\frac{1}{16}` *census census* by multiplying all by :math:`16`, giving *census census* plus the root of :math:`\frac{4}{5}` *census census census*, equal to :math:`1600`. 
 Reduce all you have to *census census* by multiplying by :math:`5 - \sqrt{20}`, giving *census census* equal to :math:`8000 - \sqrt{51200000}`; its root is each side of the pentagon.
 
-And if we say: the area of an equilateral equiangular decagon is :math:`100`, find each side. Let *bg* be one side of the decagon, and *a* the center of its circumscribing circle; then each of *ab* and *ag* is a radius, and triangle *abg* is :math:`10`, being :math:`\frac{1}{10}` of the whole
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0222
-   :page: 215
-
-.. picture:: 0222.g1.png
-   :alt: Archival folio 0222 g1
-
-.. picture:: 0222.g1.svg
-   :alt: Equilateral triangle abg with inscribed rectangle cbef
-
-.. picture:: 0222.g2.png
-   :alt: Archival folio 0222 g2
-
-.. picture:: 0222.g2.svg
-   :alt: Equilateral triangle abg with inscribed rectangle cbef and altitudes
-
-.. picture:: 0222.g3.png
-   :alt: Archival folio 0222 g3
-
-.. picture:: 0222.g3.svg
-   :alt: Equilateral triangle abg with inscribed quadrilateral adcf
-
-decagon. You know that when the decagon side is :math:`10`, the circumscribing diameter is :math:`10 + \sqrt{500}`, and its half :math:`5 + \sqrt{125}`. Setting *bg* as *res*, the diameter is *res* plus the root of :math:`5` *census*; hence radius *ab* is :math:`\frac{1}{2}` *res* plus the root of :math:`1\frac{1}{4}` *census*. 
+And if we say: the area of an equilateral equiangular decagon is :math:`100`, find each side. Let *bg* be one side of the decagon, and *a* the center of its circumscribing circle; then each of *ab* and *ag* is a radius, and triangle *abg* is :math:`10`, being :math:`\frac{1}{10}` of the whole decagon. You know that when the decagon side is :math:`10`, the circumscribing diameter is :math:`10 + \sqrt{500}`, and its half :math:`5 + \sqrt{125}`. Setting *bg* as *res*, the diameter is *res* plus the root of :math:`5` *census*; hence radius *ab* is :math:`\frac{1}{2}` *res* plus the root of :math:`1\frac{1}{4}` *census*. 
 Draw perpendicular *ad*, meeting *bg* at midpoint *d*, so *bd* is :math:`\frac{1}{2}` *res*. Squaring *ab* gives :math:`1\frac{1}{2}` *census* plus the root of :math:`1\frac{1}{4}` *census census*; subtracting *bd* squared (:math:`\frac{1}{4}` *census*) leaves :math:`1\frac{1}{4}` *census* plus the root of :math:`1\frac{1}{4}` *census census* for *ad* squared. 
 Multiply by *bd* squared (:math:`\frac{1}{4}` *census*), giving :math:`\frac{5}{16}` *census census* plus the root of :math:`\frac{5}{64}` *census census census census*, equal to :math:`100` (triangle *abg* squared). Multiplying all by :math:`3\frac{1}{5}` gives *census census* plus the root of :math:`\frac{4}{5}` *census census census census*, equal to :math:`320`. 
 Reduce all these to *census census* by multiplying by :math:`5 - \sqrt{20}`, and *census census* equals :math:`1600 - \sqrt{2048000}`; taking the root of its root yields *res*, the sought decagon side. 
 You can also find hexagon side *ab* otherwise: when the hexagon side is divided in extreme and mean ratio, its greater part is decagon side *bg*, as in Euclid. Cutting off *eb* equal to *bd* from *ab*, *ae* squared is five times *eb* squared, as in Euclid. 
 Since *eb* is :math:`\frac{1}{2}` *res* (*bg* being *res*), *eb* squared is :math:`\frac{1}{4}` *census*, so *ae* squared is :math:`1\frac{1}{4}` *census*; thus all *ab* is :math:`\frac{1}{2}` *res* plus the root of :math:`1\frac{1}{4}` *census*, as found above.
+
+.. picture:: 0222.g1.svg
+   :alt: Equilateral triangle abg with inscribed rectangle cbef
+
+.. picture:: 0222.g2.svg
+   :alt: Equilateral triangle abg with inscribed rectangle cbef and altitudes
+
+.. picture:: 0222.g3.svg
+   :alt: Equilateral triangle abg with inscribed quadrilateral adcf
 
 And if we say: in pentagon *abgde*, triangle *agd* has area :math:`10`; find pentagon side *gd*. Set *gd* as *res*; since *ag* is a pentagonal-angle chord and *gd* a decagonal-angle chord, cutting off *gz* equal to *gd* from *ag* makes *ag* to *gz* as *gz* to *za*. 
 Bisecting *gz* at *i*, *ai* squared is five times *gi* squared; *gi* is :math:`\frac{1}{2}` *res* (its square :math:`\frac{1}{4}` *census*), so *ai* is the root of :math:`1\frac{1}{4}` *census*, and all *ag* is the root of :math:`1\frac{1}{4}` *census* plus :math:`\frac{1}{2}` *res*. 
@@ -311,29 +211,18 @@ Then draw perpendicular *at*, meeting *gd* at its midpoint. Since triangle *agd*
 we likewise find *census census* equal to :math:`1600 - \sqrt{2048000}` drachmae; hence the root of the root of this is side *gd*, which we set as *res*.
 
 And if we say: triangle *abe* of pentagon *abgde* has area :math:`10`; find *be*. Set *be* (subtending the pentagon's angle) as *res*, and draw perpendicular *az* bisecting *be*. When *be* is divided in extreme and mean ratio, its greater part equals the pentagon side, as in Euclid; 
-in which it is also found that when any line is divided in extreme and mean ratio, and to the greater part is added the half of the
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0223
-   :page: 216
-
-.. picture:: 0223.g1.png
-   :alt: Archival folio 0223 g1
-
-.. picture:: 0223.g1.svg
-   :alt: Equilateral triangle abc with inscribed square defg
-
-.. picture:: 0223.g2.png
-   :alt: Archival folio 0223 g2
-
-.. picture:: 0223.g2.svg
-   :alt: Equilateral triangle abc with inscribed pentagon adefg
-
-divided line, the square of the added line will be five times the square of half that divided line; and since when line *be* is divided in extreme and mean ratio, its greater part is line *ab*, which is the pentagon side; 
+in which it is also found that when any line is divided in extreme and mean ratio, and to the greater part is added the half of the divided line, the square of the added line will be five times the square of half that divided line; and since when line *be* is divided in extreme and mean ratio, its greater part is line *ab*, which is the pentagon side; 
 if line *bz*, which is half of line *be*, be joined to it, so that one line is made from both, the square of the line compounded of *ab* and *bz* will be five times the square of line *ze*; and *ze* is :math:`\frac{1}{2}` *res*, and its square is :math:`\frac{1}{4}` *census* 
 of the line compounded of *ab* and *bz*. Whence if line *bz* is subtracted from its root, there will remain for line *ab* the root of :math:`1\frac{1}{4}` *census* minus :math:`\frac{1}{2}` *res*: which multiply by itself, giving :math:`1\frac{1}{2}` *census* minus the root of :math:`1\frac{1}{4}` *census census*: 
 cast out from this the square of line *bz*, which is :math:`\frac{1}{4}` *census*, and there will remain for the square of line *az* :math:`1\frac{1}{4}` *census* minus the root of :math:`1\frac{1}{4}` *census census*: which multiply by the square of line *bz*, which is :math:`\frac{1}{4}` *census*, 
 giving :math:`\frac{5}{16}` *census census* minus the root of :math:`\frac{5}{64}` *census census census census*, which equal the square of triangle *abe*, which is :math:`100`: multiply all these by :math:`3\frac{1}{5}`, giving *census census* minus the root of :math:`\frac{4}{5}` *census census census census*, equal to :math:`320` drachmae: 
 reduce all these to *census census*; which is that you multiply all you have by :math:`5`, and by the root of :math:`20`, giving *census census* equal to :math:`1600` drachmae, and the root of :math:`2048000`, whose root will be the square of line *be*.
+
+.. picture:: 0223.g1.svg
+   :alt: Equilateral triangle abc with inscribed square defg
+
+.. picture:: 0223.g2.svg
+   :alt: Equilateral triangle abc with inscribed pentagon adefg
 
 And if we say to you: the measure of triangle *cth* of equilateral and equiangular decagon *abgdeihtc* is :math:`10` in number, how great is line *ch*, which is the chord of :math:`\frac{2}{5}` of the circle circumscribing that decagon? Let the center of its circle be *m*; 
 and draw line *tm*, which divides line *ch* into two equal parts at point *l*; and I shall set *ch* as *res*; and when *ch* is *res*, then its square is *census*, and the square of the diameter of that circle is :math:`2` *census*, and the root of :math:`\frac{4}{5}` *census census*; 
@@ -347,12 +236,7 @@ Reduce therefore all these to *census census*; which is that you multiply all yo
 .. rubric:: *Here end the geometrical questions: and here begin the questions whose solutions are not determinate, that is, which do not fall upon one term only, but upon many.*
 
 As is this, in which it is proposed to find some square number to which, if :math:`5` be added, a square number proceeds therefrom; and this can be done in many ways. You will set for the root of the greater number *res*, and some drachmae, which when multiplied by themselves make a number less than :math:`5`; 
-and let it be one drachma: and let *res* and the drachma be multiplied
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0224
-   :page: 217
-
-by themselves, and there will come *census*, and :math:`2` *res*, and one drachma, which equal *census*, and :math:`5` drachmae: 
+and let it be one drachma: and let *res* and the drachma be multiplied by themselves, and there will come *census*, and :math:`2` *res*, and one drachma, which equal *census*, and :math:`5` drachmae: 
 cast out from both sides *census* and the drachma, and there will remain :math:`2` *res* equal to :math:`4` drachmae; therefore *res* is :math:`2` drachmae; and its square is :math:`4`, the sought number: to which if :math:`5` be added, there will come :math:`9`; which is a square number; and its root is :math:`3`. 
 And if we set two drachmae with *res*, and multiply them by themselves, there will issue *census*, and :math:`4` *res*, and :math:`4` drachmae equal to *census*, and :math:`5` drachmae: let us cast out from both sides *census*, and :math:`4`, and there will remain :math:`4` *res* equal to one drachma; 
 wherefore *res* is :math:`\frac{1}{4}` of a drachma; which multiplied by itself makes :math:`\frac{1}{16}` of one drachma for the sought number: to which if :math:`5` be added, there will come :math:`5\frac{1}{16}`; which is a square number; and its root is :math:`2\frac{1}{4}`.
@@ -371,26 +255,15 @@ to which if :math:`5` be added, there will come :math:`9`, which is a square num
 and if we take the square which proceeds from the aggregation of all the odd numbers that are from one up to :math:`43`, that is, which are below :math:`45`; which square number is :math:`484`, and its root is :math:`22`; and upon that square add :math:`45`, doubtless we shall come to the square number :math:`529`: 
 and because it is so, if we divide each square number by that square number by which we multiplied :math:`5`, doubtless two square numbers will proceed from that division, of which one exceeds the other by :math:`5`, as is sought; 
 and one of those squares will be :math:`53\frac{7}{9}`, and the other :math:`58\frac{7}{9}`: and if you wish to have their roots, divide by the root of :math:`9`, and there will come :math:`7\frac{1}{3}`. 
-Similarly, if we multiply :math:`5` by some even square into two, or four, or more parts, so that each part be odd, and those odd parts lie in the order of odd numbers, we shall be able to arrive at the solution of the above-written question. For example: let us multiply :math:`5`
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0225
-   :page: 218
-
-.. picture:: 0225.g1.png
-   :alt: Archival folio 0225 g1
+Similarly, if we multiply :math:`5` by some even square into two, or four, or more parts, so that each part be odd, and those odd parts lie in the order of odd numbers, we shall be able to arrive at the solution of the above-written question. For example: let us multiply :math:`5` by :math:`16`, giving :math:`80`; and let us divide :math:`80` into two paired numbers which are consecutive in the order of odd numbers, and they will be :math:`39` and :math:`41`: then aggregate all the odd numbers from unity which are below :math:`39`; 
+which aggregation you will have if we multiply by itself half of the two extremes, namely of :math:`1` and :math:`37`; from which multiplication will issue :math:`361`: with which if we add :math:`80`, there will come :math:`441`: if we divide these two squares by :math:`16`, 
+we shall have :math:`22\frac{9}{16}` and :math:`27\frac{9}{16}`, and their roots we shall have if by the root of :math:`16`, which is :math:`4`, we divide :math:`19` and :math:`21`, which are the roots of :math:`361` and of :math:`441`.
 
 .. picture:: 0225.g1.svg
    :alt: Equilateral triangle abc with inscribed square and altitude
 
-.. picture:: 0225.g2.png
-   :alt: Archival folio 0225 g2
-
 .. picture:: 0225.g2.svg
    :alt: Equilateral triangle abc with inscribed pentagon
-
-by :math:`16`, giving :math:`80`; and let us divide :math:`80` into two paired numbers which are consecutive in the order of odd numbers, and they will be :math:`39` and :math:`41`: then aggregate all the odd numbers from unity which are below :math:`39`; 
-which aggregation you will have if we multiply by itself half of the two extremes, namely of :math:`1` and :math:`37`; from which multiplication will issue :math:`361`: with which if we add :math:`80`, there will come :math:`441`: if we divide these two squares by :math:`16`, 
-we shall have :math:`22\frac{9}{16}` and :math:`27\frac{9}{16}`, and their roots we shall have if by the root of :math:`16`, which is :math:`4`, we divide :math:`19` and :math:`21`, which are the roots of :math:`361` and of :math:`441`.
 
 And if of :math:`80` we make :math:`4` odd parts, which are :math:`17` and :math:`19` and :math:`21` and :math:`23`; which four parts are around the fourth part of :math:`80`, which is :math:`20`; and we aggregate the odd numbers which are below :math:`17`, there come :math:`64`, which is a square number, whose root is :math:`8`: 
 upon which if we add :math:`80`, there will come :math:`144`: whence if we divide :math:`64` and :math:`144` by :math:`16`, and their roots by :math:`4`, we shall have what was desired as above.
@@ -408,18 +281,7 @@ and there will be had for the whole triangle *abc* :math:`10`, and the root of :
 Whence if :math:`10` be taken away from both sides, there will remain the root of :math:`\frac{3}{16}` *census census* equal to the root of :math:`1875` minus :math:`10`: reduce therefore all these to *census*, which is that you multiply all you have by the root of :math:`5\frac{1}{3}`, 
 because when the root of :math:`\frac{3}{16}` *census census* is multiplied by the root of :math:`5\frac{1}{3}`, there proceeds the root of :math:`\frac{16}{16}` *census census*, that is, the root of *census census*; and the root of *census census* is *census*: and if you multiply the root of :math:`1875` 
 by the root of :math:`5\frac{1}{3}`, there will come the root of :math:`10000`, which is :math:`100`; and when the root of :math:`5\frac{1}{3}` is multiplied by :math:`10`, there proceeds the root of :math:`533\frac{1}{3}`; therefore *census*, that is, the square of line *de*, is :math:`100` minus the root of :math:`533\frac{1}{3}`, 
-whose root is line *de*; and this I wished to find. And since triangle *ade* is of equal sides, the square of side *ad* will likewise be :math:`100` minus the root of :math:`533\frac{1}{3}`. Whence if their root be taken away from :math:`10`, there will remain for line *db* :math:`10` minus the root of the difference,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0226
-   :page: 219
-
-.. picture:: 0226.g1.png
-   :alt: Archival folio 0226 g1
-
-.. picture:: 0226.g1.svg
-   :alt: Tall rectangle for Flos cubic x^3 + 2x^2 + 10x = 20
-
-which is between the root of :math:`533\frac{1}{3}` and :math:`100` drachmas: and if from point *d* the perpendicular *dh* be drawn, and you wish to find its length, set it as *res*, and take half of the sides *de* and *bc*, and multiply it by *res*; and what proceeds will equal :math:`10`, that is, quadrilateral *dbce*.
+whose root is line *de*; and this I wished to find. And since triangle *ade* is of equal sides, the square of side *ad* will likewise be :math:`100` minus the root of :math:`533\frac{1}{3}`. Whence if their root be taken away from :math:`10`, there will remain for line *db* :math:`10` minus the root of the difference, which is between the root of :math:`533\frac{1}{3}` and :math:`100` drachmas: and if from point *d* the perpendicular *dh* be drawn, and you wish to find its length, set it as *res*, and take half of the sides *de* and *bc*, and multiply it by *res*; and what proceeds will equal :math:`10`, that is, quadrilateral *dbce*.
 For example: the square of side *de* is :math:`100` minus the root of :math:`533\frac{1}{3}`; wherefore the square of half of line *de* is :math:`25` minus the root of :math:`33\frac{1}{3}`; therefore half of line *de* is the root taken of its square; and half of side *bc* is :math:`5`;
 and thus for half of sides *de* and *bc* there are had :math:`25` minus the root of :math:`33\frac{1}{3}`, their root being taken, and :math:`5` drachmas; which multiply by *res*, that is, by perpendicular *dh*. And from the multiplication of *res* by :math:`5` you will have :math:`5` *res*;
 and from the multiplication of *res* by :math:`25` minus the root of :math:`33\frac{1}{3}`, their root being taken, you will have :math:`25` *census* minus the root of :math:`33\frac{1}{3}` *census census*, their root being taken; all of which equal :math:`10`: take away indeed from both sides :math:`5` *res*,
@@ -436,11 +298,8 @@ line *tm* therefore is divided into two equal parts at point *p*, and into two u
 Wherefore let us multiply *tp*, that is, :math:`150` minus the root of :math:`300`, by itself, and there will come :math:`22800` minus the root of :math:`6750000`; from which let us take away that which proceeds from *lk* by *km*, which is :math:`300`, and there will remain :math:`22500` minus the root of :math:`6750000` for the square of line *pk*;
 whose root if it be taken away from *tp*, there will remain for the quantity of *census* *tk* :math:`150` minus the root of :math:`300`, and minus the root of the difference which is between the root of :math:`6750000` and :math:`22500` drachmas; and this which remains, which is *census*
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0227
-   :page: 220
-
-.. picture:: 0227.g1.png
-   :alt: Archival folio 0227 g1
+.. picture:: 0226.g1.svg
+   :alt: Tall rectangle for Flos cubic x^3 + 2x^2 + 10x = 20
 
 .. picture:: 0227.g1.svg
    :alt: Geometric diagram on folio 0227
@@ -462,24 +321,7 @@ as the square of line *bi* is to the square of line *ih*, so will be the square 
 wherefore the square of line *bi* is :math:`\frac{1}{3}` *res*, since line *ih* is the root of *res*: for the same reason therefore the square of line *kg* will be :math:`\frac{1}{3}` *res*; therefore each of straight lines *bi* and *kg* is the root of :math:`\frac{1}{3}` *res*; which being subtracted from the whole *bg*, which is :math:`10`,
 there will remain line *ik* :math:`10` minus two roots of :math:`\frac{1}{3}` of a drachma, which are the root of :math:`1\frac{1}{3}`: let us multiply therefore line *hi* by line *ik*, namely the root of *res* by :math:`10` minus the root of :math:`1\frac{1}{3}`,
 there will come the root of :math:`100` *res* minus the root of :math:`1\frac{1}{3}` *census*, which equal :math:`10`. Likewise because as *bo* is to *oa*, so is *bd* to *dc*, and *el* to *ef*. Wherefore each of straight lines *bd* and *eg* is the root of :math:`\frac{1}{3}`;
-which being subtracted from *bg*, there will remain *de* :math:`10` minus the root of :math:`1\frac{1}{3}`: whence when we multiply *cd*, which is the root of *res*, by *de*, there will come
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0228
-   :page: 221
-
-.. picture:: 0228.g1.png
-   :alt: Archival folio 0228 g1
-
-.. picture:: 0228.g1.svg
-   :alt: Geometric diagram on folio 0228 (top)
-
-.. picture:: 0228.g2.png
-   :alt: Archival folio 0228 g2
-
-.. picture:: 0228.g2.svg
-   :alt: Geometric diagram on folio 0228 (bottom)
-
-likewise the root of :math:`100` *res* minus the root of :math:`1\frac{1}{3}` *census*, which was :math:`10` likewise: whence if to both sides be added the root of :math:`1\frac{1}{3}` *census*, there will be :math:`10` and the root of :math:`1\frac{1}{3}` *census* equal to the root of :math:`100` *res*:
+which being subtracted from *bg*, there will remain *de* :math:`10` minus the root of :math:`1\frac{1}{3}`: whence when we multiply *cd*, which is the root of *res*, by *de*, there will come likewise the root of :math:`100` *res* minus the root of :math:`1\frac{1}{3}` *census*, which was :math:`10` likewise: whence if to both sides be added the root of :math:`1\frac{1}{3}` *census*, there will be :math:`10` and the root of :math:`1\frac{1}{3}` *census* equal to the root of :math:`100` *res*:
 multiply therefore :math:`10` and the root of :math:`1\frac{1}{3}` *census* by themselves, and there will be :math:`100`, and :math:`1\frac{1}{3}` *census*, and the root of :math:`533\frac{1}{3}` *census*, which equal :math:`100` *res*, namely the multiplication of the root of :math:`100` *res* by itself.
 Reduce now all you have to *census*, which is that you multiply all you have by :math:`\frac{3}{4}` of a drachma, and there will come *census*, and :math:`75`, and the root of :math:`300` *census* equal to :math:`75` *res*: cast away therefore from both sides the root of :math:`300` *census*, and there will remain *census* and :math:`75` drachmas,
 which equal :math:`75` *res*, diminished by the root of :math:`300` *census*: multiply half of the roots by itself, which are :math:`37\frac{1}{2}` minus the root of :math:`75`, and there will come :math:`1481\frac{1}{4}`, diminished thence by :math:`75` roots of :math:`75`; from which take away :math:`75`, which are with *census*,
@@ -498,11 +340,11 @@ and the square of side *ge* to the square of side *ef*. For the square of side *
 and the square of side *ge* of the square of side *ef* will likewise be :math:`\frac{1}{3}`: and because the measure of quadrangle *cbef* is gathered from the multiplication of *ef* by half of sides *cf* and *be*,
 I shall set side *ef* as the root of *res*; wherefore *eg* will be one root of :math:`\frac{1}{3}` *res*; which being subtracted from the whole line *bg*, there will remain
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0229
-   :page: 222
+.. picture:: 0228.g1.svg
+   :alt: Geometric diagram on folio 0228 (top)
 
-.. picture:: 0229.g1.png
-   :alt: Archival folio 0229 g1
+.. picture:: 0228.g2.svg
+   :alt: Geometric diagram on folio 0228 (bottom)
 
 .. picture:: 0229.g1.svg
    :alt: Geometric diagram on folio 0229
@@ -525,17 +367,8 @@ Otherwise, because the square of line *eg* is :math:`\frac{1}{3}` of the square 
 and of the roots written above, and you will have for the square of line *eg* :math:`22\frac{2}{9}` minus the root of :math:`14\frac{22}{27}`, and minus the root of the difference which is between :math:`\frac{1}{9}` of the root of :math:`2370370\frac{10}{27}` and :math:`\frac{1}{9}` of :math:`4444\frac{4}{9}`,
 that is, between the root of :math:`9263` (with fraction :math:`13472`) and :math:`493\frac{67}{81}`: and when you have taken the root from these, you will have :math:`3990` for line *eg*, around :math:`38` minutes, and :math:`27` seconds, and :math:`42` thirds:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0230
-   :page: 223
-
-.. picture:: 0230.g1.png
-   :alt: Archival folio 0230 g1
-
 .. picture:: 0230.g1.svg
    :alt: Geometric diagram on folio 0230 (top)
-
-.. picture:: 0230.g2.png
-   :alt: Archival folio 0230 g2
 
 .. picture:: 0230.g2.svg
    :alt: Geometric diagram on folio 0230 (bottom)
@@ -554,18 +387,7 @@ these things being understood, I shall set side *dg*, that is, side *ad*, as the
 for the square of line *db*: then I shall multiply *de* by itself, and there will come *res*; and I shall multiply *eb* by itself, and there will come :math:`\frac{1}{4}` *res*; and thus *res* and :math:`\frac{1}{4}` equal :math:`100` drachmas, and *res* minus the root of :math:`400` *res*: take away from both sides *res*,
 and :math:`\frac{1}{4}` *res*, and add to both sides the root of :math:`400` *res*, and there will be :math:`100` minus :math:`\frac{1}{4}` *res* equal to the root of :math:`400` *res*: multiply each side by itself, and there will be :math:`10000`, and :math:`\frac{1}{9}` *census* minus :math:`66\frac{2}{3}` *res* equal to :math:`400` *res*:
 add to both sides :math:`66\frac{2}{3}` *res*, and multiply by :math:`9` all that you have, and there will come *census* and :math:`90000` drachmas equal to :math:`4200` *res*: halve therefore the *res*, and they will be :math:`2100`; which multiply by itself, and they will be :math:`4410000`; from which cast away :math:`90000`, and there will remain :math:`4320000`;
-whose root, which is :math:`2078`, and :math:`27` minutes, and :math:`48` seconds a little less, subtract from :math:`2100`, and there will remain a little more than :math:`21`, and :math:`32` minutes, and :math:`30` seconds for the quantity of *res*, that is, for the square
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0231
-   :page: 224
-
-.. picture:: 0231.g1.png
-   :alt: Archival folio 0231 g1
-
-.. picture:: 0231.g1.svg
-   :alt: Geometric diagram on folio 0231
-
-of *de*; whose root, which is around :math:`4`, and :math:`38` minutes, and seconds and thirds, is each of the sides of the square itself. And according to this also, in equilateral triangle *abc*, in which is constituted an equilateral pentagon *adefg*, each side of which, through the things we have said, will be known.
+whose root, which is :math:`2078`, and :math:`27` minutes, and :math:`48` seconds a little less, subtract from :math:`2100`, and there will remain a little more than :math:`21`, and :math:`32` minutes, and :math:`30` seconds for the quantity of *res*, that is, for the square of *de*; whose root, which is around :math:`4`, and :math:`38` minutes, and seconds and thirds, is each of the sides of the square itself. And according to this also, in equilateral triangle *abc*, in which is constituted an equilateral pentagon *adefg*, each side of which, through the things we have said, will be known.
 Otherwise I shall draw perpendicular *ai*, and I shall multiply *ai* by *bi*, that is, the root of :math:`75` by :math:`5`, and there will come the root of :math:`1875` drachmas for the area of the whole triangle *abc*. Then I shall multiply *de*, namely the root of *res*, by *be*, that is, by the root of :math:`\frac{1}{3}` *res*,
 and there will issue the root of :math:`\frac{1}{3}` *census* for the area of triangles *deb* and *gfc*: and I shall multiply *de* also by itself, and there will come *res* for the area of square *defg*. And I shall multiply *ad* again by itself, and there will come *res*; from which I shall take away
 the square of line *dh*, which is :math:`\frac{1}{4}` *res*, and there will remain :math:`\frac{3}{4}` *res* for the square of perpendicular *ah*: and I shall multiply *ah* by *dh*, and there will come the root of :math:`\frac{3}{16}` *census* for the area of triangle *adg*: then I shall add the root of :math:`\frac{3}{16}` *census*
@@ -582,18 +404,17 @@ Reduce therefore all you have to *census*, which is that you multiply them by :m
 and there will come :math:`4320000`; upon which add :math:`90000`, and they will be :math:`4410000`; from whose root, which is :math:`2100`, cast away the root of :math:`4320000`, which is :math:`2078`, and :math:`27` minutes, and :math:`40` seconds, and thirds, by approximation, and there will remain :math:`21`, and :math:`32` minutes,
 and :math:`20` seconds, and thirds for the quantity of *res*; whose root, as we said above, is each of the sides of pentagon *adefg*, or of square *defg*; and this I wished to demonstrate.
 
+.. picture:: 0231.g1.svg
+   :alt: Geometric diagram on folio 0231
+
 .. qed::
 
    Here ends the eighth distinction (*Explicit etc.*).
-
 
 ----
 
 .. _dist-08-flos-en:
 .. _unit-5-flos-en:
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0234
-   :page: 227
 
 *Flos* (1225) — The Imperial Cubic & Book X Irrationals
 -------------------------------------------------------
@@ -619,12 +440,6 @@ If five be added to this square number, there will come sixteen and two thirds a
 which number is also a square. Its root is two and a third and a fourth of one. And when I had reflected for a long time whence the solution of the aforesaid question arose, I found it to have its origin from many properties that befall square numbers and among square numbers: 
 wherefore, taking matter hence, I began to compose a little book to the glory of Your Majesty's highness, which I entitled the *Book of Squares*, wherein will be contained the reasons, proofs, and geometrical solutions of the aforesaid question and many others, which Your Immensity may have if it please Your Highness.
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0235
-   :page: 228
-
-.. picture:: 0235.g1.png
-   :alt: Archival folio 0235 g1
-
 .. picture:: 0235.g1.svg
    :alt: Flos cubic proof rectangle at=20 (a, e, b, d)
 
@@ -638,7 +453,6 @@ and other fractions; all of which are roots of square numbers. By the second are
 And of the thirteen aforesaid lines the first is simple, which is called medial, by which is understood the root of the root of a non-square number. And of the remaining ones, six are roots of binomial numbers, that is, of two names. The rest are roots of apotomes. 
 Those of two names are numbers composed of a number and a root, or of two roots; which composition is made in six ways. An apotome number is called the remainder which is between a number and a root, or between two roots; which is also made in six other ways, as Euclid says.
 
-
 And when I reflected studiously upon these fifteen numbers and upon their varieties, I found that none of them could agree with one of the ten aforesaid roots which, with two squares and a cube, make twenty, as is demonstrated geometrically in what follows.
 
 Let a line *ab* lie adjacent for one of the said ten roots, to which let a rectangular surface *bd* be applied having straight breadth *dg*, which is :math:`10`. And to straight line *bg* let a rectangular surface *eg* be applied equal to the cube which is made from the number *ab*.
@@ -646,21 +460,13 @@ Let a line *ab* lie adjacent for one of the said ten roots, to which let a recta
 Again, to straight line *ez* let a right-angled parallelogram *iz* be applied equal to two squares made from the number *ab*; therefore the whole surface *at* will be rectangular and equal to :math:`20`, for angles *abg* and *gbe* are right. Hence line *be* is in a straight line with *ba*. 
 Similarly it will be proved that line *ei* is in a straight line with *eb*. Wherefore the whole line *ai* is straight and continuous. Similarly line *dt* is straight; therefore surface *at* is a parallelogram, and right-angled, since all its angles are right. And each of lines *ad*, *bg*, *ez*, *it* is :math:`10`. 
 Now since line *ab* is one of the above-written ten roots, surface *ag* will equal the aforesaid ten roots, since line *bg* is :math:`10`. And indeed surface *bz* equals the cube made from root *ab*; and surface *et* equals the two squares, each made from the same root *ab*. 
-Therefore the whole surface *at* is composed of one cube and two squares and ten roots, all of which joined together are proposed to be :math:`20`. Wherefore surface *at* is :math:`20`. And since
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0236
-   :page: 229
-
-.. picture:: 0236.g1.png
-   :alt: Archival folio 0236 g1
-
-.. picture:: 0236.g1.svg
-   :alt: Flos cubic proof rectangle with irrationality segments
-
-each of sides *ad* and *it* is :math:`10`, each of sides *ai* and *dt* will be :math:`2`, since surface *at* is :math:`20`. I say first therefore that root *ab* cannot be of the rational numbers, nor of the roots of rational numbers, nor of the roots of roots of rational numbers, 
+Therefore the whole surface *at* is composed of one cube and two squares and ten roots, all of which joined together are proposed to be :math:`20`. Wherefore surface *at* is :math:`20`. And since each of sides *ad* and *it* is :math:`10`, each of sides *ai* and *dt* will be :math:`2`, since surface *at* is :math:`20`. I say first therefore that root *ab* cannot be of the rational numbers, nor of the roots of rational numbers, nor of the roots of roots of rational numbers, 
 nor of the six conjoined numbers, nor of the six remainder numbers written above, nor of the roots of conjoined or apotome numbers. And if it be possible, let root *ab* first be of the numbers that are rational in length and in power. And since the whole *ai* is :math:`2`, 
 and *ab* is less than *ai*, root *ab* is less than two. And since *ab* was posited to be of rational numbers, *ab* is either whole or fractional: let it first be whole, if possible. Since no whole number is less than two save unity, root *ab* will be one. 
 Wherefore surface *bd* will be :math:`10`; and the cube made from unity *ab*, namely surface *dz*, will be :math:`1`. Likewise the two squares from unity *ab*, namely surface *iz*, will be :math:`2`: wherefore the whole surface *at* will be :math:`13` only; yet surface *at* is :math:`20`. Therefore root *ab* is not a whole number.
+
+.. picture:: 0236.g1.svg
+   :alt: Flos cubic proof rectangle with irrationality segments
 
 Similarly it will be shown that the number *ab* is not fractional. For if the number *ab* is fractional, when it is cubed, there will issue from that cubing fractions, and fractions of a fraction, and fractions of a fraction of a fraction: 
 and when the number *ab*, if fractional, is multiplied by itself, from double its multiplication there issues a fraction of a fraction or fractions of a fraction. And when the same broken number, namely *ab*, is multiplied by *bg*, namely by :math:`10`, 
@@ -673,21 +479,13 @@ and in *bz* there are fractions and fractions of a fraction and fractions of a f
 I shall show again that it is impossible for *ab* to be the root of any rational number. Let *ab* be multiplied by itself, and let *bk* come forth; 
 and from *bk* into *ba* comes the rectangular surface *ak*, which surface equals the cube made from *ab*. Wherefore surface *ka* equals surface *bz*. And of equal parallelograms having one angle equal to one, the sides about the equal angles are reciprocally proportional, as is found in the sixth book of Euclid. 
 Therefore as *gb* is to *bk*, so is *ab* to *be*. And when four quantities are proportional, as the first to the second so the third to the fourth, if the first is commensurable with the second, the third is also commensurable with the fourth, as is found in the tenth book of Euclid. 
-For straight line *ab* is the root of a number. Wherefore the square made from it, namely the number *bk*, is rational; and *gb* is :math:`10`, which is rational; therefore the first number
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0237
-   :page: 230
-
-.. picture:: 0237.g1.png
-   :alt: Archival folio 0237 g1
-
-.. picture:: 0237.g1.svg
-   :alt: Flos cubic proof rectangle (fol. 3 verso)
-
-*gb* is commensurable with the second, *bk*. Wherefore *ab* is also commensurable with *be*. For *ab* is the root of a rational number; wherefore *be* is also the root of a rational number. Since *ab* is commensurable with *be*, *ab* will be commensurable with the whole *ae*. 
+For straight line *ab* is the root of a number. Wherefore the square made from it, namely the number *bk*, is rational; and *gb* is :math:`10`, which is rational; therefore the first number *gb* is commensurable with the second, *bk*. Wherefore *ab* is also commensurable with *be*. For *ab* is the root of a rational number; wherefore *be* is also the root of a rational number. Since *ab* is commensurable with *be*, *ab* will be commensurable with the whole *ae*. 
 Wherefore *ae* is the root of a rational number, and is commensurable in power only with *ai*, namely :math:`2`. Hence if from two, *ai*, be taken away root *ae*—which are rational in power only—there will remain the apotome *ei*, which is proved by Euclid in the tenth book to be irrational. 
 But because from multiplying *ab* by itself there comes a rational number, namely half of surface *et*, the whole surface *et* will therefore be rational, one side of which, *ez*, is rational, being :math:`10`. 
 Wherefore side *ei* is rational, which above was shown to be irrational. Whence it is impossible for root *ab* to be the root of a rational number, as I said before.
+
+.. picture:: 0237.g1.svg
+   :alt: Flos cubic proof rectangle (fol. 3 verso)
 
 Otherwise, since line *ae* is the root of a rational number, as was shown, and line *ez* is a rational number, 
 surface *de* will be the root of a number, and surface *et* is a rational number. Wherefore the whole surface *di* consists of an irrational and a rational number; which is absurd, since surface *di* is :math:`20`. Further I say that root *ab* is not the root of the root of any number; 
@@ -700,12 +498,7 @@ therefore line *ei* is the root of a rational number, and is incommensurable wit
 Wherefore since line *ae* was shown above to be bimedial, which has now been found to be a cut-off, and because no apotome is bimedial, it follows that line *ab* cannot be the root of the root of a rational number; which was required to be shown. 
 I shall show again that one of the aforesaid roots, namely line *ab*, cannot be any of the composite or separated lines, nor of their roots. But before I come to the proof of this matter, I wish to set down the properties of those lines themselves. 
 By the first of the six composite lines is understood that composed of a number and a root, the power of which number exceeds the power of the root by the quantity of some square number: 
-as if four be composed with the root of seven, the power of four is :math:`16`, and the power of the root of :math:`7` is :math:`7`; and thus the power of four adds :math:`9` above the power of the root of :math:`7`, which nine is a square, and its root
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0238
-   :page: 231
-
-is :math:`4`. By the second indeed is understood the composition of a root and a number, the square of which root exceeds the square of the number itself by the quantity of some number having to the square of that root the ratio that a square number has to a square number:
+as if four be composed with the root of seven, the power of four is :math:`16`, and the power of the root of :math:`7` is :math:`7`; and thus the power of four adds :math:`9` above the power of the root of :math:`7`, which nine is a square, and its root is :math:`4`. By the second indeed is understood the composition of a root and a number, the square of which root exceeds the square of the number itself by the quantity of some number having to the square of that root the ratio that a square number has to a square number:
 as if the greater term be the root of :math:`112`, and the lesser be :math:`7`, then the remainder which is from the square of seven, namely from :math:`49`, to :math:`112`, that is, :math:`63`, has a ratio to :math:`112` as the square number :math:`9` to the square number :math:`16`.
 By the third is also understood the composition of two roots of different numbers not having a ratio to each other as a square number to a square number; and the greater term exceeds the lesser in power by a line commensurable with itself in length,
 that is, that the difference which is between the two squares of those roots has a ratio to the square of the greater root as a square number to a square number: as if the first term be the root of :math:`18` and the second of :math:`10`,
@@ -720,22 +513,14 @@ which is composed of two roots of a root commensurable in power only containing 
 and the other the root of the root of two, from their multiplication comes the root of the root of :math:`16`, namely :math:`2`. The root of the third binomial is the line called the second bimedial, which is composed of two roots of a root commensurable in power only
 containing a medial, namely the root of a number: that is, when one of them is multiplied by the other, that which comes forth is the root of a non-square number: as if the first be the root of the root of :math:`12`, the second the root of the root of three,
 from whose multiplication arises the root of six, namely the root of the root of :math:`36`. The root of the fourth binomial is the line called major, which is composed of two lines incommensurable in power, whose squares joined together make a rational number;
-and from the multiplication of one by the other comes an irrational number, namely the root of a number: as if the first be the root of :math:`4` and of the root of :math:`13`, and the other be the root of :math:`4` minus the root of :math:`13`. Indeed the root of the fifth binomial
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0239
-   :page: 232
-
-.. picture:: 0239.g1.png
-   :alt: Archival folio 0239 g1
-
-.. picture:: 0239.g1.svg
-   :alt: Flos cubic proof rectangle for sixth apotome (fol. 5 recto)
-
-is the line called *riton et medium potens*, that is, in power equal to a rational and an irrational number, which is composed of two lines incommensurable in power, whose squares joined together make the root of a number;
+and from the multiplication of one by the other comes an irrational number, namely the root of a number: as if the first be the root of :math:`4` and of the root of :math:`13`, and the other be the root of :math:`4` minus the root of :math:`13`. Indeed the root of the fifth binomial is the line called *riton et medium potens*, that is, in power equal to a rational and an irrational number, which is composed of two lines incommensurable in power, whose squares joined together make the root of a number;
 and from the multiplication of one by the other comes a rational number: as if the first be the root of the root of :math:`20` and of two, and the other be the root of :math:`20` minus :math:`2`. And the root of the sixth binomial is the line
 called in power equal to two irrational numbers, which is composed of two lines incommensurable in power, whose squares joined together make an irrational number; and from the multiplication of one by the other there likewise arises an irrational number:
 as if the first be the root of the root of :math:`24` and of the root of :math:`7`, and the other be the root of the root of :math:`24` minus the root of :math:`7`; that is, when the first of those two lines is multiplied by itself,
 there comes the root of :math:`24` and the root of :math:`7`; and when the second is multiplied by itself, there comes the root of :math:`24` minus the root of :math:`7`.
+
+.. picture:: 0239.g1.svg
+   :alt: Flos cubic proof rectangle for sixth apotome (fol. 5 recto)
 
 Similarly the six numbers called cut-offs or apotomes follow in order the series of the six binomials written above.
 For the first apotome consists of a number minus a root; the second, of a root minus a number; the third, of a root minus a root; the fourth consists of the terms of the first; the fifth, of the terms of the second; the sixth, of the terms of the third.
@@ -753,18 +538,7 @@ all these things being determined, I say that none of the aforesaid numbers can 
 be one of the four binomials which are composed of a rational number and the root of a non-square number; and let the number *ab* be divided into its terms, and let *bc* be the number and *ca* be the root of a number. And let *ba* be multiplied by itself,
 and let *bk* come forth; and from *ab* by *bk* comes surface *ak*, which is equal to surface *bz*, namely the cube made from line *ab*. Let surface *db* be added in common: the whole surface *de* will be equal to surface *dk*; which surface consists of a number and a root only,
 as is demonstrated in what follows. Since line *ba* is divided into two at point *c*, the two squares of lines *bc* and *ca*, with twice *bc* by *ca*, will be equal to the square of the whole *ba*. For the squares of *bc* and *ca* are rational,
-since *bc* is a number and *ca* is the root of a rational number. Wherefore those two squares are a number, which is *bf*. Therefore from twice *bc* by *ca* comes *fk*, since *bk* comes from *ba* by itself: and since from twice *bc* by *ca* comes *fk*, and *bc* is a number, the ratio
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0240
-   :page: 233
-
-.. picture:: 0240.g1.png
-   :alt: Archival folio 0240 g1
-
-.. picture:: 0240.g1.svg
-   :alt: Flos cubic proof rectangle (fol. 5 verso)
-
-of *fk* to *ca* is as a number to a number. Wherefore *fk* is commensurable with line *ca*. Let surface *dk* therefore be divided into four rectangular surfaces *go*, *ol*, *do*, and *ok*. And since *gb* and *bf* are numbers, the whole *gf* is a number.
+since *bc* is a number and *ca* is the root of a rational number. Wherefore those two squares are a number, which is *bf*. Therefore from twice *bc* by *ca* comes *fk*, since *bk* comes from *ba* by itself: and since from twice *bc* by *ca* comes *fk*, and *bc* is a number, the ratio of *fk* to *ca* is as a number to a number. Wherefore *fk* is commensurable with line *ca*. Let surface *dk* therefore be divided into four rectangular surfaces *go*, *ol*, *do*, and *ok*. And since *gb* and *bf* are numbers, the whole *gf* is a number.
 For line *fo* is also a number, being equal to line *bc*. Wherefore surface *go* is rational: and since *fk* is commensurable with line *ca*, line *op* is also commensurable with line *ca*, being equal to line *fk*. Wherefore surface *ol* is rational. Therefore surfaces *go* and *ol* are a number.
 Again, since *no* and *of* are numbers and *fk* is commensurable with *ca*, surfaces *do* and *ok* are commensurable. Wherefore surfaces *do* and *ok* consist of roots commensurable with each other, since *no* and *of* are numbers, and they can be gathered and reduced to one root;
 for when roots commensurable with each other are gathered together, from their gathering there issues the root of a number only: therefore the whole surface *dk* consists of a number and a root; to which surface *de* is equal, since surface *zb* is equal to surface *bl*.
@@ -776,15 +550,13 @@ which is absurd, since surface *di* is :math:`20`. Therefore line *ab* is not a 
 consists either of a number minus roots, or of roots minus a number, out of which :math:`20` can never be produced. I say again that line *ba* cannot be of the roots of binomials or apotomes: for it has been shown that line *ab* cannot be a binomial or an apotome. Wherefore *ab* will not be the root
 of the first binomial or of the first apotome, since the root of the first binomial is a binomial and the root of the first apotome is an apotome.
 
+.. picture:: 0240.g1.svg
+   :alt: Flos cubic proof rectangle (fol. 5 verso)
+
 But if it be possible, let line *ba* be the root of the second binomial. Therefore it will be a first bimedial; whose terms let again be *bc* and *ca*,
 and again from the multiplication of *ab* by itself let the number *bk* come forth, which is a second binomial, whose lesser term let be *bh*, which is a number. Wherefore the whole *gk* consists of a number and a root. Therefore when *gk* is multiplied by *kl*, that is, by *ba*,
 whence comes surface *de*, which is equal to surface *dk*, then a number and a root are multiplied by the root of a number and a root; from which multiplication comes the root of a number and a root; and that multiplication is made thus: the square of number *gk* is multiplied by number *bk*,
-whose root is what is sought. Therefore surface *de* is the root of a number and a root; and surface *et* consists of
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0241
-   :page: 234
-
-a number and a root, since it is the double of number *bk*. Therefore the whole surface *di* consists of a number and a root,
+whose root is what is sought. Therefore surface *de* is the root of a number and a root; and surface *et* consists of a number and a root, since it is the double of number *bk*. Therefore the whole surface *di* consists of a number and a root,
 and of the root of a number and a root; from whose conjunction a rational number can never be produced.
 
 Wherefore it is impossible for line *ab* to be the root of the second binomial; nor will it be of the fourth or fifth binomial; which is shown by the same demonstrations, since those binomials likewise consist of a number and a root.

@@ -1,0 +1,30 @@
+:folio: 0228
+:page: 221
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0228.g1.svg
+   :alt: Geometric diagram on folio 0228 (top)
+
+.. picture:: 0228.g2.svg
+   :alt: Geometric diagram on folio 0228 (bottom)
+
+similiter radix .100. rerum minus radice census 1/3 1., quod erat .10. similiter: vnde si utrique parti addatur radix census 1/3 1., erit .10., et radix census 1/3 1. equales radici .100. rerum: multiplica itaque .10.,
+et radicem census 1/3 1. in se, erunt .100., et census 1/3 1., et radix censuum 1/3 533., que equantur .100. rebus, scilicet multiplicationi radicis .100. rerum in se. Reduc modo omnia que habes ad censum, quod est ut ducas
+omnia que habes in 3/4 dragme, uenient census, et 75, et radix .300. censuum equales .75. rebus: abice itaque ab utraque parte radicem .300. censuum, remanebunt census, et .75. dragme, que equantur .75. rebus, diminuta ex eis radice .300. censuum:
+multiplica medietatem radicum in se, que sunt 1/2 37. minus radice .75., uenient 1/4 1481., diminutis inde .75. radicibus de 75.; de quibus tolle .75., que sunt cum censu, remanebunt 1/4 1406. minus radice 481875; quarum radicem abice
+ex medietate radicum, scilicet ex 1/2 37., minus radice 75., residuum erit res minor, scilicet quadratum lineę .hi.; quod quadratum est circa 1/4 1., et eius radix est circa 1/6 1; et hec est longitudo lineę .hi.:
+quam si multiplicauerimus in .hl., que est circa 2/3 8., nimirum uenient .10. pro quadrilatero .hikl.; et hoc uolebamus. Similiter si super 1/2 37. minus radice .75. addiderimus radicem differentię, que est inter 421875., et dragmas
+1/4 1406., habebimus quadratum maioris rei, scilicet lineę .cd.; quod quadratum est circa 1/4 56., et eius radix, que est linea .cd., est circa 1/2 7.; qua multiplicata in lineam .cf., que est circa 1/3 1, uenient
+.10. pro quadrilatero .cdef., ut oportet. Aliter quia inuenimus superius quadratum lateris .cf., quod cum res esse 50 minus radice 1/3 133., et radice differentię, que est inter radicem 1/3 1333333., et 2500. dragmas; et quadratum ex .am.
+fuit 3/4 rei; si acceperimus 3/4 ex predictis, que sunt res, habebimus quadratum lineę .am. Nam 3/4 de 50. sunt 1/2 37., et 3/4 radicis de 1/3 133 diminutę habebuntur, si multiplicauerimus quadratum de 3/4, quod est 9/16,
+in 1/3 133.; et ex hoc quod prouenerit, acceperimus radicem; ex qua multiplicatione prouenit radix .75. diminuta. Similiter acceperimus 9/16 de 2500., et 81/256 de 1/3 1333333., et uenient 1/4 1406. minus radice 421875., accepta inde radice;
+et sic pro quadrato lineę .am. habentur 1/2 37., diminuta radice .752., minus radice differentię, que est inter radicem 421875. et 1/4 1406.; quarum radicem extrahe ex tota .ao., que est radix .75., remanebit pro .mo.,
+hoc est pro .cd., 1/2 7., et secunda .25.; et .cf. est circa 1/3 1. minus secundis 2/3 4.: Et si super 1/2 37., minus radice 75., addatur radix differentię, que est inter radicem 421875 et 1/4 1406., quod prouenerit,
+erit quadratum catheti .an.; quorum radix si auferatur ex .ac., remanebit pro linea .no., hoc est pro linea .hi., circa 1/6 1. Rursus in triangulo .abg., cuius unumquodque latus est .10., protractum sit quadrilaterum .cbef. habens angulos
+.cfe. rectos; et sit mensura ipsius quadrilateri .10.; et uolo scire quantitatem lateris .fe. protraham primum in triangulo .abg. cathetos .ah.: et .ci., et erunt trianguli .bic. et .gef. similes triangulo .ahb. Quare erit sicut quadratum
+lateris .bh. ad quadratum lateris .ha., ita quadratum lateris .bi. ad quadratum lateris .ic., et quadratum lateris .ge. ad quadratum lateris .ef. Est enim quadratum lateris .bh. tertia pars ex quadrato lateris .ha.; erit ergo quadratum
+lateris .bi. 1/3 ex quadrato .ic.; et quadratum lateris .ge. ex quadrato lateris .ef. erit similiter 1/3: et quia mensura quadranguli .cbef. colligitur ex multiplicatione .ef. in medietatem laterum .cf. et .be.,
+ponam latus .ef. radicem rei; quare .eg. erit una radix 1/3 rei; qua subtracta ex tota linea .bg., remanebit

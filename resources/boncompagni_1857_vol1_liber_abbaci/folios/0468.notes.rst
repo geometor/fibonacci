@@ -1,0 +1,6 @@
+Folio 0468 (p. Back Cover) — Philological & Structural Notes
+============================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0468`` (printed page ``Back Cover``).
+- **Classification**: ``archive_boilerplate`` · Unit: ``backmatter`` · Language: ``it``.
+- **Summary**: Back marbled binding cover.

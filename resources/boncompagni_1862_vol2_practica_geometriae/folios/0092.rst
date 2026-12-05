@@ -1,0 +1,34 @@
+:folio: 0092
+:page: 85
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0092.g1.svg
+   :alt: Geometric diagram on folio 0092 (figure 1)
+
+.. picture:: 0092.g2.svg
+   :alt: Geometric diagram on folio 0092 (figure 2)
+
+super rectam .ae.; et quia .al. equalis est recte .el.,
+si comuniter adiaceat recta .fl., erunt duo recte .fl. et .la. equales duabus rectis .fl. et .le.; et anguli qui ad .l. sunt equales; cum rectus sit uterque eorum:
+quare recta .fe. equalis est recte .fa.; et trigonum .afl. equale est trigono .lfe.; et totum trigonum .bfa. est equale toti trigono .afe. Similiter ostendetur, quamlibet rectarum .fh. fi. fk.
+equalem esse cuilibet rectarum .fg. fl. Quare centro .f. spatio unius rectarum .fg. fh. describetur circulus .ghikl., et erit penthagonum .abcde. diuisum in quinque trigona equalia,
+que sunt .fab. fbc. fcd. fde. fea.; et catheti cadentes in ipso sibi inuicem sunt equales, qui sunt .fg. fh. fi. fk. fl.: et quia ex ductu .fg. in dimidium .ab. prouenit area trigoni
+.fab.; si multiplicauerimus semidyametrum circulj cadentis in penthagono, scilicet .fg., in quincuplum medietatis .ab., hoc in medietate laterum penthagonj .abcde., proueniet utique quincuplum aree trigonj .fab.,
+hoc erit area penthagonj .abcde., ut prediximus. Similiter ueniet in omnj figura equilatera et equiangula, in qua cadit circulus. Ex hoc enim manifestum est, quod multiplicatio semidyametrj circulj in plus medietate
+linee circumferentis facit plus embado ipsius circulj. Possumus autem penthagonum equilaterum et equiangulum alio modo metirj, cum cadat in circulo contingente omnes angulos ipsius. Multiplicetur quidem
+medietas, idest dodrans et quarta ipsius dyametrj, per medietatem, idest destunce et tertiam cordę anguli penthagonicj, et habebis embadum ipsius: ad cuius rei euidentiam sit penthagonum .abgde. descriptum
+in circulo .abgde., cuius dyameter sit .az., et centrum eius sit .c.; et copuletur recta .be., que est corda anguli penthagonicj .bae.; et accipiatur .c.i. medietas semidyametrj
+.cz., et erit tota .ai. medietas et quarta totius dyametrj .az.; et sit sicut .ai. ad .ac., ita .te. ad .tk.: est enim .ac. ex .ai. due tertie:
+similiter et .tk. est due tertie ex .te., hoc est ex .tb.; quare .tk. est tertia pars totius cordę .be.; quare .bk. est medietas et tertia cordę .be.
+Dico quidem quod ex multiplicatione .ai. in .bk. prouenit embadum penthagonj .abgde.; quod sic probatur: quia est sicut .ia. ad .ac., ita .te. ad .tk.; erit multiplicatio .ca. in .te.,
+hoc est ex .tb.; equalis quidem est .bt. ex .te.; equalis multiplicationj .ia. in .tk. Sed ex multiplicatione .ca. in .bt. prouenit duplum trigonj .cba.;
+ergo ex ductu .ia. in .tk. prouenit duplum trigonj .cba.: et quia .tk. dupla est ex .ek.; si multiplicauerimus .ia. in .ek., proueniet equale trigono .cba., quod est
+quinta pars totius penthagonj .abgde. Quare si multiplicauerimus .ai. in .bk., scilicet quincuplum ex .ke., proueniet utique quincuplum aree trigonj .cba.: sed quincuplum trigonj .cba. est equale penthagono .abgde.;
+ergo ex ductu .ai. in .bk. prouenit embadum penthagonj .abgde., ut predixi. Et notandum, quod si dyameter circulj fuerit ratiocinatus, tunc latus penthagonicum cadens in ipso erit linea minor,
+scilicet radix recisi quarti, uel abscisionis quartę; que abscisio constat ex numero minus radice: quorum duorum nominum maius nomen potest super minus, eo quod ab incommensurabilj sibi longitudine
+et corda anguli penthagonicj erit linea maior, scilicet radix binomij quartj; quod constat ex numero et radice, cuius nomen maius potest plus minore, eo quod ab incommensurabilj sibi longitudine
+sunt eorundem nominum latus penthagonicum et corda angulj penthagonicj: ut si latus penthagonicum .ab. fuerit radix de .40. minus radice de .320.;
+et corda .be. erit radix de .40., et radicis de 320.; et hoc est cum dyametrum .az. ponimus esse .8., ut in suo demonstrabitur loco.

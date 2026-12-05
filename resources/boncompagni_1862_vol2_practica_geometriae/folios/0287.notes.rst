@@ -1,0 +1,6 @@
+Folio 0287 (p. 280) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0287`` (printed page ``280``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 280; bound-with opusculum outside Practica Geometriae codex (Boncompagni Vol. II Indice & apparatus (pp. 280–283)).

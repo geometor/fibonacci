@@ -1,0 +1,114 @@
+{
+  "folio": "0210",
+  "page": "203",
+  "source_image": "0210.png",
+  "width": 1250,
+  "height": 1688,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        880,
+        245,
+        220,
+        245
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0210.g1.png",
+      "image": "0210.g1.png",
+      "svg_file": "0210.g1.svg",
+      "svg": "0210.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 5.55,
+      "caption": "Height measurement with rod de=8 at cd=12 and cb=60 giving ab=40"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        880,
+        535,
+        195,
+        255
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0210.g2.png",
+      "image": "0210.g2.png",
+      "svg_file": "0210.g2.svg",
+      "svg": "0210.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.02,
+      "caption": "Height measurement with rod de=12 at cd=9 and db=45 giving ab=60"
+    },
+    {
+      "id": "g3",
+      "label": "Fig. 3",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        890,
+        865,
+        210,
+        235
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0210.g3.png",
+      "image": "0210.g3.png",
+      "svg_file": "0210.g3.svg",
+      "svg": "0210.g3.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 5.56,
+      "caption": "Tree height measurement by sighting across staff cd"
+    },
+    {
+      "id": "g4",
+      "label": "Fig. 4",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        890,
+        1160,
+        230,
+        340
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0210.g4.png",
+      "image": "0210.g4.png",
+      "svg_file": "0210.g4.svg",
+      "svg": "0210.g4.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 5.17,
+      "caption": "Tree height measurement by two arrows ac and bc"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+:folio: 0176
+:page: 169
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0176.g1.svg
+   :alt: Geometric diagram on folio 0176 (figure 1)
+
+.. picture:: 0176.g2.svg
+   :alt: Geometric diagram on folio 0176 (figure 2)
+
+.. picture:: 0176.g3.svg
+   :alt: Geometric diagram on folio 0176 (figure 3)
+
+.. rubric:: *Incipit pars secunda de dimensione pyramidum.*
+
+**CVM** itaque piramidem aliquam metiri desideras, embadum sue basis, cuiuscumque sit forme, per tertiam altitudinis ipsius multiplica; et quod prouenerit, erit embadum ipsius piramidis; que regula prouenit ex eis que
+demonstrata sunt in **EVCLIDE**. Videlicet quod solidum est duplum seratilis. Seratile quoque est triplum sue piramidis habentem trigonam basem. Ad cuius rei euidentiam. Esto pyramis .abgd. equilatera habens basem triangulam,
+que est .abg.; altitudo uero eius est id quod cadit orthogonaliter a puncto .d. supra basem .abg.: quare oportet nos inuenire casum ipsius in triangulo .abg.; quod sic fit: circa triangulum .abg. describam
+circulum .abg. circa centrum .e. Dico quidem, .e. punctus est casus perpendicularis cadentis a puncto .d. super superficiem trianguli .abg.: quod si non est, esto .z., et copulentur recte .dz. za. zb.
+zg.; et quoniam .dz. perpendicularis est super planum .abg., rectus est unusquisque angulorum .dza. et .dzb. et .dzg.: latera ergo .dz. et .za. possunt super rectam .da.
+Similiter et quadrata rectarum .dz. zb. equantur quadrato linee .db.: simili quoque modo et quadratum lateris .dg. equatur quadratis rectarum .dz. zg. Sed latera .da. db. dg. sibi inuicem sunt equalia;
+ergo duo quadrata linearum .dz. et .za. duobus quadratis linearum .dz. et .zb. equalia sunt: comuniter auferatur quadratum linee .dz., remanebunt quadrata linearum .za. zb. equalia; quare .za. recta equalis
+est recte .zb. Similiter ostendetur, rectam .zb. equalem esse utrique rectarum .za. zb.; ergo a puncto .z. ad periferiam circuli .abg. concurrunt tres recte sibi inuicem equales; quare punctus .z. est centrum
+circuli .abg.: quod minime locum habet, cum .e. punctus sit centrum circuli .abg. Protracto quidem cateto .de., si tertiam eius multiplicabimus per aream trigoni .abg., habebimus embadum piramidis .abg.
+Quod ostendimus cum numeris: sit unumquodque laterum pyramidis .12.; et copulentur recte .ae. be. ge., que sibi inuicem sunt equales; et protrahantur recte .ae. be. in punctis .i.t.;
+et erit punctus .i. super dimidium lateris .bg., cum anguli .bai., et .gai. sibi inuicem sint equales: et quia .ab. et .ag. sibi inuicem sunt equalia, .ai. cathetus est super rectam .bg.:
+et quia recta .bt. secat super dimidium lateris .ag., secabit etiam et cathetum .ai. super tertiam eius, ut in tractatu triangulorum in tertia distinctione huius operis demonstraui.
+Extracto quidem quadrato recte .bi. ex quadrato lateris .ab., scilicet 36 de .144., remanent .108. pro quadrato linee .ai.; et quia .ei. est tertia ex .ai., erit quadratum linee .ei. nona pars quadrati
+linee .ai.: ergo quadratum linee .ei. est .12.; cui si addatur quadratum linee .ib., erunt .48. pro quadrato linee .be.: uel quia .ae., hoc est .be., est 2/3 ex .ai., erit quadratum linee .be.
+48., scilicet 4/9 ex quadrato linee .ai.: quod si auferatur ex quadrato linee .db., remanebit quadratum catheti .de. 96.: ex ductu quidem .ai. in .bi. prouenit radix de .3888. pro area trianguli
+.abg.: quod si ducatur in tertiam .de., hoc est in nonam quadrati eius, que est 2/3 10., uenient 41472. pro quadrato embadi pyramidis .abgd., cuius radix est 2/3 203., et aliquantulum plus;
+quod plus est minus de 1/20, et plus de 1/21. Ex hoc quidem erit manifestum quod in omni pyramide equilatera quadratum sue altitudinis est 2/3 quadrati unius laterum eius; nec non et
+quadratum recte procedentes ab unoquoque angulorum ad casum altitudinis pyramidis est tertia quadrati eiusdem lateris: quod possumus

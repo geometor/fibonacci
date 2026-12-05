@@ -1,0 +1,38 @@
+:folio: 0164
+:page: 157
+:unit: dist_05
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0164.g1.svg
+   :alt: Divided line segment abc
+
+.. picture:: 0164.g2.svg
+   :alt: Divided line segment agb
+
+.. picture:: 0164.g3.svg
+   :alt: Square cdef partitioned into rectangles around h
+
+titatem totius .ac. Quoniam linea .ac. diuisa est
+in duo super punctum .b., erunt duo cubi portionum .ab. et .bc. cum triplo quadrati .ab. in .bc., nec non et cum triplo quadrati .bc. in .ab. equales cubo totius linee
+.ac. Quare addantur cubi portionum .ab. et .bc., scilicet .32. cum .4., erunt .36.; et multiplicetur .ab. in se, scilicet radix cubica de .32., in radicem cubicam de .32., ueniet radix
+cubica de .1024.; quam radicem triplica, scilicet multiplica .1024. per .27., ueniet radix cubica de .27648.; quam radicem multiplica in .bc., scilicet in radicem cubicam de .4., ueniet radix cubica de
+.110592., que est .48.: uel aliter ex quadrato linee .ab. in .bc. proueniet semper cubus numerus in similibus: quare multiplica .1024. per .4., erunt .4096., quorum radix cubica est .16.; que
+multiplica per .3., erunt .48.; que adde cum .36., erunt .84. Item quadratum linee .bc., scilicet radicem cubicam de .16., multiplica per .ab., scilicet per radicem de .32., ueniet radix cubica
+de .512., que est .8.; quam multiplica per .3., erunt .24.; que adde cum .84., erunt .108. pro cubo totius linee .ac. Ergo .ac., scilicet coniunctum ex radice de .32., et
+ex radice de .4. est radix cubica de .108., ut per alium modum inuenimus. Et si radicem de .4. per alium modum ex radice de .32. extrahere uis, quandam diffinitionem linee
+diuise, quam huic operi necessariam inueni, oportet predicere, uidelicet. Vt cum aliqua linea utlibet diuisa in duo fuerit, cubus totius linee cum numero solido, qui fit a quadrato unius portionis, et
+tota linea equalis duplo numeri solidi, qui fit a quadrato totius linee, et ab eadem portione, et solido, qui fit a quadrato relique portionis, et a tota linea. Verbi gratia: sit
+linea .ab. .5. diuisa super .g.; et sit .ag. 3.; quare .gb. est .2.: erit itaque cubus linee .ab. 125.; et solidus qui fit a quadrato linee .gb. in lineam .ab.
+erit .20.: quibus additis cum .125., erunt .145., quibus equabitur duplum solidi, quod fit a quadrato linee .ab. in lineam .bg. cum solido, quod fit a quadrato linee .ga. in lineam
+.ab.: quia ex ductu .ab. in se ueniunt .25.; quibus ductis in .gb., erunt .50., quorum duplum est .100.: quibus additis cum multiplicatione quadrati linee .ga. in .ab., scilicet cum 45,
+faciunt .145., ut oportet. Hac itaque diffinitione intellecta, pro radice cubica de .32. adiaceat linea .de.; et accipiatur ex ea portio .ez., que sit radix cubica de .4., remanet .zd. ignota,
+quam inuenire uolumus. Constituam igitur super lineam .de. quadrilaterum equilaterum et equiangulum .cdef.; et signabo punctum .b. in lineam .ef., ita ut .eb. sit equalis linee .ez.; et per punctum .b.
+protraham lineam .ba.; et sit .ad. equalis linee .be. Item per punctum .z. protraham .zg.; et sit .gf. equalis .ze. Quibus explicatis, accipiam cubum linee .de., qui est .32.; et multiplicabo
+.ze. in se, prouenit radix cubica de .16. pro quadrato .hzeb.; quam superficiem ductam in altum secundum quantitatem linee .de.; hoc est multiplicabo superficiem .zb., que est in plano, per equalem
+linee .de.; quam intelligo eleuatam in altum, scilicet radicem de .16. per radicem de .32., prouenit radix cubica ipsius numeri, qui prouenit ex .16. in .32.: sed ex .16. in .32.
+prouenit idem quod ex dimidio de .16. in duplo de .32., scilicet ex .8. in .64.: sed ex ductis .8. in .64. prouenit numerus cubus, cum .8. et .64. sint cubi,
+cuius radix est illud quod prouenit ex radice de .8. in radice de .64., scilicet de .2. in .4.; et sic habentur .8. pro solido, qui fit a quadrato linee .ez.
+in lineam .ed.: quibus .8. additis cum .32., scilicet cum cubo linee .ed., faciunt .40.; de quibus si auferatur duplum solidi, qui fit a superficie .a.d.e., et a linea .ed., hoc
+est duo solidi, qui fiunt a superficie predicta, et a superficie .zefg. eleuatis in altum secundum lineam .ed., remanebit so-

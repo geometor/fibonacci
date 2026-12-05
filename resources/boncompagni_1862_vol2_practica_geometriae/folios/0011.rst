@@ -1,0 +1,21 @@
+:folio: 0011
+:page: 4
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+perticas, faciunt panora .xxvij.; et ita intelligendum est de multiplicatione perticarum in scalas, et stariora, et modiora;
+uel ex multiplicatione scalarum, et stariorum, et modiorum in perticas. Rursus pedes multiplicati in perticas, uel pertice in pedes, erunt pedes, siue medij solidj. Verbi gratia: tres pedes multiplicati in perticas nouem: uel nouem pertice in pedes tres, erunt pedes .xxvij., scilicet solidi xiij., et :math:`\frac{1}{2}` de mensura.
+Item uncie multiplicate in perticas, uel pertice multiplicate in uncias faciunt uncias, uel tertias unius denarij. Verbi gratia: uncie .iiij. multiplicate in perticas nouem, uel econtra, surgunt in uncias .xxxvj., hoc est in denarijs .xij. mensure. Adhuc pedes multiplicati in pedes surgunt in denarios. Verbi gratia: pedes tres
+multiplicati in pedes quinque surgunt in denarios .xv. Iterum pedes multiplicatj in uncias faciunt octauas decimas unius denarij. Et uncie multiplicate in uncias faciunt octauas decimas partes octaue decime partis unius denarij, scilicet tercentesimas uigesimas quartas unius denarij.
+
+Et nota quia semper mensure que multiplicantur sunt lineales;
+et que colliguntur ex multiplicatione earum sunt superficiales. Nec non sciendum est, quod pertice .100. superficiales sunt stariorum unum et dimidium; et insuper pertica una, et centenarium scalarum est stariora sex; et insuper scala una, et centenarium panororum est stariora :math:`8\frac{4}{6}`. Item quia soldi :math:`16\frac{1}{2}` sunt panorum unum; ergo soldi .33
+sunt panora .2.; et soldi :math:`49\frac{1}{2}` sunt panora .3.; et soldi 66 sunt panora .4.; et soldi :math:`82\frac{1}{2}` sunt panora .5.; et soldi .99. sunt panora .6. Item scale :math:`5\frac{1}{2}` sunt panora .4.; et scale .11. sunt panora .8. Et nota quia ideo facimus mentionem de scalis, quia quidam
+utuntur colligere mensuras terrarum in scalis; et de ipsis scalis faciunt panora. Vnde nos relinquimus in hoc opere laborem de ipsis scalis; et docebimus colligere mensuram terrarum per stariora, et per panora, et per soldos, et per denarios. Vnde dicendum est, quod pertice :math:`5\frac{1}{2}` multiplicate in perticas quotlibet, tot panora ex multiplicatione eueniunt,
+quot fuerint ille pertice, in quas pertice :math:`5\frac{1}{2}` multiplicate fuerint: quare pertice .11. multiplicate in perticas quotlibet reddunt tot panora bis, quot ille pertice sunt: quare pertice :math:`16\frac{1}{2}` multiplicate in perticas quotlibet reddunt tanta panora ter; et pertice .22. quater tanta; et pertice :math:`27\frac{1}{2}` quinquies tanta;
+et pertice .33. sexies tanta; et pertice :math:`38\frac{1}{2}` septies tanta; et pertice .44. octies tanta; et pertice :math:`49\frac{1}{2}` nouies tanta; et pertice 55 decies tanta; et pertice :math:`60\frac{1}{2}` undecies tanta. Similiter et si pertice .66. multiplicate sint in perticas quotlibet, duodecies tanta panora egrediuntur ex multiplicatione illarum perticarum, in quas pertice .66. multiplicate
+fuerint, hoc est tot stariora, quot fuerint ille pertice : propter quod et pertice 132. multiplicate in perticas quotlibet faciunt bis tanta stariora; et sic intelligas de similibus. Et hoc est quod diximus superius de panoris, et starioris, et modioris multiplicatis in perticas; quia illud idem est multiplicare perticas .22. in perticas .3.,
+quod panora .4. in perticas .3. Est enim illud idem multiplicare perticas .132 in perticas quotlibet, quod multiplicare stariora .2. in easdem perticas. Et notandum, quod pertica una in latitudine, et :math:`5\frac{1}{2}` in longitudine est panorum unum; et pertica una in latitudine, et duplum de perticis :math:`5\frac{1}{2}` in longitudine
+est duplum unius panorj; et sic intelligas de triplo, et quadruplo et de alio quouis multiplice perticarum :math:`5\frac{1}{2}`, quod fuerit in longitudine, et pertica una in latitudine. Item pertica una in latitudine, et pertice .66. in longitudine est stariorum unum. Quare

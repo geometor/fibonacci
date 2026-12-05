@@ -1,0 +1,35 @@
+:folio: 0133
+:page: 126
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0133.g1.svg
+   :alt: Geometric diagram on folio 0133 (figure 1)
+
+Quod etiam ostendamus cum numeris: sit latus .ab. 12., et .bg. 12, et .ad. sit .3; latus quoque .gd. 15 perticas contineat:
+et quia in trigono .ebg. protracta est protracta est (sic) recta .da. equidistans basi .bg., erit sicut .ad. ad .bg., hoc est sicut .3 est ad .12., ita .ea. ad .eb.;
+quare erit sicut .3. ad .9., ita .ea. ad .ab.; ergo .ea. est .4., scilicet tertia pars ex .ab.; tota ergo .eb. est .16.: additis ergo quadratis linearum .eb. et .ea. in unum,
+scilicet 256. et .16.; erunt .272.; quorum medietas, scilicet 136., est quadratum linee .ez.; et quia est sicut .ez. ad .eb., ita .zi. ad .bg.;
+erit itaque sicut quadratum linee .ez. ad quadratum linee .eb., hoc est sicut 136 est ad 256, quorum proportio in minimis est sicut .17 ad .32.,
+ita quadratum linee .zi. ad quadratum linee .bg.: quare si multiplicauerimus .17 per 144, et diuiserimus per .32., uenient 1/2 76. pro quadrato linee .zi.:
+et quia orthogonium est trigonum .ebg., orthogonium erit et trigonum .ezi., nec non et trigonum .ead.: quare si multiplicauerimus dimidium ex .ez. in .zi., habebimus utique embadum trianguli .ezi.,
+quod est .51., quod prouenit ex radice multiplicationis quarte partis de .136. in quadratum linee .zi., hoc est in 1/2 76; que multiplicatio est radix de 2601.;
+de quo embado si astulerimus trigonum .ead., quod est .6., remanebunt .45. pro embado quadrilaterj .azid.; que .45 sunt dimidium totius quadrilaterj semicaputascisi .abgd.:
+quia si multiplicauerimus dimidium ex .ab. in coniunctum ex .ad. et .bg., scilicet .6 per .15., utique duplum de .45, scilicet .90 prouenient:
+quare probatur, quadrilaterum .ai. dimidium esse ex toto quadrilatero .abgd.: uel aliter extracta .ez. ex .eb., scilicet radice de .136 de .16. pro linea .zb.,
+remanebunt .16, minus radice de .136.; cuius dimidium, quod est .8., minus radice de .34., si multiplicauerimus per coniunctum ex .zi. et .bg.,
+scilicet per 12, et radice de 1/2 76., habebimus similiter .45. pro embado quadrilateri .zg. Nam qualiter ipsa multiplicatio fieri debeat, ut habeatur modus multiplicandi binomia per recisa,
+ostendere procuramus. Pones primum nomina predictorum, ut in margine cernitur, et multiplicabis integra per integra, scilicet .12 per 8, erunt integra .96.;
+quibus adde multiplicationem de 8 per radicem de 1/2 76, prouenient .96, et una radix facti ex multiplicatione de 64. in 1/2 76, scilicet de 4896.;
+de quibus extrahe multiplicationem de 12 in radicem de 34, scilicet unam radicem de 4896, remanebunt 96 tantum;
+de quibus extrahe multiplicationem radicis de 34. in radicem de 1/2 76, scilicet 51., remanebunt 45, ut predixi, pro embado quadrilateri .zg.
+
+**ET** si super latus .ad. aliquod ex supradictis caput abscisis in duo equa diuidere uis, latera .ad. et .bg. equidistantia in duo equa diuidas super puncta .t.k.,
+et copulabis rectam .tk., ut in secunda patet figura. Dico siquidem, quadrilaterum .abgd. diuisum esse in duo equa a linea .tk.; quod sic probatur.
+Copulabo rectas .tb. et .tg., et erunt trigona .tkb. et .tkg. sibi inuicem equalia, cum sint sub una altitudine: et habeant bases equales.
+Rursus quia trigona .bat. et .gtd. sunt sub altitudine una, est sicut .at. ad .td., ita trigonum .bat. ad trigonum .gtd.:
+est enim .at. equalis recte .td.; quare trigonum .bat. equale est trigono .gtd. Demonstratum est ergo et trigonum .tkb. equale trigono .tkg.; quare quadrilaterum .ak. equale est quadrilatero .tg.
+Diuisum est ergo quadrilaterum .abgd. in duo equa a linea .tk.; et est manifestum ex his que diximus, quod in omni quadrilatero habente duo latera equidistantia,
+si recta aliqua proportionaliter secauerit ipsa latera equidistantia, in eadem proportione secabit ipsam figuram.

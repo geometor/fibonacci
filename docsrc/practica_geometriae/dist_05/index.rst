@@ -1,7 +1,11 @@
 :title: DISTINCTIO V — EXTRACTION OF CUBE ROOTS
 :layout: book
+:canonical_id: Distinctio V
+:breadcrumb_title: Distinctio V
 :order: 5
 :folio: boncompagni_1862_vol2_practica_geometriae:0155
+:folios: pg:0155, pg:0156, pg:0157, pg:0158, pg:0159, pg:0160, pg:0161, pg:0162, pg:0163, pg:0164, pg:0165
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Positional cube-root extraction from (a + b)^3 and rational approximation formulas for surd cube roots.
 
 .. _dist-05-en:
@@ -18,9 +22,6 @@ DISTINCTIO V — EXTRACTION OF CUBE ROOTS
 
 .. _dist-05-roots-en:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0155
-   :page: 148
-
 Positional Extraction of Cube Roots
 -----------------------------------
 
@@ -33,9 +34,6 @@ Positional Extraction of Cube Roots
 A cube number is that which arises from the multiplication of three equal numbers, or from any square number multiplied by its root, such as 8 and 27: for 8 arises from the multiplication of 2 by 2 multiplied by 2, or from the multiplication of 4 by its root, namely 2, and 27 arises from
 three threes, or from nine multiplied by its root, which is 3. For the cube root of eight is 2, and the cube root of 27 is 3; and so understand concerning the remaining cube numbers and their roots: but the remaining numbers, which are not cubes, cannot have cube roots in numbers;
 whence their cube roots are called surds. Now I shall demonstrate how the cube root of any number may be found by approximation.
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0156
-   :page: 149
 
 But first I wish to demonstrate at present whence the method of finding these roots proceeds.
 Whenever a line is divided into two parts, the cubes of the parts themselves together with three times the product of the square of each section into the other will be equal to the cube of the whole line. For example: let line .ab. be divided as you please at point .g.
@@ -52,12 +50,7 @@ which will be 18; to which add 1, and it will be 19 for the sought difference: w
 take the greatest root that 47 has in whole numbers, and it is 3; whose cube, namely 27, subtract from 47, leaving 20; therefore the cube root of 47 is 3, and 20 remains. Let this 3 be line .ab., and you shall proportion 20 to the difference between the cube made from 3 and the cube made from 4;
 which difference you will find from three times the product of 3 into 4 with 1 added, or by subtracting 27 from 64; which difference is 37; of which 20 is more than half: wherefore add :math:`\frac{1}{2}` upon line .ab., and let it be .bg.; and let the cube of number .ag. be found;
 which will be found thus: I shall cube the parts .ab. and .bg., giving :math:`27\frac{1}{8}`; upon which I shall add three times the square of .ab. into .bg., and three times the square of .gb. into .ba., that is :math:`13\frac{1}{2}` and :math:`2\frac{1}{4}`, giving :math:`42\frac{7}{8}`; which fall short of 47 by :math:`4\frac{1}{8}`;
-therefore the cube root of 47 is :math:`3\frac{1}{2}`, and there remains over
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0157
-   :page: 150
-
-:math:`4\frac{1}{8}`; which you shall also proportion to the number arising from three times .ag. into 4, which is the root of the following cube; which number is 42:
+therefore the cube root of 47 is :math:`3\frac{1}{2}`, and there remains over :math:`4\frac{1}{8}`; which you shall also proportion to the number arising from three times .ag. into 4, which is the root of the following cube; which number is 42:
 of which the aforesaid :math:`4\frac{1}{8}` is nearly a tenth part: wherefore add :math:`\frac{1}{10}` to the number .bg., and let it be .gd.; whose cube, which is :math:`\frac{1}{1000}`, together with three times the square of .ag. multiplied by .gd., namely :math:`3\frac{27}{40}`,
 and also together with three times the square of .gd. multiplied by .ga., namely :math:`\frac{21}{200}`, subtract from :math:`4\frac{1}{8}`, and there will remain :math:`\frac{344}{1000}`, which is :math:`\frac{43}{125}`: therefore the cube root of 47 is :math:`3\frac{1}{2}\frac{1}{10}`, namely :math:`3\frac{3}{5}`, and there remains a little more than :math:`\frac{1}{3}` of one whole:
 which third if you proportion to the number that comes from three times .ad. into 4, you will surely come closer to the root of 47. Likewise, if you wish to find the cube root of 900, you already know that the root they have in whole numbers, since it is a number of the third rank,
@@ -72,12 +65,7 @@ and you shall join it with 345, making 1345; and thus for the root of 2345 is ob
 and also that same placed figure multiplied by three times the square of the figure to be placed, and also the figure to be placed itself cubed, when all these are subtracted from 1345, there shall not remain beyond three times the product of the whole found root into the following number in the order of numbers.
 Which figure you will not be able to find except by customary judgment; for that figure will be 3, which placed under 5, you shall triple the square of the placed figure, giving 3, which you shall place under the third rank; because when the second rank is multiplied by itself, it makes the third rank;
 and you shall multiply the 3 placed under 5 by the 3 placed under 3, giving 9; which subtract from the joining of 1 placed above 2 with the following 3, namely 13, leaving 4, which place above 5 of the third rank; and triple the square of the 3 placed under 5, giving 27,
-which you shall place under the second and first rank; because when the first rank multiplies itself, it makes the first rank, or termination in itself, you shall multiply this 27 by the 1 placed under 4, and subtract that product from the joining of 4 placed above 3 and the
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0158
-   :page: 151
-
-following 4, namely
+which you shall place under the second and first rank; because when the first rank multiplies itself, it makes the first rank, or termination in itself, you shall multiply this 27 by the 1 placed under 4, and subtract that product from the joining of 4 placed above 3 and the following 4, namely
 from 44, leaving 17 above that 44; which you shall join with 5 of the first rank, making 175; from which subtract the cube of the 3 placed under 5, namely 27, leaving 148, which do not exceed three times the product of the found root, namely 13, into the number following it, namely 14:
 therefore the cube root of 2345 is 13, and 148 remains: take therefore three times the product of 13 into 14, and add 1, giving 547: of which 148 is a little more than a fourth part. Wherefore add :math:`\frac{1}{4}` to the found root, giving :math:`13\frac{1}{4}`:
 subtract therefore the cube of :math:`\frac{1}{4}`, namely :math:`\frac{1}{64}`, from 148, leaving :math:`147\frac{63}{64}`; and take three times the square of 13, giving 507; which multiply by :math:`\frac{1}{4}`, yielding :math:`126\frac{3}{4}`; which subtract from :math:`147\frac{63}{64}`, leaving :math:`21\frac{15}{64}`.
@@ -93,12 +81,7 @@ when placed under the first rank, you shall multiply it by 27, that is first by 
 after this multiply 8 by itself, giving 64 terminating in the first rank; which triple, giving 192 likewise terminating in the first rank: wherefore place them under their ranks, namely under the third, second, and first; and multiply the last figure of 192 by 3 placed under the second rank,
 making 3 in the fourth rank: wherefore subtract that 3, namely from the last figure of 81, leaving 5 above 8; and multiply the following figure of 192, namely 9, by the same 3, giving 27 terminating in the third rank; because when the second rank multiplies the second, it makes the third rank:
 wherefore subtract 27 from 51, which are in the third rank, leaving 24 in the same ranks; which joined with the following 8 give 248; from which subtract the product of the figure of the first rank of 192 into the aforesaid 3, leaving 242: which joined with 9 give 2429:
-from which subtract the cube of eight, namely 512, leaving 1917. Or otherwise multiply 8 by itself, giving 64; which place under the second and first rank, multiplying
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0159
-   :page: 152
-
-6 by 8, and subtracting from 242, leaving 194 above 242; which joined with the following 9 make 1949;
+from which subtract the cube of eight, namely 512, leaving 1917. Or otherwise multiply 8 by itself, giving 64; which place under the second and first rank, multiplying 6 by 8, and subtracting from 242, leaving 194 above 242; which joined with the following 9 make 1949;
 from which subtract the product of the first figure of 64 into 8, namely 32, leaving likewise 1917, which exceed three times the product of 38 into 39. Therefore the cube root of 56789 is 38, and 1917 remains from it; which remainder adds :math:`\frac{3}{7}` upon the aforesaid 38, and a little more.
 
 Again, if you wish to find the root of 456789, having separated the first three figures, place the root of the remaining three, namely of 456, which is 7, under the second rank; and the remainder, which is 113, place above them; and triple the square of 7, namely 147,
@@ -115,28 +98,17 @@ and you shall multiply this 4 by each figure in order of 1323; and you shall beg
 and 4 by 3, and subtract from 21, leaving 9 above 1; and 4 by 2, and subtract from 95, leaving 87 above the fifth and fourth rank; and 4 by 3, and subtract from 875, leaving 863 above the fifth, fourth, and third rank:
 then take three times the square of 4, namely 48, and place under the second and first rank; and you shall multiply the 4 of 48 by the 2 of 21 placed in the root, giving 8, which must be subtracted from the number terminating in the fourth rank, namely from 86;
 because when the second rank multiplies the third, it makes the fourth rank, leaving 78 from 86 above the fifth and fourth rank: and multiply the same 4 by 1 of 21, giving 4, which must be subtracted from the number terminating in the third rank, namely from 783;
-because when the second rank multiplies
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0160
-   :page: 153
-
-.. picture:: 0160.g1.png
-   :alt: Archival folio 0160 g1
-
-.. picture:: 0160.g1.svg
-   :alt: Two given quantities f and c
-
-.. picture:: 0160.g2.png
-   :alt: Archival folio 0160 g2
-
-.. picture:: 0160.g2.svg
-   :alt: Archytas doubling-the-cube construction on circle abgd with tangent gz
-
-the second, it makes the third rank, leaving 779 above the fifth, fourth, and third rank. Then the 8 remaining from 48 must be multiplied step by step by the same 21; therefore multiply 8 by 2, giving 16,
+because when the second rank multiplies the second, it makes the third rank, leaving 779 above the fifth, fourth, and third rank. Then the 8 remaining from 48 must be multiplied step by step by the same 21; therefore multiply 8 by 2, giving 16,
 which subtract from the number terminating in the third rank; because when the first rank multiplies the third, it makes the third rank, leaving 763 above the fifth, fourth, and third rank; and 8 by 1 makes 8, which subtract from the number terminating in the second, namely from 7634;
 because when the first rank multiplies the second, it makes the second rank, leaving 7626 above the fifth, fourth, third, and second rank; which join with 3, which is in the first rank, making 76263; from which subtract the cube of 4, namely 64, leaving 76199 above the found root, which is 214.
 In the same way, if you wish to find the root of any number of eight or nine figures, leaving aside the first three figures, strive to find the root of the remaining ones by the demonstrated method; and thereafter, having joined their remainder with the three dismissed figures,
 you shall act according to what we have just done, and you will find what is sought. God willing, in the same way and order you will be able to operate in finding the cube roots of numbers of ten or more figures.
+
+.. picture:: 0160.g1.svg
+   :alt: Two given quantities f and c
+
+.. picture:: 0160.g2.svg
+   :alt: Archytas doubling-the-cube construction on circle abgd with tangent gz
 
 When two numbers fall between unity and any number in continued proportion, the first of them is clearly shown in geometry to be the cube root of the last number. Whence if we wish to find geometrically the cube root of any number, we must use the methods of the ancients,
 by which it is taught to place two other quantities between two given quantities, so that all four quantities are in one proportion; and although this cannot be worked easily, yet we shall show how it ought to be done. Let there be two given quantities .c. and .f.
@@ -147,28 +119,17 @@ and I shall make it meet line .gd. at point .z.; and I shall move semicircle .ae
 and I shall do this until arc .aeg. meets line .gz. on the surface of the cylinder at point .h.; and then the diameter of semicircle .aeg. will be straight line .gta.: and I shall join straight line .ht. falling orthogonally upon the surface of the cylinder on arc .atd.,
 and I shall join straight line .ah.: then I shall understand arc .dkb. to be traced by point .d. when triangle .zaig. is revolved, and point .d. falls upon point .b. in its revolution; and I shall join straight line .gh., and mark point .l., where straight line .gh. meets arc .dkb.;
 and I shall draw straight line .lm. falling orthogonally upon circle .abgd.; and I shall draw straight line .lt.: and since in semicircle .bkd. straight line .lm. is drawn orthogonally upon its diameter .bd., the rectangle .bm. into .md. will be equal to the square on straight line .lm.
-But to the rectangle .bm. into .md. is equal the rectangle .gm. into .mt., since straight lines .db. and .gt. cut each other in circle
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0161
-   :page: 154
-
-.. picture:: 0161.g1.png
-   :alt: Archival folio 0161 g1
-
-.. picture:: 0161.g1.svg
-   :alt: Philo / Heron cube-root construction on circle abg with ruler ebh
-
-.. picture:: 0161.g2.png
-   :alt: Archival folio 0161 g2
-
-.. picture:: 0161.g2.svg
-   :alt: Two given quantities b and a
-
-.abgd.; wherefore angle .glt. is right. For angle .gth. is also right, since straight line .ht. is on the surface of the cylinder.
+But to the rectangle .bm. into .md. is equal the rectangle .gm. into .mt., since straight lines .db. and .gt. cut each other in circle .abgd.; wherefore angle .glt. is right. For angle .gth. is also right, since straight line .ht. is on the surface of the cylinder.
 And since arc .geha. is a semicircle, angle .gha. will also be right: likewise angle .gml. is right; therefore triangles .gha., .gth., .glt., and .gml. are right-angled, and they have one common angle, namely that under .lgm.; therefore those triangles are similar to one another:
 and they have sides around the common angle proportional; wherefore as .ag. is to .gh., so is straight line .hg. to .gt., and .tg. to .gl., and .lg. to .gm.: indeed three straight lines are placed continuously proportional between straight lines .gm. and .ga., namely .gl., .gt., and .gh.
 Also between straight lines .gl. and .ga. fall two straight lines .gt. and .gh. in continued proportion. But to straight line .gl. is equal straight line .gd. And .gd. was equal to straight line .c.; and .ga. is equal to straight line .f.; therefore between quantities .c. and .f. are placed two quantities in continued proportion,
 which are .gt. and .gh.; wherefore if quantity .c. is one, quantity .gt. will be the cube root of number .f.; which is what needed to be done.
+
+.. picture:: 0161.g1.svg
+   :alt: Philo / Heron cube-root construction on circle abg with ruler ebh
+
+.. picture:: 0161.g2.svg
+   :alt: Two given quantities b and a
 
 I shall show in another way how I may find two lines between two lines, so that all are continued according to one proportion.
 I shall set out therefore two lines .ab. and .bg., and let their angle be right. Then I shall join .ag., and make upon line .ag. of triangle .abg. the circle .abg. Then I shall draw from point .a. perpendicular .ad. upon line .ab., and from point .g. upon .bg. perpendicular .dg.;
@@ -181,28 +142,17 @@ because as has been proved, .ba. is to .az. as .az. is to .ge., and as .ge. is t
 Again, let there be two quantities .a. and .b., between which we wish to place two quantities so that they are continued according to one proportion. I shall set quantity .gd. equal to quantity .a., and erect to it line .de. at a right angle, and set line .de. equal to quantity .b.,
 and I shall draw line .ge.; and extend the two lines .gd. and .ed. in a straight line, and set no determined end to either of them; and upon point .e. of line .ge. I shall erect a line standing orthogonally, and draw it until it meets the line extended in a straight line with line .gd. at point .z.;
 and I shall set parallel to it line .gm., and extend line .mg. in the other direction in a straight line as far as point .p., so that line .mp. is equal to line .ez.; and I shall suppose that .ez. can move from the part of point .z. inseparably in its motion upon line .zd.,
-and that the line in its motion does not cease to pass over point .e. of line .ge., so that when
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0162
-   :page: 155
-
-.. picture:: 0162.g1.png
-   :alt: Archival folio 0162 g1
-
-.. picture:: 0162.g1.svg
-   :alt: Plato moving-square construction for two mean proportionals (first variant)
-
-.. picture:: 0162.g2.png
-   :alt: Archival folio 0162 g2
-
-.. picture:: 0162.g2.svg
-   :alt: Plato moving-square construction for two mean proportionals (second variant)
-
-.ze. is moved as we have told, then .z. is its endpoint upon line .zg.; then line .ze. is in that disposition
+and that the line in its motion does not cease to pass over point .e. of line .ge., so that when .ze. is moved as we have told, then .z. is its endpoint upon line .zg.; then line .ze. is in that disposition
 that it must be shown in a straight line, which is between the motion of its endpoint and point .e., like line .ze. Then I shall mark upon the line extended in a straight line the sign .k., and imagine that line .mp. moves from the part of point .m. toward point .k.,
 and let its endpoint at .m. be inseparable in its motion upon line .dk., and let line .mp. in its motion not cease to pass over point .g. of line .ge., just as we told of the motion of line .ze. And I shall imagine that the two lines .mp. and .ze.
 remain parallel in their motion: and I shall imagine that upon the endpoint of line .ze. at point .e. there is a line standing orthogonally upon line .ze. following it in all its motion: and I shall set no determined end to this line, and let this line not cease cutting line .mp.
 during the motion of the two lines .ze. and .mp. Since therefore the two lines .ze. and .mp. are moved and are parallel in their motions, their endpoints cling to the two lines .zd. and .mk., as we have told: without doubt the line standing orthogonally upon .ze., which moves with it and cuts line .mp., reaches point .p.
+
+.. picture:: 0162.g1.svg
+   :alt: Plato moving-square construction for two mean proportionals (first variant)
+
+.. picture:: 0162.g2.svg
+   :alt: Plato moving-square construction for two mean proportionals (second variant)
 
 When therefore the line standing upon point .e. reaches point .p., the two lines .ze. and .mp. arrive there, and we shall join the two lines .ep. and .zm. And indeed it is known that line .ep. meets each of the two lines .ze. and .mp. orthogonally, since it is the line we set at the beginning
 to stand orthogonally upon line .ze., and it moves with it until it reaches point .p. I say therefore that the two lines .dm. and .dz. are two quantities which have now fallen between the two quantities .gd. and .de.; and the ratio of .gd. to .dm. is as the ratio of .dm. to .dz.,
@@ -216,12 +166,7 @@ If you wish to multiply the cube root of 40
 by the cube root of 60, multiply 40 by 60, giving 2400, whose cube root is what you seek. And if you wish to multiply 5 by the cube root of 90, cube 5, giving 125: therefore you wish to multiply the cube root of 125 by the cube root of 90;
 wherefore you shall multiply 125 by 90, and the cube root of what results is what you seek. And if you wish to multiply two cube roots of 20 by three cube roots of 40, reduce them to the cube root of one number thus: for two roots of 20 you shall cube 2, giving 8;
 which multiply by 20, giving 160, whose cube root is equal to two roots of 20: similarly for three roots of 40 cube 3, giving 27; which multiply by 40, giving 1080, whose cube root is taken for three roots of 40: multiply therefore 160 by 1080,
-and the cube root of what results will be what you seek. Likewise if you wish to multiply the cube root of 20 by something whence a given number arises, say 10, cube 10, giving 1000; which divide by 20, giving 50,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0163
-   :page: 156
-
-whose cube root is what you seek.
+and the cube root of what results will be what you seek. Likewise if you wish to multiply the cube root of 20 by something whence a given number arises, say 10, cube 10, giving 1000; which divide by 20, giving 50, whose cube root is what you seek.
 And if you wish to find two cube roots of non-cube numbers which multiplied together make a rational number, cube any number you wish, and find two numbers which multiplied together make that cube number. And the cube roots of those two numbers will be what is sought:
 for example: let 6 be cubed, giving 216; and find two numbers which multiplied together make 216; and they will be 9 and 24, whose cube roots are what is sought. Otherwise let any two square numbers lie adjacent, and let them be 4 and 9;
 multiply each of them by the root of the other, and there will come forth 12 and 18, whose roots multiplied together make the root of a cube number, as was sought.
@@ -244,30 +189,7 @@ and each of them is four times its cube. Wherefore add the cube root of 1 with t
 subtract the root of 1 from the root of 8, leaving 1, whose cube, namely 1, quadruple, giving 4, whose cube root is the remainder of the sought subtraction.
 
 Otherwise let line .ab. be the cube root of 32, and let .bc. be the root of 4,
-and I wish to know the
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0164
-   :page: 157
-
-.. picture:: 0164.g1.png
-   :alt: Archival folio 0164 g1
-
-.. picture:: 0164.g1.svg
-   :alt: Divided line segment abc
-
-.. picture:: 0164.g2.png
-   :alt: Archival folio 0164 g2
-
-.. picture:: 0164.g2.svg
-   :alt: Divided line segment agb
-
-.. picture:: 0164.g3.png
-   :alt: Archival folio 0164 g3
-
-.. picture:: 0164.g3.svg
-   :alt: Square cdef partitioned into rectangles around h
-
-quantity of the whole .ac. Since line .ac. is divided in two at point .b., the two cubes of parts .ab. and .bc., together with three times the square of .ab. into .bc., and also with three times the square of .bc. into .ab.,
+and I wish to know the quantity of the whole .ac. Since line .ac. is divided in two at point .b., the two cubes of parts .ab. and .bc., together with three times the square of .ab. into .bc., and also with three times the square of .bc. into .ab.,
 will be equal to the cube of the whole line .ac. Wherefore let the cubes of parts .ab. and .bc. be added, namely 32 with 4, giving 36; and let .ab. be multiplied by itself, namely the cube root of 32 by the cube root of 32, and there will come the cube root of 1024;
 which root triple, namely multiply 1024 by 27, and there will come the cube root of 27648; which root multiply into .bc., namely into the cube root of 4, and there will come the cube root of 110592, which is 48: or otherwise from the square of line .ab. into .bc.
 there will always result a cube number in like cases: wherefore multiply 1024 by 4, giving 4096, whose cube root is 16; which multiply by 3, giving 48; which add with 36, giving 84. Likewise multiply the square of line .bc., namely the cube root of 16, by .ab.,
@@ -284,8 +206,14 @@ giving the cube root of that number which comes from 16 into 32: but from 16 int
 whose root is that which comes from the root of 8 into the root of 64, namely of 2 into 4; and thus 8 is obtained for the solid made from the square of line .ez. into line .ed.: which 8 added with 32, namely with the cube of line .ed., make 40;
 from which if twice the solid made from surface .ade. and line .ed. be taken away, that is, the two solids made from the aforesaid surface and from surface .zefg. raised on high along line .ed., there will remain
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0165
-   :page: 158
+.. picture:: 0164.g1.svg
+   :alt: Divided line segment abc
+
+.. picture:: 0164.g2.svg
+   :alt: Divided line segment agb
+
+.. picture:: 0164.g3.svg
+   :alt: Square cdef partitioned into rectangles around h
 
 the solid made by raising
 to the height of the quantity of line .de. upon the square of the unknown line .za., namely upon the square .cahg. For the solid made from surface .adzh. raised into .de. is had from the multiplication of .be. into .ed. multiplied into .ed., that is, from the square of line .ed. into .ez.;

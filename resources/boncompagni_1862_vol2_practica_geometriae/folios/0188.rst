@@ -1,0 +1,34 @@
+:folio: 0188
+:page: 181
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0188.g1.svg
+   :alt: Geometric diagram on folio 0188 (figure 1)
+
+duo puncta .b.c.; et sit arcus .bc. minor semicirculo; et protraham a punctis .b.c. dyametros .bd. ce.; et copulabo rectas .ab. ac. ad. ae. et .be.;
+et signabo super lineas .ab. et .ac. et .ad. et .ae. super comunem sectionem, quam habent ipse recte cum superficie .hikl. puncta .h.i.k.l.:
+et quoniam trigona .abd. et .ace. sese inuicem secant super puncta .a.f., comunis eorum sectio erit linea recta, que est linea cadens perpendiculariter ab .a. in .f.;
+ergo linea .af. est axis pyramidis .abcd., quam secat superficies .hikl. super punctum .m. Rursus quoniam trigona .abd. et .ace. et .abe. secant duas superficies equidistantes .bcde. et .hikl.,
+erunt comunes earum sectiones equidistantes; hoc est recta .hk. equidistat recte .bd., et recta .il. recte .ce., et recta .hi. recte .be.:
+et quoniam in trigono .abd. protracta est recta .hk. equidistans basi .bd., erit sicut .ab. ad .ah., ita .bd. ad .hk.
+Est enim sicut .ba. ad .ah., ita .ac. ad .ai.: cum in triangulo .abe. equidistans basi .be. protracta sit linea .hi.; et est sicut .ac. ad .ai.,
+ita .ce. ad .il.; ergo erit sicut .ab. ad .ah., ita .ce. ad .il. Est enim ut .ab. ad .ah., ita .bd. ad .hk.: per equale ergo erit sicut .bd. ad .hk.,
+ita .ce. ad .il.: permutatim ergo ut .bd. ad .ce., ita .hk. ad .il.: est enim .bd. equalis .ce.; quare recta .hk. equalis est recte .il.:
+et quoniam in trigonis .afb. et .afc. et .afd. et .afe. protracte sunt recte .hm. im. km. lm. equidistantes suis basibus .bf. cf. df. ef.,
+erit sicut .bf. ad .fa., ita .hm. ad .ma.; et sicut .cf. ad .fa., ita .im. ad .ma.; nec non et sicut .df. ad .fa., ita .km. ad .ma.;
+et sicut .ef. ad .fa., ita .lm. ad .ma. Sed proportio linearum .bf. cf. df. ef. ad .fa. est proportio una; cum ipse quatuor recte sibi inuicem equantur.
+Sunt enim omnes a centro, et circulj omnes deducte. Quare proportio rectarum .hm. im. km. lm. ad .ma. est similiter proportio una: propter quod patet, ipsas sibi inuicem equales esse;
+et ducuntur a puncto .m. ad comunem sectionem superficiei .hikl., et pyramidis .abcd. Quare manifestum est, superficiem .hikl. circulum esse: et eius centrum est .m., per quod centrum transit axis .af.; et hoc est quod uolui demonstrare.
+
+**IN** omni portione pyramidis columne, cuius basis est circulus, et cuius superius est circulus, et cuius basis superficies equidistat superficiei superioris eius;
+et linea que egreditur ex centro basis eius ad centrum superficiei superioris eius est perpendicularis super duas superficies;
+tunc si protrahantur in basi eius, et in circulo, quod est in superiore eius, due dyametri equidistantes; et continuatur quod est inter duas extremitates duarum dyametrorum per duas lineas,
+erit multiplicatio unius earum in medietatem circunferentie amborum circulorum, area superficiei, que continetur inter utrumque circulum. Verbi gratia: Sit pyramis columne decurtata .abgdz.,
+cuius basis sit circulus .abg., et eius caput sit circulus .dez.; qui circulj sibi inuicem equidistant: et copulata in centris eorum recta .it. perpendicularis utrique circulo:
+et producantur duo dyametri .bg. et .ez. sibi inuicem equidistantes: et copulentur extremitates eorum cum lineis .be. et .gz.
+Dico quod ex multiplicatione unius linearum .be. gz. in medietatem circunferentie circulorum .abg. dez. prouenit area superficiei,
+que est inter circulum .abg., et circulum .dez. Quod sic probatur. Compleatur pyramis .mabg.; et protrahantur recte .be. gz. in punctum .m.,
+et erunt recte .mb. et .mg. equales sibi inuicem: nec non et recte .me. et .mz. sibi inuicem equantur. Quare recta .be. recte .gz. equalis est. Et quoniam omnis circulus addit super suum dyametrum

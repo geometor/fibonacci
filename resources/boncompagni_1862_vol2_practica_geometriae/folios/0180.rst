@@ -1,0 +1,33 @@
+:folio: 0180
+:page: 173
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0180.g1.svg
+   :alt: Geometric diagram on folio 0180 (figure 1)
+
+.. picture:: 0180.g2.svg
+   :alt: Geometric diagram on folio 0180 (figure 2)
+
+duplum radicis multiplicationis de 2/5 32 in 160.; quod duplum est .144., remanebunt 2/5 48. pro quadrato dupli minoris casus, qui sit .bk.; quare quadratum ex .bk. erit 1/10 12,
+scilicet quartum de 2/5 48; quibus 1/10 12 extractis de quadrato linee .db., remanebunt 9/10 276 pro quadrato catheti .dk.: deinde ut habeamus notitiam linee .kh., addam quadratum
+ex .bk. cum quadrato, quod fit a .bh., scilicet 1/10 12 cum 2250, erunt 1/10 2262; ex quibus auferam duplum radicis eius, quod fit ex 1/10 12 in 2250;
+quod duplum est .330., remanebunt 1/10 1932 pro quadrato linee .kh.: cui si addatur quadratum ex .dk., scilicet 9/10 276, uenient .2209. pro quadrato linee .dh.; quare .dh. est .47.:
+deinde ut inueniamus cathetum trigoni .dfh. cadentem a puncto .d. super latus .fh., quod est .45.; et latus .df. est .8., operabimur suprascripto modo; et inueniemus, ipsum cathetum cadere extra
+lineam .hf. secundum quantitatem de 1/3 1; qui casus esto .fl.; et auferatur quadratum ex .fl., quod est 7/9 1, ex quadrato ex .df., quod est .64., remanebunt 2/9 62 pro quadrato linee .dl.,
+scilicet cathetum pyramidis .abcd. Quod idem inuenies, si ex quadrato lateris .dh. auferatur quadratum casus .hl.; uel si ex quadrato linee .dc. auferatur quadratum linee .cl.;
+et est quadratum linee .cl. equale duobus quadratis linearum .cf. fl.: uel aliter protraham lineam .ae. in puncto .m.; et sit .em. equalis .fl.; quare tota .am. erunt 1/3 13.;
+et copulabo .lm., que erit equalis ex .ef., que est .11.: addam quadrata linearum .am. et .ml., et habebo quadratum linee .al.: quod si auferam ex quadrato linee .da., scilicet ex .361.,
+remanent similiter 2/9 62 pro quadrato catheti .dl. Ex hoc ergo patet, quod recta .dl. orthogonaliter stat super planum .fbh., orthogonaliter cum faciat rectos angulos cum lineis .lh. la. lc.:
+deinde si cathetum .dl. multiplicauerimus per tertiam trigoni .abc., que est .18., habebimus .20160 pro quadrato embadi totius pyramidis .abcd.; et sic in omnibus pyramidibus procedere studeas:
+potes etiam ad notitiam altitudinum omnium pyramidum cum instrumentis supradictis arundinum, uel cum filo, et plumbo uerissime peruenire. **ET** si basis alicuius pyramidis fuerit quadrilatera, aut multilatera,
+non minus tertia sue altitudinis, in totam basim erit multiplicanda; quia si basis, quodcumque sit laterum, in trigona diuisa fuerit; et ab angulis ipsorum triangulorum ad punctum altitudinis pyramidis recte protrahantur,
+resoluetur itaque tota pyramis in tot pyramides habentes bases triangulas, quot fuerint trianguli protracti in ipsa base; et erit altitudo omnium pyramidum una. Quare si tertia pars ipsius altitudinis
+ducatur in aream uniuscuiusque trianguli, hoc est in totam basim diuise pyramidis, nimirum embadum omnium pyramidum resolutorum, scilicet totius pyramidis, habebitur. Et si ab aliqua pyramide auferatur pyramis
+aliqua per superficiem equidistantem sue basi; et uolueris scire embadum residui; quod curta, siue decurtata pyramis nuncupatur. Ex embado totius pyramidis embadum abscise pyramidis tolle: et quod remanserit,
+erit embadum decurtate pyramidis. Verbi gratia: si ex pyramide .dabg., cuius basis est trigonum .abg., auferatur pyramis .dezi., cuius basis, scilicet trigonum .ezi., sit equidistans basi .abg.;
+et uolumus embadum curte pyramidis .abgezi. inuenire. Ex embado quidem pyramidis .dabg. tollemus embadum pyramidis .dezi.; et quod residuum fuerit, erit embadum decurtate pyramidis .abgezi.:
+uel aliter, quoniam trigonum .ezi. equidistans est trigono .abg.; et sunt latera trigoni .ezi. secantia superficies .dab. et .dbg. et .dga., erunt etiam et latera
+ipsorum trigonorum equidistantia; latus quidem .ez. lateri .ab., et latus .ei. lateri .ag.: similiter et latus .zi. lateri .bg.: et quoniam

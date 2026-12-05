@@ -1,0 +1,37 @@
+:folio: 0179
+:page: 172
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0179.g1.svg
+   :alt: Geometric diagram on folio 0179 (figure 1)
+
+.. picture:: 0179.g2.svg
+   :alt: Geometric diagram on folio 0179 (figure 2)
+
+.. picture:: 0179.g3.svg
+   :alt: Geometric diagram on folio 0179 (figure 3)
+
+.dg. est cathetus ipsius, cum quadrata linearum .bg. et .gd. equentur quadrato linee .db.; nec non et quadrata linearum .dg. et .ga. equentur quadrato linee .ad.; ergo si tertia ex .dg.
+ducatur per embadum trianguli .abg., habebitur embadum pyramidis .a.b.g.d. Sed non sit cathetus pyramidis aliqua ex lineis descendentibus a summitate eius, ut in pyramide .abcd., cuius latus .ab. sit .13.,
+.bc. 14., .ac. 15.; latus quoque .bd. 13., et .dc. 15., et .da. 14. Primum in triangulo .abc. protraham cathetum .ae.; et in trigono .dbc. protraham cathetum .df.;
+et per punctum .f. protraham lineam .fh. equidistantem catheto .ae., ut sit angulus .hfc. rectus: deinde in trigono .dac. protraham cathetum .dg. super rectam .ac.; ex quibus omnibus habebitur nota linea .dh.;
+quare latera trigoni .dfh. erunt nota; ergo et cathetus cadens in ipso a puncto .d. super lineam .fh. erit nota, que erit altitudo pyramidis. Verbi gratia: cathetus quidem .ae. est .12.;
+casus quoque .be. 5.; et casus .ec. est 9. Similiter cathetus .df. in superficie trianguli .dbc. est .12.; et casus .fc. est .5.: et quia .fh. equidistans est catheto .ae.,
+erit sicut .cf. ad .ce., ita .fh. ad .ae., et .ch. ad .ca.; quare .fh. est 2/3 6., et .ch. est 1/3 8.: deinde ut inueniamus cathetum .dg., auferam quadratum .dc. ex quadrato lateris .da.,
+scilicet 169 de 196., remanent .27.; quibus diuisis per .ac., uenient 4/5 1.; quod addam cum .ac., erunt 4/5 16.; cuius dimidium, scilicet 2/5 8., est casus maior .ag.;
+quare casus minor .gc. est 3/5 6.; et ex his habebuntur 1/5 11 pro catheto .dg.: cuius quadrato si addatur quadratum ex .gh., habebuntur 4/9 128. pro quadrato linee .dh.;
+quare .dh. est 1/3 11.: restat ut in trigono .dfh. inueniamus cathetum cadentem a puncto .d. super lineam .fh.; et erit casus maior .fi. 1/2 4.; quare cathetus .di., qui est
+altitudo pyramidis, erit radix de 3/4 123.: in qua si multiplicauerimus tertiam embadi trigoni .abc., que est .28., habebimus radicem de 97020 pro embado pyramidis .abcd.
+Notandum, quod si trigoni .dbc. angulus .dcb. fuerit obtusus, tunc cathetus .df. cadet extra triangulum .dbc., ut in hac alia cernitur formula, in qua ponimus latus .ac. 13., et .bc. 9.;
+latus quoque .ab. radicem de .160.; et sit latus .da. 19.; latus quoque .db. 17.; latus uero .dc. sit .10.: quare cathetus .ae. erit .12.; et casus .be. erit .4.;
+et .ec. erit .5.: cumque extraxerimus quadratum .dc. de quadrato lateris .db., remanebunt 189 diuidenda per .bc., scilicet per .9., uenient .21.; que si addita fuerint cum eisdem .9.;
+et summa diuidatur in duo equa, prouenient .15. pro casu .bf.: ergo punctus .f. cadit extra .b.c.; et est .cf., 36., cuius quadratum si auferatur ex quadrato lateris .dc., uenient .64. pro quadrato
+catheti .df.; quare .df. est .8.: deinde protraham lineam .fh. equidistantem catheto .ae.; et faciam eam concurrere cum linea .ba. in puncto .h.; et copulabo .dh., et erit trigonum .hbf. orthogonium,
+et simile trigono .abe.: quare erit sicut .be. ad .ea., ita .bf. ad .fh.; quare .fh. est .45., cuius quadratum, quod est 2025, si addiderimus cum quadrato basis .bf., quod est 225,
+uenient .2250. pro quadrato linee .bh. Vel quia est sicut .be. ad .bf., ita ba ad bh.; si multiplicauerimus quadratum ex .bf. per quadratum ex .ba., hoc est 225 per 160,
+et diuiserimus summam per quadratum ex .be., quod est 16, uenient similiter .2250. pro quadrato linee .bh.: deinde ut perueniamus ad notitiam linee .dh., inueniam cathetum trigoni .dba.
+cadentem a puncto .d. super latus .ba.; quod sic fit: ex quadrato, quod fit ex .da., auferam quadratum ex .db., scilicet 289 de 361, remanebunt .72. diuidenda per latus .ba.,
+quod est radix de .160.; quare quadratum de .72., quod est 5184, diuidam per 160, et ueniet 2/5 32.; quibus additis cum 160, uenient 2/5 192.: de quibus si auferatur

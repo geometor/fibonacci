@@ -1,0 +1,29 @@
+:folio: 0094
+:page: 87
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0094.g1.svg
+   :alt: Geometric diagram on folio 0094 (figure 1)
+
+22 diuisis, ueniunt 154., ut superius inuenimus: uel si 484 diuiserimus per 22, uenient .22; quibus multiplicatis per 7 faciunt similiter 154. **ET** si dyameter circulj fuerit .10.,
+erit utique circumferens linea 2/7 31., que proueniunt ex multiplicatione .10. in 1/7 3. Quare si dimidium dyametrj, scilicet .5., multiplicauerimus per dimidium circumferentis lineę,
+scilicet per 5/7 15, uenient 4/7 78. Vel si quadratum dyametrj, scilicet 100., multiplicauerimus per 11, et summam diuiserimus per 14.; uel si .11. multiplicauerimus per dimidium de 100,
+et summam diuiserimus per dimidium de 14, scilicet per 7, proueniunt utique 4/7 78 pro area suprascripti circulj. Vel si 100 diuiserimus per 7, prouenient panora 2/7 14.,
+que equantur perticis 4/7 78 suprascriptis. Et si 2/7 unius panori in usitatas partes reducere uis, scilicet in soldos et denarios, multiplica 2, que sunt super uirgam, per soldos unius panori,
+erunt soldi 33; quos diuide per 7, uenient soldi 4 et denarii 4/7 8 mensurę. Ergo pro embado suprascripti circulj habetur stariorum unum et panora duo et soldi IIIIor et denarii 4/7 8;
+et sic studeas facere in similibus. Verum si nosse uis unde habeatur quod ex multiplicatione semidyametrj circumferentię dimidium embadum circulj proueniat, reiterabo circulum .abgd., cuius centrum sit .e.;
+et describam in ipso rectilineum aliquod, et quotcumque uoluerit laterum; et sit quadrilaterum .abgd., quod resoluam á centro .e. in quatuor trigona, uidelicet secundum numerum laterum ipsius,
+que sint .eab. ebg. egd. eda.; et est equicrurium unumquodque ipsorum; cum linee .ea. eb. eg. ed. sibi inuicem sint equales; sunt enim á centro ad periferiam ducte:
+quare si in ipsis trigonis catheti producantur á centro .e., cadet unusquisque super dimidium basis sui trigoni. Quare ponamus super dimidium ipsorum trigonorum puncta basium .z.i.t.k., per que puncta
+producantur á centro .e. ad periferiam recte .el. em. en. eo.; et copulentur .al. lb. bm. mg. gn. nd. do. oa., et erunt quatuor trigona super bases ab. bg. gd. da. constituta:
+et quoniam recta .ez. cathetus est super rectam .ab.; si multiplicauerimus .ez. in dimidium .ab., prouenient utique embadum trigonj .eab. Similiter quia .lz. cathetus est trigonj .lab., proueniet utique ex .zl.
+in dimidium .ab. embadum trigonj .lab. Quare si multiplicauerimus totam .el., scilicet semidyametrum circulj, in dimidium .ab., proueniet utique embadum quadrilateri .ealb. Simili quoque modo si multiplicauerimus .em., scilicet
+.el., in dimidium linee .bg., proueniet embadum quadrilateri .ebmg. Eodemque modo si multiplicauerimus .en. in dimidium .gd., et .eo. in dimidium .da., prouenient embada quadrilaterorum .egnd. et .edoa.;
+hoc est si multiplicauerimus .el., scilicet semidyametrum in dimidium laterum quadrilaterj .abgd., proueniet embadum multilaterę figurę cadentis in circulo. Sed embadum ipsius multilaterę figure, que est .albmgndo.,
+est minor embado circulj. Ergo ex multiplicatione semidyametrj circulj in dimidium rectarum .ab. bg. gd. da. proueniet minus embado circulj. Sed dimidium linearum .abgd. minus est medietate circumferentię .abgd.
+Ergo ex multiplicatione semidyametrj circulj in minus dimidio circumferentię ipsius circulj facit minus embado circulj : demonstrauimus itaque in preterita parte in dimensione multilaterum figurarum continentium circulum,
+quod ex multiplicatione semidyametrj circulj in plus medietate circumferentię ipsius prouenit plus embado circulj. Quare concluditur, quod ex multiplicatione semidyametrj circulj in dimidium lineę circumferentis prouenit embadum ipsius.
+Sed querendum rursus est vnde procedat inuentio embadj circulj per

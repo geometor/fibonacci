@@ -1,0 +1,26 @@
+:folio: 0169
+:page: 162
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+in omni circulo, cuius dyametrum rationali penthagoni equilateri latus inrationale est, cui nomen linea minor. In spera, cuius dyametros longitudine rationalis, si construatur solidum .xx. basium triangulorum equilaterum,
+latus eius inrationale est, cui nomen linearum minor. In spera, cuius dyametrum potentia rationale, si construatur solidum .xij. basium penthagonorum, latus eius in rationale est, cui nomen est residuum.
+
+.. rubric:: *Incipiunt theoremata quartidecimi libri.*
+
+**LATVS** exigonicum, si proportione medij et extremorum diuidatur, pars maior est latus decagonicum. In centro circuli deducta perpendicularis alatus penthagonicum equalis est dimidio lateris exagonici, laterisque dacagonici.
+In circulo tetragonus lateris penthagonici simul cum tetragono corde anguli penthagonici quincuplum est tetragono lateris exagonici. Depositis assummimus demonstrandum, quoniam penthagonum solidum .xij. basium penthagonorum et triangulorum .xx.
+basium triangularum in eadem spera constructarum; idem circulus continet in circulo descripto penthagono equilatero tringintuplum superficiei contente latere penthagonico ac perpendiculari a centro circuli ad latus penthagonicum deducta,
+equum est superficiei solidi .xij. basium penthagonorum. Similis demonstrationis est; quoniam si triangulum equilaterum circulus contineat, a cuius centro in latus trianguli perpendicularis descendat, tringintuplum superficiei latere trianguli, et ea perpendiculari
+contente equum est superficiei solidi .xx. basium triangularum. Depositis assummimus quoniam proportio superficiei solidi .xij. basium penthagonarum ad superficiem solidi xx basium triangularum in eadem spera constructarum, que lateris cubici
+eiusdem spere ad latus solidi .xx. basium triangularum. De inde assummimus, quoniam proportio lateris cubici ad latus solidi .xx. basium triangularum eiusdem spere, que linee potentis tetragonum totius linee proportione medij et
+extremorum diuise partem cum tetragono partis maioris ad lineam potentem tetragonum eiusdem linee totius simul cum tetragono partis minoris: per hoc, concluditur, quoniam que proportio lateris cubici ad latus solidi .xx. basium
+triangularum, ipsa est solidi xij basium penthagonarum ad solidum xx basium triangularum. Quicquid enim decidit cuicumque proportione medij et extremorum diuise idem accidit omni linee similiter diuise. Post has quidem
+omnes probationes oportet nos scire subscriptas operationes, que in eisdem libris **EVCLIDIS** dicuntur, uidelicet. Vt a dato puncto in altum a puncto in alto designato supra datam superficiem perpendicularem deducere a dato
+puncto in designata superficie perpendicularem eidem superficiei in altum erigere. Ex tribus angulis planis quorum quique duo simul accepti maius sunt reliquo, angulum solidum construere: Vnde necesse est, eos tres angulos .iiij.or
+rectis esse minores. Ad signatum punctum date linee angulum solidum construere equalem signato angulo lineis contento. Supra datam lineam solidum construere simile signato solido superficierum equidistantium.
+Inter duos circulos, qui sunt ab uno centro, describere superficiem multiangulam minime contingentem minorem circulum. Inter duas speras, que sint ab uno centro, describere solidum plurimarum superficierum maiorem speram contingens
+minorem speram. Et infra datam speram solidi .iiij.or, et sex., et .viij., et .xij., et .xx. basium construere: nec non et latera ipsarum quinque figurarum infra unam speram insimul collocare:
+et quedam ex suprascriptis quinque solidis infra quedam eorum aptare: ut in quintodecimo libro fieri docetur.

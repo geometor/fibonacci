@@ -1,0 +1,33 @@
+:folio: 0058
+:page: 51
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0058.g1.svg
+   :alt: Geometric diagram on folio 0058 (figure 1)
+
+.900., remanserunt .720. pro quadrato linee .ae.:
+uel aliter quia est sicut .ad. ad .ac., ita .ae. ad .ab.: fuit ergo sicut .36. ad .5., ita quadratum linee .ea. ad quadratum linee .ba., hoc est ad .100.:
+quare permutatim est sicut .5. ad .100., ita .36. ad quadratum linee .ae. Quare multiplicanda sunt .36. per .20.; quia .5. sunt 1/20. de .100.; et habentur similiter .720.
+pro quadrato linee .ae.; ergo .ae. fuit radix de .720.: de qua extraxi lineam .ab., que est .10., remansit mihi radix de .720. minus .10. pro linea .eb.:
+quam multiplicaui in se, et habui .820. minus radice de .288000. pro quadrato linee .eb.; cui addidi quadratum linee .ed., quod est .180., et habui .1000. minus radice de .288000.
+pro quadrato linee .bd. Quare .bd. est radix de .1000. minus radice de .288000. Et ut hec reducerem ad numerum ratiocinatum, accepi radicem de .288000., quam inueni esse 2/3 536. minus 1/90.;
+quam etiam extraxi de .1000., remanserunt 31/90 463.: de quibus etiam accepi radicem, et habui 1/2 21., et unam quadragesimam unius pedis pro quantitate linee .bd.
+Nec etiam pretermictendum est demonstrare uiam habendi quadratum linee .eb., que recisum uel abscisio, seu residuum nuncupatur; cum sit differentia, que est inter duas lineas potentia solum
+commensurabiles, scilicet inter .ae. et .ab. rectas; quarum .ae. est radix numeri ratiocinati, scilicet de .720., et .ab., que est .10., est numerus.
+Et quoniam recta .ae. diuisa est in duo in puncto .b. Quadrata linearum .ae. et .ab. equantur duplo multiplicationis .ab. in .ae., et quadrato linee .eb., ut superius demonstratum est:
+ergo si ex quadratis linearum .ae. et .ab., scilicet ex .720. et ex .100., hoc est de .820. auferatur duplum multiplicationis ex .ab. in .ae.; quod duplum est equale .20. radicibus de .720.;
+que etiam equantur uni radici numeri prouenientis ex multiplicatione quadrati de .20., hoc est de .400. in .720.; et qui numerus est .288000., remanebunt .820. minus radice de .288000., ut superius demonstraui.
+Rvrsus si in trigono .abg. ab angulis .gb. egrediantur recte .be. et .gd. se inuicem secantes super punctum .z.; et sit nota proportio ex .ge. ad .ea.,
+et ex .bd. ad .da., erunt utique note proportiones .bz. ad .ze. et .gz. ad .zd. Sed antequam hec demonstrare possimus, oportet nos tractare de compositione proportionum ex duabus,
+uel pluribus proportionibus. Nam illa proportio composita dicitur, que prouenit ex multiplicatione omnium antecedentium ad multiplicatum omnium consequentium duarum, uel plurium proportionum. Verbi gratia: ex proportione, quam habent .2. ad .3.,
+et ex ea quam habent .4. ad 5 componitur proportio ex .8. ad .15.; cum ex multiplicatione de .2. in .4. prouenient .8.; ex .3. in .5. uenient .15.
+Item ex proportione quam habent .2. ad .3. et .4. ad .5. et .6. ad .7. componitur proportio quam habent .48. ad .105.: cum ex multiplicato omnium antecedentium prouenient .48.,
+scilicet ex .2. in .4. productam in .6.; et ex multiplicato consequentium, scilicet ex .3. in .5. ducto in .7., ueniunt .105.; sed proportio de .48. ad .105. est illa in minimis numeris,
+quam habent .16. ad .35. Et est intellectus talis compositionis, quod inter .16. et .35. cadunt tres numeri in proportionibus suprascriptis, uidelicet sicut .2. ad .3., ita .16. ad .24.;
+et sicut .4. ad .5., ita .24. ad .30.; et sicut .6. ad .7., ita .30. ad .35. Ex his enim procedit compositio proportionis duarum quantitatum, uel duorum numerorum:
+cum inter ipsas quantitates eiciatur quantitas aliqua, erit tunc proportio prime quantitatis ad secundam composita ex proportione, quam habet prima quantitas ad eiectam,
+et ex ea quam habet quantitas eiecta ad secundam. Cuius exemplum ponamus in numeris: sint .7. eiecta inter .3. et .10.
+Dico quod proportio de .3. ad .10. componitur ex ea quam habet .3. ad .7., et ea quam

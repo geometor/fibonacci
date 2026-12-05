@@ -1,0 +1,30 @@
+:folio: 0205
+:page: 198
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0205.g1.svg
+   :alt: Geometric diagram on folio 0205 (figure 1)
+
+radicibus additis, remanent tres radices de 1/5 7. addite. Et sic habemus 10 et 4/5 et radices tres de 1/5 7., que sunt una radix de 4/5 64.
+Post hec ducam quadratum ex .be. in quadratum de .5., uenient .300., in quibus multiplicabo 4/5 10. et radicem de 4/5 64. Nam ex .300. ductis in 4/5 10. ueniunt .3240., et ex ductis .300. in radicem de 4/5 64.
+uenit radix numeri, qui fit ex quadrato trecentorum, scilicet de .90000. in 4/5 64: de qua multiplicatione proueniunt 5832000.; ergo pro quadrato magnitudinis totius dodecaedri habentur .3240. et radix de 5832000.;
+et hoc quadratum est binomium primum, cum maius nomen possit plus minore secundum quantitatem quadrati numeri: quare radix eius est binomia, ut in .X.mo **EVCLIDIS** habetur, que radix est radix de 2700. et radix de 540.;
+quas radices, si subtiliter acceperimus, habebimus parum minus de ulnis 1/5 75. pro magnitudine positi dodecaedri: uel si radicem de 5832000 quam propius acceperimus, et inueniemus eam
+esse parum minus de .2415.; quam si super .3240. addiderimus, habebimus parum minus de .5655.; quorum radicem similiter inueniemus esse parum minus de 1/5 75. Et notandum quod diximus, radicem de .3240.
+et radicem de .5832000. esse radicem de .2700. et radicem de .540., tunc diuisimus .3240. in duas partes, quarum una fuit .2700., et altera .540.; et ex multiplicatione unius earum in aliam prouenit quarta de .5832000.;
+et ita nos docet **EVCLIDES** in similibus operari. Demonstrabo rursus quomodo quadratum linee .ae., scilicet lateris penthagoni inueniendum sit. Reiterabo lineam .ae., et addam ei lineam .ra., que sit radix trium: et erit tota .er.
+radix de .15.; quare .ae. erit radix de 15. minus radice trium; de qua .ae. uolumus quadratum accipere. Quoniam linea .er. diuisa est in duobus utlibet super punctum .a.,
+erunt quadrata linearum .er. et .ar. equalia duplo superficiei .ar. in .er., et quadrato linee .ae.. Vnde si ex quadratis linearum .er. et .ar. tollamus duplum superficiei .ar. in .er., remanebit quadratum linee .ae..:
+est enim .er. radix de .15.; quare quadratum eius est .15., et .ar. est radix de .3. Quare quadratum eius est .3.; ergo quadrata linearum .er. et .ar. sunt .18.; et ex .ar. in .er.,
+scilicet ex radice trium in radicem de .15. uenerit una radix de .45.: quare ex duplo .ar. in .er. ueniunt due radices de .45.; quibus extractis de .18. inuentis, remanent .18. minus duabus radicibus
+de .45.; que due radices sunt una radix de .180.; ergo quadratum linee .ae. est .18. minus radice de .180., ut superius inuenimus.
+
+.. rubric:: *De magnitudine solidi 20 basium triangularium constructi in eadem spera, cuius dyameter sit .6.*
+
+**AD** habendam siquidem magnitudinem ycosaedri constructi in spera data Adiaceat trigonum .abc. equilaterum et equiangulum,
+quod sit una ex .20. superficiebus continentibus solidum: et circa ipsum describam circulum .abc., et in ipso protraham dyametrum .ad. secans rectam .bc. super punctum .e., et centrum circuli sit .f.;
+et ponam centrum spere punctum .g., et copulabo rectam .ag., et producam eam in puncto .h., qui sit punctus in superficie spere; et signabo super speram
+semicirculum circuli magni .aih., et copulabo rectas .bg. cg.; et erit .gabc. pyramis, cuius basis est trigonum .abc., et eius summitas est .g.; que pyramis est 1/20 totius ycosaedri; quia si a puncto

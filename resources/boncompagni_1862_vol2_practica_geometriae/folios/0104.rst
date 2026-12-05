@@ -1,0 +1,31 @@
+:folio: 0104
+:page: 97
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0104.g1.svg
+   :alt: Geometric diagram on folio 0104 (figure 1)
+
+**CVM** per has tabulas, qualiter arcus circulorum inueniri debeant, demonstrare proposuerim, ut ipsa doctrina melius habeatur ostendendum est: quod si in circulo duo
+arcus inequales fuerint, erit proportio maioris arcus ad suam cordam maior proportione minoris arcus ad suam; quod patet, et etiam ad oculum deprehendi potest in
+tabulis suprascriptis: proportio quidem arcus semicirculj ad suam cordam, scilicet ad dyametrum circulj, est sicut .66 ad 42; et hec est sicut .11 ad .7; et proportio arcus
+septe (sic) partis circulj ad suam cordam est sicut 22 ad 21: maior quippe est proportio de 11 ad .7 quam de 22 ad .21. Similiter in omnibus arcubus suprascriptarum tabularum
+inuenies, proportionem maioris arcus ad suam cordam superhabundare proportionem minoris arcus ad suam cordam. Sed ut hoc geometrice demonstretur, adiaceat circulus .abgd.; et in ipso sint duo arcus inequales .ab.
+et .bg.; et sit arcus .bg. maior; et protrahatur corda arcui .abg., que sit recta .ag.; et diuidatur angulus, qui sub rectis .abg. in duo equa á linea .bd., que secat cordam .ag. super punctum .e.;
+et copulentur recte .ad. gd.; et quia angulus, qui sub rectis .abg. diuisus est in duo equa á linea .bd., equalis est angulus, qui sub .abd. angulo .dbg.; quare equalis est arcus .ad. arcui .dg.;
+cum habeatur in tertio EVCLIDIS, equales angulos super equas periferias consistere, cum ad centrum uel ad periferiam sint constituti; quare equalis est recta .ad. recte .dg. Comunis adiaceat recta .db.
+Erunt quidem due recte .ad. et .db. duabus rectis .bd. et .dg. equales. Sed basis .ba minor est base .bg.; quare angulus, qui sub .gdb rectis maior est angulo, qui sub .bda.;
+uel quia maior est periferia .gb. periferia .ba., maior est angulus, qui fit á rectis .gd. et .db. angulo, qui fit á rectis .bd. et .da.; quia est sicut periferia .gb.
+ad periferiam .ba., ita angulus qui sub rectis .gdb. ad angulum qui sub rectis .bda. Et quoniam equalis est recta .ad. recte .dg., si á puncto .d. cathetus ducatur super lineam .ag.,
+in medio ipsius cadet. Cadet ergo inter .eg. puncta, scilicet super lineam .eg.; quia maior .ge. recte .ae., cum sit sicut recta .gb. ad rectam .ba., ita .ge. ad .ea.:
+cadat quidem cathetus super punctum .h. á puncto .d.; et quia rectus est angulus, qui sub .dhe., maior est recta .de. quam .dh., et maior est recta .da. quam .de.:
+iaceant utreque rectarum .di. et .df. equales recte .de.; et centro .d. spatio rectarum .di. et .de. circinetur arcus .ief.; maior est enim sector .die. trigono rectilineo .dhe.,
+et sector .dif. minor est trigono .dea.; quare proportio sectoris .die. ad sectorem .def. maior est proportione trigoni .dhe. ad trigonum .dea. Sed proportio sectoris .d.i.e. ad sectorem
+.d.e.f. est sicut proportio anguli .ide. ad angulum rectilineum .edf.; ergo proportio anguli .ide. ad angulum .idf. maior est proportione trianguli .dhe. ad trigonum rectilineum .dae.
+Sed proportio trigoni .hde. ad trigonum .ade. est sicut recta .he. ad .ea., cum ambo trigona sint sub eadem altitudine, que est ex .d. in .h. Nam cathetus .dh.
+perpendicularis est trigonis .hde. et .ade.; ergo proportio anguli .ide. ad angulum .eda. est maior proportione recte .he. ad rectam .ea.: et si composuerimus, erit proportio anguli
+.ida. ad angulum .eda. maior proportione .ah. recte ad rectam .ae. Sed angulus .gdi. equalis est angulo .adh.; et recta .gh. equalis est recte .ah.; quare proportio anguli
+.gdi. ad angulum .eda. maior est proportione recte .gh. ad rectam .ae. Sed proportio anguli .i.d.e. ad angulum .ade. inuenta est maior proportione .he. recte ad rectam .ea.
+Quare proportio totius anguli .gde. ad angulum .eda. maior est proportione recte

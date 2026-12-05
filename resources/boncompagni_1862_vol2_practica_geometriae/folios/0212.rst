@@ -1,0 +1,31 @@
+:folio: 0212
+:page: 205
+:unit: dist_07
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0212.g1.svg
+   :alt: Quadrant surveying Prima (plumb line on d)
+
+.. picture:: 0212.g2.svg
+   :alt: Quadrant surveying Secunda (plumb line on ik)
+
+tiendam; et leuabis quadrantem a parte .b., uel declinabis donec uisus tuus egrediatur per foramen .e., et transeat per foramen .g., et perueniat ad cacumen altitudinis metiende; et tunc in ipsa linea cadet linea .eg.,
+quam superius notauimus: et consideratur punctus ubi cadit predictum filum super lineas .hd. di.; quia si ceciderit filum super punctum .d., tunc tanta erit altitudo metienda, quanta erit longitudo, que est inter
+te et pedem ipsius altitudinis; et tantum plus quantum est statura tua. Et si filum ceciderit inter puncta .d.i. super lineam .di., ut dicamus in puncto .k., tunc erit proportio plani, quod est
+inter te et altitudinem, ad superhabundantiam, quam habet ipsa altitudo super staturam tuam, sicut .k.i. ad .ia., hoc est sicut .ki. ad .di.; et hec est proportio partis uel partium ad suum totum: et
+si filum ceciderit super lineam .dh., ut dicamus in puncto .l., erit tunc proportio plani ad dictum residuum altitudinis metiende, sicut linea .ah. ad lineam .hl., hoc est sicut linea .hd. ad .hl.;
+et hec proportio est totius ad aliquam sui partem uel partes. Et ut hec geometrice demonstrentur, cadat filum primum super punctum .d., quod sit linea .am.; et .m. sit plumbinum; et quia filum
+.am. pendet a puncto .a., quod est in alto, erit illud filum equidistans altitudini metiende, quia stabit filum orthogonaliter super planum, super quod stat ipsa altitudo: et intelligam, ipsum filum transire
+in altum donec concurrat linee quam fecit uisus tuus ab .e. transiens per .g. ad summitatem altitudinis metiende; et intelligam rursus ab .e. puncto, scilicet ab oculo tuo, uenire lineam
+equidistantem plano, quod est inter altitudinem metiendam, que signabit in ipsa altitudine punctum habentem in sua altitudine a terra equale altitudini stature tue, et ipsa linea cum residuo altitudinis metiende: et cum
+linea, quam fecit oculus tuus transiens per .g. ad sumitatem eiusdem altitudinis, facit triangulum simile triangulo, quem facit filum cum duobus lateribus quadrati descripti in quadrante. Verbi gratia: sit altitudo metienda .fq.,
+cuius summitas sit .q. punctus ad quem perueniat uisus tuus per .g. ab .e.; et intelligam, lineam .en. esse equalem stature tue: et intelligam similiter .eo. equidistantem linee .nf., que est in
+plano; quare .of. erit equalis stature tue, que est .en.; quare triangulus .eoq. erit similis triangulo .dia., qui est in quadrante. Ad quod demonstrandum intelligam filum .ma. ascendens donec concurrat cum linea
+.eq., et concurrat in puncto .k.; et erit linea .eo. equidistans linee .ai. Quare angulus qui sub .d.a.i. angulo .dke. est equalis: et quia altitudini .qf. equidistat filum .adm., et in eis incidit
+recta .eq., erit angulus .dae. equalis angulo .f.e. Sed angulo .dae. ostensus est equalis angulus .d.a.i.; quare angulus .d.a.i. equalis est angulo .o.q.e. Est enim et angulus .e.o.q. angulo .a.i.d. equalis: est
+enim rectus uterque, quia linea .eo. equidistat linee .nf.; et est angulus .q.f.n. rectus; quare et angulus .eoq. rectus est: et angulus .aid. est rectus in quadrante: reliquus ergo qui sub .o.e.q.
+reliquo qui sub .adi. equalis est; quare trigonum .qoe. trigono .aid. similis est: est ergo ut .di. ad .ia., ita .eo. ad .oq.: est enim .di. equalis .ia.; quare et .qo. equalis est .oe., hoc est .fn.;
+et .fn. est planum, quod est inter te et radicem altitudinis .f.q.: cui si addatur altitudo .fo., hoc est .en., scilicet statura tua, erit altitudo .fq. nota; et hoc uolumus demonstrare. Et si filum
+ceciderit super lineam .di. in puncto .k., ostendetur etiam, trigonum .qoe. simile esse trigono .aik.: erit itaque angulus .kai. equalis angulo .oqe.; et anguli qui ad .o.

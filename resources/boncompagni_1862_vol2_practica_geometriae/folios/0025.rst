@@ -1,0 +1,50 @@
+:folio: 0025
+:page: 18
+:unit: dist_01, dist_02
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0025.g1.svg
+   :alt: Four proportional quantities a, b, g, d
+
+.. picture:: 0025.g2.svg
+   :alt: Circle abgd with intersecting chords ag and bd at e
+
+primus est ad secundum, in eadem est tertius ad quartum. Et notandum, cum aliquis numerus diuiditur per aliquem numerum, si illud quod ex diuisione euenerit, multiplicabitur
+per diuisorem, nimirum diuisus numerus ex ipsa redibit multiplicatione. Vt si .20. diuidantur per .4., exibunt .5.; et ex multiplicatione igitur de .4. in .5.
+redijt diuisus numerus .20. Si autem ex tribus numeris proportionalibus duo erunt noti, scilicet primus et secundus, et tertius ignotus erit: quadratum secundi numeri per primum numerum diuide,
+et quod ex diuisione euenerit, erit tertius numerus. Verbi gratia: sit primus numerus .4., secundus .6., et tertium ignoramus. Quadratum de .6., scilicet .36., per 4.,
+scilicet per primum numerum diuidemus, exibunt .9. pro tertio numero. Quare si exeuntem .9. per diuisorem .4. multiplicauerimus, redibunt .36., scilicet diuisum numerum:
+ergo cum ex multiplicatione primi numeri in tertium egreditur quadratum secundi numeri, tunc illi tres numeri proportionales sunt. Est ergo sicut .4. ad .6.,
+ita .6. ad .9. Nam si ignorauerimus primum numerum, diuidemus eumdem .36. per tertium .9., et egreditur primus .4.; et si ignorauerimus secundum numerum,
+multiplicabimus primum per tertium, scilicet .4. per .9., exibunt .36.; quorum radix, que est .6., est secundus numerus. Item sit sicut primus numerus .a. ad secundum .b.,
+ita tertius .g. sit ad quartum .d. Quoniam multiplicatio primi in quartum, scilicet a. in .d., est equalis multiplicationi .b. in .g., scilicet secundi numeri in tertium.
+Si noti fuerint a et b et .g.; fueritque d ignotus, multiplicationem itaque ex b. in .g. diuidemus per .a., et egredietur .d. Et si eadem multiplicatio,
+scilicet de .b. in .g., diuidatur per .d., egredietur .a.: propter eadem ergo si multiplicatio de .a. in .d. diuidatur per .b., egredietur .g.;
+et si diuisa fuerit per .g., egredietur .b. Verbi gratia: sit .a. 4 et b. 6 et g. 8. et .d. 12.; si multiplicatio .b. in .g.,
+scilicet 48, diuidatur per .a., scilicet per .4., egredietur .d., scilicet 12.: que .48. si per 12 diuisa fuerint, scilicet per quartum numerum, egredietur .4., scilicet primus numerus.
+Simili quoque modo si multiplicationem primi numeri in quartum, scilicet de .4 in 12, hoc est .48., diuiserimus per secundum numerum, scilicet per .6., egredietur .8. pro tertio numero;
+que etiam .48. diuisa per tertium numerum, scilicet per .8., egreditur numerus secundus. His itaque memorie commendatis, dicendum est: cum in circulo due recte se inuicem secant,
+erit multiplicatio unius portionis unius linee in alteram sui partem equalis multiplicationi unius portionis alterius linee in suum residuum. Vt si in circulo .abgd. due recte .ag. et .bd.
+se inuicem secauerint super punctum .e.; multiplicatio quidem .ae. in .eg. equatur multiplicationi .be. in .ed. in Euclide ostenditur. Nunc uero ad radices numerorum inueniendas ueniamus.
+
+.. rubric:: *Explicit distinctio prima.*
+
+.. unit-break:: dist_02
+
+.. _dist-02-roots-la:
+
+Distinctio Secunda — De Inuentione Radicum
+------------------------------------------
+
+*Versio Anglica*: :ref:`Distinctio II — Square Roots (pp. 18–30) <dist-02-en>` · *Commentarius*: :ref:`Notae ad Inuentionem Radicum <dist-02-s1-notes>`
+
+.. enunciation::
+
+   Distinctio secunda. Incipit capitulum de inuenctione radicum.
+
+**CVM** autem per geometricales regulas campos mensurare uolumus, oportet nos in quibusdam dimensionibus radices quinque numerorum inuenire. Quare qualiter radices numerorum inueniatur, secundum quod in hoc opere sufficere uideatur, presentialiter demonstrare curaui. 
+Est enim radix numeri latus alicuius quadrature; quia cum multiplicatur latus in se ipsum, perficitur embadum illius quadrature : quare summa multiplicationis lateris recte dicitur quadratus; cum in se quadratam contineat superficiem.
+
+Et est notandum, quia una figura est radix numerorum unius figure, et duarum; due

@@ -1,0 +1,89 @@
+{
+  "folio": "0034",
+  "page": "27",
+  "source_image": "0034.png",
+  "width": 921,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        655,
+        295,
+        205,
+        95
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0034.g1.png",
+      "image": "0034.g1.png",
+      "svg_file": "0034.g1.svg",
+      "svg": "0034.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 5.62,
+      "caption": "Similar triangles adb and aeg"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        655,
+        675,
+        160,
+        50
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0034.g2.png",
+      "image": "0034.g2.png",
+      "svg_file": "0034.g2.svg",
+      "svg": "0034.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 4.69,
+      "caption": "Line segment abg (27, 48)"
+    },
+    {
+      "id": "g3",
+      "label": "Fig. 3",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        655,
+        815,
+        160,
+        40
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0034.g3.png",
+      "image": "0034.g3.png",
+      "svg_file": "0034.g3.svg",
+      "svg": "0034.g3.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 3.78,
+      "caption": "Line segment bag"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+:folio: 0231
+:page: 224
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0231.g1.svg
+   :alt: Geometric diagram on folio 0231
+
+.de.; quorum radix, que est circa .4., et minuta .38., et secunda et tertia est unumquodque laterum ipsius quadrati. Et est etiam secundum hoc in triangulo .abc. equilatero, cuius unum constitutum penthagonum equilaterum .adefg., cuius unumquodque latus, per ea que diximus,
+erit notum. Aliter protraham cathetum .ai., et ducam .ai. in .bi., hoc est radicem de .75. in .5., ueniet radix .1875. dragmarum pro area totius trianguli .abc. Deinde ducam .de., scilicet radicem rei, in .be.,
+hoc est in radicem 1/3 rei, exibit radix 1/3 census pro area triangulorum .deb. et .gfc.: et ducam etiam .de. in se, et ueniet res pro area quadrati .defg. Et ducam rursus .ad. in se, et ueniet res;
+de qua tollam quadratum lineę .dh., quod 1/4 rei est, remanebunt 3/4 rei pro quadrato catheti .ah.: et ducam .ah. in .dh., et ueniet radix 3/16 census pro area trianguli .adg.: deinde addam radicem 3/16 census cum radice 1/3 census;
+que additio sic fit: multiplicetur radix 1/3 census in se, et radix 3/16 census in se, ueniet 1/3 census et 3/16, hoc est 25/48 census; et radix 1/3 census in radicem 3/16 census,
+et prouenit radix 1/16 census census, hoc est 1/4 census, cuius duplum est 1/2 census; quod additur cum 25/48 census, egreditur census 1/48 1., cuius radix est area triangulorum .deb. et .feg. et .adg.
+Quam aream inueniam aliter. Quia trigona .deb. et .ahd. sibi inuicem sunt similia, habebunt circa equales angulos latera proportionalia. Quare erit sicut .bd. ad .de., hoc est ad .da., ita .da. ad .ah.: recte quidem .bd. et .da.
+et .ah. continue proportionales sunt. Quare est sicut .bd. prima ad .ah. tertiam, ita triangulus .dbe. ad triangulum .adh. Sed sicut .bd. ad .ah., ita quadratum lineę .bd. ad quadratum lineę .da.: est enim quadratum lineę .bd. res 1/3 1.;
+et quadratum lineę .da. est res; ergo est sicut 1/3 1. ad .1., hoc est sicut .4. ad .3., ita triangulus .dbe. ad triangulum .adh. Sed est sicut triangulus .dbe. ad triangulum .adh., ita duplum trianguli .dbe.,
+hoc est trianguli .dbe. et .gef. ad duplum trianguli .adh., hoc est ad triangulum .adg.: ergo est sicut .4. ad .3., ita trianguli .dbe. et .def. ad triangulum .adg. Quare erit sicut .4. ad coniunctum de 4. et .3., hoc est ad .7.,
+ita trianguli .dbe. et .gef., qui sunt radix 1/3 census ex his tribus triangulis. Quare si multiplicauerimus radicem 1/3 census per .7., et summam diuiserimus per .4., ueniet radix census 1/48 1 pro area triangulorum .dbe. et .gcf. et .adg.:
+cum qua si addiderimus quadratum .df., quod est res, habebantur radix census 1/48 1, et res pro area trianguli .abc. Quam aream inuenimus superius esse radicem de. 1875: ergo res, et radix census 1/48 1. equatur radici 1875.:
+tollamus ab utraque parte rem, et erit radix .1875. minus re equales radici census 1/48 1. Duc ergo utrumque latus in se, et erunt census, et dragme .1875., minus radice 7500. censuum, equales censibus 1/48 1.:
+adde ergo utrique parti radicem .7500. censuum, et tolle ab utraque parte censum, remanebunt 1/48 census, et radix .7500. censuum equales dragmis .1875. Reduc ergo omnia que habes ad censum, quod est ut multiplices ea per .48.,
+et uenient census, et radix .17280000. equales 90000. dragmis: dimidia ergo radicem, que est cum censu, ueniet radix 4320000; quam duc in se, uenient .4320000.; super que adde .90000., erunt .4410000.;
+de quarum radice, que est .2100., abice radicem de 4320000., que est .2078., et minuta .27., et secunda .40., et tertia, secundum propinquitatem, remanebunt .21., et minuta .32., et secunda .20.,
+et tertia pro quantitate rei; quorum radix, ut supra diximus, est unumquodque ex lateribus penthaguni .adefg., siue quadrati .defg.; et hoc uolui demonstrare.
+
+.. qed::
+
+   Explicit etc.

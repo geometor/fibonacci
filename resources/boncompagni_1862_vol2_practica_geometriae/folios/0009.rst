@@ -1,0 +1,22 @@
+:folio: 0009
+:page: 2
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0009.g1.svg
+   :alt: Parallel lines ab and gd cut by transversal ez
+
+illa recta dyameter circulj nuncupatur, que diuidit circulum in duas equas portiones. Quarum una queque semicirculus dicitur.
+Portio uero circulj est figura, que continetur sub circulj periferia, et recta linea, siue maior, uel minor sit semicirculo. Sector uero circulj est quedam plana figura contempta sub duabus rectis a centro ad periferiam deductis, et arcu periferie ab ipsis rectis comprehenso. Recte linee, que in eadem superficie sunt, et ab
+utraque parte in infinitum protracte, et numquam sibi inuicem concurrunt, dicuntur equidistantes: in quibus si aliqua recta inciderit, faciet duos angulos interiores ab una parte rectos, aut duobus rectis equales : et exterior angulus est equalis interiori angulo sibi opposito; et anguli qui permutati sunt, sibi inuicem equantur:
+ut si in duabus lineis equidistantibus .a.b. et .g.d. incidat quedam recta .e.z.; anguli quidem .b.i.z. et .i.z.d. aut recti sunt, aut duobus equales rectis. Illud idem est ex angulis .a.i.z. et .i.z.g.; et exterior angulus .e.i.b. interiori sibi opposito .i.z.d. est equalis; et angulus .a.i.z. ei, qui permutati (sic) iacet, scilicet angulo .i.z.d.
+equatur: adhuc ergo et angulus .b.i.z. angulo .i.z.g. est equalis, ut in geometria ostenditur. Multa enim sunt que oportet scire eos, qui in mensuratione, et diuisione corporum, secundum subtilitatem geometricam procedere uolunt, que in euclide aperte monstrantur. Ex quibus sunt hec: super datam rectam, et terminatam constituere
+trigonum equilaterum: et datum angulum, uel lineam in duo equa secare: et super datam rectam a puncto dato in ipsa cathetum erigere: et super datam rectam á dato puncto, quod non sit in ipsa, cathetum ducere. Et recta super rectam duos angulos facit circa se duobus rectis equales. Et cum due
+recte se inuicem secant, duo anguli, qui sunt a uertice oppositi, sibi inuicem sunt equales. Et cum in duabus rectis recta incidit, et facit ab una parte duos angulos interiores, minores duobus rectis; si ab ipsa parte, á qua anguli sunt minores duobus rectis, ipse recte linee fuerint protracte, sibi inuicem
+concurrent. Et duarum linearum equalium et equidistantium due recte copulate fuerint, ipse sibi inuicem equales, et equidistantes erunt. Et ad datam rectam, ad quod in ipsa punctum datum, dato angulo rectilineo, equalem angulum rectilineum constituere. Et per datum punctum date recte equidistantem rectam lineam ducere.
+Et trigona, et paralilogramina super equas bases: uel super eandem basem inter easdem equidistantes constituta, sibi inuicem equalia sunt, scilicet trigonum trigono: et paralilogramum paralilogramo, etiam paralilogramum duplum est trigono. Dicitur enim paralilogramum figura, que habet latera opposita equalia, et equidistantia; cuius anguli oppositi sibi inuicem sunt
+equales: et dyameter etiam secat ipsum in duo similia trigona, et equalia; etiam si aliquod latus trigoni ab aliqua parte protrahatur, tunc faciet unum angulum extra ipsum trigonum, qui erit equalis duobus angulis sibi oppositis infra trigonum existentibus; et tres anguli cuiuslibet trigoni duobus rectis equantur.
+Et eidem equalia, et alternis equalia sunt. Et si equalibus equalia apponantur, tota sunt equalia. Et si ab equalibus equalia auferantur, que relinquuntur, sunt equalia. Et si inequalibus equalia apponantur, tota sunt inequalia. Et si ab inequalibus equalia auferantur, reliqua sunt inequalia. Et eiusdem dupla equa sibi inuicem sunt,
+et eiusdem dimidia alternis equalia sunt; et super se inuicem coaptata sibi inuicem equalia sunt. Et totum sua parte maius est. Et due recte spatium non continent. Sine his omnibus, et sine radicum inuentione, ipsi qui secundum uulgarem modum procedere uoluerint:

@@ -1,0 +1,26 @@
+:folio: 0237
+:page: 230
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0237.g1.svg
+   :alt: Flos cubic proof rectangle (fol. 3 verso)
+
+.gb. commensurabilis est secundo .bk. Quare et ab numerus numero be commensurabilis est. Est enim ab radix numeri ratiocinati. Quare et .be. est radix numeri ratiocinati. Et quia .ab. commensurabilis est .be.; 
+erit ergo .ab. toti .ae. commensurabilis. Quare .ae. est radix numeri ratiocinati, et est commensurabilis potentia solum toti .ai. numero, scilicet binario. Quare si a binario .ai. auferatur radix .ae., qui sunt potentia solum ratiocinati, 
+remanebit .ei. abscisio, siue recisum; quod inratiocinatum esse ab Euclide in .x.° demonstratur. Sed quia ex ductu .ab. in se prouenit numerus ratiocinatus, scilicet dimidium superficiei .et.; erit ergo tota superficies .et. ratiocinata, cuius unum latus .ez. 
+est ratiocinatum, quod est decem. Quare latus .ei. est ratiocinatum; quod superius ostensum est esse inratiocinatum. Vnde impossibile est quod radix .ab. sit radix numeri ratiocinati, ut predixi.
+
+Aliter quia linea .ae. est radix numeri ratiocinati, ut ostensum est; et linea .ez. est numerus ratiocinatus, erit superficies .de. radix numeri; et superficies .et. est numerus ratiocinatus. Quare tota superficies .di. constat ex numero in ratiocinato et ratiocinato; 
+quod est inconueniens, cum superficies .di. sit .xx. Amplius dico quod radix .ab. non est radix radicis alicuius numeri; sed si possibile est. Esto .ab. radix radicis alicuius numeri ratiocinati; et ex ductu item .ab. in se proueniat .bk.; 
+et ex .ab. in .bk. prouenit superficies .ka., que est equalis superficiei .bz., hoc est cubo, qui fit á radice .ab. Quare est sicut .gb. ad .bk., ita et .ab. ad .be. Et quoniam .ab. est radix radicis numeri ratiocinati; 
+erit ergo .bk. radix radicis numeri ratiocinati. Quare .gb. et .bk. numeri commensurabiles sunt potentia solum; et .ab. et .be. commensurabiles sunt similiter potentia tantum. Media enim est linea .ab., hoc est radix radicis numeri ratiocinati. 
+Media ergo erit et linea .be., et incommensurabilis linee .ba. longitudine. Quare tota .ae. sit ex duabus medijs potentia solum commensurabilibus; ergo .ae. est una ex duabus bimedialibus lineis, scilicet radix unius ex compositis numeris supradictis. 
+Item ex ductu .ab. in se prouenit dimidium superficiei .et., scilicet superficies .li.; que superficies aplicata est linee ratiocinate .le., que est quinque. Et quia quod á media secundum ritim et ductum latitudinem facit ritim et incommensurabilem 
+ei cui adiacet longitudine. Riti ergo est recta .ei., et incommensurabilis recte .le. longitudine; ergo radix numeri ratiocinati est linea .ei., et est incommensurabilis linee .ai. longitudine; potentia enim solum sunt commensurabiles. 
+Quare reliquum .ae. recisum est, hoc est abscisio. Nulla enim abscisio est binomia, ut in eodem .x.° reperitur. Quare cum superius ostensa sit linea .ae. esse bimedialis, que modo inuencta est abscisio; et quia nullum recisum bimediale constat, 
+lineam .ab. non posse esse radicem radicis numeri ratiocinati; quod oportebat ostendere. Ostendam rursus, unam ex predictis radicibus, scilicet lineam .ab., esse non posse aliquam ex lineis compositis uel depositis, nec ex earum radicibus. 
+Sed antequam ad huius rei probationem perueniam, uolo proprietates ipsarum linearum denotare. Per primam quidem ex sex lineis compositis intelligitur compositum ex numero et radice, cuius numeri potentia superhabundat potentiam radicis 
+secundum quantitatem alicuius numeri quadrati: ut si componatur quaternarius cum radice septenarij, potentia quaternarij est .xvi., et potentia radicis de .vij. est .vij.; et sic potentia quaternarij addit .viiii. super potentia radicis de .vij.; qui nouenarius quadratus est, et eius radix

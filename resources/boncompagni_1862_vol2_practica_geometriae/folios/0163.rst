@@ -1,0 +1,34 @@
+:folio: 0163
+:page: 156
+:unit: dist_05
+:kind: body
+:language: la
+:status: ok
+
+quorum radix cubica est id quod queris. Et si uis inuenire duas radices cubicas numerorum non cuborum,
+que insimul multiplicate faciant numerum ratiocinatum, cubica unum numerum qualem uis: et inuenias duos numeros, qui insimul multiplicati faciunt ipsum cubum numerum. Cubice autem radices ipsorum duorum numerorum erunt quesita:
+uerbi gratia: cubicentur .6., erunt .216.; et inuenias duos numeros, qui insimul multiplicati faciant .216.; eruntque .9. et .24., quorum radices cubice sunt quesita. Aliter adiaceant duo numeri quadrati quales uis;
+sintque .4. et .9.; multiplica per unum quemque ipsorum per radicem alterius, exibunt .12. et .18., quorum radices insimul multiplicate faciunt radicem cubi numeri, ut querebatur.
+
+.. rubric:: *Incipit de diuisione radicarum inter se.*
+
+Si uis diuidere radicem cubicam de .100. per radicem cubicam de .5., diuide .100. per .5., prouenient .20., quorum radix cubica est id quod queris. Et si diuiseris .5. per .100,
+prouenient 1/20, cuius radix cubica est id quod prouenit ex radice de .5. diuisa in radicem de .100. Et uis diuidere .8. per radicem de .32., cubum de .8., scilicet .512.,
+diuide per .32., uenient .16., quorum radix cubica est id quod queris. Et si uis diuidere radicem de .80. per .2., diuide .80. per cubum binarij, uenient .10., quorum radix cubica
+est id quod queris. Item si uis diuidere octo radices cubicas de .10. per tres radices cubicas de .5., rediges pluralitatem ipsarum radicum ad radicem unam, et habebis .5120. pro octo
+radicibus de .10.; et pro tribus radicibus de .5. habebitur radix de 135.
+
+.. rubric:: *Incipit de aggregatione et disgregatione radicarum.*
+
+Scias in additione et disgregatione radicum cubicarum euenire ea que
+inter radices eueniunt quadratorum, uidelicet quod quedam ex eis possunt inter se aggregari, et disgregari: et quedam non. Cum itaque cubice radices inter se proportionem habuerint, ut cubus numerus ad cubum
+numerum, tunc inter se aggregari possunt, et disgregari. Vnde si eas, quarum cubi habent proportionem sicut numerus cubus ad cubum numerum aggregare uis; radices ipsorum cuborum insimul adde: et quod
+prouenerit, cubica; et cubicatam summam multiplica per multiplicitatem, quam habent cubi ipsarum radicum ad cubos proportionis. uerbi gratia: uis addere radicem cubicam de .16. cum radice cubica de .54., quorum numerorum
+proportio est sicut cubus numerus .8. ad cubum numerum .27.; et unusquisque ipsorum duplus est sui cubi: adde ergo radicem cubicam de .8. cum radice cubica de .27., scilicet .2. cum
+.3., erunt .5.; que cubica, erunt 125.; que multiplica per .2. propter .16. et .54., que sunt dupla de .8. et de .27., erunt 250., quorum radix cubica est additio quesita.
+Et si ipsas radices disgregare uis, radicem de .8. ex radice de .27. extrahe, remanebit unum, cuius cubum, scilicet .1., multiplica per predictam multiplicationem, scilicet per .2., et habebis radicem de
+.2. pro residuo quesite extractionis. Item si uis addere radicem cubicam de .4. cum radice cubica de .32., quorum numerorum proportio est sicut .1. ad .8.; et unusquisque eorum quadruplus sui
+cubi. Quare radicem cubicam de .1. adde cum radice de .8., erunt .3.; quorum cubum, scilicet .27., quadruplica, erunt .108., quorum radix cubica est additio quesita. Et si radicem de .4.
+extrahere uis ex radice de .32., radicem de .1. extrahe ex radice de .8., remanet .1., cuius cubum, scilicet .1., quadruplica, erunt .4., quorum radix cubica est residuum quesite extractionis.
+
+Aliter sit linea .ab. radix cubica de .32.; et .bc. sit radix de .4.; et uolo scire quan-

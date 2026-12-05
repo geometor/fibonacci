@@ -1,0 +1,6 @@
+Folio 0279 (p. 272) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0279`` (printed page ``272``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 272; bound-with opusculum outside Practica Geometriae codex (Liber Quadratorum (pp. 253–279)).

@@ -1,0 +1,7 @@
+Folio 0192 (p. 185) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0192`` (printed page ``185``).
+- **Classification**: ``body`` · Unit: ``dist_06`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 185; Practica Geometriae (dist_06).
+- **Calibrated Diagrams (2)**: ``0192.g1.svg`` (bbox ``[610, 454, 252, 696]``, ``publish_png: false``), ``0192.g2.svg`` (bbox ``[154, 714, 74, 72]``, ``publish_png: false``).

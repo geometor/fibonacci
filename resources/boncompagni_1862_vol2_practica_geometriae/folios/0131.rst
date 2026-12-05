@@ -1,0 +1,42 @@
+:folio: 0131
+:page: 124
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0131.g1.svg
+   :alt: Geometric diagram on folio 0131 (figure 1)
+
+.. picture:: 0131.g2.svg
+   :alt: Geometric diagram on folio 0131 (figure 2)
+
+.. picture:: 0131.g3.svg
+   :alt: Geometric diagram on folio 0131 (figure 3)
+
+.. picture:: 0131.g4.svg
+   :alt: Geometric diagram on folio 0131 (figure 4)
+
+quare quadrilaterum .ezgd. est medietas paralilogramj .ag., ut predixi: hoc eodem modo diuiduntur omnia paralilogramina erecta protracta a puncto dato super unum ex lateribus ipsius:
+uerbi gratia; ut si datus punctus esset .e., diuideret quidem rectam .db. in duo equa super punctum .f.; et per ipsum punctum protraheretur linea .ez.,
+que diuideret paralilogramum .ag. in duo equa, ut probatum est. Et si paralilogramum aliquod in duo equa secare uis per lineam egredientem a puncto dato extra ipsum, ut paralilogramum .ac.,
+extra quod datus sit punctus .e., protraham rursus dyametrum .bd., et diuidam ipsum super punctum .g., et copulabo rectam .eg., et protraham eam in puncto .f.: diuisum est paralilogramum .ac.
+in duo equa per lineam egredientem a puncto dato .e.; quod probatur per suprascriptam figuram; et est una medietatum ipsius quadrilaterum .fabk., et alia est quadrilaterum .fkcd., ut in ipsa figura patet.
+
+.. rubric:: *Incipit de diuisione paralilogramorum in plures partes.*
+
+**ADIACEANT** quidem suprascripte quatuor speties paralilogramorum .abcd.; et uolumus aliquod ipsorum in tres equales partes diuidere super duo data latera eius, que sint .ad. et .bc.;
+diuidamque latus .ad. in tres equales partes, que sint .ae. ef. fd., et per puncta .ef. protraham rectas .eg. fh. equidistantes lateribus .ab. et .dc. Dico quod quale uis ex suprascriptis
+quatuor paralilogramis diuisum esse in tres equas sectiones a rectis .eg. et .fh.; quod sic probatur. Quoniam equidistantes sunt recte .ad. et .bc., et cum eis copulate sunt recte equidistantes
+.ab. et .eg. et .fh. et .de., erunt inter se equales; quare paralilogramina sunt quadrilatera .ag. eh. fc., et habent bases equales sibi inuicem, que sunt .bg. et .gh. et .hc.:
+est enim quelibet earum tertia pars lateris .bc.; quare et unum quodque ipsorum paralilogramorum tertia pars est totius .ac. paralilogramj, ut in prima patet figura.
+Et si super aliquem punctum datum super uno laterum rectam protrahere uis, que abscidat a paralilogramo dato tertiam partem; et datum punctum ponamus esse super latus .ad.;
+diuiso quidem primo latere .ad. super puncta .ef. ordine supradicto, uidelicet quod quelibet sectionum .ag. eh. fe. sit tertia pars totius .ad., et datus punctus fuerit .e.;
+protraham rectam .eg., et erit a paralilogramo .ac. abscisum paralilogramum .ag. a linea protracta a puncto .e., quod est tertia pars ipsius.
+Similiter si punctus datus fuerit .f., erit paralilogramum .fc. tertia pars paralilogramj .ac.: si punctus datus non fuerit super .e., aut super .f., erit itaque inter .ae., aut inter .ef.,
+aut inter .fd.: sit primum inter .ae. punctus datus .i.; et uolo a paralilogramo .ac. auferre tertiam partem eius a linea protracta a puncto .i.;
+signabo primum punctum .f. super tertiam partem lateris .ad., et ab ipso puncto .f. protraham .fh. equidistantem lateribus .ab. et .dc.; et sic erit paralilogramum .fc. tertia pars ex paralilogramo .ac.;
+quare paralilogramum .ah. duplum est paralilogrami .fc.: unde oportet ipsum paralilogramum .ha. diuidere in duo equa per lineam protractam a puncto .i.;
+unde quantum distat .i. ab .a., tantum distare faciam .k. ab .h.: et copulabo .ik., et erit quadrilaterum .iabk. medietas paralilogrami .ah.: secta est ergo tertia pars paralilogrami .ac. per rectam .ik.,
+et est diuisum inter equas partes, que sunt quadrilatera .iabk. et .ikhf., et paralilogramum .fc., ut in secunda patet figura.
+Et si datus punctus .i. fuerit inter .fd., operabitur idem in aduersam partem, uidelicet a paralilogramo .ac. abscidam paralilogramum .ag., quod sit tertia eius;

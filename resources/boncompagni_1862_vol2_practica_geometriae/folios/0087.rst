@@ -1,0 +1,36 @@
+:folio: 0087
+:page: 80
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0087.g1.svg
+   :alt: Geometric diagram on folio 0087 (figure 1)
+
+.. picture:: 0087.g2.svg
+   :alt: Geometric diagram on folio 0087 (figure 2)
+
+concurrant, ut in hac alia figura, in qua quadrilaterum abcd transmutatur in trigono hcd.; et uolueris scire quantitatem linee .ah. uel .bh.
+Dimidium capitis ex dimidio abscissionis basis extrahe, scilicet .4. de .9.; super reliquum uero, scilicet super .5., diuide multiplicationem dimidij abscissionis capitis in lineam .ca., scilicet de .4. in 13.,
+exibunt 2/5 10. pro quantitate linee .ah. uel .bh.: et si multiplicaueris eadem 4 per cathetum .ae., scilicet per 12; et diuiseris per 5., exibunt 3/5 9 pro catheto trigoni .hab.,
+scilicet pro linea .ih.: qua protracta usque in punctum .k., erit tota linea .hk. cathetus trigonj .hcd.: et quoniam in trigono .hcd. protracta est quedam recta ab equidistans basi cd.,
+erit trigonum .hai. scilicet trigono .hcd., hoc est quod habent equales angulos adinuicem, scilicet angulus .hab. angulo .hcd., scilicet exterior interiori equalis est;
+et angulus .hba. angulo qui ad .d. similiter equalis est: comunis autem angulus, qui sub .ahb. Similia uero trigona circa equales angulos habent latera proportionalia, ut in geometria declaratur.
+Quare sicut latus .ha. est ad .ab., ita hc est ad .cd.; et sicut hb est ad .ba., ita .hd. est ad .dc.:
+permutatim ergo sicut .ha. est ad hc., ita hb. est ad hd., et .ab. ad .cd. Rursus sicut .ab., scilicet basis trigoni .hab. est ad basem .cd., ita latus .ha. est ad latus .hc.,
+et hb. ad hd, nec non et cathetus .ih. ad cathetum .hk.; ergo que pars est .ab. ex .cd., scilicet .8. de 18.,
+eadem pars erit .ha., scilicet 2/5 10. ex .ac., scilicet de 2/5 23.; et hb ex hd, et cathetus .ih. ex catheto .hk. Nam .8 de 18 est 4/9;
+quare .ha. ex hc. et hb. ex hd., nec non et .ih ex hk. sunt quatuor none. In hac etiam figura est trigonum .cea. simile trigono .aih., habent enim angulos equales.
+Angulus siquidem .hia. angulo .aec.; quia uterque ipsorum rectus est; et angulum qui ad .c. angulo .iah.; quia equidistans est linea .ab. linee .cd.
+Reliquum ergo qui sub .ahi. reliquo qui sub cae est equalis, propter tres angulos cuiuslibet trigoni, qui sunt duobus rectis equales. Est enim sicut .ce., scilicet .5., ad .ea.,
+scilicet ad .12., ita .ai., scilicet .4., est ad .ih. Quare multiplicauimus superius .4 per 12.; et diuisimus per 5., et habuimus 3/5 9 pro catheto .hi.
+Item sicut .ec. est ad .ca., scilicet .5. ad .13., ita .ia., scilicet .4. est ad .ah. Quare multiplicauimus superius .4. per 13.; et diuisimus per 5, et habuimus 2/5 10 pro linea .ha.:
+per has enim proportiones inuestigantur altitudines: et longitudines: et profunditates rerum, ut in suo loco demonstrabimus. SECVNDVM uero genus huius tertię differentię est figura, que semicaput abscisa dicitur,
+cuius duo latera equidistantia sunt, sed non equalia. Reliqua uero duo inequalia, quorum unum eleuatur supra basem secundum rectum angulum, faciens similiter rectum angulum cum capite absciosionis (sic);
+reliquum uero latus eleuatur ab alia parte basis secundum acutum angulum, ut quadrilaterum .abcd., cuius latus .ad., scilicet caput, est equidistans basi .bc., cuius longitudo est pertice .18.;
+basis .bc. perticarum 30.; cathetus .ab. 16.; latus quoque .dc. 20. Ad habendam ergo aream totius quadrilateri adde 18 cum 30., scilicet caput cum base, erunt .48.;
+quorum medietas, scilicet .24., multiplica per lineam .ab., scilicet per .16.: ideo quia ipse erigitur orthogonaliter, erunt pertice 484 in embado quadrilateri .abcd.
+Verbi gratia: super rectam .bc. a puncto .d. cathetus .de. protrahatur; erit quidem quadrilaterum .abcd. in duo diuisum, scilicet in quadrilaterum .abcd. parte altera longius,
+et in trigono .dec. ortogonium; et est .be. equalis .ad., et .ad. est 18., et .be. est similiter .18.; et .de. cathetus catheto .ab. est equalis:
+est enim uterque illorum 16.; area ergo quadrilateri .abed. est .288., que colligitur

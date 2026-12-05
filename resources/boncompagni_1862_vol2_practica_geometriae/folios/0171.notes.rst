@@ -1,0 +1,7 @@
+Folio 0171 (p. 164) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0171`` (printed page ``164``).
+- **Classification**: ``body`` · Unit: ``dist_06`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 164; Practica Geometriae (dist_06).
+- **Calibrated Diagrams (1)**: ``0171.g1.svg`` (bbox ``[92, 694, 186, 338]``, ``publish_png: false``).

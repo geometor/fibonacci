@@ -1,0 +1,25 @@
+:folio: 0006
+:page: [iii]
+:unit: title-la
+:kind: frontmatter
+:language: it
+:status: ok
+
+SCRITTI DI LEONARDO PISANO — VOLUME II
+======================================
+
+| **SCRITTI**
+| DI
+| **LEONARDO PISANO**
+| MATEMATICO DEL SECOLO DECIMOTERZO
+| PUBBLICATI DA
+| **BALDASSARRE BONCOMPAGNI**
+| *Socio ordinario dell'Accademia Pontificia de' Nuovi Lincei e socio corrispondente dell'Accademia Reale delle Scienze di Torino.*
+|
+| **VOLUME II.**
+| *(LEONARDI PISANI PRACTICA GEOMETRIAE ED OPUSCOLI)*
+|
+| **ROMA**
+| TIPOGRAFIA DELLE SCIENZE MATEMATICHE E FISICHE
+| VIA LATA NUM.° 211 A.
+| **1862**

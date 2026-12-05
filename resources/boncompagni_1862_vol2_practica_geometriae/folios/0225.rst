@@ -1,0 +1,30 @@
+:folio: 0225
+:page: 218
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0225.g1.svg
+   :alt: Equilateral triangle abc with inscribed square and altitude
+
+.. picture:: 0225.g2.svg
+   :alt: Equilateral triangle abc with inscribed pentagon
+
+per .16., uenient .80.; et diuidamus .80. in duos pares numeros, qui sint continui in ordine imparium numerorum, eruntque .39. et .41.: deinde aggrega omnes impares numeros ab unitate, qui sunt infra .39.; quam aggregationem habebis, si multiplicauerimus in se medietatem duorum extremorum, scilicet de .1. et 37.; de qua multiplicatione exhibit .361.: cum quibus si addiderimus .80., uenient .441.: si diuiserimus hos duos quadratos per .10., habebimus 9/16 22. et 9/16 27., et radices eorum habebimus, si per radicem de .10., que est .4., diuiserimus .19. et 21., qui sunt radices de 361. et de 441.
+Et si de .80. fecerimus .4. partes impares, que sunt .17. et 19 et 21 et 23; que quatuor partes sunt circa quartam de .80., que est .20.; et aggregabimus numeros impares, qui sunt infra .17., ueniunt .64., qui est quadratus numerus, cuius radix est .8.:
+super quem si addiderimus .80., uenient .144.: unde si diuiserimus .64. per .144. per .16., et radices eorum per .4., habebimus optatum ut supra. Et si dicemus: de quodam quadrato numero abstulj .10., et remansit quadratus numerus; hec questio similis est antecedenti; quia si super minorem quadratum addantur .10, prouenit inde quadratus numerus : operare ergo in eam secundum quod superius operati fuimus, et inuenias.
+
+.. rubric:: *Subscripte triangulorum questiones ponende sunt in antecedenti quinterno post triangulum equilaterum, cuius mensura cum sua perpendiculari est .10.*
+
+Et si dicemus tibi: in triangulo .abc., cuius unumquodque latus est .10., protractum est quadrilaterum .dbce., cuius latus .de. equidistans est lateri .bc.;
+et mensura ipsius quadrilateri est .10.; et uis scire quantitatem linee .de., protrahe primum in triangulo .abc. perpendicularem .af., et erit quadratum ipsius 75, scilicet 3/4 quadrati unius laterum:
+et quadratum linee .bf., que est medietas lateris .bc., est tertia pars quadrati perpendicularis .af. Unde si multiplicetur .bf. in radicem de .75., scilicet .5. in radicem de .75., ueniet radix .1875. pro mensura trianguli .abc.:
+et quia linea .de. equidistans est linee .bc., similis est triangulus .ade. triangulo .abc.: equilaterus est ergo triangulus .ade. Unde si ponamus latus .de. rem, quod est unum ex equalibus lateribus trianguli .ade.,
+erit quadratum eius census; quare quadratum perpendicularis .ag., erit 3/4 census, quorum tertia pars, scilicet 1/4 census, est quadratum linee .dg.: quod si multiplicauerimus per quadratum perpendicularis .ag., uenient 3/16 census census pro quadrato trianguli .ade.;
+ergo triangulus .ade. est radix 3/16 census census; cum qua radice addamus quadrilaterum .dbce., quod est .10., habebuntur pro toto triangulo .abc. 10., et radix 3/16 census census. Sed triangulus .abc. est radix 1875.;
+ergo .10., et radix 3/16 census census equatur radici .1875. Unde si ab utraque parte tollatur .10., remanebit radix 3/16 census census equales radici .1875. minus .10.: redige ergo hec omnia ad censum,
+quod est ut multiplices omnia que habes per radicem de 1/3 5., quia cum multiplicetur radix 3/16 census census per radicem de 1/3 5., prouenit radix 16/16 census census, hoc est radix census census;
+et radix census census est census: et si multiplicabis radicem de 1875. per radicem de 1/3 5., ueniet radix .10000, que est .100.; et cum multiplicetur radix de 1/3 5 per 10., prouenit radix de 1/3 533.;
+ergo census hoc quadratum linee .de. est .100. minus radice de 1/3 533., quorum radix est linea .de.; et hoc uolui inuenire. Et quia triangulus .ade. est equalium laterum, erit et quadratum lateris .ad. similiter .100. minus radice 1/3 533.
+Unde si si (sic) radix eorum auferatur de .10., remanebunt pro linea .db. 10. minus radice differentię,

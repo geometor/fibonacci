@@ -1,0 +1,34 @@
+:folio: 0217
+:page: 210
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0217.g1.svg
+   :alt: Pentagon chord construction
+
+.. picture:: 0217.g2.svg
+   :alt: Pentagon abgde with diagonal be and center z
+
+.def. in punctis .d.e.; et copulentur recte .dc. et .ha. et .hb. et .et. hd. et .ha.; et sit .h. centrum circulj; et erit per ea que dicta sunt in superiori figura, sicut .ab. ad .dh., ita .de. ad .hl.
+Vnde multiplicatio quadrati, et quadratum .ab. in .hl. est sicut multiplicatio quadrati; et quadratum .de. in .dh. etiam est corda .de. latus decagoni cadentis in circulo .def., cuius mensuram inuenimus esse radicem 1/4 31. minus 1/2 2.
+: quare medietas eius est radix 13/16 7. minus 1/2 1., cuius quadratum est 3/8 9 minus radice 5/8 6/8 48.: que si auferantur ex quadrato .dh., quod est 25., remanebunt pro quadrato .hl. 5/8 15., et radix 5/8 6/8 48.:
+quod quadratum si multiplicaueris in quadratum .ab., quod sit census, uenient census 5/8 15., et radix censuum census 5/8 6/8 48., que equantur multiplicationi quadrati .dh., quod est .25., in quadratum .dl., quod est 3/8 9 minus radice 5/8 6/8 48.;
+que multiplicatio est 1/2 937. minus radice 1/4 48828.: reduc igitur hec omnia ad censum, quod est ut multiplices ea per 2/25 minus radice 4/3125: ex ductu quidem 2/25 minus radice 4/3125 in census 5/8 15.,
+et in radicem censuum census 5/8 6/8 48., ueniet census: et duc 1/2 937 minus radice 1/4 48828. in 2/25 minus radice 4/3125, et erit census equalis .75., et radici .625. dragmarum minus radice .3125. dragme,
+et minus radice .1125. dragme; quod totum est .100. minus radice .8000., quorum radix est latus .ab., quod est unum ex lateribus decagoni circundantis circulum, cuius dyameter est .10.
+
+Aliter fac .hb. rem,
+et duc eam in se, et ueniet census; quem multiplica per quadratum .hl., quod est 5/8 15, et radix 5/8 6/8 48., uenient census 5/8 15., et radix censuum census 5/8 6/8 48., que equantur quadrato .dh. ducto in se, scilicet .625. dragmis:
+multiplica igitur hec omnia per 2/25, minus radice 4/3125, erit census equalis .50. minus radice .500. dragme; et hoc est quadratum linee .hb.: de quo si auferatur quadratum .hd., quod est .25.,
+remanebunt pro quadrato linee .db. 25. minus radice .500.; quorum quadruplum, quod est .100., minus radice .8000., est quadratum linee .ab., ut superius inuenimus.
+
+Et postquam demonstratum est per notitiam dyametri inuenire latera penthagoni
+et decagoni cadentia infra circulum et extra. Restat ut per eadem latera, cum fuerint nota, doceatur inuenire longitudinem dyametri: ut si dicamus: corda quinte circulj est .10., quanta est longitudo dyametri. Pone penthagonum .abgde.
+habens unoquoque laterum .10. ex numeris; et circunda ipsum a circulo, cuius dyameter sit linea .dc.; et copulentur recte .ge. et .eb. et .bd.; et erit quadrilaterum .ebgd. in circulo .abgd. Quare multiplicatio .eb.
+in .dg. cum .gb. in .de. est sicut multiplicatio .eg. in .db., hoc est sicut .eg. in se. Quare pone rectam .eb. rem, et duc eam in .dg., uenient .10. res; quibus adde multiplicationem .bg. in .de.,
+que est .100., erunt .100. et 10. res equales multiplicationi .eg. in se; et est .eg. res, cum sit equalis .eb.; ergo .100. et 10. res equantur censui; quare res est radix 125. et 5. dragme;
+et hec est longitudo linee .ge., quorum medietas erit .gl.; et hec est radix de 1/4 31., et dragme 1/2 2.: multiplica ea in se, erunt 1/2 37., et radix de 1/4 781.; que extrahe ex ducto .gd. in se,
+scilicet ex .100., remanebunt 1/2 62. minus radice de 1/4 781. pro quadrato linee .dl. Vnde si multiplicauerimus .cd. in .dl., erit sicut multiplicatio .de. in se, cum in triangulo .ced. ab angulo recto in basim cathetus ducta sit .el.
+Vnde si posuerimus dyametrum .cd. rem, et multiplicauerimus quadratum eius, quod est census, in quadratum linee .dl., uenient census 1/2 62. minus radice censuum census 1/4 781., que equantur quadrato multiplicationis .de. in se, scilicet .10000. dragmis: ad quam etiam equationem possumus

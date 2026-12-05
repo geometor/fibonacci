@@ -1,0 +1,23 @@
+:folio: 0111
+:page: 104
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0111.g1.svg
+   :alt: Geometric diagram on folio 0111 (figure 1)
+
+.. picture:: 0111.g2.svg
+   :alt: Geometric diagram on folio 0111 (figure 2)
+
+.. picture:: 0111.g3.svg
+   :alt: Geometric diagram on folio 0111 (figure 3)
+
+tiplicauerimus 1/4 6. per .13., hoc est gd. per .ab., et 3/4 9 per 15, hoc est .bd. per ag., habebimus 1/2 227; quibus diuisis per dyametrum .ad., hoc est per 1/4 16, reddunt .14. pro corda .bg.; et quibus diuisis per 1/4 16, scilicet per dyametrum .ad., uenient 14 pro corda .bg.: et hoc est ualde utile in reperiendo corda cuilibet arcui agregato ex duabus arcubus, quorum corde sint note. Fuerunt quidem note corde arcuum .ba. et .ag., scilicet recte .ab. et .ag.; per quarum notitiam inuenimus cordam .bg. arcui .abg., qui fuit agregatus ex arcu .ba. et .ag.; et hoc demonstrauit TAOLOMEVS in compositione tabule arcuum, et cordarum in almagesti per alium modum. Demonstrauit quidem TAOLOMEVS per consimilem figuram, quod omnis quadrilateri qualitercumque cadentis in circulo, si duo dyametri protrahantur in ipso, multiplicatio unius dyametri in alium equatur duabus multiplicationibus oppositorum laterum; quod sic probatur. In circulo quidem .abcd. sit quadrilaterum .abcd.; et in ipso sint dyametri ipsius quadrilateri .ac. et .bd se inuicem secantes super punctum .e. Dico quod multiplicatio .ac. in .bd. equatur duabus multiplicationibus, que fiunt ex ab. in .cd., et ex .ad. in .bc. Anguli quidem .bae. et .ead. aut sunt equales, aut inequales: sint prius equales; et ostendetur, trigonum .aed. simile esse trigono .abc., cum anguli qui sub .adb. et .acb. sint sibi inuicem equales. Sunt enim in eadem sectione reliquus qui sub .aed. reliquo qui sub .abc. similiter est equalis; quare est sicut .ac ad cb., ita ad. ad .de.: erit ergo multiplicatio .ad. in .cb. equalis .ac. in de.
+
+Similiter ostendetur, trigonum .aeb. simile esse trigono .adc.; quare erit sicut .ac. ad .cd., ita .ab. ad .be.: multiplicatio ergo .ac. in .eb. est equalis multiplicationj .ab. in cd.; ergo multiplicatio .ad. in .bc. cum .ab. in .cd. equatur multiplicationi .ac. in .bd., ut predixi. Sed sit angulus .bae. maior angulo .ead.; et iaceat angulus .bai. equalis angulo .ead.; comunis accipiatur angulus .iae., erit angulus .bae. equalis angulo .iad.; quare ostendetur, trigonum .iad. simile esse trigono .abc.; et trigonum .aib. simile esse trigono .adc., et prouenient de inceps que diximus superius; et ostendetur, multiplicatio dyametri .ac. in dyametrum .bd. equari duabus multiplicationibus oppositorum laterum. Vnde si una ex ipsis cordis fuerit ignota, per notitiam reliquorum poteris ipsam inuenire. Verbi gratia: sit ignotus unus ex dyametris, reliquus uero cum lateribus quadrilateri sit notus.
+
+Multiplicabo quidem .ab. in .cd.; et addam id quod prouenerit cum facto ex .ad. in .bc.; et summam que prouenerit diuidam per dyametrum notum. Et si fuerit ignotum latus .ab., ex multiplicatione .ac. in .bd. extraham factum ex .ad. in .bc.; residuumque diuidam per .cd., et ueniet .ab.; et sic intelligas in reliquis.
+
+Si in circulo, cuius dyameter sit 8, latus trigoni equilateri cadentis in circulo inuenire desideras, ex quadrato totius dyametri quartam partem remoue, uel quadratum semidyametri triplica, et habebis .48. pro quadrato unius cuiusque laterum trigoni cadentis in ipso circulo: quod si in dimidium sui catheti multiplicaueris, scilicet per .3, uenient tres radices de .48., hoc est una radix de .432. pro embado ipsius trigonj, quod est perticarum .20., et pedum .4., et unciarum 3/4 12. Vnde habetur quod proportio areę unius cuiusque trigonj cadentis in ipso circulo ad quadratum sui dyametri est sicut .20, et pedes .4, et uncie 3/4 12 ad 64.: quare si multiplicauerimus ea per quadratum, cuius uolueris dyametri, et diuiserimus per 64, habebimus aream trigonis (sic) cadentis in ipso circulo. Et quia trigonum cadens in circulo est medietas exagoni cadentis in

@@ -1,0 +1,33 @@
+:folio: 0143
+:page: 136
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0143.g1.svg
+   :alt: Geometric diagram on folio 0143 (figure 1)
+
+.. picture:: 0143.g2.svg
+   :alt: Geometric diagram on folio 0143 (figure 2)
+
+mune addatur quadrilaterum .abik., erit triangulus .abl. equalis quadrilatero .eb. Sed quadrilaterum .eb. est tertia pars quadrilateri .ag.; quare trigonum .abl. est tertia pars quadrilateri .ag. Similiter ostendetur, et trigonum .dgn. equale esse quadrilatero
+.zg., quod est tertia pars totius .ag.: resecato quidem trigono .abl. ex quadrilatero .abgd., remanebit quadrilatero .algd. capudascisum: quod si diuisum fuerit per quemcumque modum ex supradictis, reddet quadrilaterum .abgd.
+diuisum in tres equas sectiones. Similiter si auferatur trigonum .dgn. ex quadrilatero .abgd., remanebit quadrilaterum .abnd. ad diuidendum in duo equa. Et si per lineam protractam á puncto .b.
+tertiam ex quadrilatero .ag. abscidere uolumus, protraham primum lineam .dn. abscidentem á quadrilatero .ag. tertiam eius, que est trigonum .agn.; et protraham dyametrum .bd., et ei equidistantem ponam lineam .ne.,
+et copulabo rectam .bc. Dico quod recta .bc. abscidit á quadrilatero .ag. tertiam eius, que est trigonum .cgb.: quia si super trigonum .cgn. addatur trigonum .cbn., quod est equale trigono .cnd., erit trigonum .cgb. equale trigono .dgn.;
+ergo trigonum .cgb. est tertia quadrilateri .ag. Aliter quia trigona .abd. et .gbd. sunt sub una altitudine: sub ea uidelicet que cadit orthogonaliter inter equidistantem .ad. et .bg.; erunt ideo ad inuicem sicut bases:
+quare est sicut .bg. ad .ad., ita trigonum .bgd. ad trigonum .abd.: coniunctim ergo sicut .bg. ad coniunctum ex .bgad., ita trigonum .bgd. ad quadrilaterum .ag.:
+adiaceat quidem recta .ge. equalis recte .ad.; erunt ergo sicut .bg. ad .be., ita trigonum .dbg. ad quadrilaterum .ag.: et abscidatur ex tota .be. recta .bz., que sit tertia ex .be.;
+et iaceat recta .gc. ad rectam .gd. sicut .bz. ad .bg., et copuletur recta .bc. Dico, trigonum .bcg. esse tertiam quadrilateri .ag.
+
+Verbi gratia: trigona quidem .bgc. et .bgd.
+ad se inuicem sunt sicut bases; erit ergo sicut .gc. ad .gd., hoc est sicut .bz. ad .bg., ita trigonum .bgc. ad trigonum .bgd. Est enim et sicut .bg. ad .be.,
+ita trigonum .bgd. ad quadrilaterum .ag.: erit ergo sicut .bz. ad .be., ita trigonum .bgc. ad quadrilaterum .ag.: est enim .bz. ex .be. tertia pars: quare et trigonum .bgc. erit tertia pars quadrilateri .ag., ut predixi.
+Quod etiam demonstremus cum numeris: sit .ad. 6., et .bg. 24.; et unaqueque rectarum .ab. et .dg. sit .15.: coniunctis quidem 24. cum .6. erunt .30.: ergo sicut .24. est ad .30.,
+hoc est sicut .bg. ad .be., ita trigonum .bgd. ad quadrilaterum .ag.; et est sicut .10. ad 30., ita tertia pars quadrilateri .abgd. est ad quadrilaterum .ag.: quare si proportionauerimus .10. cum .24., scilicet .bz. cum .bg., uenient 5/12;
+quibus acceptis ex tota linea .dg. uenient 1/4 s pro linea .gc.: quare si copulauerimus rectam .bc., erit proportio trianguli .bgc. ad triangulum .bgd. sicut .bc. ad .gd. Sed .gc. ex .gd. est 5/12;
+quare trigonum .bgc. est 5/12 ex trigono .bgd.; quod trigonum est 24/30, hoc est 4/5 ex quadrilatero .ag. Ergo trigonum .bgc. est 5/12 ex quatuor punctis ex toto quadrilatero .ag.:
+ergo trigonum .bgc. est tertia totius quadrilateri .ag., cum 5/12 ex 4/5 cuiusque rei sint tertia ipsius. Simili quoque modo si protraxerimus dyametrum .ag., erit proportio trigoni .abg. ad quadrilaterum .db., sicut .bg. ad coniunctum ex .bg. et .ad. rectis;
+de qua proportione si acceperimus proportionem quam habet tertia integri ad ipsam proportionem, inuenies accipere debere 5/12 ex linea .ba.; que 5/12 sit linea .bf.; et copulabitur recta .gf.,
+et erit trigonum .fbg. tertia pars quadrilateri .bd. Quibus ita ostensis demonstrabimus qualiter diuidantur in duo equa residua trigonorum .cgb. et .fbg.,

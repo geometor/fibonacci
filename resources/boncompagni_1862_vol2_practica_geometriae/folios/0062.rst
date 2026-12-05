@@ -1,0 +1,28 @@
+:folio: 0062
+:page: 55
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+ostendere. Sed qualiter ad notitiam quantitatis ignote per quinque quantitates notas uenire debeamus, ex ordine cum suprascriptis numeris demonstrare curaui. Sit itaque proportio prime quantitatis .a. ad secundam .b.
+composita ex proportione tertie quantitatis .g. ad quartam .d., et ex proportione quinte .e. ad sextam .z.; et sit ignota quantitas .a.: et quia proportio .a. ad .b. prouenit ex proportione
+multiplicati antecedentium duarum reliquarum proportionum ad multiplicatum duarum consequentium earumdem, erit multiplicatio multiplicati ipsarum antecedentium in quantitatem .b. equalis multiplicationi ipsarum consequentium in quantitatem .a.
+Quare si multiplicauerimus multiplicationem ex .e. in .g., que sunt quantitates antecedentes, per quantitatem .b.; et diuiserimus summam per factum ex multiplicatione .d. in .z.,
+que sunt consequentes, prouenit utique quantitas .a. nota. Verbi gratia: sit .a. 16., et .b. sit .12., et .g. sit .10., et .d. sit .5., et .e. sit .6., et .z. sit .9.;
+et multiplicentur .6. per .10., scilicet .e. in .g., uenient .60.; quibus ductis in .b., scilicet in .12., prouenient .720. Similiter si multiplicauerimus .9. per .5.; quod totum per .16., prouenient .720.:
+ergo cum equalis sit multiplicatio ex .e. in .g. ducta .b. multiplicationi .z. in .d. ducta in .a.; si multiplicationem ex .z. in .d. diuiserimus
+factum ex multiplicatione ex .e. in .g. ducta in .b., scilicet .720. per .45., prouenient utique .16. pro quantitate .a. Sed si quantitas .b. ignota; et relique quinque quantitates sint note;
+diuiserimus .720., que proueniunt ex .9. multiplicatis in .5.; quod totum in .16. per .60., que proueniunt ex .6. multiplicatis in .10., prouenient .12. pro quantitate .b.
+Sed sit ignota quantitas .g.; diuidemus iterum .720., que proueniunt ex .a. in .d. et in .z. per factum ex .b. in .e., scilicet per .72., prouenient .10. pro quantitate .g.
+Sed sit ignota tantum quantitas .d.; diuidemus iterum .720., que proueniunt ex .e. ducta in .g.; quod totum in .b. per factum ex .a. in .z., scilicet .144., prouenient .5. pro quantitate .d.
+
+Rursus sit tantum ignota quantitas .e.; diuidemus iterum .720. que proueniunt ex .z. in .d. et in .a. per factum ex quantitatibus .bg., scilicet per .120., prouenient .b. pro quantitate .e.
+Ad ultimum sit ignota quantitas .z.; et relique quantitates sint note; diuidentur iterum .720., que proueniunt ex .e. in .g. ducta in .b. per factum ex .a. in .d.,
+scilicet per .80., prouenient .9. pro quantitate .z. Et notandum, quod quantitates .adz. uocantur societates prime. Relique uero tres quantitates, scilicet .bge., uocantur societates secunde.
+Componitur quidem proportio unius cuiuscumque quantitatis prime societatis ad unamquamque secunde ex duabus proportionibus reliquarum quatuor quantitatum, secundum unam combinationem, uidelicet proportio quantitatis .a.,
+que est ex societate quantitatis prime ad quantitatem .b., que est ex societate secunde componitur ex duabus proportionibus reliquarum quatuor quantitatum, scilicet ex proportione, quam habet .g. ad .d.,
+et ex ea quam habet .e. ad .z., secundum quod demonstratum est: uel componitur proportio .a. ad .b. ex proportione quam habet .g. ad .z., et .e. ad .d.
+Item componitur proportio quantitatis .a. ad quantitatem .g. ex proportionibus .b. ad .d. et .e. ad .z. Vel ex proportione quam habet .b. ad .z. et .e. ad .d.
+Componitur etiam proportio quantitatis .a. ad quantitatem .e. ex proportionibus .b. ad .z. et .g. ad .d., uel ex proportionibus .b. ad .d. et .g. ad .z.
+Simili quoque modo componitur proportio quantitatum .dz., que sunt ex societate prime ad tres quantitates reliquas ex proportionibus quatuor reliquarum quantitatum; et sic sunt nouem

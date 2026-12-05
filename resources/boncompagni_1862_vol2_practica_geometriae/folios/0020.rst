@@ -1,0 +1,39 @@
+:folio: 0020
+:page: 13
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0020.g1.svg
+   :alt: Divided line segment agdb (2, 3, 5)
+
+summa stariora .10., et soldos 9, et denarium :math:`1\frac{1\ 2\ 0}{6\ 6\ 6}` mensurę: quia super primos duos senarios habemus partem unius denarij; et super alios duos .6. habemus denarios; et super .11. habemus perticas,
+scilicet triplos soldos; et super .6., qui est in capite uirgulę, habemus dupla panora. Rursus si uis multiplicare perticas .16., et pedem .1., et uncias .10. per perticas .43.,
+et uncias :math:`14\frac{1}{3}`; rediges uncias in sextas unius pedis, erunt sexte :math:`3\frac{1}{3}`; de qua tertia fac sextas, erunt due sexte; et sic habes in superiori latere perticas :math:`16\frac{1}{6}\frac{3}{6}\frac{2}{6}`:
+possumus aliter facere sextas unius pedis de unceis (sic) .10.: quoniam uncie .10 sunt :math:`\frac{10}{18}` unius pedis; ergo uncie .10. sunt :math:`\frac{20}{36}` pedis: quare si diuiserimus .20 per regulam de .36.,
+exibunt :math:`\frac{2\ 3}{6\ 6}` unius pedis, ut diximus: similiter duplabis uncias :math:`14\frac{1}{3}`, erunt :math:`\frac{29}{36}` unius pedis; et sic habes in subteriori latere perticas :math:`43\frac{0}{6}\frac{4}{6}\frac{5}{6}`, ut hic ostendimus:
+et pone sexties .6. sub una uirga post :math:`\frac{1\ 0}{11\ 6}` sic: :math:`\frac{0}{6\ 6\ 6\ 6\ 6\ 6\ 11\ 6}`; et multiplicabis numeros, qui sunt super uirgulis; et integros, qui sunt ante uirgulas, ad modum .iiij.or figurarum in antea procedendo:
+uerbi gratia: multiplicabis .2 per 5, qui sunt super primo .6.; et diuides per primum .6.: deinde 2 per 4, et 5 per 3; et diuides per secundum .6.:
+post hec .2 per .0., et 5. per .1., et 3 per 4; et diuides per tertium .6.; et 2 per 43, et 5 per 16, et 3 per 0, et 4 per .1.;
+et diuides per quartum .6.; et habebis supra dictas .iiij.or sextas partes tantum unius denarij: deinde multiplicabis .3 per 43, et 4 per 16, et 1. per .0, et diuides per quintum .6.;
+et habebis super ipsum denarios: deinde multiplicabis .1. per 43, et 0 per 16, et diuides per sextum .6.; et habebis super ipsum .6 medios soldos:
+ad ultimum multiplicabis perticas .16 per perticas .43., et diuides per :math:`\frac{1\ 0}{11\ 6}`; et habebis super .11. triplos soldos, et super .6. dupla panora, et ante uirgulam stariora;
+et sic cum sextis sextorum pedis possumus procedere in infinitum, redigendo fractiones unciarum, que posite in multiplicationibus fuerint in sextis sextarum, si in ipsis ipse fractiones cadere potuerint:
+et si numerus sextarum unius lateris fuerit minus numero sextarum alterius, supplebis eas cum zefiris super ipsas sextas; hoc est si due sexte sunt in uno latere, et due sint in alio,
+et si tres tres, et deinceps. Et si fractiones unciarum minime in sextis sextarum reducere poteris, nequaquam per hunc modum cum ipsis fractionibus operari poteris;
+sed derelinquas ipsas fractiones; et multiplicabis residuum de ipsis fractionibus, que in sextis sextarum cadere non possunt; et ex ipsis operaberis, secundum quod superius diximus.
+
+.. rubric:: *In modo secundo.*
+
+sed derelinquas ipsas fractiones; et multiplicabis residuum de ipsis fractionibus, que in sextis sextarum cadere non possunt;
+et ex ipsis operaberis, secundum quod superius diximus.
+
+.. rubric:: *In modo secundo.*
+
+Potes enim per modum suprascriptum multiplicandi doctrinam reperire modum multiplicandj in alijs regionibus, secundum diuersitates mensurarum ipsarum. Et ut ea, que in hac
+secunda distinctione promisimus plenarie demonstrentur, quedam huic operi necessaria dignum duximus preponenda. Videlicet si numerus aliquis diuidatur in quantaslibet partes, et multiplicabitur unaqueque pars
+per totum numerum summa illarum multiplicationum equabitur quadrato totius numeri, scilicet multiplicationi ipsius numeri in se. Vt si numerus .ab. diuidatur in quantaslibet portiones,
+que sint .ag. gd. db. Dico quod si multiplicabitur ag. in .ab., et gd. in .ab., et adhuc db. in .ab., erunt ipse multiplicationes in unum coniuncte
+equales multiplicationi totius numeri .ab. in se. Quotiens enim unitas est in portione .ag., totiens numerus .ab. procreabitur
+ex multiplicatione ag. in .ab. Similiter quotiens unitas est in .gd., totiens numerus .ab. procreabitur ex multiplicatione .gd. in .ab.: propter eadem ergo quotiens unitas

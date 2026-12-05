@@ -1,0 +1,25 @@
+:folio: 0137
+:page: 130
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0137.g1.svg
+   :alt: Geometric diagram on folio 0137 (figure 1)
+
+Verbi gratia: ut si punctus fuerit .v.; diuideretur utique quadrilaterum .abgd. in duo equa a linea .rs. egrediente a puncto .v. dato. Et si inter lineas .nh. et .ob.
+datus fuerit punctus .x., ut in hac alia cernitur figura; habeantur duo fila, quorum unum extendatur super dyametrum .ab., et sit fixum super punctum .d.;
+et aliud extendatur ab .n. in .c., et sit fissum (sic) super punctum .n.; et erunt tunc fila sibi inuicem equidistantia:
+et moueatur filum primum ex .b. uersus .n. secans lineam .bn.; et aliud moueatur ex .c. uersus .d. secans lineam .cd.; et sint semper in motione sua sibi inuicem equidistantia:
+et hoc fiat donec sectiones linearum .bn. et .cd. respiciant secundum rectitudinem datum punctum .x.; et tunc faciant transire rectam protractam a puncto .x. per sectiones illas; et proueniet quesitum.
+Verbi gratia. Cadat filum primum super rectam .dy., secundum super rectam .rn.; et sint sibi inuicem equidistantia: et puncta .ry. respiciant se secundum rectitudinem cum puncto .x.;
+et protrahatur recta .xyr. Dico, rectam .ry. secare quadrilaterum .abgd. in duo equa; quod sic probatur. Quoniam fila .nr. et .dy. sunt equidistantia;
+et in eis sunt trigona .ncd. et .nry., super basim .nr. sibi inuicem ipsa trigona sunt equalia: comuniter si addatur trigonum .rgn., erit trigonum .rgy. equale trigono .dgn.:
+sed trigonum .dgn. dimidium est quadrilateri .abgd.; ergo et trigonum .rgy. dimidium est eiusdem quadrilateri. Eodemque modo operandum est si punctus erit datus inter lineam .dz., et lineam .ci.:
+ut si ille punctus esset .q.; et respiceret secundum rectitudinem puncta .r.y. inter equidistantia fila .dy. et .nr.; quare si per punctum descendit recta transiens per puncta .r.y.,
+diuidetur quadrilaterum .abgd. in duo equa, ut ostensum est. Eademque uia operandum est si punctus caderet inter lineas .gl. et .lk., uel inter lineas .fp. et .ae.,
+hoc est quod poneretur filum super .g.a., et figeretur super punctum .a., et aliud super .lf., et figeretur super punctum .l., et mouerentur fila equidistanter secantia rectas .af. et .gl.,
+donec sectiones aspicerent punctum datum in rectitudine una. Verum si punctus datus fuerit extra lineam .bf., et inter lineas .fp. et .ob.; qualiter operandum sit, in hac alia demonstretur figura,
+in qua protracte sint recte .oi. et .pt. diuidentes ab angulis .b. et .g. quadrilaterum .abgd.; et punctus datus sit .z. cadens inter rectas .fp. et .ob.,
+a quo uolumus protrahere lineam diuidentem quadrilaterum .abgd. in duo equa.

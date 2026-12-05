@@ -1,0 +1,6 @@
+Folio 0233 (p. [226]) — Philological & Structural Notes
+=======================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0233`` (printed page ``[226]``).
+- **Classification**: ``blank`` · Unit: ``opuscoli-title`` · Language: ``it``.
+- **Summary**: Blank verso of Opuscoli half-title preceding Flos p. 227.

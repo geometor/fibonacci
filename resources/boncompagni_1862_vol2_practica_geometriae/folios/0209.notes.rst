@@ -1,0 +1,7 @@
+Folio 0209 (p. 202) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0209`` (printed page ``202``).
+- **Classification**: ``body`` · Unit: ``dist_06, dist_07`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 202; mid-page unit break from dist_06 to dist_07.
+- **Calibrated Diagrams (1)**: ``0209.g1.svg`` (bbox ``[105, 850, 170, 215]``, ``publish_png: false``).

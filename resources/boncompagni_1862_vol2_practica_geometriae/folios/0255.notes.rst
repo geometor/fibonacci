@@ -1,0 +1,6 @@
+Folio 0255 (p. 248) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0255`` (printed page ``248``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 248; bound-with opusculum outside Practica Geometriae codex (Epistola ad Magistrum Theodorum (pp. 247–252)).

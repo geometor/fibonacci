@@ -1,0 +1,39 @@
+:folio: 0192
+:page: 185
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0192.g1.svg
+   :alt: Geometric diagram on folio 0192 (figure 1)
+
+.. picture:: 0192.g2.svg
+   :alt: Geometric diagram on folio 0192 (figure 2)
+
+recta .hz. quam .hi. Quare ex ductu .zi. in .he. et in 1/7 3. prouenit minus duplo aree circulj .abgd.: est enim .he. equalis rectis .ae. mn. kl. it. coniunctis:
+quare ex multiplicatione .zi. in coniunctum rectarum .ae. mn. kl. it. ducta in 1/7 3. prouenit minus duplo aree circulj .abgd.: ex quibus multiplicationibus
+ostendam prouenire aream superficiei totius compositi corporis: primum quidem area superficiei prime portionis pyramidis columne, cuius basis est circulus .abgd.,
+et eius superior est circulus, cuius dyameter est .mn., prouenit ex multiplicatione semidyametrorum .ae. et .am. in 1/7 3. ducta in .am. he. mzi.;
+et area superficiei sequentis portionis, cuius basis est circulus dyametri .mn., et eius superior est circulus, cuius dyameter est .kl., prouenit ex 1/7 3.
+ductis in semidyametros .on. et .pl.; et illud totum in lineam .mk., hoc est in .iz. Similiter area superficiei tertie portionis, cuius basis est circulus dyametri .kl.,
+et eius superior est circulus, cuius dyameter est linea .it., prouenit ex multiplicatione semidyametrorum .pk. et .iq. in .ik., hoc est in .iz. ducta in 1/7 3.
+Rursus area superficiei perfecte pyramidis, cuius basis est circulus dyametri .it., et eius summitas est .z., prouenit ex .iz. in .iq. ducta in 1/7 3.
+Ergo area superior totius corporis compositi ex dictis tribus portionibus pyramidum columnarum: et ex una pyramide columne prouenit ex .iz. in lineis .ae. mn. lk. it. coniunctis;
+et illud totum per 1/7 3, quod demonstratum est esse minus duplo aree circulj .abgd. Similiter si infra hoc quidem corpus cadat in semisfera contingens ipsum,
+demonstrabitur, area ipsius esse plus duplo aree circulj basis semispere, cuius circulj dyameter erit equalis linee .ec.; et erit arcus semicirculj orthogonaliter eleuati
+super dyametrum ipsius contingens super dimidium linearum .am. mk. ki. iz.; et polus circulj basis semispere erit super linea .qz.:
+et propter hoc ponamus lineam .er. equalem linee .ec.: et spatio .er. circinemus circulum .rsu.; et erit recta .rv. dyameter circulj basis semispere.
+Et quoniam in trigono .hez. ab angulo .hez. recto super latus .bz. cathetus .ec. protracta est, erit sicut .hc. ad .ce., ita .ec. ad .cz.:
+quare multiplicatio .hc. in .cz. est sicut quadratum .ec., hoc est sicut quadratum .er.: et quia .iz. dupla est ex .cz.,
+erit multiplicatio .hc. in .iz. duplum quadrati semidyametri .er. Sed ex .hc. maior est .he.; quare multiplicatio .he. in .iz. est plus duplo quadrati .er.;
+ergo multiplicatio .he. in .iz. ducta in 1/7 3. erit plus multiplicatione dupli quadrati semidyametri .er. in 1/7 3. Sed ex multiplicatione .he. in .ic. ducta in 1/7 3.
+prouenit area superficiei corporis continentis semisperam, ut superius demonstratum est: et ex multiplicatione dupli quadrati .er. in 1/7 3. prouenit duplum aree circulj basis semispere,
+scilicet circulj .rsv.; ergo superficies, idest corporis compositi ex portionibus pyramidum columnarum continentis semisperam, est maior duplo aree circuli semispere contente ab ipso corpore;
+et est minor duplo aree circulj semispere continentis ipsum corpus, ut superius demonstratum est; et illud est quod uolui demonstrare.
+
+.. rubric:: *De embado, et superficie rotunde spere.*
+
+Et quia hec que demonstrata sunt, liquida sint et aperta; colligitur quod area superficiei medietatis cuiuscumque spere est dupla aree maioris circulj cadentis in spera,
+cuius dyameter est dyameter spere. Quare area superficiei totius spere erit quadrupla aree ipsius circulj; que demonstrentur cum numeris.
+Si superficiei spere, cuius dyameter est .7., aream colligere uis: aream maioris circuli cadentis in ipsa, que est 1/2 38.

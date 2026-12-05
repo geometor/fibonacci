@@ -1,8 +1,12 @@
 :type: notes
 :title: CAPITULUM I NOTES — SCHOLARLY & HISTORICAL COMMENTARY
 :layout: book
+:canonical_id: Capitulum I (Notes)
+:breadcrumb_title: Notes
 :order: 1
 :folio: boncompagni_1857_vol1_liber_abbaci:0008
+:folios: la:0008, la:0009, la:0010, la:0011, la:0012, la:0013, la:0014
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Scholarly analysis of Michael Scot, Bugia customs house, and the victory of Indo-Arabic numerals over the abacus.
 
 .. _cap-01-notes:
@@ -54,3 +58,9 @@ Fibonacci recognized that pencil-and-paper calculation on sand or parchment (*al
 -------------------------------------
 
 While *Liber Abbaci* was composed in Latin for scholars, its practical business algorithms transformed Tuscan vernacular commerce. During the thirteenth and fourteenth centuries, Florence, Pisa, and Siena founded *scuole d'abaco* (reckoning schools) to train merchant apprentices in Leonardo's methods. The vernacular *trattati d'abaco* written by Paolo dell'Abbaco, Antonio de' Mazzinghi, and Maestro Benedetto trace their direct pedagogical lineage to the fifteen chapters of *Liber Abbaci*.
+
+----
+
+.. container:: provenance-colophon
+
+   **Archival Provenance:** Folios ``0008``–``0014`` (pp. 1–7) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/fibonacci/tree/main/resources/boncompagni_1857_vol1_liber_abbaci/folios>`_ · `Edit this unit <https://github.com/geometor/fibonacci/tree/main/docsrc/liber_abbaci/cap_01>`_.

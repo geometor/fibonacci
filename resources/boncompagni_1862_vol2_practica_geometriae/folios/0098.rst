@@ -1,0 +1,36 @@
+:folio: 0098
+:page: 91
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+recte ad rectam .ad., hoc est sicut 56 minus unceis 1/13 2. ad 15., ita .gd. ad .dl.:
+et quia angulus .agd. in duo equa diuisus est a linea .gm., equalis est angulus .agm. angulo .dgm.,
+et angulus .gdl. equalis est angulo .gma.: est enim uterque eorum rectus, cum sit in semicirculo .gdma.;
+reliquus ergo angulus, qui sub .gld., reliquo, qui sub .gam. est equalis; equiangulum ergo est trigonum .gdl. trigono .gma.: quare est sicut recta .gd. ad .dl.,
+ita recta .gm. ad .ma.: quare ponam .gm. esse 56 minus unceis 1/13 2; et .ma. recta erit 15; et est recta .am. latus dodecagoni,
+cum periferia .am. dimidium sit periferie .amd. Rursus diuidam angulum .agm. in duo equa cum linea .gno.; et copulabo rectam .ao.,
+et inueniam radicem coniunctam ex quadratis linearum .gm. ma., que est 58 minus unceis 4/5 4 pro latere .ag.; et erit sicut coniunctum ex .ag.
+et .gm. ad lineam .ma., hoc est sicut .114 minus unceis 7/8 6 ad 15., ita .gm. ad .mn. Sed sicut .gm. ad .mn., ita .go.
+ad .oa.; sunt enim trigona .gmn. et .goa. similia et orthogonia: est ergo sicut 114. minus unceis 7/8 6. ad .15., ita .go. ad .oa.:
+quare ponam .go. esse .114 minus 7/8 6 uncie, et .oa. 15; et accipiam iterum radicem ex quadratis linearum .go. et .oa.,
+et habebo pro linea .ga. 115 minus unceis 16/23 8; et linea .oa. est latus figure descriptę intra circulum .abgd., habentis latera .24.:
+didam rursus angulum .ago. in duo media á linea .gq.; et copulabo .qa., et erit sicut .ag. et .go. ad .oa., ita .go. ad .op.
+Sed sicut .go. ad .op., ita .gq. ad .qa.; erit ergo sicut 229, minus unceis 11/72 15, ad 15., ita .gq. ad .qa.:
+quare ponam .gq. esse .229 minus unceis 11/72 15, et .qa. 15; et coniungam quadrata eorum; et coniuncto radicem inueniam,
+et habebo .229, et parum minus de unceis 1/2 37.; et est .aq. latus figure habentis latera 48. Diuidam iterum angulum .agq.
+in duo equa a linea .grs.; et copulabo .sa., que erit latus figurę habentis latera .96. cadentis intra circulum .abgd.;
+et quia angulus .agq. diuisus est in duo equa cum linea .gs., erit proportio .gq. ad .qr. sicut .ag. et .gq. ad .qa.,
+hoc est sicut 1/5 458 ad .15., ita .gq. ad .qr. Sed sicut .gq. ad .qr., ita .gs. ad .sa., cum trigona .gqr. et .gsa. sint similia:
+quare erit sicut 1/5 458 ad .15., ita .gs. ad .sa.: coniungam iterum quadrata linearum .gs. et .sa., et coniuncto radicem inueniam,
+et habebis 4/9 458 pro dyametro .ga.: multiplicabo ergo rectam .sa. per .96, erunt .1440 pro summa omnium laterum figurę descriptę intra circulum .abgd.:
+quare est sicut .1440 ad 4/9 458., ita omnia latera predictę figurę in circulo .abgd. descriptę sunt ad dyametrum circulj .ga.
+Inuenimus per inuestigationem lateris exterioris figure, quod proportio omnium laterum ipsius ad dyametrum circulj est sicut .1440 ad 1/5 458;
+et linea circumferens est minus omnium laterum figurę continentis circulum; et est plus omnium laterum figurę descriptę intra circulum;
+erit proportio circulj ad suum dyametrum, sicut 1440 ad 1/3 458, cum sint in medio inter 4/9 458 et 1/5 458.
+Sed proportio de 1440 ad 1/3 458 est sicut triplum unius numerorum ad triplum alterius, hoc est sicut 4320 ad 1375;
+quorum proportio in minimis numeris est sicut 864 ad 275: sed proportio de 864 ad 275, minus 1/11, est sicut 1/7 3 ad 1;
+et quia parua est differentia inter proportionem, quam habet circulus ad suum dyametrum, et proportionem, quam habent 1/7 3 ad 1.;
+ideo posuerunt sapientes antiqui, circulum esse triplum et septimam sui dyametrj; et hoc uolui ostendere.
+**SI** autem campum semicircularem metirj desideras, embadum ipsius circulj per unum ex demonstratis modis quere; et dimidium eius habeas pro embado ipsius semicirculj.

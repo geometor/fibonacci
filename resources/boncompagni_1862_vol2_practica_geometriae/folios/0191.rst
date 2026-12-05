@@ -1,0 +1,36 @@
+:folio: 0191
+:page: 184
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0191.g1.svg
+   :alt: Geometric diagram on folio 0191 (figure 1)
+
+.. picture:: 0191.g2.svg
+   :alt: Geometric diagram on folio 0191 (figure 2)
+
+columnarum: et superior harum sit pyramis perfecta habens summitatem eius in alio super polum spere (sic) super polum circulj basis semispere;
+et circulus basis ipsius sit caput sequentis portionis, cuius basis etiam sit caput sequentis portionis pyramidis; et hoc semper fiat, donec basis inferioris portionis
+sit circulus maior cadens in spera; et sint omnes circulj portionum equidistantes circulo maiori; et perpendicularis cadens a polo ipsius maioris circuli,
+scilicet ab eo super quo cadit punctus summitatis superioris portionis ad centrum spere, transeat per centra omnium circulorum: et linee recte cadentes in terminis dyametrorum
+uniuscuiusque portionis sint sibi inuicem equales. Tunc area superficiei totius corporis compositi ex quacumque multitudine portionum columnarum erit minus duplo aree maioris circulj
+cadentis in semisfera continentis ipsum corpus: et erit etiam maius duplo aree maioris circulj semispere contente ab ipso corpore. Probatio. Sit circulus maior semispere circulus .abgd.,
+cuius centrum sit .e., quod etiam est centrum spere, quia centrum spere est centrum omnium circulorum magnorum cadentium in spera: et polus circulj .abgd. esto .z.;
+et transeat circulus magnus per polum .z. stans orthogonaliter super circulum .abgd. Quare comunis sectio eorum erit dyametrum utriusque circulj, que sit recta .ag.;
+et erit arcus .azg. semicirculus, et equalis semicirculo .abg. Et constituatur in semisfera, cuius basis est circulus .abgd., et polus eius est .z.
+corpus compositum ex tribus portionibus pyramidum columnarum, et ex una pyramide: et prima portio sit pyramis decurtata, cuius basis est circulus .abgd.,
+et eius caput est circulus; cuius dyametrum est linea .mn.; et linee que protrahuntur a terminis dyametrorum sint .am. et .gn.
+Secunda uero portio est, cuius basis est circulus, cuius dyameter est recta .mn., et cuius caput est circulus, cuius dyametrum est recta .kl.;
+et recte cadentes in terminis dyametrorum sint .mk. et .nl.: tertia quidem portionis basis est circulus, cuius dyameter est linea .kl.,
+et eius caput est circulus, cuius dyameter est linea .it.: pyramis quidem columne est, cuius basis est circulus, cuius dyameter est linea .it.,
+et eius sumitas est polus spere: et linee descendentes ab ipso secundum rectitudinem in terminos dyametri basis sint recte .zi. et .zt.;
+et sint recte .am. mk. ki. iz. sibi inuicem equales. Quare ipsis rectis equales erunt recte .zt. tl. ln. ng., cum bases et capita ipsarum portionum sibi inuicem equidistant:
+et erunt omnes in una superficie plana, que secat totum corpus in duo media super dyametros portionum, per quam superficiem descendit perpendicularis .ze.
+transiens per centra omnium circulorum: deinde protrahantur dyametrum .ga., et corda .zi. in punctum .h.; et erit .eh. equalis semidyametro .ea.,
+et dyametris .mn. kl. it. coniunctis: et protrahatur .hz. cathetus .ec., qui cadit super dimidium corde .zi. cum ipso .ec. descendat a centro .e.:
+et quia in trigono .hez. orthogonio protracta est perpendicularis .ec. super latus subtendens angulum rectum; erit proportio .hz. ad .ze., sicut .ez. ad .zc.
+Quare multiplicatio .hz. in .zc. est equalis quadrato linee .ez. Sed linea .ez. equalis est semidyametro .ea.; ergo multiplicatio .zh. in .zc.
+est sicut quadratum semidyametri .ae.: sed ex .zc. dupla est .zi.; quare multiplicatio .hz. in .zi. erit sicut duplum quadrati semidyametri .ae.:
+quod duplum si ducatur in 1/7 3., reddit duplum aree circulj .abgd.; ergo duplum aree circulj .abgd. prouenit ex multiplicatione .zh. in .zi. ducta in 1/7 3.: maior enim

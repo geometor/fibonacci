@@ -1,0 +1,35 @@
+:folio: 0110
+:page: 103
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0110.g1.svg
+   :alt: Geometric diagram on folio 0110 (figure 1)
+
+.. picture:: 0110.g2.svg
+   :alt: Geometric diagram on folio 0110 (figure 2)
+
+multiplicatio .be. in .eg.; quare si multiplicauerimus .be. in .eg., et diuiserimus per .ae., scilicet 36 per 8, uenient 1/2 4 pro linea .ed. Quare tota .ad. dyameter erit 1/2 12, ut prediximus.
+Sed sit unaqueque rectarum .ab et .ag. cum dyametro .ad. nota; et recta .bg. sit ignota; quoniam orthogonium est trigonum .abd.; et ab angulo ipsius recto
+super basem .ad. ad rectos angulos protracta est recta .be., erunt trigona .abe. et .bed. sibi inuicem similia, nec non et toti trigono .abd.; quare est sicut .da. ad .ab.,
+ita .ab. ad .ae.; quare si diuiserimus quadratum lineę .ab., quod est 100, per dyametrum .ad., uenient .8. pro catheto .ae.; quorum quadratum si auferatur ex quadratu
+lateris .ab., remanebunt 36 pro quadrato lineę .be.: uel si multiplicauerimus .ae. per .ed., hoc est .8. per 1/2 4, uenient similiter 36 pro quadrato lineę .be.; ergo .be. est .6.,
+et tota .bg. est .12.: uel aliter quia trigonum .aeb. est simile triguno .adb., erit sicut .ad. ad .db., ita .ab. ad .be.; habent enim latera circa equales angulos proportionalia: est
+quidem angulus, qui sub .abe., equalis angulo qui sub .adb.; quare si multiplicauerimus .db. in .ba., hoc est 1/2 7. in .10; et diuiserimus per .ad., uenient .6. pro linea .be., que est
+medietas lineę .bg. SED non sint equales recte .ab. et .ag.; sit minor earum .ab. in hac alia cernitur figura: et protrahatur in trigono .abg. cathetus .az.; et quia in sectione
+.bdga. sunt duo anguli, quorum unus est qui sub .bga., et alter qui sub .bda., erunt ipsi anguli sibi inuicem equales; et angulus qui sub .azg. angulo qui
+sub .abd. est equalis, cum sit uterque eorum rectus; reliquus sub .zag. reliquo qui sub .bad. est equalis: equiangula enim sunt trigona .azg. et .abd. Similiter ostendetur,
+trigonum .azb. esse simile trigono .agd.: sunt enim in sectione contenta a recta .ga., et arcu .abdg. anguli qui sub .abg. et .adg. Quare ipsi anguli sibi inuicem sunt
+equales; et anguli .azb. et .agd. sunt recti; quare reliquus qui sub .zab. reliquo qui sub .gad. est equalis. Simile est ergo trigonum .azb. trigono .agd.; et quia similia
+sunt trigona .abd. et .azg., erit sicut .da. ad .ab., ita .ga. ad .az. Quare si multiplicauerimus .ab. in .ag., et diuiserimus per .az., proueniet dyameter .ad. Exemplum in
+numeris: sit .ab. 13., et .ag. 15, et .bg. sit .14.; quare .bz erit .5., et .zg. erit .9., et .az. erit .12. Ex .ab quidem in .ag. ueniunt .195.; quibus diuisis per .az., scilicet per 12,
+proueniunt 1/4 16 pro dyametro .ad. Sed sit nota dyameter .ad. cum unaquaque rectarum .ab. et .ag., recta uero .bg. que est corda arcus .bag., sit ignota; quia similia
+sunt trigona .adg. et .azb., circa equales angulos habent latera proportionalia; quare est sicut .ad. ad .dg., ita .ab. ad .bz.; quare multiplicatio .ab. in .dg. equa est multiplicationi
+.ad. in .bz. Rursus quia similia sunt trigona .abd. et .azg., erit sicut .ad. ad .db., ita .ag. ad .gz.; quare multiplicatio .ag. in .db. equatur multiplicationi .ad.
+in .zg. Sed multiplicatio .ab. in .gd. fuit equa multiplicationi .ad. in .bz.; ergo multiplicatio .ab. in .gd. cum multiplicatione .ag. in .db. equatur duabus multiplicationibus,
+que sunt ex .ad. in .bz., et ex .ad. in .zg.; que due multiplicationes equantur facto ex .ad. in .bg.; ergo multiplicatio .ab. in .dg. cum .ag. in .db. equatur facto
+ex .ad. in .bg.; ergo si multiplicationem ex .ab. in .dg. coniunxerimus cum facto ex .ag. in .bd., et summam diuiserimus per .ad., ueniet nota corda .bg., ut prediximus.
+Que demonstrentur in numeris: ex quadrato quidem dyametri .ad. auferatur quadrata (sic) linearum .ab et .ag., et remanebunt nota quadrata linearum .bd. et .dg.,
+cum orthogonia sint trigona .abd. et .agd.; et erit .bd. 3/4 9; et recta .gd. erit 1/4 6. Vnde si mul-

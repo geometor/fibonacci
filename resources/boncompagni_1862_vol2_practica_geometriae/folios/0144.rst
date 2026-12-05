@@ -1,0 +1,31 @@
+:folio: 0144
+:page: 137
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0144.g1.svg
+   :alt: Geometric diagram on folio 0144 (figure 1)
+
+scilicet quadrilatera .abcd. et .afgd., cum tractabimus de diuisione quadrilaterorum diuersorum laterum.
+Et postquam perduximus diuisionem trium equalium portionum super tertias partes laterum, et super unumquemque angulorum poterimus, per ea que dicta sunt superius, a similibus quadrilateribus tertiam partem,
+uel quamcumque partem uoluerimus abscidere per lineam egredientem á puncto dato extra uel infra figuram: uel super unum ex lateribus eius; unde qualiter proportionaliter in tres diuersas partes diuidi debeant, demonstremus.
+
+**ADIACEAT** Rursus quadrilaterum .abgd. caput abscisum; et data proportio sit .ez. it.; uolumus ergo quadrilaterum .ag. diuidere in tres partes á lineis equidistantibus sue basi, quarum prima ad secundam sit sicut .ez. ad .zi.,
+et secunda ad tertiam sicut .zi. ad .it. Perducantur primum recte .ba. et .gd. in puncto .k.; et sit proportio quadrati linee .bk. ad quadratum linee .ak. sicut .tl. ad .el.
+Deinde ponam quadratum linee .bk. ad quadratum linee .km. sicut .tl. ad .lz. Post hec ponam quadratum linee .bk. ad quadratum linee .kn. sicut .tl. ad .il.;
+et per puncta .m.n. protraham rectas .mo. np. equidistantes basi .bg.; et inuenies, per ea que dicta sunt superius, quadrilaterum .ao. ad quadrilaterum .mp. esse sicut .ez. ad .zi.; et quadrilaterum .mp.
+ad quadrilaterum .ng. esse sicut .zi. ad .it. Sint latera quadrilateri .abgd. ut dictum est in suprascripta figura; et extrahatur .ad. ex .bg., scilicet .6. de .24., remanebunt .18.;
+et erit sicut .18. ad .6., ita .ba. ad .ak.; quare .ak. est .5.: tota uero .bk. est .20., cuius quadratum ad quadratum linee .ak. est sicut .16. ad .1.
+Quare ponam, lineam .tl. esse .16.; et .el. ponam .1., remanebunt .15. pro .et., que iacet diuisa in proportionibus datis .ez. it. Quare ponamus .ez. .4., et .zi. .5., et .it. .6.;
+et erit sicut .4. ad .5., ita .ez. ad .zi.; et sicut .5. ad .6., ita .zi. ad .it.; et hec sint proportiones date:
+et quia est sicut quadratum linee .bk. ad quadratum linee .mk., ita .tl. ad .lz.: fuit etiam sicut quadratum linee .bk. ad quadratum linee .ak., ita .tl. ad .el.:
+permutatim ergo sicut .le. ad .lz., ita quadratum linee .ak. ad quadratum linee .mk.: est enim .zl. quintuplum ex .el.: quare quadratum linee .mk. est quintuplum quadrati linee .ak.; ergo quadratum linee .mk. est .125.
+Similiter erit sicut .il. ad .el., hoc .10. ad .1., ita quadratum linee .nk. est ad quadratum linee .ak.; ergo quadratum linee .nk. est .250.
+Et quadratum linee .np. est similiter decuplum ex quadrato linee .ad.: quare quadratum linee .np. est .360. Item quia quadratum linee .mk. est quintuplum quadrati .ak., erit et .mo. quadratum quintuplum quadrati .ad.; ergo quadratum linee .mo. est 180.
+Inuenies etiam, cathetum .ks. esse .16.; cum de quadrato linee .bk. auferatur quadratum linee .bs., remaneant .256. pro quadrato linee .ks.:
+et quia .ka. est quarta ex .bk., et .fk. erit quarta ex .ks.; quare .kf. est .4., cuius quadratum est .16.; et quintuplum eius, scilicet .80., est quadratum catheti .kh.,
+cuius duplum est quadratum linee .kr., scilicet 160. Vnde si multiplicauerimus .kh. dimidium in .mo., ueniet pro embado trianguli .kmo. radix de 3600.; quare trigonum .kmo. est 60:
+de quibus si auferatur trigonum .kad., quod est 12, remanebunt .48. pro quadrilatero .ao. Rursus si multiplicauerimus quartam quadrati .kr., scilicet 40., per quadratum linee .np., scilicet per 360.,
+uenient .14400., quorum radix, scilicet .120., habentur pro embado trianguli .knp.; de quo si auferamus triangulum .kmo., qui est .60., remanebunt .60. pro embado quadrilateri .mp.

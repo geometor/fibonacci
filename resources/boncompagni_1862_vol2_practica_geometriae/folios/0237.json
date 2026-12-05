@@ -1,0 +1,39 @@
+{
+  "folio": "0237",
+  "page": "230",
+  "source_image": "0237.png",
+  "width": 926,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        108,
+        534,
+        130,
+        515
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0237.g1.png",
+      "image": "0237.g1.png",
+      "svg_file": "0237.g1.svg",
+      "svg": "0237.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.09,
+      "caption": "Flos cubic proof rectangle (fol. 3 verso)"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Folio 0021 (p. 14) — Philological & Structural Notes
+====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0021`` (printed page ``14``).
+- **Classification**: ``body`` · Unit: ``dist_01`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 14; Practica Geometriae (dist_01).
+- **Calibrated Diagrams (3)**: ``0021.g1.svg`` (bbox ``[114, 430, 155, 48]``, ``publish_png: false``), ``0021.g2.svg`` (bbox ``[168, 520, 45, 90]``, ``publish_png: false``), ``0021.g3.svg`` (bbox ``[115, 938, 155, 48]``, ``publish_png: false``).

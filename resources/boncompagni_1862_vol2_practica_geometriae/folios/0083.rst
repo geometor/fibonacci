@@ -1,0 +1,33 @@
+:folio: 0083
+:page: 76
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0083.g1.svg
+   :alt: Geometric diagram on folio 0083 (figure 1)
+
+multiplicationem ex .ad. in .db., remanebunt .49. pro quadrato .dg.; ergo .dg. est .7.; quibus additis cum .bg., erit tota .bd., scilicet maior dyameter .24.; remanet .da. 10., que est minor dyameter.
+Iterum diuisi maiorem dyametrum per minorem, et egredietur ex diuisione 2/5 2., et area rumbi est .120.; quanta est ergo queque dyameter. Quoniam est sicut totum ad totum,
+ita quelibet pars est ad eandem partem. Erit itaque sicut maior dyameter est ad minorem, ita medietas maioris ad medietatem minoris; et medietas maioris est maius latus quadrilateri .ef.,
+scilicet linea .ae.; et medietas minoris est linea .eb., scilicet minus latus. Nam omnes numeri, qui habeat unam et eandem proportionem, si diuidantur maiores per minores, semper ueniet idem ex diuisione.
+Ergo si diuiserimus maius latus quadrilateri .ef. per minus, prouenient similiter 2/5 2.; ergo talis est questio: area quadrilateri est .60., scilicet dimidium aree rumbi; et diuisi maius latus per minus,
+et prouenerunt 2/5 2.: et multiplica ita .1. per 2/5 2.; que multiplica per .60., erunt .144., quorum radix est .12.;
+que diuide per numeros proportionis, scilicet per .1., et per 2/5 2., egredientur 12 et 5., que sunt latera quadrilateri, scilicet dimidium dyametrorum; ergo maior dyameter est .24., et minor est .10.
+Nam si unde hec procedant noscere uis, adiaceat unitas .a.; et 2/5 2. sit .b.; multiplicetur .a. per .b., et proueniat .g.; et sit minus latus quadrilateri .d., maius quoque .e.;
+et area sit .f.; et quoniam ex diuisione maioris lateris per minus prouenit 2/5 2.; est sicut .1. ad 2/5 2., ita minus latus est ad maius,
+hoc est sicut .a. ad .b., ita .d. ad .e. Quare ductus .a. in .e. est sicut ductus .b. in .d. Sit ergo multiplicatio ex .a. in .e., uel ex .b. in .d. numerus .h.;
+et .h. multiplicetur in se, proueniat .t.: et multiplicetur quidem .d. in .f., et proueniat .k.: dico, numerum k equalem esse numero .i. Multiplicasti quidem .a. in .b., et uenit .g.;
+et .d. in .e., et uenit .f.; et .g. in .f., fecit .k.: ergo numerus .k. factus est ex multiplicatione .a. in .b. ducta in .d. et producta in .e.
+Item multiplicasti .a. in .e., et prouenit .h.; et .b. in .d., et prouenit similiter .h.; et ex .h. in .h. factus est .t.:
+ergo .t. factus est ex multiplicatione .a. in .e. ducta in .b. et producta in .d. Sed multiplicatio .a. in .b. ducta in .d. et producta in .e.
+equatur multiplicationi .a. in .e. ducta in .b. et producta in .d.; ergo .k. equalis est .t., ut prediximus. Multiplicauimus quidem superius .a. in .b., et que multiplicauimus
+per aream, scilicet .g. per .f., et habuimus numerum .k., hoc est numerum .i., qui fuit .144.; de quibus accepimus radicem, que fuit .h.; quia ex multiplicatione .h. in se prouenit .t.;
+ergo .h. est .12. Et quoniam ex .a. in .e. prouenit .h., scilicet .12.; et .a. est .1. Ideo diuisimus .12 per 1., scilicet .h per a, prouenit .12., quod est .e.,
+scilicet maius latus. Item ex b. in d. prouenit .h., scilicet .12; et b est 2/5 2. Quare diuisimus .12, scilicet h, per b, scilicet per 2/5 2; et habuimus .d.,
+scilicet minus latus, quod fuit .5. Nam si area, scilicet .f., esset .100, tunc k, scilicet .t., esset .240., cuius radix est .h.
+Sed 240. non habet radicem; unde cum non possumus diuidere .h. per .a. et per .b., accipiemus quadratos eorum, et in ipsis diuidemus numerum .t.
+Vel aliter accipiemus proportionem in sanis numeris, quam habet unitas .a. ad .b., eruntque .5. et 12. Sit ergo .a. 5., et .b. 12., et .g. 60. Quare .k. uel t erit .6000.;
+que diuidemus per quadrata numerorum .a et b., scilicet per 25, et per 144., egredietur per maiore latere radix ducentorum quadraginta; minus uero erit radix de 2/3 41.
+Vel aliter: pone latus minus rem, eritque latus maius due res et due quinte rei: multiplica ergo rem in duabus rebus et duabus quintis, erunt

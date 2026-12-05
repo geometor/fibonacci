@@ -1,0 +1,6 @@
+Folio 0288 (p. 282) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0288`` (printed page ``282``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 282; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope.

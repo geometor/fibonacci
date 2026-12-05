@@ -1,0 +1,27 @@
+:folio: 0204
+:page: 197
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0204.g1.svg
+   :alt: Geometric diagram on folio 0204 (figure 1)
+
+de quorum radice auferatur medietas linee .be., que est radix trium,
+et habebitur pro maiori parte radix de .15. minus radice trium; ergo latus penthagonicum .ae., quod est unum ex lateribus penthagoni, est radix de .15. minus radice trium. Et quia, ut in quartodecimo **EVCLIDIS** habetur, quadrata corde et lateris penthagonici
+possunt quincuplum lateris exagonici. Et ut habeam latus exagonicum, addam quadratum corde .be., quod est .12., cum quadrato lateris .ae., quod est .18., minus radice de .180., ut inferius demonstrabo,
+erunt 30 minus radice de 180.; quorum quinta, que est .6., minus radice de 1/5 7, est quadratum lateris exagonici .af.. Nam exagonicum latus equale est semidyametro circuli; quod quadratum si auferatur ex quadrato semidyametri spere .ah., scilicet de .9.,
+remanebunt .3. et radix de 1/5 7 pro quadrato perpendicularis .hf.. Est enim trigonum .ahf. rectiangulum, cum recta .hf. stet orthogonaliter super planum circuli .abgd.; quia ut
+habetur in libro **MILEI** et in **ALMAIESTI**., cum superficies secat speram, comunis eorum sectio est circulus; et cum a centro spere ad centrum circuli secantis speram linea protrahitur, illa linea stat orthogonaliter super superficiem circuli.
+
+Habita quidem notitia semidyametri .af. et perpendicularis .hf., ostendamus modum mensurandi pyramidem .habcde.. Diuidam primum .fg. in duo equa super .o., et erit .ao. dodrans, hoc est tres quarte dyametri .ag.; et auferam ex corda .be. sextam eius,
+que sit .bn., remanebit .en. destans, scilicet 5/6 corde .be.: et quia ut in quartodecimo libro habetur, ex dodrante .ao. in destantem .en. peruenit planum penthagoni .abcde.;
+quod planum si ducatur in perpendicularem .hf., ueniet triplum pyramidis .habcde.; quod etiam triplum si ducatur in .4., habebitur magnitudo totius dodecaedri, cuius duodecima
+pars est pyramis .habcde.. Sed quia proportio dodrantis .ao. ad semidyametrum .af. est sicut .6. ad .4., que proportio est sexqualtera, erit superficies .af. in .fh. ducta in .en. et producta in .6.
+sicut superficies ex .ao. in .en. ducta in .hf. et producta in .4.. Item quia proportio .be. ad .en. est sicut .6. ad .5., erit superficies ex .af. in .be. ducta in .fh. et producta in .5.
+sicut superficies ex .fa. in .en. ducta in .hf. et producta in .6.. Sed ex superficie .fa. in .en. ducta in .fh. et producta in .6. prouenit magnitudo totius duodecaedri; ergo ex superficie .af. in .be. ducta in .hf. et producta in .5. ueniet magnitudo eiusdem duodecaedri:
+quare ducam primum quadratum ex .af., hoc est .6. minus radice de 1/5 7. in 3, et radicem de 1/5 7., ueniet etiam 4/5 10. et tres radices de 1/5 7.:
+uerbi gratia: ex ductu .6. in .3. ueniunt .18.; et ex ducta radice de 1/5 7. addita in radicem de 1/5 7. diminutam ueniunt 1/5 7 diminuta; quibus extractis de .18. remanent 4/5 10.:
+et ex multiplicatione de .3. in radicem de 1/5 7. diminutam ueniunt tres radices de 1/5 7. diminute: et ex multiplicatione de .6. in radicem de 1/5 7. additam ueniunt sex radices de 1/5 7. addite: extractis ergo
+tribus radicibus diminutis de sex

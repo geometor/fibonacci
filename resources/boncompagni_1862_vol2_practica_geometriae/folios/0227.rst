@@ -1,0 +1,30 @@
+:folio: 0227
+:page: 220
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0227.g1.svg
+   :alt: Geometric diagram on folio 0227
+
+.tk., est secundum propinquitatem circa 1/5 1; cuius radix, que est circa 1/12 1., est cathetus quesita .dh.; et hoc uolui demonstrare.
+Et si dicetur: in triangulo .abg., cuius unumquodque latus est .10., protractum est quadrilaterum oblongum et rectorum angulorum .cdef., et quadrilaterum .h.i.k.l., quod est similiter oblongum et rectiangulum;
+et est .10. mensura uniuscuiusque quadrilateri; et queritur quanta est longitudo laterum .cf. et .hl., que sunt sibi inuicem equidistantia, nec non et lateris .bg.; protraham primum perpendicularem .am. no.,
+et pro utroque laterum .cf. et .hl. ponam radicem rei; et erit unaqueque perpendicularium .am. et .an. radix 3/4 rei;
+quibus extractis ex perpendiculari .ao., que est radix .75., remanebit pro unaquaque linearum .mo. et .no. radix .75. minus radice 3/4 rei: et quia embadum quadranguli .cdef. surgit ex ductu .dc. in .cf.,
+hoc est .om. in .cf., multiplicemus .om. in .cf., hoc est radicem .75. minus radice 3/4 rei, in radicem rei; et que prouenerunt, equabuntur .1017.: ex multiplicatione radicis rei in radicem .75. dragmarum uenient radix .75. rerum;
+et ex multiplicatione radicis rei in radicem 3/4 rei diminutam prouenit radix 3/4 census diminuta, que equantur .10. Et si multiplicauerimus .on. in .hl., hoc est radicem .75. minus radice 3/4 rei, in radicem rei,
+ueniet similiter radix 75 rerum minus radice 3/4 census; que etiam equantur .10.: adde ergo utrique parti radicem 3/4 census, remanebit radix .75. rerum equalis .10. dragmis, et radici 3/4 census:
+multiplica ergo .10., et radicem 3/4 census in se, uenient .100., et 3/4 census, et radix 300 censuum, que equantur radici .75. rerum ducta in se, hoc est 75. rebus.
+Reduc hec omnia ad censum, quod est ut multiplices omnia que habes per 1/3 1., et uenient census, et dragme 1/3 133., remanebunt census, et dragme 1/3 133. equales .100. rebus,
+diminuta inde radice censuum 1/3 533.: accipe ergo medietatem radicum, que est .50., minus radice 1/3 133.; et multiplica eas in se, uenient .2633. minus .100. radicibus de 1/3 133.;
+de quibus extrahe dragmas 1/3 133., que sunt cum censu, remanebunt .2500. minus radice 1/3 1333333.; quarum radicem extrahe de medietate radicum, scilicet de 50. minus radice 1/3 3133.
+Residuum erit res minor, scilicet quadratum lineę .cf. Et super .50. minus radice 1/3 133. addideris radicem residui, quod est inter radicem 1/3 1333333., et dragmas .2500.,
+quod prouenerit, erit quadratum maioris rei, scilicet lineę .hl.; et est quadratum lineę .cf. secundum propinquitatem 7/9 1; et eius radix est 1/3 1.; et quadratum lineę .hl. secundum propinquitatem est 1/9 75; et eius radix est 2/3 8.:
+et si uolumus habere notitiam laterum .cd. et .hl., ponemus similiter unumquodque eorum radicem rei: et quia trigona .hbi. et .cbd. similia sunt trigono .abo., erit sicut quadratum lineę .bi. ad quadratum lineę .ih.,
+ita quadratum lineę .bo. ad quadratum lineę .oa. Sed quadratum lineę .bo. est 1/3 quadrati lineę .oa.; quare quadratum lineę .bi. est 1/3 rei, cum linea .ih. sit radix rei: propter eadem ergo quadratum lineę .kg. erit 1/3 rei;
+ergo unaqueque rectarum .bi. et .kg. est radix 1/3 rei; quibus extractis ex tota .bg., que est .10., remanebit linea .ik. 10. minus duabus radicibus 1/3 dragmę, que sunt radix de 1/3 1.:
+multiplicemus ergo lineam .hi. in lineam .ik., scilicet radicem rei in .10. minus radice 1/3 1., ueniet radix .100. rerum minus radice census 1/3 1., que equantur .10.
+Similiter quia est sicut .bo. ad .oa., ita .hd. ad .dc., et .el. ad .ef. Quare unaqueque rectarum .bd. et .eg. est radix 1/3;
+quibus extractis ex .bg., remanebit .de. 10. minus radice 1/3 1.: unde cum multiplicauerimus .cd., que est radix rei, in .de., ueniet

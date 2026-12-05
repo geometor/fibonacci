@@ -1,0 +1,89 @@
+{
+  "folio": "0021",
+  "page": "14",
+  "source_image": "0021.png",
+  "width": 921,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        114,
+        430,
+        155,
+        48
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0021.g1.png",
+      "image": "0021.g1.png",
+      "svg_file": "0021.g1.svg",
+      "svg": "0021.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 8.91,
+      "caption": "Line segment agb divided at g (3, 7)"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        168,
+        520,
+        45,
+        90
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0021.g2.png",
+      "image": "0021.g2.png",
+      "svg_file": "0021.g2.svg",
+      "svg": "0021.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 5.56,
+      "caption": "Auxiliary line segment d"
+    },
+    {
+      "id": "g3",
+      "label": "Fig. 3",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        115,
+        938,
+        155,
+        48
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0021.g3.png",
+      "image": "0021.g3.png",
+      "svg_file": "0021.g3.svg",
+      "svg": "0021.g3.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 7.1,
+      "caption": "Line segment abg divided at b (3, 7)"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+Folio 0252 (p. 246) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. I (*Il Liber Abbaci*, Roma, 1857), scan ``0252`` (printed page ``246``).
+- **Classification**: ``bound_with`` · Unit: ``bound_with`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. I, p. 246; unedited Liber Abbaci Chapters II–XII.6 outside current selected-chapters scope.

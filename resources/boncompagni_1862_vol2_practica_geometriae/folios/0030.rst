@@ -1,0 +1,28 @@
+:folio: 0030
+:page: 23
+:unit: dist_02
+:kind: body
+:language: la
+:status: ok
+
+de .16.; 
+quare diuides .16. per .6., qui primus multiplicandus est, exibunt .2.: quare pones .2. in primo gradu radicis; et multiplica ea per .6. de 628., erunt .12.; que extrahes de .16, remanent .4. super .6.; 
+que copulabis cum .9, faciunt, .49: de quibus extrahes multiplicationem de .2. in .2, remanent .45 super 49; que copulabis cum .4. secundi gradus, faciunt .454.; de quibus extrahes multiplicationem de .2. in .8., remanent .438., scilicet .4 super quartum gradum, et 3 super tertium, et 8 super secundum: 
+et copulabis .438. cum .3 primi gradus, faciunt 4383; de quibus extrahes multiplicationem de 2 in se ipsis, remanent .4379., que sunt minus duplo radicis inuente; et radix est .3142. 
+Similiter si uis inuenire radicem octo figurarum, inuenies radicem sex figuris ultimis; et copulabis residuum cum reliquis duabus figuris, ut dictum est. Et sic cum his que dicta sunt possunt radices in infinitum quorumlibet numerorum inueniri. 
+Nam si scire desideras quot figure erunt in radice alicuius numeri multarum figurarum, considera si numerus figurarum ipsius numeri fuerit par, uel impar. Si fuerit par, dimidia ipsum numerum; et quot unitates sunt in medietate, tot figure erunt in radice ipsius. 
+Si uero fuerit inpar, adde numero ipsorum unum, ut efficiatur numerus figurarum par. Et tunc quot unitates erunt in medietate numeri ipsarum, tot figure similiter erunt in radice. 
+Et tunc incipies ponere primam figuram sub ipso gradu sub quo ceciderit. Nam si fractiones, que cadunt de superfluo inuentarum integrarum radicum, prope ueritatem nosse desideras, 
+considera utrum numerus ille, cui radicem inueneris, fuerit perticarum secundum geometriam, aut graduum secundum astronomiam.
+
+Quia in radicibus perticarum fractiones in pedibus, deinde in unceis, et in partes unciarum reducere necesse est. 
+In radicibus quoque graduum fractiones in minutis, et in secundis, et in partibus secundorum reducende sunt. Est enim pertica, ut diximus, pedes .6.; et pes est uncie .18.; 
+et uncia est :math:`\frac{1}{18}` pedis; et pes est sexta pertice; pertica tota est uncie .108. Item gradus diuiditur in minutis .60., et minutum in secunda .60., 
+et secundum similiter in tertia .60.; quare totus gradus est secunda .3600., et tertia 216000.: quibus ad memoriam reductis, cum uolueris radicem alicui numero perticarum inuenire, multiplica ipsas perticas per multiplicationem de .108. uicibus 108., hoc est per .11664.; 
+et sume (sic) multiplicationis radicem inuenias; et habebis numerum unciarum, que sunt in radice quesita: quibus unceis diuisis per .18., reddunt pedes, qui sunt in illa radice. Quibus pedibus in .6. diuisis, reddunt perticas. 
+Verbi gratia: uolumus inuenire radicem de perticis 67., multiplica 67 per 11664., erunt 781488.; quibus inuenias radicem, que est .884., et remanent .32.: que 32 diuide per duplum de .884.; uel dimidium de 32, scilicet .16, diuide per 884., exibit fere :math:`\frac{1}{55}`: 
+ergo radix de perticis 67. sunt uncie 684, et :math:`\frac{1}{55}`; quibus unceis diuisis per .18. reddunt pedes 49, et remanent uncie 2, et :math:`\frac{1}{55}`: 
+quibus pedibus .49. diuisis per 6 reddunt perticas 8, et remanent pes (sic) .1.: ergo radix de perticis .67 est pertice .8., et pes .1., et uncie 2, et :math:`\frac{1}{55}`; ct sic studeas facere in omnibus similibus. 
+Et si uolueris radicem numero graduum inuenire. Multiplica secunda unius gradus, scilicet 3600. in se ipsis, erunt .12960000; per quem numerum multiplica gradus, quibus radicem inuenire desideras; et summe multiplicationis radicem inuenias; 
+et superfluum diuide per duplum radicis inuente, et habebis secunda, que fuerint in radice quesita: quibus secundis diuisis in .60. reddent minuta : quibus minutis diuisis in .60., reddent gradus; 
+et sic habebis gradus, et minuta, et secunda, et partes unius secundi, que fuerint

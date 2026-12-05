@@ -1,0 +1,36 @@
+:folio: 0045
+:page: 38
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0045.g1.svg
+   :alt: Geometric diagram on folio 0045 (figure 1)
+
+in quantitate multiplicationis linee .dg. in lineam .bg. Sed ostensum est superius in alia figura, quod superhabundantia quadrati casus .cg. ad quadratum casus .cb. est 
+sicut superhabundantia quadrati lateris .ag. ad quadratum lateris .ab. Quare superhabundantia quadrati lateris .ag. ad quadratum lateris .ab. est sicut multiplicatio recte .dg. in rectam .bg. 
+Sed quadratum lateris .ag., scilicet .225., superhabundat potentiam lateris .ab., scilicet .169. in .56.; quare multiplicatio .dg. in .bg. surgit in .56. Sed .bg. est .14.; 
+in quibus diuisis, reddunt .4. pro quantitate linee .dg.; quibus .4. extractis ex base .bg., scilicet de .14., remanet linea .bd. 10.; quorum dimidium, scilicet .5., erunt in minori casu .bc.; 
+quod oportebat ostendere.
+
+.. rubric:: *Incipit differentia tertia.*
+
+SI autem trigonum ampligonium, et equicrurium fuerit, protrahes cathetum in ipso super latus maius; et operaberis secundum quod superius in trigono acutiangulo et equicrurio diximus. 
+Sed si trigonum ampligonium diuersilaterum fuerit, ut trigonum .abg., cuius latus .ab. sit pertice 13; et latus .bg. pertice 4; latus quoque .ag. pertice .15.; si ab angulo .b. obtuso cathetum protrahere uolueris 
+super maius latus, scilicet super .ag., infra triangulum cadet. Casum itaque seu cathetum, nec non et embadum ipsius inuenies, secundum quod docuimus in triangulo acutiangulo diuersilatero. 
+Sed si ab angulo .a., uel ab angulo .g. cathetos protrahere uolueris, extra triangulum cadent.
+
+Quare qualiter casus ipsorum extra bases reperiantur, indicare necesse est. Ex potentia maioris lateris, que est .225., 
+extrahes potentiam reliquorum duorum laterum; quorum potentia .ab. est .169., et potentia .bg. est .16., remanebunt .40.; quorum dimidium, scilicet .20., si per basem .bg. diuiseris, scilicet per .4., 
+exibunt .5. pro quantitate casus .bd., super quem cathetus .ad. erigitur. Et si eadem .20. per basem .ab., scilicet per .13., diuiseris, habebis pro casu .be. perticas 1 7/13, 
+super quem cathetus .ge. eleuatur. Deinde si potentiam .db., que est .25., ex potentia .ab., que est .169., extraxeris; uel si potentiam .dg., que est .81., ex potentia .ag. dempseris, 
+remanebunt pro potentia catheti .ad. 144.; cuius radix, scilicet .12., est longitudo catheti .ad.: quam si in dimidium sue basis, scilicet in .2., multiplicaueris, reddent perticas .24. pro area trigoni .abg.: 
+uerbi gratia: trigonum .adg. orthogonium est; et colligitur area ipsius ex multiplicatione dimidij catheti .ad., scilicet de .6. in totam basem .dg., scilicet in .9.: quare area trigonj .adg. est pertice .54.; 
+ex qua si extraxeris aream trigonj orthogonij .adb., que est .30., que colligitur ex multiplicatione eiusdem dimidij catheti .ad. in basim .db., remanebunt pro area trigonij .abg. pertice .24.; 
+que colliguntur iterum ex multiplicatione dimidij catheti .ad. in basim .bg., uel ex multiplicatione catheti .ad. in dimidium basis .bg., ut prediximus. Similiter si multiplicaueris cathetum .ge. 
+in dimidium basis .ba., eamdem habebis aream. Cathetum enim .ge. inuenies, si extraxeris potentiam linee .eb. ex potentia linee .bg., uel potentiam linee .ea. ex potentia linee .ag. 
+Et est cathetus .ge. perticarum 3 9/13; quorum dimidium, scilicet 1 11/13, si per basem .ab., scilicet per 13 multiplicauerimus, ad easdem perticas 24 pro embado trigonj .abg. ueniemus.
+
+Est enim in secundo Euclidis libro aperte demonstratum, unde procedit modus supradictus in reperiendis casibus perpendicularium, que cadent extra obtusum angulum in ampligonijs trigonis. Possumus quidem per alios duos modos ipsos casus 
+reperire

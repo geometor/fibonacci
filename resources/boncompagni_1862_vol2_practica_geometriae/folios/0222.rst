@@ -1,0 +1,37 @@
+:folio: 0222
+:page: 215
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0222.g1.svg
+   :alt: Equilateral triangle abg with inscribed rectangle cbef
+
+.. picture:: 0222.g2.svg
+   :alt: Equilateral triangle abg with inscribed rectangle cbef and altitudes
+
+.. picture:: 0222.g3.svg
+   :alt: Equilateral triangle abg with inscribed quadrilateral adcf
+
+Et iam scis quod quando latus decagoni est .10., quod dyameter circulj circundantis decagonum est .10. et radix .500. Vnde medietas eius est .5., et radix .125.
+Similiter cum ponamus latus .bg. rem, erit dyameter circulj similiter res, et radix .5. censuum, hoc est radix quincupli quadrati rei. Vnde semidyameter .ab. erit 1/2 rei, et radix census 1/4 1.:
+protrahe tunc cathetum .ad., et ueniet punctus .d. in medio .bg.; quare .bd. erit medietas rei: duc ergo .ab. in se, que est 1/2 rei, et radix census 1/4 1.,
+ueniet census 1/2 1, et radix census census 1/4 1.: quibus abice quadratum lineę .bd., quod 1/4 census, remanebunt pro catheto .ad. census 1/4 1, et radix census census 1/4 1;
+que multiplica in quadratum lineę .bd., quod est 1/4 census, uenient 5/16 census census, et radix 5/64 census census census census, que equantur .100., scilicet quadrato trianguli .abg.:
+restaura 5/16 census census, ut sit census census; quod est ut multiplices illud per 1/5 3.; et ideo multiplica omnia que habes per 1/5 3., erunt census census, et radix 4/5 census census census census, que equantur 320.
+Reduc ergo hec omnia ad censum census, quod est ut multiplices omnia que habes per .5. minus radice de 20., et erit census census equalis .1600. minus radice 2048000.: de quorum radice si acceperis radicem, ueniet res, scilicet latus decagoni quesiti.
+Potes etiam lineam .ab., cum sit latus exagoni, aliter inuenire, uidelicet cum diuiditur latus exagonicum media et extrema proportione, tunc maior pars eius erit latus decagonicum, ut in Evclide habetur;
+et latus decagonicum est linea .bg.: unde si ab .ab. abscidamus equalem lineę .bd., que sit linea .eb., erit quadratum lineę .ae. quincuplum quadrati lineę .eb., ut in eodem Evclide habetur.
+Sed quadratum lineę .eb. est 1/4 census, cum sit 1/2 rei; quia ponimus lineam .bg. rem; ergo quadratum lineę .ae. erit census 1/4 1.: et sic tota linea .ab. erit 1/2 rei, et radix census 1/4 1, ut superius inuenctum est.
+
+Et si dicemus tibi: penthagoni .abgde. mensura trianguli .agd. est .10.; et uis scire quanta est longitudo lineę .gd., que est unum ex lateribus penthagoni; quam pone rem;
+et quia linea .ag. est corda anguli penthagonici, scilicet lineę .gd., est corda anguli decagonici. Vnde si á linea .ag. abscidamus lineam .gz. equalem lineę .gd., erit proportio .ag. ad .gz. sicut .gz. ad .za.;
+et si diuiserimus .gz. in duo equa in puncto .i., erit quadratum lineę .ai. quincuplum quadrati lineę .gi.; et est .gi. medietas rei, et quadratum eius 1/4 census: quare linea .ai. erit radix .5. quarturum census,
+hoc est ex censu 1/4 1.; et tota linea .ai. erit radix census 1/4 1. et 1/2 rei: de inde protrahe cathetum .at., qui cadit in medio recte .gd.; et quia triangulus .agd. habet latera .ag. et .ad.
+lateribus superioribus trianguli .abg., qui fuit decima pars supradicti decagoni; et ambo trianguli habent bases equales, quarum unaqueque est res; si processerimus in hoc triangulo secundum quod egressi sumus in illo, inueniemus similiter censum census equalem esse .1600. dragmis minus radice 2048000.
+Quare radix radicis huius census est latus .gd., quod posuimus esse rem.
+
+Et si dicemus: mensuram trianguli .abe., qui est ex penthagono .abgde. est .10., quanta est longitudo lineę .be.
+Pone rem lineam .be., que est subtendens angulum penthagoni; et protrahe cathetum .az., que diuidit lineam .be. in duo equa; et quando linea .be. diuiditur media et extrema proportione,
+maior eius pars est equalis lateri penthagonico, ut in Evclide habetur: in quo etiam inuenitur quod quando linea aliqua media et extrema proportione diuiditur, et additur maiori parti medietatem lineę

@@ -1,0 +1,29 @@
+:folio: 0218
+:page: 211
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0218.g1.svg
+   :alt: Decagon abgdeihc inscribed in circle with center m
+
+.. picture:: 0218.g2.svg
+   :alt: Decagon abgdeihtc with chord ch and center m
+
+aliter peruenire. Videlicet cum circulo, cuius dyameter est .10., latus penthagoni cadentis in ipso sit radix 1/2 62. minus radice 1/4 781.; et uolo latus penthagoni esse .10.; et ex hoc queratur notitia dyametri;
+erit proportio 1/2 62. minus radice 1/4 781. ad quadratum sui dyametri, scilicet ad .100., sicut proportio quadrati lateris dati penthagoni, quod est .100., ad quadratum sui dyametri ingnoti. Quare si posuerimus ipsum dyametrum ingnotum rem,
+et multiplicauerimus quadratum eius, quod est census, per 1/2 62. minus radice 1/4 781., uenient similiter census 1/2 62. minus radice censuum census 1/4 781., que equantur multiplicationi de .100. in .100., hoc est .10000. dragmis, ut superius inuenimus.
+Vnde si hec ad unum censum reduxeris, quod est ut multiplices omnia que habes per 1/50, et per radicem 1/12500 unius dragme, uenient .200., et radix .8000. pro quadrato dyametri .cd. Quare radix eorum, que est circa .17., erit dyameter .dc. quesitus.
+
+Aliter quia corda anguli penthagonici, et corda quinte circulj possunt quincuplum lateris exagoni, scilicet medietatis dyametri, ut in quarto decimo EVCLIDIS habetur; multiplica .eg. in se, que est radix 125. et 5. dragme, uenient .150. et radix .12500.;
+quibus adde quadratum lateris .gd., quod est .100., erunt .250. et radix .12500., que sunt quincuplum quadrati semidyametri; quare accipe quintam partem eorum, uenient .50. et radix .500. pro quadrato medietatis dyametri; quadruplum uero eorum, scilicet .200. et radix .8000. erit quadratum dyametri,
+ut superius inuentum est. Item si uis inuenire dyametrum circulj, cuius 1/10 corda sit .10. ex numeris; quia erit proportio ipsius corde ad dyametrum circulj ipsius, sicut proportio alicuius similis corde ad suum dyametrum; et est corda decagoni radix 1/4 31. minus 1/2 2. circulj,
+cuius dyameter est .10.; si pones ipsum dyametrum incognitum rem, et multiplicabis eam in radicem 1/4 31., minus 1/2 2., ueniet radix census 1/4 31. minus rebus 1/2 2., que equantur .100., que proueniunt ex multiplicatione notę cordę,
+que est .10., in dyametrum notum: adde utrique parti res 1/2 2., erunt .100. et res 1/2 2. equales radici censuum 1/4 31.: multiplica hec omnia in se, et erunt census 1/4 31. equales censibus 1/4 6. et 10000. dragmis,
+diminutis inde 500 radicibus: tolle ab utraque parte census 1/4 6., et adde utrique parti .500. res, erunt census .25., et 500 res equales .10000. dragmis. Redige ergo hec omnia ad censum, quod est ut diuides omnia que habes per .25.,
+et ueniet census, et 20. res equales .400. dragmis: age in his secundum algebram, et erit res radix .500. dragmarum, et 10 ex numeris; et hec est longitudo dyametri quesiti. Aliter adiaceat factus circulus .abcdefg.;
+et in medietate ipsius protrahantur .5. corde equales, que sint recte .ab. bc. cd. de. ef.; et erit unaqueque ipsarum corda 1/10 circulj .acg.; et dyameter circuli sit .af.; et a terminis ipsius producantur recte .ac. et .fd.,
+quarum unaqueque est latus penthagoni cadentis in ipso circulo, cum unaqueque ipsarum subtendat angulum decagonicum: et protrahantur etiam recte .ad. et .cf.; et sit unaqueque corda decagoni .10. ex numeris; et ponam dyametrum .af. duas res;
+et multiplicabo eas in corda .cd., que est .10., et uenient .20. res; et multiplicabo lineam .ac. in lineam .fd., hoc est latus penthagonicum in se, uenient census, et 100 dragme: et hoc dico quia latus penthagonicum potest super latus exagonicum
+et decagonicum: et hic est latus exagonicum res: et eius potentia census: et latus decagonicum est .10., et eius potentia .100.: et adde censum et .100. cum .20. rebus, erunt census et 100. et 20. res, que proueniunt ex .af. in .cd., et ex .ac. in .fd.; et hec equantur multiplicationi .ad.

@@ -1,0 +1,42 @@
+:folio: 0012
+:page: 5
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0012.g1.svg
+   :alt: Square abcd divided into four unit squares by ef and gh
+
+.. picture:: 0012.g2.svg
+   :alt: Rectangle abgd divided into six unit squares
+
+pertice due in capite,
+et pertice .66. in longitudine sunt stariora .2.; et pertice .3. in capite, et pertice .66. in longo sunt stariora .3.; et sic intelligatur in similibus. Rursus duplum de pertica una in capite, et dimidium perticarum .66. in longum est unum stariorum; et triplum unius pertice in capite, et tertium de perticis .66.
+in longum est similiter stariorum unum: et hoc intelligas de alio quouis multiplice unius pertice, si fuerint in capite; et ex eadem parte de perticis .66., si fuerint in longum. Vnde si queratur, cum pertice .6. fuerint in capite alicuius campi quadrati, quot pertice erunt in longo ipsius, ut perficiatur stariorum;
+tunc quia .6. est sexcuplum de pertica una, sextum de perticis .66., scilicet .11. accipies, et habebis longitudinem ipsius agri. Item si in capite fuerint pertice .7., perficietur stariorum: si in longum habueris septimam de perticis 63, egredientur pertice .9.; et de perticis tribus que restant a 63
+usque in 66 fac pedes, erunt pedes .18.; quos diuide per .7., exibunt pedes .2, et restant pedes .4. diuidendj: ex quibus fac uncias, erunt uncie .72.; quas diuide per .7., exibunt uncie :math:`10\frac{2}{7}`; et sic habemus perticas .9., et pedes .2., et uncias :math:`10\frac{2}{7}` pro :math:`\frac{1}{7}` perticarum .66.:
+sunt enim hec ualde utilia, ut in suo demonstrabitur loco.
+
+----
+
+.. _dist-01-dist1-la:
+.. _unit-1-dist1-la:
+
+Incipit Distinctio Prima de Multiplicatione Latitudinum Camporum Quadratorum
+----------------------------------------------------------------------------
+
+*Versio Anglica*: :ref:`Distinctio I (pp. 5–18) <dist-01-dist1-en>` · *Commentarius*: :ref:`Notae ad Distinctionem I <dist-01-s3-notes>`
+
+.. enunciation::
+
+   Incipit distinctio prima de multiplicatione latitudinum camporum quadratorum rectos angulos habentium in eorum longitudine in quibus multiplicationibus eorum embada continentur.
+
+Si uolueris metiri campum quadrilaterum: equilaterum: et equiangulum .a.b.c.d. habentem in singulis lateribus perticas .2. Dico quod eius area est illud quod colligitur ex multiplicatione lateris .a.c. in latus .a.b.
+sibi contiguum, scilicet duarum perticarum in duo; et sic est eius embadum perticarum .4. superficialium. Diuidantur autem linee .a.b. et .c.d. in duo equalia super puncta .e., .f.; et protrahatur linea .e.f.. Item diuidantur linee .a.c. et .b.d. in duo equalia super puncta .g., .h., et protrahatur linea .g.h.; et sic
+erit diuisum quadrilaterum .a.b.c.d. in quatuor quadrata equalia et ortogonia, quorum unumquodque habet in singulis lateribus perticam unam; et sic sunt pertice .4. superficiales in toto embado quadrilateri .a.c.d.b.. Est enim .a.e. recta equalis, et equidistans recte .c.f.; et equidistans linee .ac.; et .ef. est equalis et equidistans linee .bd.;
+cum ei sit equidistans et equalis linee .a.c.: similiter enim inuenietur linea .gh. equidistans et equalis utrique linee, scilicet .ab. et .cd.: et quoniam linea .ef. equidistans est linee .ac., et linea .ae. linee .cf.; angulus ergo .aef. angulo .acf. sibi opposito est equalis. Rectus quidem qui
+sub .acf. Rectus uero qui sub .aef.: propter eadem ergo ostendetur rectus angulus .e.f.c., cum sit equalis recto angulo .c.a.e. Quare ortogonium est quadrilaterum .e.a.c.f., et continet in se duas perticas quadratas, quarum una est .e.a.g.i. quadrilaterum, et alia est .i.g.c.f. Ostenditur enim per supradicta omnes angulos esse rectos,
+et angulos, qui ad .g. et ad .h. Nam superficies .e.c. continet dimidium superficiei .b.c.; quare et superficies .ec. superficiei .ed. est equalis: ergo totius superficiei .a.d. embadum est iiij.or perticarum, ut prediximus.
+Item sit quadrilaterum longum rectiangulum .a.b.g.d., in cuius capita opposita, scilicet in .ag. et .bd sint pertice due, et in unoquoque reliquorum laterum sint pertice tres.
+Dico quod eius embadum est perticarum .6., quod colligitur ex multiplicatione unius capitis in unum laterum, scilicet de .2. in .3.: ad hec itaque demonstranda, diuidatur recta .ag. et .bd in duo equalia

@@ -1,15 +1,19 @@
 :type: summary
 :title: SUMMARY — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA
 :layout: book
+:canonical_id: Distinctio VI (Summary)
+:breadcrumb_title: Summary
 :order: 6
 :folio: boncompagni_1862_vol2_practica_geometriae:0165
+:folios: pg:0165, pg:0166, pg:0167, pg:0168, pg:0169, pg:0170, pg:0171, pg:0172, pg:0173, pg:0174, pg:0175, pg:0176, pg:0177, pg:0178, pg:0179, pg:0180, pg:0181, pg:0182, pg:0183, pg:0184, pg:0185, pg:0186, pg:0187, pg:0188, pg:0189, pg:0190, pg:0191, pg:0192, pg:0193, pg:0194, pg:0195, pg:0196, pg:0197, pg:0198, pg:0199, pg:0200, pg:0201, pg:0202, pg:0203, pg:0204, pg:0205, pg:0206, pg:0207, pg:0208, pg:0209
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Mathematical table of the five Platonic solids in a sphere of diameter 6, edge quadrances, and volumes.
 
 .. _dist-06-summary:
 .. _unit-4-summary:
 
 SUMMARY — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA
-========================================================================
+=======================================================================
 
 .. rubric:: *Mathematical Apparatus and Exact Metric Decompositions in Sphere Diameter 6*
 

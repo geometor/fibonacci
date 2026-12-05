@@ -1,0 +1,39 @@
+:folio: 0145
+:page: 138
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0145.g1.svg
+   :alt: Geometric diagram on folio 0145 (figure 1)
+
+.. picture:: 0145.g2.svg
+   :alt: Geometric diagram on folio 0145 (figure 2)
+
+.. picture:: 0145.g3.svg
+   :alt: Geometric diagram on folio 0145 (figure 3)
+
+.. picture:: 0145.g4.svg
+   :alt: Geometric diagram on folio 0145 (figure 4)
+
+Residuum uero quod restat ex toto quadrilatero .ag., scilicet .72., habentur pro quadrilatero .ng. Est enim proportio de .48. ad .60. sicut .4. ad .5., hoc est sicut .ez. ad .zi.;
+et proportio de .60. ad .72. est sicut .5. ad .6., hoc est sicut .zi. ad .it., ut oportet. Possumus enim reducere cum equidistantibus has diuisiones á tribus punctis ubilibet datis super lineam .ba.:
+et si diuiserimus lineam .ad. in datis quibuslibet proportionibus, et in eisdem diuiserimus latus .bg.; et in puncta ipsarum proportionum lineas copulauerimus, rederetur utique quadrilaterum .abgd. in ipsis proportionibus diuisum; que diuisiones reducemus etiam in puncta angulorum per ea que dicta sunt.
+
+.. rubric:: *Incipit de diuisione quadrilaterorum diuersilaterum.*
+
+**PRIMVM** quidem demonstrare uolo quo modo diuidatur quadrilaterum diuersilaterum in duo equa ab angulo dato. Esto quadrilaterum .abcd., quod diuidere uolo in duo equa ab .a. angulo dato:
+protraham primum dyametrum .bd. subtendentem angulum .bad.; et secabo ipsum á dyametro .ac. super punctum .e.; recte quidem .be. et .ed. aut sunt equales, aut non. Sint primum equales:
+et quoniam equalis est recta .be. recte .ed., equale erit trigonum .abe. trigono .ade., nec non et trigonum .ebc. trigono .ecd. est equale; quare totum trigonum .abc. toti trigono .acd. iacet equale.
+Diuisum est ergo quadrilaterum .abcd. in duo equa á dyametro .ac. egrediente ab angulo dato; quod oportebat facere. Sed non sit recta .be. equalis recte .ed. Sed iaceat .bz. equalis recte .zd.; et protraham rectam .zi. equidistantem dyametro .ac., ut in hac secunda figura cernitur;
+et copulabo rectam .ai. Dico iterum, quadrilaterum .abcd. diuisum esse in duas equas portiones á linea .ai. egrediente ab angulo .a. dato, que sunt trigonum .abi., et quadrilaterum .aicd.; quod sic probatur: copulabo rectas .az. et .cz.,
+et erunt trigona .azd. et .dzc. equalia trigonis .abz. et .bzc.; quare quadrilaterum .azcd. dimidium est quadrilateri .abcd.: et quia trigona .aci. et .acz. sunt super basim .ac.; et inter equidistantes .ac. et .zi. sibi inuicem sunt equalia;
+comuniter si addatur trigonum .acd., erit quadrilaterum .aicd. equale quadrilatero .azcd. Sed quadrilaterum .azcd. dimidium est quadrilateri .abcd.; ergo et quadrilaterum .aicd. dimidium est quadrilateri .abcd., ut oportet.
+Rvrsvs si á puncto dato super unum ex lateribus quadrilaterum aliquod in duo equa diuidere uis, ut quadrilaterum .ac., quod diuidere uolo á puncto dato .e. super latus .ad. Diuidam primum quadrilaterum .ac. in duo equa ab angulo .d.; et sit recta .dt. diuidens ipsum; et copulabo .et.:
+recta quidem .et. aut equidistans est recte .dc., aut non. Sint primum recte .et. et .cd. equidistantes, ut in tertia ponitur figura; et copuletur recta .ec. Dico siquidem, quadrilaterum .ac. in duo equa diuisum esse á linea .ec. egrediente á puncto dato .e.
+Quod sic probatur. Quia equidistantes sunt recte .et. et .cd., erunt et trigona .ecd. et .tcd. sibi inuicem equalia. Sed trigonum .tcd. dimidium est quadrilateri .ac.;
+quare et trigonum .ecd. dimidium est quadrilateri .ac.: diuisum est ergo quadrilaterum .ac. in duo equa á dato puncto .e.; quod oportebat facere. Sed non sit equidistans recta .et. recte .dc.
+
+Ponam rectam .dz. equidistantem recte .et.; et copulabo rectam .ez., ut in quarta figura demonstratur; et erit quadrilaterum .abcd. diuisum in duo equa á linea .ez.
+Quod sic probatur. Sunt enim trigona .dze. et .dzt. sibi inuicem equalia, cum sint super eandem basim, et in eisdem equidistantibus; quibus si addatur in comune

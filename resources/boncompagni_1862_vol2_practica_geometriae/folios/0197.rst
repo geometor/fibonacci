@@ -1,0 +1,30 @@
+:folio: 0197
+:page: 190
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0197.g1.svg
+   :alt: Geometric diagram on folio 0197 (figure 1)
+
+.. picture:: 0197.g2.svg
+   :alt: Geometric diagram on folio 0197 (figure 2)
+
+equilaterum .opq.; et protraham .on. in .r., et erit .or. dyameter circuli .opq.; et copulabo rectas .pr. et .qr.,
+et erunt trigona .opr. et .oqr. equalia et similia; quare angulus .por. equalis est angulo .qor.; quare est sicut .po. ad .oq., ita .ps. ad .sq. equalis .po. ex .oq., ergo .ps. equalis est .sq.: communis adiaceat
+recta .os.; due ergo recte .ps. et .os. duabus .qs. et .os. sunt equales; basis uero .op. basi .oq. iacet equalis: quare trigona .osp. et .osq. sibi inuicem equalia sunt; et angulus .osp. angulo .osq. est equalis: cathetus ergo est .os. super rectam .pq.:
+et quia quadratum lateris trigoni equilateri cadentis in circulo triplum est quadrati semidyametri sui circuli, erit ergo quadratum linee .op. quadrati semidyametri .on. triplum: est enim .on. equalis recte .dc.; quadrata ergo linearum .op. et .bd. ad equalia eandem habent proportionem; quare .op. equalis est recte .db.:
+deinde super centro .n. erigam in altum cathetum .nt. equalem recte .bc.; et copulabo rectas .no. np. nq.; et erit unaqueque ipsarum equalis linee .db., hoc est linee .op.:
+sunt enim quadrata linearum .tn. et .no., uel .tn. et .np., uel .tn. et .nq. equalia quadratis linearum .bc. et .cd.. Quare unumquodque quadratorum linearum .to. tp. tq. equale est quadrato linee .bd.: constituta est igitur pyramis .topq. ex quatuor triangulis
+equalibus et equilateris, cuius unumquodque latus equale est linee .bd., ut oportet. Dico quidem, cubum .eil. triplum esse pyramidis .topq.; quod sic probatur. Quoniam linea .ps. medietas est recte .op., erit quadratum linee .op.
+quadruplum quadrati linee .ps.. Sed quadratum linee .op. duplum est quadrati lateris cubi .eil., scilicet lateri .if., cum .op. equalis sit .bd., et .if. recte .da.: quare est sicut .op. ad .if., ita .if.
+ad .p.s.; quare rectiangula superficies .op. in .ps. equalis est quadrato linee .if., hoc est tetragono .eg.. Quare proportio tetragoni .eg. ad superficiem rectiangulam ex .os. in .sp. est sicut superficies .op. in .ps. ad superficiem .os.
+in .sp.. Sed proportio superficiei rectiangule .op. in .ps. ad superficiem rectiangulam .os. in .sp., hoc est ad superficiem trianguli .opq., est sicut .op. ad .os.; ergo sicut .op. ad .os.,
+ita tetragonum .eg. ad trigonum .opq.. Quare quadratum tetragoni .eg. ad quadratum trigoni .opq. est sicut quadratum linee .op. ad quadratum linee .os.. Sed proportio quadrati linee .op. ad quadratum linee .os. est sesquitertia.
+Quia cum de quadrato linee .op. tollitur quadratum linee .ps., quod est quarta eius, remanent tres quarte quadrati linee .op. pro quadrato linee .os.: ergo proportio quadrati linee .op. ad quadratum linee .os. est sicut .4. ad .3.;
+que proportio dicitur sesquitertia: ergo quadratum tetragoni .eg. ad quadratum trigoni .opq. est sicut .4. ad .3.. Sed sicut .4. est ad .3., ita quadratum linee .cb. ad quadratum linee .ad.:
+est enim perpendicularis .tn. equalis .cb., et .ei., scilicet altitudo cubi, equalis est recte .ad.: per equale ergo erit sicut .4. ad .3., ita quadratum perpendicularis .tn. ad quadratum altitudinis .ei.:
+ergo sicut proportio quadrati tetragoni .eg. ad quadratum trigoni .opq., ita quadratum perpendicularis .tn. ad quadratum linee .ei.: per equale ergo erit sicut tetragonum .eg. ad trigonum .opq., ita perpendicularis pyramidis .topq. ad altitudinem cubi .hmk.,
+hoc est .tn. ad .ei.. Quare multiplicatio trigoni .opq. in perpendicularem .tn. est sicut multiplicatio tetragoni .eg. in altitudinem .ei.. Sed ex multiplicatione tetragoni .eg. in altitudinem .ei. prouenit area cubi .kmh.;
+et ex multiplicatione trigoni .opq. in perpendicularem .tn. prouenit triplum

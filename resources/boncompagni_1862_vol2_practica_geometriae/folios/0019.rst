@@ -1,0 +1,30 @@
+:folio: 0019
+:page: 12
+:unit: dist_01
+:kind: body
+:language: la
+:status: ok
+
+primum .6., qui est ex parte sinistra sub uirga, quam modo posuimus, exibit .1., remanet .0.: retines itaque ipsum .1. in manu, et remanens .0. pone super ipsum :math:`\frac{0}{66}`; et multiplicabis .2.,
+que sunt super .6., per 21.; et 3, que sunt super alium .6., per 13 in cruce; et addes multiplicationem eorum cum uno seruato, erunt .82.;
+que diuide per alium .6., exibunt pertice .13, et remanent .4.: pone .4. super ipsum .6. sic: :math:`\frac{0\ 4}{6\ 6}`, et 13 serua in manu; super que adde multiplicationem perticarum .13. in perticas .21., erunt pertice .286.;
+quas diuide per :math:`\frac{10}{116}`, scilicet per regulam perticarum stariori, exibunt :math:`\frac{0}{11}\ \frac{2}{6}\ 4`: copula hanc uirgulam cum prima, et habebis :math:`\frac{0\ 4}{6\ 6}\ \frac{0}{11}\ \frac{2}{6}\ 4`:
+scias quia cum ita feceris, quicquid extra uirgulam comprehenditur, sunt stariora; et super .6., qui est in capite uirgulę post integrum, sunt dupla panora; et super .11. sunt pertice:
+et intelliges unamquamque ipsarum esse soldos .2.; et super alijs duobus .6. sunt denari; quos accipies sic: multiplicabis figuram, que est super .6., per alium .6., qui est post ipsum;
+et addes figuram, que fuerit super ipsum .6. Verbi gratia: pro .4., que sunt extra uirgulam, habemus stariora .4.; et pro .2., que sunt super .6, habemus panora .4.;
+et pro 4, que sunt super alium .6., habemus soldos .2.; quia multiplicatio de .4. in .6., et addito zefiro, quod est super ipsum .6., surgit in denarijs .24.
+Item si uis multiplicare perticas .14., et pedes .5 per perticas .41.; sub .14. pone .41., et :math:`\frac{0}{6}` sub :math:`\frac{5}{6}` sic: et scias quia ideo posuimus :math:`\frac{0}{6}` post 41.,
+ut equiparentur fractiones subteriores cum fractionibus superioribus; et pone :math:`\frac{1\ 0}{11\ 6}\ \frac{0\ 0}{6\ 6}` ex parte; et multiplicabis .5., quod est super .6., per .0., quod est super alium .6., faciet .0.:
+quare pones .0. super primum .6.; et multiplicabis in cruce 5 per 41., et .0. per .14., faciunt .205.; que diuide per sequentem .6., exibunt 34.,
+et remanet .1.: pone .1. super 6, et 34. serua in manu; super quem adde multiplicationem de 14. in .41., faciunt 608; que diuide per :math:`\frac{1}{11}\ \frac{0}{6}`, que restant in uirgula diuisionis,
+remanebunt .3. super .11., et .1. super .6., et 9 extra uirgulam, ut in questione ostenditur: notantur enim in ipsa summa stariora .2., et soldi .9., et denari .6. mensurę.
+Item si uis multiplicare perticas .15., et pedes .3., et uncias 12 per perticas .42., et pedes .2., et uncias .15.; oportet ut uncias redigas in sextis unius pedis,
+scilicet in sextas sextę unius perticę: et quoniam uncie .18 faciunt pedem .1.; ergo uncie .3 faciunt :math:`\frac{1}{6}` pedis; quare uncie .12. sunt :math:`\frac{4}{6}` unius pedis;
+quas sextas pone in una uirga post :math:`\frac{3}{6}`: propter eadem ergo pro uncijs .15 pones :math:`\frac{5}{6}` post :math:`\frac{2}{6}` sub alia uirga, et habebis perticas :math:`15\frac{3}{6}\frac{4}{6}` ad multiplicandum per perticas :math:`42\frac{2}{6}\frac{5}{6}`, ut hic ostenditur:
+post hec protrahe uirgulam ex parte, sub qua pone per ordinem .iiij.or senarios, et :math:`\frac{1\ 0}{11\ 6}` cum ipsis sic: :math:`\frac{0}{6\ 6\ 6\ 6\ 11\ 6}`; et multiplicabis .4. per .5., qui sunt super primis sextis;
+et diuide per primum .6. uirgulę seruatę, exibunt .3., et remanent .2. super ipsum .6.; et multiplicabis in cruce 4 per 2, et 5 per 3, que sunt super uirgis;
+et addes cum tribus seruatis, erunt .26.; que diuide per secundum .6., exibunt .4., et remanent .2. super ipsum .6.: et multiplicabis .4. per 42, et 5 per 15, et 3 per 2;
+multiplicando uidelicet in antea, sicut multiplicamus tres figuras contra tres retrocedendo; et addes cum .4. seruatis, erunt 253.; que diuide per tertium .6., exibunt 42, et remanet .1. super ipsum .6.:
+super 42 uero addes multiplicationem de 3 in .42., et de 2 in .15 in cruce, facient .198.; que diuide per quartum .6., exibunt 33, et remanet .0. super ipsum .6.:
+et super 33 adde multiplicationem de 15 in 42., erunt pertice 663; quas diuide per .11., exibunt 60, et remanent .3. super ipsum .11.:
+deinde diuide .60. per 6., qui restant in capite uirgulę, exibunt .10. ante uirgulam, et .0. super ipsum .6.; et sic habes in

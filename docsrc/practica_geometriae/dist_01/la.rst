@@ -1,15 +1,20 @@
 :type: la
 :title: DISTINCTIO I — PROLOGUS, MENSURAE PISANAE & DISTINCTIO PRIMA
 :layout: book
+:canonical_id: Distinctio I
+:breadcrumb_title: Distinctio I
 :order: 1
+:language: la
 :folio: boncompagni_1862_vol2_practica_geometriae:0008
+:folios: pg:0008, pg:0009, pg:0010, pg:0011, pg:0012, pg:0013, pg:0014, pg:0015, pg:0016, pg:0017, pg:0018, pg:0019, pg:0020, pg:0021, pg:0022, pg:0023, pg:0024, pg:0025
+:tracks: English: index | Latin: la | Summary: summary | Notes: notes
 :excerpt: Epistola ad Magistrum Dominicum, Introductoria, De Pertica Pisana, et Distinctio prima de multiplicatione latitudinum camporum.
 
 .. _dist-01-la:
 .. _unit-1-la:
 
 DISTINCTIO I — PROLOGUS, MENSURAE PISANAE & DISTINCTIO PRIMA
-=============================================================
+============================================================
 
 .. rubric:: *Incipit Practica Geometriae Composita a Leonardo Pisano de Filiis Bonaccii Anno M.CC.XX*
 
@@ -19,9 +24,6 @@ DISTINCTIO I — PROLOGUS, MENSURAE PISANAE & DISTINCTIO PRIMA
 
 .. _dist-01-prol-la:
 .. _unit-1-prol-la:
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0008
-   :page: 1
 
 Epistola et Prologus ad Magistrum Dominicum
 -------------------------------------------
@@ -43,9 +45,6 @@ Ad hec igitur secundum ingenij mei capacitatem perficienda, tue correctionis agg
 .. _dist-01-intro-la:
 .. _unit-1-intro-la:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0008
-   :page: 1
-
 Incipiunt Introductoria
 -----------------------
 
@@ -57,18 +56,7 @@ linea stans super ea, cui superstat, :term:`cathetus`, siue perpendicularis appe
 quippe figure sunt que sub tribus rectis lineis continentur.
 
 Quadrilatere uero sunt que quatuor rectis lineis ambiuntur. Multilatere autem figure sunt que sub pluribus quam quatuor lateribus comprehenduntur. **Circulus** enim est quedam plana figura sub una linea contempta; que linea uocatur circumferens, uel periferia, infra quem est punctus:
-a quo omnes recte protracte ad circumferentem lineam sibi inuicem sunt equales : punctus uero ille centrum circuli appellatur. Cumque per centrum aliqua recta protracta fuerit, et terminata in utraque parte periferie,
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0009
-   :page: 2
-
-.. picture:: 0009.g1.png
-   :alt: Archival folio 0009 g1
-
-.. picture:: 0009.g1.svg
-   :alt: Parallel lines ab and gd cut by transversal ez
-
-illa recta dyameter circulj nuncupatur, que diuidit circulum in duas equas portiones. Quarum una queque semicirculus dicitur.
+a quo omnes recte protracte ad circumferentem lineam sibi inuicem sunt equales : punctus uero ille centrum circuli appellatur. Cumque per centrum aliqua recta protracta fuerit, et terminata in utraque parte periferie, illa recta dyameter circulj nuncupatur, que diuidit circulum in duas equas portiones. Quarum una queque semicirculus dicitur.
 Portio uero circulj est figura, que continetur sub circulj periferia, et recta linea, siue maior, uel minor sit semicirculo. Sector uero circulj est quedam plana figura contempta sub duabus rectis a centro ad periferiam deductis, et arcu periferie ab ipsis rectis comprehenso. Recte linee, que in eadem superficie sunt, et ab
 utraque parte in infinitum protracte, et numquam sibi inuicem concurrunt, dicuntur equidistantes: in quibus si aliqua recta inciderit, faciet duos angulos interiores ab una parte rectos, aut duobus rectis equales : et exterior angulus est equalis interiori angulo sibi opposito; et anguli qui permutati sunt, sibi inuicem equantur:
 ut si in duabus lineis equidistantibus .a.b. et .g.d. incidat quedam recta .e.z.; anguli quidem .b.i.z. et .i.z.d. aut recti sunt, aut duobus equales rectis. Illud idem est ex angulis .a.i.z. et .i.z.g.; et exterior angulus .e.i.b. interiori sibi opposito .i.z.d. est equalis; et angulus .a.i.z. ei, qui permutati (sic) iacet, scilicet angulo .i.z.d.
@@ -81,8 +69,8 @@ equales: et dyameter etiam secat ipsum in duo similia trigona, et equalia; etiam
 Et eidem equalia, et alternis equalia sunt. Et si equalibus equalia apponantur, tota sunt equalia. Et si ab equalibus equalia auferantur, que relinquuntur, sunt equalia. Et si inequalibus equalia apponantur, tota sunt inequalia. Et si ab inequalibus equalia auferantur, reliqua sunt inequalia. Et eiusdem dupla equa sibi inuicem sunt,
 et eiusdem dimidia alternis equalia sunt; et super se inuicem coaptata sibi inuicem equalia sunt. Et totum sua parte maius est. Et due recte spatium non continent. Sine his omnibus, et sine radicum inuentione, ipsi qui secundum uulgarem modum procedere uoluerint:
 
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0010
-   :page: 3
+.. picture:: 0009.g1.svg
+   :alt: Parallel lines ab and gd cut by transversal ez
 
 cum his que ostendam inferius, conuenienti loco poterunt sufficienter procedere.
 
@@ -113,12 +101,7 @@ quod continet in se staiora .xxiiij.
 Item scale .xvj. et semis sunt staiorum unum; et scala una est undecima pars de duabus tertijs stariori; uel est scala soldi .xij. de mensura. Rursus panora .xij. sunt stariorum unum; quare panorum est duodecima pars stariori; et est panorum soldi .xvj., et stariorum est soldi .cxcviij.
 Mensurantur quidem agri, et spatia domorum cum perticis, et pedibus, et uncijs linealibus. Sed camporum embada colliguntur in starioris, et panoris, et soldis, et denarijs, uel in partes unius panori: domorum quoque spatia colliguntur in scalis, et in partibus scale, et in soldis, et denarijs. His ita explicatis, ostendendum
 est, quid ex multiplicatione perticarum, et suarum partium in suprascriptis mensuris eueniat. Quicquid enim multiplicatur in perticam uel perticas, illud idem procedit ex ipsa multiplicatione: vt si pertica, uel pertice multiplicentur in perticas, quicquid ex multiplicatione colligitur, pertice erunt. Verbi gratia: tres pertice in nouem perticas multiplicate, faciunt perticas .xxvij.
-Et si pertica, uel pertice multiplicantur in panora, uel panora in perticas, quicquid ex multiplicatione consurgit, erunt panora. Verbi gratia: tres pertice multiplicate in nouem panora, uel nouem panora in tres
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0011
-   :page: 4
-
-perticas, faciunt panora .xxvij.; et ita intelligendum est de multiplicatione perticarum in scalas, et stariora, et modiora;
+Et si pertica, uel pertice multiplicantur in panora, uel panora in perticas, quicquid ex multiplicatione consurgit, erunt panora. Verbi gratia: tres pertice multiplicate in nouem panora, uel nouem panora in tres perticas, faciunt panora .xxvij.; et ita intelligendum est de multiplicatione perticarum in scalas, et stariora, et modiora;
 uel ex multiplicatione scalarum, et stariorum, et modiorum in perticas. Rursus pedes multiplicati in perticas, uel pertice in pedes, erunt pedes, siue medij solidj. Verbi gratia: tres pedes multiplicati in perticas nouem: uel nouem pertice in pedes tres, erunt pedes .xxvij., scilicet solidi xiij., et :math:`\frac{1}{2}` de mensura.
 Item uncie multiplicate in perticas, uel pertice multiplicate in uncias faciunt uncias, uel tertias unius denarij. Verbi gratia: uncie .iiij. multiplicate in perticas nouem, uel econtra, surgunt in uncias .xxxvj., hoc est in denarijs .xij. mensure. Adhuc pedes multiplicati in pedes surgunt in denarios. Verbi gratia: pedes tres
 multiplicati in pedes quinque surgunt in denarios .xv. Iterum pedes multiplicatj in uncias faciunt octauas decimas unius denarij. Et uncie multiplicate in uncias faciunt octauas decimas partes octaue decime partis unius denarij, scilicet tercentesimas uigesimas quartas unius denarij.
@@ -131,49 +114,23 @@ quot fuerint ille pertice, in quas pertice :math:`5\frac{1}{2}` multiplicate fue
 et pertice .33. sexies tanta; et pertice :math:`38\frac{1}{2}` septies tanta; et pertice .44. octies tanta; et pertice :math:`49\frac{1}{2}` nouies tanta; et pertice 55 decies tanta; et pertice :math:`60\frac{1}{2}` undecies tanta. Similiter et si pertice .66. multiplicate sint in perticas quotlibet, duodecies tanta panora egrediuntur ex multiplicatione illarum perticarum, in quas pertice .66. multiplicate
 fuerint, hoc est tot stariora, quot fuerint ille pertice : propter quod et pertice 132. multiplicate in perticas quotlibet faciunt bis tanta stariora; et sic intelligas de similibus. Et hoc est quod diximus superius de panoris, et starioris, et modioris multiplicatis in perticas; quia illud idem est multiplicare perticas .22. in perticas .3.,
 quod panora .4. in perticas .3. Est enim illud idem multiplicare perticas .132 in perticas quotlibet, quod multiplicare stariora .2. in easdem perticas. Et notandum, quod pertica una in latitudine, et :math:`5\frac{1}{2}` in longitudine est panorum unum; et pertica una in latitudine, et duplum de perticis :math:`5\frac{1}{2}` in longitudine
-est duplum unius panorj; et sic intelligas de triplo, et quadruplo et de alio quouis multiplice perticarum :math:`5\frac{1}{2}`, quod fuerit in longitudine, et pertica una in latitudine. Item pertica una in latitudine, et pertice .66. in longitudine est stariorum unum. Quare
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0012
-   :page: 5
-
-.. picture:: 0012.g1.png
-   :alt: Archival folio 0012 g1
-
-.. picture:: 0012.g1.svg
-   :alt: Square abcd divided into four unit squares by ef and gh
-
-.. picture:: 0012.g2.png
-   :alt: Archival folio 0012 g2
-
-.. picture:: 0012.g2.svg
-   :alt: Rectangle abgd divided into six unit squares
-
-pertice due in capite,
+est duplum unius panorj; et sic intelligas de triplo, et quadruplo et de alio quouis multiplice perticarum :math:`5\frac{1}{2}`, quod fuerit in longitudine, et pertica una in latitudine. Item pertica una in latitudine, et pertice .66. in longitudine est stariorum unum. Quare pertice due in capite,
 et pertice .66. in longitudine sunt stariora .2.; et pertice .3. in capite, et pertice .66. in longo sunt stariora .3.; et sic intelligatur in similibus. Rursus duplum de pertica una in capite, et dimidium perticarum .66. in longum est unum stariorum; et triplum unius pertice in capite, et tertium de perticis .66.
 in longum est similiter stariorum unum: et hoc intelligas de alio quouis multiplice unius pertice, si fuerint in capite; et ex eadem parte de perticis .66., si fuerint in longum. Vnde si queratur, cum pertice .6. fuerint in capite alicuius campi quadrati, quot pertice erunt in longo ipsius, ut perficiatur stariorum;
 tunc quia .6. est sexcuplum de pertica una, sextum de perticis .66., scilicet .11. accipies, et habebis longitudinem ipsius agri. Item si in capite fuerint pertice .7., perficietur stariorum: si in longum habueris septimam de perticis 63, egredientur pertice .9.; et de perticis tribus que restant a 63
 usque in 66 fac pedes, erunt pedes .18.; quos diuide per .7., exibunt pedes .2, et restant pedes .4. diuidendj: ex quibus fac uncias, erunt uncie .72.; quas diuide per .7., exibunt uncie :math:`10\frac{2}{7}`; et sic habemus perticas .9., et pedes .2., et uncias :math:`10\frac{2}{7}` pro :math:`\frac{1}{7}` perticarum .66.:
 sunt enim hec ualde utilia, ut in suo demonstrabitur loco.
 
+.. picture:: 0012.g1.svg
+   :alt: Square abcd divided into four unit squares by ef and gh
+
+.. picture:: 0012.g2.svg
+   :alt: Rectangle abgd divided into six unit squares
+
 ----
 
 .. _dist-01-dist1-la:
 .. _unit-1-dist1-la:
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0012
-   :page: 5
-
-.. picture:: 0012.g1.png
-   :alt: Archival folio 0012 g1
-
-.. picture:: 0012.g1.svg
-   :alt: Square abcd divided into four unit squares by ef and gh
-
-.. picture:: 0012.g2.png
-   :alt: Archival folio 0012 g2
-
-.. picture:: 0012.g2.svg
-   :alt: Rectangle abgd divided into six unit squares
 
 Incipit Distinctio Prima de Multiplicatione Latitudinum Camporum Quadratorum
 ----------------------------------------------------------------------------
@@ -191,22 +148,14 @@ cum ei sit equidistans et equalis linee .a.c.: similiter enim inuenietur linea .
 sub .acf. Rectus uero qui sub .aef.: propter eadem ergo ostendetur rectus angulus .e.f.c., cum sit equalis recto angulo .c.a.e. Quare ortogonium est quadrilaterum .e.a.c.f., et continet in se duas perticas quadratas, quarum una est .e.a.g.i. quadrilaterum, et alia est .i.g.c.f. Ostenditur enim per supradicta omnes angulos esse rectos,
 et angulos, qui ad .g. et ad .h. Nam superficies .e.c. continet dimidium superficiei .b.c.; quare et superficies .ec. superficiei .ed. est equalis: ergo totius superficiei .a.d. embadum est iiij.or perticarum, ut prediximus.
 Item sit quadrilaterum longum rectiangulum .a.b.g.d., in cuius capita opposita, scilicet in .ag. et .bd sint pertice due, et in unoquoque reliquorum laterum sint pertice tres.
-Dico quod eius embadum est perticarum .6., quod colligitur ex multiplicatione unius capitis in unum laterum, scilicet de .2. in .3.: ad hec itaque demonstranda, diuidatur recta .ag. et .bd in duo equalia
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0013
-   :page: 6
-
-.. picture:: 0013.g1.png
-   :alt: Archival folio 0013 g1
-
-.. picture:: 0013.g1.svg
-   :alt: Rectangle abgd partitioned into 33 + 8 by 19 + 16 1/2
-
-super puncta .ez.; et copuletur recta .ez.; et diuidatur utraque rectarum .ab. et .g.d. in tria equalia super puncta .i.t. et .k.l.; et copulentur recte .it. et kl; tunc ostendetur per supradicti quadratj doctrinam, totum quadrilaterum
+Dico quod eius embadum est perticarum .6., quod colligitur ex multiplicatione unius capitis in unum laterum, scilicet de .2. in .3.: ad hec itaque demonstranda, diuidatur recta .ag. et .bd in duo equalia super puncta .ez.; et copuletur recta .ez.; et diuidatur utraque rectarum .ab. et .g.d. in tria equalia super puncta .i.t. et .k.l.; et copulentur recte .it. et kl; tunc ostendetur per supradicti quadratj doctrinam, totum quadrilaterum
 .abgd. in sex quadrilatera equalia et ortogonia esse diuisum, quorum unumquodque continet in singulis lateribus perticam unam: denique his per demonstrationes ostensis, qualiter latitudines dictorum camporum per longitudinem multiplicarj debeant, ostendamus.
 Si uoluerimus multiplicare perticas .7. in latitudinem per perticas .23. in longitudinem, multiplica primum perticas .7. per perticas .22., scilicet per panora .4., egredientur inde panora .28. suprascripta ratione: deinde
 multiplica unam perticam, que remanet de .23., per .7., erunt pertice quadrate .7.; ex quibus pertice :math:`5\frac{1}{2}` sunt panorum unum; et pertica :math:`1\frac{1}{2}` que remanet, est soldi :math:`4\frac{1}{2}`; et sic habemus in summa
 panora .29., et soldos :math:`4\frac{1}{2}` mensure, hoc est stariora .2., et panora .5., et soldos :math:`4\frac{1}{2}`.
+
+.. picture:: 0013.g1.svg
+   :alt: Rectangle abgd partitioned into 33 + 8 by 19 + 16 1/2
 
 Item si uolueris multiplicare perticas .13. per perticas .31., multiplica primum perticas .11., scilicet panora .2.,
 per perticas .31., erunt panora .62., scilicet duplum de .31.: deinde perticas .2., que remanent ex ipsis perticis .13., multiplica per perticas .31., erunt pertice 62. quadrate, que sunt panora .11., et denari .18.;
@@ -221,12 +170,7 @@ Et zd quidem est equalis linee .eg., scilicet perticis .8. Rursus ex lineis .ez.
 equalis utrique linee eg et zd. Cumque ex lineis .ez. et gd. auferantur linee .ei et gt., quarum unaqueque est perticarum :math:`16\frac{1}{2}`, remanebit unaqueque rectarum .iz. et td. perticarum :math:`2\frac{1}{2}`: cum itaque multiplicauimus
 superius perticas .19. in .33; tunc habuimus embadum quadrilateri .az, et remansit nobis quadrilaterum .ez.dg. ex toto quadrilatero a.b.g.d.; et fuit area quadrilateri .e.a.b.z. stariora :math:`9\frac{1}{2}`: deinde cum multiplicauimus .8. in perticas :math:`16\frac{1}{2}`,
 scilicet in panora .3., habuimus stariora .2. pro embado quadrilateri .e.i.t.g. Rursus cum multiplicauimus perticas :math:`2\frac{1}{2}` in perticas .8., tunc habuimus perticas .20. quadratas,
-scilicet panora .3., et soldos :math:`10\frac{1}{2}` mensure pro embado quadrilateri .i.z.d.t. Nam tria quadrilatera .az. et .e.t. et .tz. toti quadrilatero .a.b.g.d equantur; et hoc uoluimus demonstrare. Item si
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0014
-   :page: 7
-
-uis multiplicare perticas .25. per perticas .52., multiplica primum perticas .22. ex ipsis perticis 25., scilicet panora .4., per perticas .52., erunt tertie unius stariori .52. propter panora .4.,
+scilicet panora .3., et soldos :math:`10\frac{1}{2}` mensure pro embado quadrilateri .i.z.d.t. Nam tria quadrilatera .az. et .e.t. et .tz. toti quadrilatero .a.b.g.d equantur; et hoc uoluimus demonstrare. Item si uis multiplicare perticas .25. per perticas .52., multiplica primum perticas .22. ex ipsis perticis 25., scilicet panora .4., per perticas .52., erunt tertie unius stariori .52. propter panora .4.,
 que sunt tertia pars unius stariori. Sunt enim tertie .52. stariori stariora :math:`17\frac{1}{3}`: deinde perticas .3., que remanent á 22 usque in .25., multiplica per perticas :math:`49\frac{1}{2}` ex illis perticis .52, scilicet per panora .9., erunt panora .27.;
 quibus additis cum starioris :math:`17\frac{1}{3}`, reddent stariora 19., et panora .7.: post hoc multiplica ipsas perticas .3. per perticas :math:`2\frac{1}{2}`, que sunt á :math:`49\frac{1}{2}` usque in .52., erunt pertice :math:`7\frac{1}{2}`,
 scilicet panorum unum, et soldi .6.; et sic habebis in summa stariora .19., et panora .8., et soldos .5.: uel aliter multiplica 25 per 52, erunt pertice 1300.,
@@ -246,12 +190,7 @@ Nunc satis dictum est de multiplicatione perticarum integrarum in integras, modo
 si duo pedes multiplicantur in perticas, uenient tot soldi, quot sunt ille pertice. Et si pedes .3. multiplicantur in perticas, ueniunt tot soldi, quot sunt pertice, et insuper totidem dimidij soldi. Et si pedes .4. multiplicantur in perticas, uenient duplicati soldi.
 Et ex pedibus .5. multiplicatis in perticas ueniunt item duplicati soldi ipsarum perticarum, et insuper totidem dimidij. Et ex multiplicatione pedum in pedes ueniunt denari, ut supra diximus.
 
-Sivis multiplicare perticas .12 et pedem .1. per perticas .25. et pedes .2., multiplica
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0015
-   :page: 8
-
-primum perticas 12 per perticas 25, erunt panora 54, et soldi .9.: retineas panora in manu dextra, et soldos in manu sinistra: deinde multiplica pedem .1. per perticas 25., erunt soldi :math:`12\frac{1}{2}`;
+Sivis multiplicare perticas .12 et pedem .1. per perticas .25. et pedes .2., multiplica primum perticas 12 per perticas 25, erunt panora 54, et soldi .9.: retineas panora in manu dextra, et soldos in manu sinistra: deinde multiplica pedem .1. per perticas 25., erunt soldi :math:`12\frac{1}{2}`;
 quos adde cum soldis 9., erunt in manu sinistra soldi .21; et cum pedibus retineas drios (sic) 6., qui super sunt super illis soldis .21. Signa uero pedum sunt hec:
 positio punctę pedis sinistri super punctam dextri signat .1.: positio punctę sinistri super floccam dextri .2.; tactus calcanei dextri cum puncta pedis sinistri .3.;
 ducere pedem sinistrum post dextrum, et tangere punctam pedis dextri ab exteriori parte cum puncta sinistri .4.; ab eadem parte tangere cum puncta pedis sinistri nodum siue floccam dextri .5.:
@@ -272,12 +211,7 @@ erunt stariora .22, et panora .11., et soldi .11., et denari .5: deinde multipli
 item multiplica uncias 12., scilicet denarios .4., per perticas .28.: primum quidem per .24., scilicet per soldos .2., et postea per .4., erunt soldi .9., et denari 4.:
 post hoc multiplica uncias .7. per pedes .5., et uncias .12. per pedem .1., erunt sexte unius uncie 47, scilicet denari :math:`2\frac{11}{18}`; et multiplica uncias .7. per uncias .12, erunt :math:`\frac{84}{324}` unius denarij,
 de quibus mentio facienda non est, cum non sint uncia .1.: adde ergo reliquas multiplicationes in unum, reddent pro tota summa stariora .23., et soldos .14., et denarios .9.
-Item si uis multiplicare perticas .37, et pedes .2., et uncias :math:`5\frac{1}{3}` per perticas .67, et pedes .4., et uncias :math:`10\frac{1}{4}`, multiplica primum perticas .37., et
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0016
-   :page: 9
-
-pedes .2., et uncias .5. per perticas .67, et pedes .4., et uncias .10. erunt stariora .38., et panora .4., et soldi .8., et denari .5. et parum amplius:
+Item si uis multiplicare perticas .37, et pedes .2., et uncias :math:`5\frac{1}{3}` per perticas .67, et pedes .4., et uncias :math:`10\frac{1}{4}`, multiplica primum perticas .37., et pedes .2., et uncias .5. per perticas .67, et pedes .4., et uncias .10. erunt stariora .38., et panora .4., et soldi .8., et denari .5. et parum amplius:
 super que adde multiplicationem de tertia unius uncie in perticas .67, et pedes .4., et uncias :math:`10\frac{1}{4}`, scilicet parum amplius de uncijs :math:`22\frac{1}{2}`.
 Et addes etiam multiplicationem de quarta unius uncię in perticas .37, et pedes .2., et uncias :math:`5\frac{1}{3}`, scilicet parum minus de unciis :math:`9\frac{1}{3}`,
 erunt in summa stariora 38, et panora .4., et soldi .9., et denari .5. parum minus. Et sic crebro studio utendo suprascriptis multiplicationibus poteris habere notitiam similium.
@@ -300,12 +234,7 @@ et in .8., facient panora .16., et perticas .64.; que pertice 64 sunt panora .11
 Item si uolueris multiplicare perticas .20., et pedes .4., et uncias .11. in perticas .46, et pedes .5., et uncias .12., collocabis perticas sub perticis, et pedes sub pedibus, et uncias sub unciis,
 ut hic ostenditur; et multiplicabis ad modum multiplicationum trium figurarum contra tres; et erunt uncie in loco prime figure, scilicet in loco unitatum, et pedes in loco secunde,
 scilicet decenarum; et pertice in loco tertie, scilicet centenariorum: quare multiplicabis uncias .11. per uncias .12, faciunt :math:`\frac{132}{324}` unius denarij; quia ex uncia multiplicata in unciam, prouenit :math:`\frac{1}{324}` unius denarij;
-nam regula de 324 est :math:`\frac{1\ 0}{18\ 18}`: quare si .132 diuiserimus per primum .18., qui est sub
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0017
-   :page: 10
-
-uirgula, exibunt :math:`7\frac{1}{3}`; uel sextam unciarum .12. multiplica per .11.; et quod prouenerit diuide per sextam de 18, exibunt similiter :math:`7\frac{1}{3}`, que sunt :math:`\frac{\mathrm{mo}}{18}` unius denarij; seruabis .7.
+nam regula de 324 est :math:`\frac{1\ 0}{18\ 18}`: quare si .132 diuiserimus per primum .18., qui est sub uirgula, exibunt :math:`7\frac{1}{3}`; uel sextam unciarum .12. multiplica per .11.; et quod prouenerit diuide per sextam de 18, exibunt similiter :math:`7\frac{1}{3}`, que sunt :math:`\frac{\mathrm{mo}}{18}` unius denarij; seruabis .7.
 in manu, et fractiones seruabis in tabula, uel in corde; et multiplicabis uncias .11. in pedes .5.; et uncias .12. in pedes .4. in cruce;
 et adde has duas multiplicationes cum .7. seruatis, erunt .110., que sunt :math:`\frac{\mathrm{mo}}{18}` unius denarij; quia ex multiplicatione unciarum in pedes egrediuntur :math:`\frac{\mathrm{mo}}{18}` unius denarij: quare diuisis :math:`110\frac{1}{3}` per 18, faciunt denarios .6.,
 et :math:`\frac{1\ 2}{3\ 18}`; seruabis denarios .6 in manu, et fractiones in tabula, uel in corde; super quos addes multiplicationem tertię partis unciarum .11. in perticas 46., uel tertiam partem de perticis .46. in .11.;
@@ -326,12 +255,7 @@ et habebis in summa stariora .5, et panora .7., et denarios :math:`1\frac{5\ 14}
 Et multiplicabis zefirum unciarum per uncias .15, faciet .0.; quo .0. diuiso per 18., facit iterum .0.; quod relinques, cum nihil sit: et multiplicabis .0. unciarum per .0. pedum,
 et uncias .15. per pedes .2., faciunt .30.; quibus diuisis per .18., facit denarium :math:`1\frac{2}{3}`: et multiplicabis :math:`\frac{1}{3}` de zefiro unciarum per perticas 31., et :math:`\frac{1}{3}` unciarum .15. per perticas .14.,
 et pedes .2 per .0. peduum; et addes cum denario :math:`1\frac{2}{3}`., et facient soldos .6., minus :math:`\frac{1}{3}` unius denarij. et multiplicabis dimidium pedum .2. per perticas .31., et dimidium zefiri per perticas .14.;
-et addes cum soldis .6. seruatis, facient soldos .37., minus :math:`\frac{1}{3}` unius denarij, qui sunt panora .2., et soldi 4., minus :math:`\frac{1}{3}` unius denarij: et de perticis .14. accipe perticas .11.; et
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0018
-   :page: 11
-
-multiplica eas per perticas .31., erunt panora .62.; et multiplicabis perticas .3., que remanserunt de perticis .14., per perticas .31.; primum per 22, et postea per .9.; uel in una multiplicatione per .31., erunt panora .16
+et addes cum soldis .6. seruatis, facient soldos .37., minus :math:`\frac{1}{3}` unius denarij, qui sunt panora .2., et soldi 4., minus :math:`\frac{1}{3}` unius denarij: et de perticis .14. accipe perticas .11.; et multiplica eas per perticas .31., erunt panora .62.; et multiplicabis perticas .3., que remanserunt de perticis .14., per perticas .31.; primum per 22, et postea per .9.; uel in una multiplicatione per .31., erunt panora .16
 et soldi .15.; et habebis in summa stariora .6., et panora .9., et soldos .2, et denarios :math:`5\frac{2}{3}` mensurę.
 
 Rursus si uis multiplicare perticas 17, et pedes .4., et uncias :math:`9\frac{1}{2}`. per perticas .32, et pedes .5., et uncias :math:`14\frac{3}{4}`; collocabis perticas sub perticis, et pedes sub pedibus, et uncias sub uncijs;
@@ -354,12 +278,7 @@ et pro :math:`\frac{3}{4}`, que sunt in uncijs inferioribus, accipe :math:`\frac
 et delebis ipsas fractiones unciarum de multiplicatione; et multiplicabis tantum perticas 17, et pedes .4., et uncias 9 per perticas 32, et pedes .5., et uncias .14.;
 et super summam adde denarios .10. seruatos. Si uolueris multiplicare perticas 13, et pedes .2. per perticas .21., et pedes .3., cum pes sit :math:`\frac{1}{6}` unius perticę,
 pone tot sextas post perticas, quot sunt pedes positi cum ipsis perticis, et habebis perticas :math:`13\frac{2}{6}` ad multiplicandum per perticas :math:`21\frac{3}{6}`: pone sextas sub sextis, et perticas sub perticis, ut hic ostenditur;
-et pones ex parte .6. bis sub una uirga; et nihil super sic :math:`\frac{0\ 0}{6\ 6}`; et multiplicabis pedes 2 per 3, qui sunt super ambobus .6., erunt .6.; quem diuide
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0019
-   :page: 12
-
-primum .6., qui est ex parte sinistra sub uirga, quam modo posuimus, exibit .1., remanet .0.: retines itaque ipsum .1. in manu, et remanens .0. pone super ipsum :math:`\frac{0}{66}`; et multiplicabis .2.,
+et pones ex parte .6. bis sub una uirga; et nihil super sic :math:`\frac{0\ 0}{6\ 6}`; et multiplicabis pedes 2 per 3, qui sunt super ambobus .6., erunt .6.; quem diuide primum .6., qui est ex parte sinistra sub uirga, quam modo posuimus, exibit .1., remanet .0.: retines itaque ipsum .1. in manu, et remanens .0. pone super ipsum :math:`\frac{0}{66}`; et multiplicabis .2.,
 que sunt super .6., per 21.; et 3, que sunt super alium .6., per 13 in cruce; et addes multiplicationem eorum cum uno seruato, erunt .82.;
 que diuide per alium .6., exibunt pertice .13, et remanent .4.: pone .4. super ipsum .6. sic: :math:`\frac{0\ 4}{6\ 6}`, et 13 serua in manu; super que adde multiplicationem perticarum .13. in perticas .21., erunt pertice .286.;
 quas diuide per :math:`\frac{10}{116}`, scilicet per regulam perticarum stariori, exibunt :math:`\frac{0}{11}\ \frac{2}{6}\ 4`: copula hanc uirgulam cum prima, et habebis :math:`\frac{0\ 4}{6\ 6}\ \frac{0}{11}\ \frac{2}{6}\ 4`:
@@ -381,18 +300,7 @@ et addes cum tribus seruatis, erunt .26.; que diuide per secundum .6., exibunt .
 multiplicando uidelicet in antea, sicut multiplicamus tres figuras contra tres retrocedendo; et addes cum .4. seruatis, erunt 253.; que diuide per tertium .6., exibunt 42, et remanet .1. super ipsum .6.:
 super 42 uero addes multiplicationem de 3 in .42., et de 2 in .15 in cruce, facient .198.; que diuide per quartum .6., exibunt 33, et remanet .0. super ipsum .6.:
 et super 33 adde multiplicationem de 15 in 42., erunt pertice 663; quas diuide per .11., exibunt 60, et remanent .3. super ipsum .11.:
-deinde diuide .60. per 6., qui restant in capite uirgulę, exibunt .10. ante uirgulam, et .0. super ipsum .6.; et sic habes in
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0020
-   :page: 13
-
-.. picture:: 0020.g1.png
-   :alt: Archival folio 0020 g1
-
-.. picture:: 0020.g1.svg
-   :alt: Divided line segment agdb (2, 3, 5)
-
-summa stariora .10., et soldos 9, et denarium :math:`1\frac{1\ 2\ 0}{6\ 6\ 6}` mensurę: quia super primos duos senarios habemus partem unius denarij; et super alios duos .6. habemus denarios; et super .11. habemus perticas,
+deinde diuide .60. per 6., qui restant in capite uirgulę, exibunt .10. ante uirgulam, et .0. super ipsum .6.; et sic habes in summa stariora .10., et soldos 9, et denarium :math:`1\frac{1\ 2\ 0}{6\ 6\ 6}` mensurę: quia super primos duos senarios habemus partem unius denarij; et super alios duos .6. habemus denarios; et super .11. habemus perticas,
 scilicet triplos soldos; et super .6., qui est in capite uirgulę, habemus dupla panora. Rursus si uis multiplicare perticas .16., et pedem .1., et uncias .10. per perticas .43.,
 et uncias :math:`14\frac{1}{3}`; rediges uncias in sextas unius pedis, erunt sexte :math:`3\frac{1}{3}`; de qua tertia fac sextas, erunt due sexte; et sic habes in superiori latere perticas :math:`16\frac{1}{6}\frac{3}{6}\frac{2}{6}`:
 possumus aliter facere sextas unius pedis de unceis (sic) .10.: quoniam uncie .10 sunt :math:`\frac{10}{18}` unius pedis; ergo uncie .10. sunt :math:`\frac{20}{36}` pedis: quare si diuiserimus .20 per regulam de .36.,
@@ -408,6 +316,9 @@ et si numerus sextarum unius lateris fuerit minus numero sextarum alterius, supp
 et si tres tres, et deinceps. Et si fractiones unciarum minime in sextis sextarum reducere poteris, nequaquam per hunc modum cum ipsis fractionibus operari poteris;
 sed derelinquas ipsas fractiones; et multiplicabis residuum de ipsis fractionibus, que in sextis sextarum cadere non possunt; et ex ipsis operaberis, secundum quod superius diximus.
 
+.. picture:: 0020.g1.svg
+   :alt: Divided line segment agdb (2, 3, 5)
+
 .. rubric:: *In modo secundo.*
 
 sed derelinquas ipsas fractiones; et multiplicabis residuum de ipsis fractionibus, que in sextis sextarum cadere non possunt;
@@ -420,30 +331,7 @@ secunda distinctione promisimus plenarie demonstrentur, quedam huic operi necess
 per totum numerum summa illarum multiplicationum equabitur quadrato totius numeri, scilicet multiplicationi ipsius numeri in se. Vt si numerus .ab. diuidatur in quantaslibet portiones,
 que sint .ag. gd. db. Dico quod si multiplicabitur ag. in .ab., et gd. in .ab., et adhuc db. in .ab., erunt ipse multiplicationes in unum coniuncte
 equales multiplicationi totius numeri .ab. in se. Quotiens enim unitas est in portione .ag., totiens numerus .ab. procreabitur
-ex multiplicatione ag. in .ab. Similiter quotiens unitas est in .gd., totiens numerus .ab. procreabitur ex multiplicatione .gd. in .ab.: propter eadem ergo quotiens unitas
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0021
-   :page: 14
-
-.. picture:: 0021.g1.png
-   :alt: Archival folio 0021 g1
-
-.. picture:: 0021.g1.svg
-   :alt: Line segment agb divided at g (3, 7)
-
-.. picture:: 0021.g2.png
-   :alt: Archival folio 0021 g2
-
-.. picture:: 0021.g2.svg
-   :alt: Auxiliary line segment d
-
-.. picture:: 0021.g3.png
-   :alt: Archival folio 0021 g3
-
-.. picture:: 0021.g3.svg
-   :alt: Line segment abg divided at b (3, 7)
-
-in numero .db., totiens oritur numerus .ab. ex multiplicatione .db. in totum .ab. Quare quotiens unitas est in numero ab., scilicet in portionibus ag. gd.
+ex multiplicatione ag. in .ab. Similiter quotiens unitas est in .gd., totiens numerus .ab. procreabitur ex multiplicatione .gd. in .ab.: propter eadem ergo quotiens unitas in numero .db., totiens oritur numerus .ab. ex multiplicatione .db. in totum .ab. Quare quotiens unitas est in numero ab., scilicet in portionibus ag. gd.
 et .db., totiens coadunabitur numerus .ab. ex multiplicationibus ag. et gd. et db. in .ab. Verum quotiens unitas est in .ab., totiens numerus .ab. surgit
 ex multiplicatione .ab. in se. Quare summa multiplicationum .ag. et gd. et db. in .ab. equatur multiplicationi .ab. in se, quod oportebat ostendere. Nam ut hec clarius
 uideantur, esto recta .ab. .10. ulnarum; et portio .ag. sit .2.; .gd. uero .3; .db. quoque .5.; si autem multiplicentur 2. in .10., et 3 in .10., et .5. in .10.,
@@ -463,27 +351,19 @@ scilicet multiplicationi totius linee in se. Vt si linea .ag. diuidatur in duas 
 cum multiplicatione .bg. in se, et cum duplo multiplicationis .ab. in .bg., equatur multiplicationi totius .ag. in se ipsam. Quoniam linea .ag. diuisa est in duo in puncto .b.,
 erit multiplicatio .ab. in se cum .ab. in bg., sicut multiplicatio .ab. in tota .ag.
 
+.. picture:: 0021.g1.svg
+   :alt: Line segment agb divided at g (3, 7)
+
+.. picture:: 0021.g2.svg
+   :alt: Auxiliary line segment d
+
+.. picture:: 0021.g3.svg
+   :alt: Line segment abg divided at b (3, 7)
+
 Similiter et multiplicatio .bg. in se cum multiplicatione .gb. in .ba. est sicut multiplicatio .gb. in totam .ga.: ergo multiplicatio .ab. in se cum .bg. in se,
 et cum duplo multiplicationis .ab. in .bg. equantur duabus multiplicationibus, que sunt .ab. in .ag., et bg. in .ag. Verum multiplicatio ab. in .ag. cum .bg. in .ag.
 equatur multiplicationi .ag. in se. Quare quadratum .ab. cum quadrato .bg., et cum duplo multiplicationis .ab. in .bg. equatur quadrato linee .ag., quod oportebat ostendere.
-Quod etiam demonstrabimus cum numeris. Sit linea .ab. 3., et .bg. 7.; quare tota linea .ag. erit .10. Vnde si acceperimus quadratum linee .ab., scilicet .9.; et quadratum
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0022
-   :page: 15
-
-.. picture:: 0022.g1.png
-   :alt: Archival folio 0022 g1
-
-.. picture:: 0022.g1.svg
-   :alt: Line segment bag divided at a (3, 7)
-
-.. picture:: 0022.g2.png
-   :alt: Archival folio 0022 g2
-
-.. picture:: 0022.g2.svg
-   :alt: Line segment adgb with midpoint g (5)
-
-.bg., scilicet .49., et duplum .ab. in .bg. equabuntur .100., scilicet multiplicationi .ag. in se ipsam. Iterum si recta linea diuidatur ubilibet in duas portiones,
+Quod etiam demonstrabimus cum numeris. Sit linea .ab. 3., et .bg. 7.; quare tota linea .ag. erit .10. Vnde si acceperimus quadratum linee .ab., scilicet .9.; et quadratum .bg., scilicet .49., et duplum .ab. in .bg. equabuntur .100., scilicet multiplicationi .ag. in se ipsam. Iterum si recta linea diuidatur ubilibet in duas portiones,
 erit duplum multiplicationis unius portionis in totam lineam cum quadrato alterius portionis, equale duobus quadratis, scilicet quadrato totius linee, et quadrato ipsius portionis,
 que multiplicatur bis in totam lineam. Vt si linea .bg. diuidatur ubilibet super punctum .a. Dico quod duplum multiplicationis .ab. in .bg. cum quadrato linee .ag.
 equatur duobus quadratis linearum .bg. et .ba. Quoniam linea .bg. diuisa est in duo super punctum .a., erit multiplicatio .ba. in se cum .ba. in .ag.,
@@ -506,24 +386,7 @@ Quod etiam ostendamus cum numeris: sit linea .ab. 10. ulnarum diuisa in .5., et 
 erit tunc multiplicatio .ad. in .db., scilicet de .3. in .7., cum quadrato .dg. equalis multiplicationi .ag. in se, scilicet de 5 in .5.
 Si recta linea diuidatur in duo equalia, et adiungatur ei in directo quedam alia linea cuiuslibet longitudinis, erit multiplicatio totius linee, que fit ex prima
 linea, et ex adiuncta in lineam adiunctam cum quadrato dimidię lineę diuisę, equalis quadrato linee, que fit ex dimidio primę linee, et ex adiuncta.
-Vt si linea .ab. diuidatur in duo equalia super punctum .g., et adiungatur
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0023
-   :page: 16
-
-.. picture:: 0023.g1.png
-   :alt: Archival folio 0023 g1
-
-.. picture:: 0023.g1.svg
-   :alt: Line segment agbd (5, 5, 3)
-
-.. picture:: 0023.g2.png
-   :alt: Archival folio 0023 g2
-
-.. picture:: 0023.g2.svg
-   :alt: Line segment gbad
-
-ei in directo alia quedam linea .bd. cuiusuis longitudinis. Dico quod multiplicatio linee .ad. in .bd., hoc est .bd. in .ad. cum quadrato linee .gb.,
+Vt si linea .ab. diuidatur in duo equalia super punctum .g., et adiungatur ei in directo alia quedam linea .bd. cuiusuis longitudinis. Dico quod multiplicatio linee .ad. in .bd., hoc est .bd. in .ad. cum quadrato linee .gb.,
 uel .ga. equatur quadrato linee .gd. Quoniam linea .ad. diuisa est ubilibet super puncta .g. et .b., erit multiplicatio .bd. in tota .ad. equalis summę trium multiplicationum,
 que sunt .bd. in .ag. in .gb. et in .bd. Sed quia linea .ag. est equalis linee .bg.; equa est ergo multiplicatio linee bd. in ag. multiplicationi .bd. in .gb.
 Quare due multiplicationes .bd. in .ag., et bd. in .gb. summam constituunt, que est dupla multiplicationis .bd. in .gb. Quare quadratus linee bd.
@@ -546,24 +409,28 @@ tantum superhabundatur a tetragono .bd. Quare tetragona .gb et bd. dupla sunt qu
 Sit linea .gd. 10. in 5, et in .5. diuisa super .a., et in 3 et 7 super .b., erit tetragonum .gb. 9, et bd. 49.; que insimul iuncta surgunt in .58.,
 hoc est in duplum quadratorum da. et .ab.; quia quadratus .da. est .25., et .ab. 4.
 
+.. picture:: 0022.g1.svg
+   :alt: Line segment bag divided at a (3, 7)
+
+.. picture:: 0022.g2.svg
+   :alt: Line segment adgb with midpoint g (5)
+
+.. picture:: 0023.g1.svg
+   :alt: Line segment agbd (5, 5, 3)
+
+.. picture:: 0023.g2.svg
+   :alt: Line segment gbad
+
 Item Si recta linea diuidatur in duo equalia, cui addatur in directo quedam alia linea, erit tetragonum totius linee effectę cum tetragono
-linee adiunctę duplum eius, quod fit á media linea diuisa, et eius quod fit á media et ab adiuncta. Vt
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0024
-   :page: 17
-
-.. picture:: 0024.g1.png
-   :alt: Archival folio 0024 g1
-
-.. picture:: 0024.g1.svg
-   :alt: Line segment agbd
-
-si linea .ab. in duo equalia diuisa fuerit super .g.; et apponatur ei in directo linea .bd. Dico quod tetragonum linee .ad. cum tetragono linee bd.
+linee adiunctę duplum eius, quod fit á media linea diuisa, et eius quod fit á media et ab adiuncta. Vt si linea .ab. in duo equalia diuisa fuerit super .g.; et apponatur ei in directo linea .bd. Dico quod tetragonum linee .ad. cum tetragono linee bd.
 duplum est tetragonorum linee .ag. et linee .g.d. Quoniam linea .ad. in duo utlibet diuisa est super .b.; erit itaque quadratus linee .ad cum quadrato linee .bd
 equalis quadrato .ab. et duplo bd. in .ad. Sed duplum .bd iu .ad est sicut duo quadrati linee .bd cum duplo .bd. in .ba.; ergo tetragonum .ab.
 cum duobus quadratis linee .bd., et cum duplo .bd. in .ba. equantur quadratis linearum .ad. et bd. Verum multiplicatio .bd. in .ab. dupla est multiplicationj .bd.
 in gb., cum dimidia sit .bg. ex ab. Quare duplum .bd in .ab. est quadruplum ex bd. in .gb.; ergo tetragonum .ab. cum duobus quadratis linee bd,
 et cum quadruplo .bd. in .gb. equatur duobus quadratis linearum .ad et bd.
+
+.. picture:: 0024.g1.svg
+   :alt: Line segment agbd
 
 Sed tetragonum linee .ab. quadruplum est tetragoni, quod á media .ab. describitur, scilicet á linea .gb.;
 ergo quadruplum tetragoni .gb. cum duobus tetragonis linee .bd., et cum quadruplo multiplicationis .bd. in .gb. equatur duobus quadratis linearum ad. et bd.
@@ -581,24 +448,7 @@ ita .6. sunt ad .9.: uel sicut .9. sunt ad .6., ita .6. sunt ad .4. Quare multip
 Vnde quando ex tribus datis numeris multiplicatio primi in tertium facit quadratum secundi numeri; tunc illi tres numeri continue proportionales sunt. Item cum quatuor numeri proportiones (sic) sunt;
 fueritque sicut primus ad secundum, ita tertius ad quartum; tunc multiplicatio primi in quartum equatur multiplicationi secundi in tertium. Verbi gratia: sicuti primus numerus .6.
 est ad secundum .8., ita tertius .9. est ad quartum .12.; erit quidem multiplicatio de .6. in .12. equalis multiplicationi de .8. in .9.
-Surgit enim utraque multiplicatio in .72.: ex hoc uero comprehenditur, quod cum multiplicatio primi numeri in quartum est equalis multiplicationi secundi in tertium; tunc illi quatuor numeri proportionales sunt, in ipsa uidelicet proportione, in qua
-
-.. folio:: boncompagni_1862_vol2_practica_geometriae:0025
-   :page: 18
-
-.. picture:: 0025.g1.png
-   :alt: Archival folio 0025 g1
-
-.. picture:: 0025.g1.svg
-   :alt: Four proportional quantities a, b, g, d
-
-.. picture:: 0025.g2.png
-   :alt: Archival folio 0025 g2
-
-.. picture:: 0025.g2.svg
-   :alt: Circle abgd with intersecting chords ag and bd at e
-
-primus est ad secundum, in eadem est tertius ad quartum. Et notandum, cum aliquis numerus diuiditur per aliquem numerum, si illud quod ex diuisione euenerit, multiplicabitur
+Surgit enim utraque multiplicatio in .72.: ex hoc uero comprehenditur, quod cum multiplicatio primi numeri in quartum est equalis multiplicationi secundi in tertium; tunc illi quatuor numeri proportionales sunt, in ipsa uidelicet proportione, in qua primus est ad secundum, in eadem est tertius ad quartum. Et notandum, cum aliquis numerus diuiditur per aliquem numerum, si illud quod ex diuisione euenerit, multiplicabitur
 per diuisorem, nimirum diuisus numerus ex ipsa redibit multiplicatione. Vt si .20. diuidantur per .4., exibunt .5.; et ex multiplicatione igitur de .4. in .5.
 redijt diuisus numerus .20. Si autem ex tribus numeris proportionalibus duo erunt noti, scilicet primus et secundus, et tertius ignotus erit: quadratum secundi numeri per primum numerum diuide,
 et quod ex diuisione euenerit, erit tertius numerus. Verbi gratia: sit primus numerus .4., secundus .6., et tertium ignoramus. Quadratum de .6., scilicet .36., per 4.,
@@ -615,5 +465,11 @@ Simili quoque modo si multiplicationem primi numeri in quartum, scilicet de .4 i
 que etiam .48. diuisa per tertium numerum, scilicet per .8., egreditur numerus secundus. His itaque memorie commendatis, dicendum est: cum in circulo due recte se inuicem secant,
 erit multiplicatio unius portionis unius linee in alteram sui partem equalis multiplicationi unius portionis alterius linee in suum residuum. Vt si in circulo .abgd. due recte .ag. et .bd.
 se inuicem secauerint super punctum .e.; multiplicatio quidem .ae. in .eg. equatur multiplicationi .be. in .ed. in Euclide ostenditur. Nunc uero ad radices numerorum inueniendas ueniamus.
+
+.. picture:: 0025.g1.svg
+   :alt: Four proportional quantities a, b, g, d
+
+.. picture:: 0025.g2.svg
+   :alt: Circle abgd with intersecting chords ag and bd at e
 
 .. rubric:: *Explicit distinctio prima.*

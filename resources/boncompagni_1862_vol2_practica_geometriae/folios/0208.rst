@@ -1,0 +1,26 @@
+:folio: 0208
+:page: 201
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+minus radice de 4/5 1.; et hoc est latus dacagonicum: super cuius quadratum, quod est 4/5 10 minus radice de 4/5 64.,
+si addiderimus quadratum semidyametri, scilicet 1/5 7., erunt .18. minus radice de 4/5 64. pro quadrato unius laterum trigoni .abc.; quod quadratum cum sit triplum quadrati semidyametri .af., diuidenda
+sunt .18., minus radice de 4/5 64., per .3., et uenient .6., minus radice de 1/5 7., pro quadrato semidyametri .af., ut superius inuentum est. Et quia **EVCLIDES** inuenit
+esse sicut latus cubi, scilicet corde anguli penthagonici, ad latus trianguli equilateri cadentis in eodem circulo, sicut proportio linee potentis super lineam media et extrema proportione diuisam,
+et super maiorem partem eius ad lineam potentem super eandem lineam diuisam, et super minorem eius partem; ita solidum .12. basium penthagonorum ad solidum .20. basium triangularium in eadem spera constructarum,
+est possibile inuenire magnitudinem unius eorum solidorum habita magnitudine alterius. Verbi gratia: inuenimus superius cordam anguli penthagoni fuisse radicem de .12.; et latus trianguli esse radicem de .18. minus radice de 4/5 64.
+Et solidum .12. basium esse 1/5 75.; ergo sicut radix de .12. est ad radicem de .18. minus radice de 4/5 64., ita 1/5 75. est ad magnitudinem solidi .20. basium. Quare erit sicut .12. ad .18. minus radice de 4/5 64.,
+ita quadratum de 1/5 75., quod inuenimus esse superius .5655., ad quadratum magnitudinis ycosaedri: accipiamus ergo quam subtilius possumus radicem de 4/5 64., et inueniemus eam esse 1/20 8.; et auferamus eam de .18.,
+remanebunt .10. minus 1/20.: ergo est sicut .12. ad .10. minus 1/20, ita .5655. ad quadratum ycosaedri: multiplicabimus ergo .5655. per .10. minus 1/20, erunt .56267.; quibus diuisis per .12. reddunt parum minus
+de .4689. pro quadrato ycosaedri, ut superius inuenimus. Et si quadratum ycosaedri esset notum, multiplicaremus illud per .12., et summam diuideremus per .10. minus 1/20, et habemus quadratum dodecaedri notum.
+Et si uolumus inuenire proportionem, quam habet linea potens super lineam media et extrema proportione diuisam ad lineam potentem super eandem lineam diuisam et minorem partem eius. Ponam lineam .ab.,
+et diuidam eam media et extrema proportione super .g.; et maior pars esto .gb.. Quare erit sicut .ab. ad .bg., ita .bg. ad .ga.; et a puncto .g. super rectam .ab. ad rectos angulos ponam rectam .gd.;
+et ponam ipsam equalem recte .ab.; et copulabo rectas .da. db., et erit recta .db. potens super rectas .dg. et .gb.; et .db. erit potens super rectas .dg. et .ga.:
+et quia .dg. equalis est recte .ab., erit recta .db. potens super rectas .ab. gb., hoc est super totam lineam diuisam et maiorem partem eius; et linea potens super eandem lineam .ab.
+et maiorem partem eius, que est linea .ag.; ergo est et sicut .db. ad .da., ita solidum .12. basium ad solidum .20. basium; erit propter hoc et sicut quadratum linee .db. ad quadratum linee .da.,
+ita quadratum dodecaedri ad quadratum ycosaedri: et ut hec ponantur in numeris, ponam .ab. 10.; et erit .bg. radix quincupli quadrati medietatis linee .ab. minus ipsa medietate;
+ergo .bg. erit de .125. minus 5.; et .ag. erit tripla medietatis .ab. minus radice quincupli quadrati medietatis eiusdem linee; ergo erit .ag. 15. minus radice de
+.125. Accipiamus ergo quadratum ex .gb.; et erit .150. minus decem radicibus de .125., que sunt una radix de .12500.: et addamus ipsi quadrato quadratum linee .dg.,
+quod est .100., cum linea .dg. sit equalis linee .ab., erunt .250. minus radice de .12500. pro quadrato linee .db.. Item super quadratum linee .ag., quod est

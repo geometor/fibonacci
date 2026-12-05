@@ -61,7 +61,7 @@ def _assert_zero_floats_in_model(model: object) -> None:
 
 
 def test_version() -> None:
-    assert __version__ == "0.1.5"
+    assert __version__ == "0.2.0"
 
 
 def test_pisan_metrology_and_stariorum() -> None:
@@ -277,12 +277,19 @@ def test_apparatus_json_and_codex_four_track_parity() -> None:
 
     g_role_re = re.compile(r":g:`[^`]*<([^:>]+):([^>]+)>`")
 
+    track_files: tuple[tuple[str, str], ...] = (
+        ("en", "index.rst"),
+        ("la", "la.rst"),
+        ("summary", "summary.rst"),
+        ("notes", "notes.rst"),
+    )
+
     for dist_num in range(1, 9):
         slug = f"dist_{dist_num:02d}"
         dist_dir = CODEX_DIR / slug
         assert dist_dir.is_dir(), f"Missing directory {dist_dir}"
-        for track in ("en", "la", "summary", "notes"):
-            rst_path = dist_dir / f"{slug}-{track}.rst"
+        for track, filename in track_files:
+            rst_path = dist_dir / filename
             assert rst_path.is_file(), f"Missing track {rst_path}"
             txt = rst_path.read_text(encoding="utf-8")
             assert ":layout: book" in txt
@@ -299,8 +306,8 @@ def test_apparatus_json_and_codex_four_track_parity() -> None:
     for cap_slug in ("cap_01", "cap_12"):
         cap_dir = liber_dir / cap_slug
         assert cap_dir.is_dir(), f"Missing directory {cap_dir}"
-        for track in ("en", "la", "summary", "notes"):
-            rst_path = cap_dir / f"{cap_slug}-{track}.rst"
+        for track, filename in track_files:
+            rst_path = cap_dir / filename
             assert rst_path.is_file(), f"Missing track {rst_path}"
             txt = rst_path.read_text(encoding="utf-8")
             assert ":layout: book" in txt

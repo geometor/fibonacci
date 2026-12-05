@@ -1,0 +1,28 @@
+:folio: 0236
+:page: 229
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0236.g1.svg
+   :alt: Flos cubic proof rectangle with irrationality segments
+
+unumquodque laterum .ad. et .it. est .x., erit unumquodque laterum .ai. et .dt. duo. Cum superficies .at. sit .xx. Dico primum itaque radicem .ab. esse non posse ex numeris ratiocinatis, neque ex radicibus ratiocinatorum, 
+uel ex radicibus radicum ratiocinatorum, seu ex sex numeris coniunctorum uel recisorum, aut ex sex numeris residuis suprascriptis, neque ex radicibus coniunctorum uel recisorum. Et si possibile est, esto primum radix .ab. ex numeris, 
+qui sunt ratiocinati longitudine et potentia. Et quoniam tota .ai. est duo, et .ab. minor est quam .ai.; ergo radix .ab. minus est binario. Et quia positum est, ipsam .ab. esse ex numeris ratiocinatis; 
+aut enim est integer numerus .ab. aut fractus: esto prius integer, si est possibile. Et quoniam nullus numerus integer est minor binario nisi unitas, erit ergo radix .ab. unum. Quare superficies .bd. erit .x.; 
+et cubus, qui fit ab unitate .ab., scilicet superficies .dz. erit unum. Item et duo quadrati, qui sunt ab unitate .ab., scilicet superficies .iz. erit duo: quare tota superficies .at. erit .xiii. tantum; sed superficies .at. est .xx. Non ergo radix .ab. est numerus integer.
+
+Similiter ostendetur quod numerus .ab. non est fractus. Si fractus enim est numerus .ab., cum cubicatur, egrediuntur ex illa cubicatione fractiones et fractiones fractionis et fractiones fractionis fractionis: et cum multiplicatur in se numerus .ab., 
+si est fractus, egreditur ex duplo multiplicationis eius fractio fractionis uel fractiones fractionis. Et cum multiplicatur idem numerus ruptus, scilicet .ab. in .bg., scilicet in .x., egredietur quandoque fractio uel fractiones tantum, 
+et quandoque egredietur numerus integer ex ipsa multiplicatione. Cum itaque multiplicatur .ab. in .bg., prouenit numerus .bd. Et cum cubicatur numerus .ab., prouenit numerus .bz. Et cum duplicatur multiplicatio numeri .ab. in se, prouenit numerus .et. 
+Ergo si fractus est numerus .ab., occurrit quandoque in numero .bd. fractio aliqua uel fractiones tantum; et in numero quidem .bz. occurrunt fractiones et fractiones fractionis et fractiones fractionis fractionis; et in numero quoque .et. 
+occurrunt fractiones et fractiones fractionis tantum. Vnde si coniungantur fractiones, que sunt in numeris .bd. et .bz. et .zi., nunquam ex ipsorum coniunctione poterit numerus integer procreari. Quare si fractus est numerus .ab., fractus erit numerus .di., 
+qui est .xx.; quod est inconueniens. Et si numerus .bd. est siue fractione, reliquus .bt. erit similiter sine fractione, cum totus numerus .ai. sit .xx.; quod non proueniet, cum in numero .et. sint fractiones et fractiones fractionis, 
+et in numero .bz. sint fractiones et fractiones fractionis et fractiones fractionis fractionis. Non ergo fractus est numerus .ab., neque integer.
+
+Ostendam rursus impossibile esse quod numerus .ab. sit radix alicuius numeri ratiocinati. 
+Ducatur quidem .ab. in se, et proueniat numerus .bk.; et ex .bk. in .ba. prouenit superficies rectiangula .ak.; que superficies est equalis cubo, qui fit à numero .ab. Quare superficies .ka. equalis est superficiei .bz. 
+Equalium uero et unum uni equalem habentium angulum parallilogramorum contrarie potiuntur latera, que circa equales angulos subtenduntur, ut in .vi.ᵗᵒ Euclidis reperitur. Ergo est sicut .gb. ad .bk., ita .ab. ad .bc. Et cum quatuor quidem quantitates proportionales sunt, 
+fueritque sicut prima ad secundam, ita tertia ad quartam; et prima fuerit secunde commensurabilis, et tertia quarte commensurabilis erit, ut in .x.° Euclidis reperitur. Est enim recta .ab. radix numeri. Quare quadratus, qui fit ab ea, scilicet numerus .bk., est ratiocinatus; et .gb. est decem, qui est ratiocinatus; ergo primus numerus

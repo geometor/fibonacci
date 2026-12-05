@@ -1,0 +1,42 @@
+:folio: 0209
+:page: 202
+:unit: dist_06, dist_07
+:kind: body
+:language: la
+:status: ok
+
+.350. minus .30. radicibus de .125. addamus quadratum linee .gd., erunt .450. minus radice de 12500. pro quadrato linee .da.: et quia unumquodque quadratorum linearum .db. et .da. est abscisio aut recisum,
+ut non habeamus ignotius per ignotum, accipiamus radicem quam subtilius poterimus de .12500. et de 112500.; et auferamus eas de nominibus maioribus, que sunt in ipsis recisis; et erit proportio quadrati linee .db.
+ad quadratum linee .da. raciocinata. Verbi gratia: radix de 12500. est 4/5 111.; qua extracta de 250., remanet parum minus de 1/5 138. pro quadrato linee .db. Item radix de .112500. est parum plus de 2/5 335.;
+qua extracta de .450., remanet parum minus de 3/5 114. pro quadrato linee .da.; ergo est sicut 1/5 138. ad 3/5 114., ita quadratum solidi .12. basium ad quadratum solidi .20. basium. Et est hec proportio equalis
+proportionis supradicte, quam habet quadratum corde anguli penthagonici ad quadratum lateris trigoni cadentis in eodem circulo. Habita siquidem notitia magnitudinum omnium solidorum cadentium in una spera, per ea que dicta sunt, erit possibile inuenire
+magnitudines similium solidorum cadentium in aliqua alia spera; cum proportio similium solidorum sit proportio triplicata similium laterum: uel etiam dyametrorum sperarum, in quibus ipsa solida fuerint constituta:
+est enim proportio triplicata dyametri unius spere ad dyametrum alterius ea quam habet cubus dyametri unius spere ad cubum dyametri alterius. Vnde si uolumus inuenire magnitudinem solidi .12. basium cadentis
+in spera, cuius dyameter sit .7., erit sicut cubus senarij ad cubum septenarij, hoc est sicut .216. ad .343., ita inuentum solidum, cuius magnitudo est 1/5 75., ad magnitudinem quesiti
+solidi. Quare multiplicanda sunt 1/5 75. per .343., et summa diuidenda est per .216., uenient 9/12 119. parum minus; uel si quadratum de .343. multiplicabitur per quadratum solidi, scilicet per .3240., et radicem de
+5832000.; et summa diuidatur per quadratum de .216., et habebitur quadratum solidi .12. basium cadentis in spera, cuius dyameter est .7. Quod idem intelligas de solido .20. basium, et de reliquis solidis.
+
+.. qed::
+
+   Explicit distinctio sexta in dimensione corporum.
+
+.. unit-break:: dist_07
+
+.. _dist-07-survey-la:
+
+.. picture:: 0209.g1.svg
+   :alt: Height measurement with rod de=5 at distance cd=5 and cb=30
+
+Incipit Septima Distinctio de Inuentione Altitudinum
+----------------------------------------------------
+
+*Versio Anglica*: :ref:`Surveying with the Quadrans (pp. 202–206) <dist-07-en>` · *Commentarius*: :ref:`Notae ad Quadrantem <dist-07-s1-notes>`
+
+.. enunciation::
+
+   Incipit septima distinctio de inuentione altitudinum rerum eleuatarum, et profunditatum atque longitudinum planitierum.
+
+Si uis metiri aliquam altitudinem: Erige astam in plano: et fac eam stare orthogonaliter super ipsum planum: et elonga te ab ipsa asta, et ab altitudine metienda: et pones oculum in terra prospiciens per summitatem aste: et si uisus tuus transibit ad punctum summitatis metiende altitudinis, signa punctum in terra in locum ubi erit oculus.
+Et si linea egrediens ab oculo tuo per summitatem aste non uenerit ad punctum summitatis altitudinis ipsius, muta te retro uel ante, donec linea progrediens ab oculo tuo per summitatem aste ascendat recte ad summitatem altitudinis predicte: et tunc erit proportio plani, quod est inter oculum et rem eleuatam, ad ipsam rem eleuatam quam uis metiri,
+sicut planum, quod est inter oculum et astam, ad ipsam astam. Verbi gratia. Sit altitudo .ab., que sit erecta super planum, in quo sit linea .bc.; quare angulus .abc. erit rectus; et in ipso plano, et super rectam .bc. orthogonaliter erigatur asta .de.; et punctus .c. sit oculus tuus, a quo transeat linea .ac.
+ascendens per summitatem aste, que est punctus .e.; et erit trigonum .abc. ex summitate .ab. et linea .bc. existens in plano; et ex linea .ac., quam facit oculus tuus; et trigonum .edc. erit ex asta .ed. et ad planum .dc. et linea .c.e.: trigona quidem

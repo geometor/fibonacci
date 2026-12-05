@@ -1,0 +1,34 @@
+:folio: 0054
+:page: 47
+:unit: dist_03
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0054.g1.svg
+   :alt: Geometric diagram on folio 0054 (figure 1)
+
+.. picture:: 0054.g2.svg
+   :alt: Geometric diagram on folio 0054 (figure 2)
+
+et sit .mni., et non sit .2. Et quia est sicut .mn. ad .no., ita .ze. ad .eh.; et coniuncte proportionales erunt;
+eruntque sicut .mn. ad .mo., ita .ez. ad .zh. Quare est sicut quadratum linee .mn. ad quadratum linee .mo., hoc est sicut .1. est ad .9.,
+ita quadratum linee .ze. est ad quadratum linee .zh. Quare quadratum linee .zh. erit nonuplum ex quadrato linee .ze. Quare si per .9. multiplicauerimus 13/36 65., que sunt quadratum linee .ze.,
+habebimus 1/4 588. pro quadrato linee .zh.
+
+Aliter quia trigonum .zkh. orthogonium est habens angulum qui ad .k.; iungantur quidem quadrata linearum .zk. et .kh.; et habebimus quadratum linee .zh.
+Nam .kd. inuenta est superius esse 1/2 4., et .da. 5., et .ah. 14.: quare tota .kh. est 1/2 23.; cuius quadratum est 1/4 552.; et quadratum linee .zk. est .36.;
+et sic habemus pro quadrato linee .zh. 1/4 588., ut prediximus. Rursus sit trigonum .bgd., cuius .bg. latus, ut diximus, sit .13., .gd. 14., et .bd. 15.;
+et emictatur .gd. in punctum .a., et sit .ga. 10.; et super .gb. accipiatur punctus .z.; et sit .gz. 5., remanebit .zb. 8. Queritur; si protrahatur .az., et emictatur usque in .e.,
+quanta erit quantitas sectionum .de. et .eb. Ducatur quidem per .b. punctum linea .bi. equidistans linee .gd.; et emictatur linea .ae. in punctum .i., eruntque duo trigona .bzi. et .azg.
+sibi inuicem similia. Quare est sicut .ag. ad .gz., ita .ib. est ad .bz. Sed .ag. est duplum ex .gz.; quare .ib. erit .16., scilicet duplum ex .bz.
+Item quia trigonum .aed. simile est trigono .eib., est sicut .ad. ad .bi., ita .de. ad .eb. Nam .ad. ad .bi. est sicut octaua pars ex .ad. ad octauam partem ex .bi.:
+est enim .3. octaua ex .ad., et .2. est octaua ex .bi.; ergo est sicut .3. ad .2., ita .de. ad .eb.; et coniunctim proportionales erunt.
+
+Quare sicut .3. est ad .5., ita .de. ad .db. Quare .de. est 3/5. ex .db., scilicet .9., et .eb. .6.; que oportebat ostendere. Sint itaque note portiones .bz. et .zg. et .be.
+et .ed.; et sint eodem suprascripte, et trigonum sit idem; et ignorantur .ag. et .bi.: primum quidem quia est sicut .de. ad .eb., scilicet sicut .3. est ad .2., ita
+.ad. ad .bi. Ergo .ad. est semel .bi., et dimidium eius. Rursus quia est sicut .gz. ad .zb., scilicet sicut .5. est ad .8., ita .ag. ad .bi.
+Ergo .ag. est 5/8. ex .bi.: tota quidem .ad. inuenta est esse duodecim octaue ex .bi.; cum tota .ad. sit semel .bi., et dimidium eius.
+Quare extractis 5/8. ex 12/8., remanet .gd. 7/8. ex .bi. Ergo est sicut .7. ad .8., ita .gd. ad .bi. Quare multiplicatis .8. per .14., scilicet per .gd.; et diuisa summa per .7.
+Vel septimam de .14., scilicet .2., multiplica per .8., egredientur .16. pro linea .bi.; ex quibus .16. acceptis 5/8., egredientur .10. pro linea .ag.
+Item sit idem trigonum .abg.; et extra ipsum summatur .d. punctus, qui non sit indirecto linee .bg.; et per .d. punctum protrahatur linea .de.

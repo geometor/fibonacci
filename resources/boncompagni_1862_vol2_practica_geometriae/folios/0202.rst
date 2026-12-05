@@ -1,0 +1,28 @@
+:folio: 0202
+:page: 195
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0202.g1.svg
+   :alt: Geometric diagram on folio 0202 (figure 1)
+
+et altitudo unius pyramidis est
+linea .kl., et alterius .il.; que altitudines sibi inuicem sunt equales; est enim unaqueque earum medietas linee .ik., hoc est dyametri spere, uel axis columne, seu altitudinis cubi; quarum pyramidum magnitudines, hoc est magnitudinem
+totius solidi octobasium habebis ex multiplicatione tetragoni descripti in circulo, cuius centrum est .l., in tertiam partem linee .ik.. Sed magnitudo pyramidis duorum capitum continentis hoc solidum octobasium habetur ex multiplicatione circuli continentis ipsum
+tetragonum in eandem tertiam partem linee .ik.; ergo proportio pyramidis duorum capitum ad solidum octobasium est sicut circulus ad quadratum descriptum infra ipsum circulum; que proportio est sicut .11. ad .7., cum proportio tetragoni continentis circulum ad ipsum
+circulum sit sicut .14. ad .11. Et exterius tetragonum interioris sit duplum; ergo proportio pyramidis duorum capitum ad solidum octobasium est sicut .11. ad .7.: fuit etiam proportio cubi ad pyramidem duorum capitum sicut .42. ad .11.; et proportio
+octaedron sicut .11. ad .7.: quare proportio cubi ad octaedron est sicut .42. ad .7.; que proportio sexcupla est. Rursus quia proportio columne ad pyramidem duorum capitum fuit tripla,
+hoc est sicut .33. ad .11.; et proportio pyramidis ad octaedron est sicut .11. ad .7.; erit proportio columne ad octaedron, hoc est ad solidum octobasium, sicut .33. ad .7. Item quia proportio
+spere ad pyramidem duorum capitum fuit dupla, hoc est sicut .22. ad .11.; et proportio pyramidis ad octaedron sicut .11. ad .7., erit proportio spere ad octaedron sicut .22. ad .7.; quam proportionem habet circumferentia cuiuscumque circuli ad suam dyametrum;
+his itaque demonstratis si magnitudo alicuius horum quinque corporum fuerit nota, erit possibile per ipsam magnitudinem reliquas magnitudines inuenire. Ad cuius rei demonstrationem ponamus latus cubi .ab. esse .6.; quare tetragonum .ac.
+erit .36.; quod si multiplicetur in altitudinem .ik., que erit similiter .6., uenient .216. pro magnitudine cubi: et hoc est cubicare unum ex lateribus cubi: et quia proportio cubi ad colunam est sicut .14. ad .11.,
+si de .216. acceperimus 11/14, scilicet proportionem, quam habet columna ad cubum, uenient pro magnitudine columne 5/7 169. Similiter si de .216. acceperimus proportiones, quas habent spera: et pyramis duorum capitum, et solidi octobasium ad cubum, nimirum pro magnitudine spere uenient 1/7 113., et pro magnitudine pyramidis 4/7 56.,
+et pro magnitudine solidi octobasium .36. Item sit nota magnitudo columne, que est 5/7 169.; quam si multiplicauerimus per .14., et diuiserimus per .11., uenient .216. pro magnitudine cubi: et si de 5/7 169.
+acceperimus 2/3, que sunt proportio spere ad columnam, uenient 1/7 113. pro magnitudine spere: et si de 5/7 169. acceperimus tertiam partem, que est proportio pyramidis ad columnam 4/7 56., uenient pro magnitudine pyramidis:
+item si de 5/7 169 acceperimus 7/33, scilicet proportionem octaedri ad columnam, uenient .36. pro magnitudine octaedri. Eodemque modo poteris operari si magnitudo alicuius reliquorum corporum fuerit nota.
+
+**AD** inueniendum magnitudinem duodecaedri in spera constructi, cuius spere dyameter sit nota. Ponam penthagonum .abcde., quod sit unum ex duodecim penthagonis equalibus continentibus ipsum solidum: et circa ipsum penthagonum describam circulum .abcde., cuius centrum sit .f.;
+et protraham in eo dyametrum .ag., nec non et cordam .be., que est corda anguli penthagonici; et ponam centrum spere punctum .h., et copulabo rectam .ah., et circinabo super speram semicirculum magni circuli .ali.,
+et producam .ah. in punctum .i., et erit tota .ai. dyameter spere, nec non et semicirculi .ali.;

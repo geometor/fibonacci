@@ -1,0 +1,7 @@
+Folio 0160 (p. 153) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0160`` (printed page ``153``).
+- **Classification**: ``body`` · Unit: ``dist_05`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 153; Practica Geometriae (dist_05).
+- **Calibrated Diagrams (2)**: ``0160.g1.svg`` (bbox ``[690, 520, 150, 48]``, ``publish_png: false``), ``0160.g2.svg`` (bbox ``[660, 572, 195, 345]``, ``publish_png: false``).

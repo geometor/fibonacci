@@ -1,0 +1,29 @@
+:folio: 0235
+:page: 228
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0235.g1.svg
+   :alt: Flos cubic proof rectangle at=20 (a, e, b, d)
+
+Altera uero questio á predicto magistro Iohanne proposita fuit, ut inueniretur quidam cubus numerus, qui cum suis duobus quadratis et decem radicibus in unum collectis essent uiginti: super hoc meditando putaui huius questionis solutionem egredi ex his que 
+continentur in .x.° lib.° Euclidis; et ob hoc super ipso .x.° Euclidis accuratius studui, adeo quod sui teoremata ipsius memorie commendaui, et ipsarum intellectum comprehendi. Et quia difficilior est antecedentium et quorumdam sequentium librorum Euclidis, 
+ideo ipsum xᵐ librum glosare incepi, reducens intellectum ipsius ad numerum, qui in eo per lineas et superficies demonstratur; qui liber .x.ª tractat de diuersitatibus xv. linearum rectarum, quarum .xv. linearum due uocantur rite, seu ratiocinate.
+
+Relique .xiij. dicuntur aloge, siue inratiocinate. Ex his duobus ritis una dicitur riti, seu ratiocinata longitudine et potentia. Alia uero potentia solum. Per primam ex his duabus intelligitur numerus, qui potest numerari, 
+ut unus, duo, tres et ceteri, uel partes unitatis, ut medietas: tertia et quarta et cetere fractiones; qui omnes sunt radices quadratorum numerorum. Per secundam intelliguntur radices numerorum ratiocinatorum non quadratorum. 
+Vnde potentia earum radicum numeratur, et ipse radices numerari non possunt. Et ideo uocantur numeri surdi. Et ex xiij.ᶜⁱᵐ predictis lineis prima est simplex, que uocatur media, per quam intelligitur radix radicis numeri non quadrati. 
+Et ex reliquis sex sunt radices numerorum binomiorum, hoc est duorum nominum. Relique sunt radices recisorum. Ex duobus quidem nominibus sunt numeri compositi ex numero et radice, uel ex duabus radicibus; que compositio fit sex modis. 
+Recisus quidem numerus dicitur residuum, quod est inter numerum et radicem, uel inter duas radices; quod etiam fit sex alijs modis, ut Euclides dicit.
+
+Et cum studiose super hos quindecim numeros, et super eorum diuersitates cogitarem, inueni nullum ipsorum congruere posse uni ex .x. radicibus supradictis, que cum duobus quadratis et cubo sint .xx., ut in sequentibus geometrice demonstratur.
+
+Adiaceat quidem linea .ab. pro una ex dictis decem radicibus, cui applicetur superficies recti angula .bd. latitudinem faciens rectam .dg., que sit .x. Et recte quidem .bg. applicetur superficies rectiangula .eg. equalis cubo, qui fit a numero .ab.
+
+Rursus recte .ez. aplicetur palilogramum (sic) orthogonium .iz. equale duobus quadratis, qui fiunt a numero .ab.; erit ergo tota .at. superficies rectiangula et equalis xx.: sunt enim anguli .a b g. et g b e. recti. 
+Quare indirecto est linea .be. linee .ba. Similiter demonstrabitur indirecto esse linea .ei. linee .eb. Quare tota .ai. linea recta est et continua. Similiter et linea .dt. est recta; paralilogramum ergo est superficies .at., 
+et est orthogonium, cum omnes anguli ipsius sint recti. Et est .x. una queque linearum .ad. bg. ez. it. Verum quoniam linea .ab. est una ex suprascriptis .x. radicibus, erit superficies .ag. equalis .x. radicibus predictis, cum linea .bg. sit .x. 
+Siquidem et superficies .bz. est equalis cubo, qui fit á radice .ab.; et superficies itaque .et. est equalis duobus quadratis, quorum unusquisque fit ab eadem radice .ab. Ergo tota superficies .at. continetur ex uno cubo 
+et ex duobus quadratis et x radicibus; qui omnes coniuncti esse .xx. proponuntur. Quare superficies .at. est .xx. Et quoniam

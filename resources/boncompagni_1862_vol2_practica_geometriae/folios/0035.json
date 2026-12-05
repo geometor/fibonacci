@@ -1,0 +1,89 @@
+{
+  "folio": "0035",
+  "page": "28",
+  "source_image": "0035.png",
+  "width": 917,
+  "height": 1250,
+  "white_point": [
+    255,
+    255,
+    255
+  ],
+  "graphics": [
+    {
+      "id": "g1",
+      "label": "Fig. 1",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        72,
+        330,
+        185,
+        150
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0035.g1.png",
+      "image": "0035.g1.png",
+      "svg_file": "0035.g1.svg",
+      "svg": "0035.g1.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 5.96,
+      "caption": "Triangle agb with parallel de to bg"
+    },
+    {
+      "id": "g2",
+      "label": "Fig. 2",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        100,
+        750,
+        165,
+        45
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0035.g2.png",
+      "image": "0035.g2.png",
+      "svg_file": "0035.g2.svg",
+      "svg": "0035.g2.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 6.44,
+      "caption": "Line segment agb"
+    },
+    {
+      "id": "g3",
+      "label": "Fig. 3",
+      "kind": "diagram",
+      "type": "diagram",
+      "bbox": [
+        100,
+        880,
+        165,
+        40
+      ],
+      "white_point": [
+        255,
+        255,
+        255
+      ],
+      "file": "0035.g3.png",
+      "image": "0035.g3.png",
+      "svg_file": "0035.g3.svg",
+      "svg": "0035.g3.svg",
+      "publish_png": false,
+      "invert_png": false,
+      "match_rmse": 5.59,
+      "caption": "Line segment agb"
+    }
+  ]
+}

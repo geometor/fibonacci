@@ -1,0 +1,25 @@
+:folio: 0201
+:page: 194
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+proportio circuli .efgh. ad tetragonum .ac. est sicut .11. ad .14.:
+conuersim ergo proportio tetragoni ad circulum est sicut .14. ad .11., ut predixi; et proportio ergo cubi ad columnam est sicut .14. ad .11.; et hoc uolui demonstrare.
+
+Rursus intelligam, rectam .ik. esse dyameter spere cadentis in dicta columna; et diuidam .ik. in duo equa super .l.; et intelligam, punctum .l. esse centrum circuli magni cadentis in spera et equalis et equidistantis
+circulo .efgh.; et erit circulus, cuius centrum est .l., secans colunam in duo media: et quia area superficiei spere est quadruplum ipsius circuli, qui est equalis circulo .efgd.; et ex multiplicatione ipsius superficiei in sextam
+dyametri spere habetur magnitudo spere, que sit .im.; ergo si circulus .efgh. multiplicetur per quadruplum sexte dyametri spere; quod quadruplum sit linea .in., proueniet utique magnitudo ipsius spere. Sed ex multiplicatione
+circuli .efgh. in dyametrum spere, scilicet in altitudinem columne, que est .if., prouenit magnitudo columne; ergo quam proportionem habet linea .ik. ad lineam .in. eandem proportionem habet predicta columna ad predictam speram: et quia .ik. est sexcupla
+ex .im., et .in. est quadrupla eiusdem .im., erit proportio .ik. ad .in. sicut .6. ad .4., hoc est in minimis numeris sicut .3. ad .2.: quare proportio columne ad speram est sicut .3. ad .2.; que proportio sexquialtera nuncupatur:
+et quia proportio cubi ad columnam est sicut .14. ad .11., erit proportio eorumdem corporum sicut triplum .14. ad triplum de .11., hoc est sicut 42. ad .33.: et quia proportio columne ad speram est sicut .3. ad .2.,
+erit proportio eorumdem sicut undecuplum de .3. ad undecuplum de .2., hoc est sicut .33. ad .22.: et quia proportio cubi ad columnam est sicut .42. ad .33.; et proportio columne ad speram
+sicut .33. ad .22.; per equale ergo erit sicut .42. ad .22., hoc est sicut .21. ad .11., ita cubus ad speram; et hoc uolui demonstrare. Item intelligam a circulo, cuius centrum est .l.
+ad utrumque polum spere, scilicet ad puncta .i. k. prouenire singulam pyramidem columne; que pyramides simul composite faciunt pyramidem duorum capitum; et erit altitudo unius pyramidis linea .lk., alterius uero
+linea .il.; et est ut diximus tota .ik. dyameter spere. Ad habendam istam magnitudinem huius compositi corporis, oportet ut circulus, cuius centrum est .l., multiplicetur in tertiam sue altitudinis, scilicet in tertiam
+linee .ik.. Sed ex multiplicatione circuli, cuius centrum est .l., in duas tertias dyametri .ik., scilicet in .in., prouenit magnitudo spere; ergo proportio spere
+ad ipsum corpus duorum capitum est sicut proportio duarum tertiarum dyametri spere ad tertiam eiusdem dyametri: Sed proportio duarum tertiarum cuiusque rei ad tertiam eiusdem rei est dupla: ergo et proportio spere
+ad pyramidem duorum capitum cadentem in ipsa est dupla: et quia proportio columne ad speram est sicut .3. ad .2.; spere ad pyramidem sicut .2. ad .1., erit proportio columne ad pyramidem tripla; et hoc uolui demonstrare. Rursus circa idem centrum .l. intelligam
+circulum equalem circulo superiori .efgh.; et in eo intelligam, tetragonum esse descriptum equale tetragono .efgh.; et a punctis angulorum ipsius tetragoni lineabo quatuor lineas ad unum quemque polum spere, scilicet ad puncta .i. k.; et perficietur solidum octo basium,
+quod **EVCLIDES** in tertio decimo libro infra speram describere docet: quod solidum diuiditur in duas pyramides super tetragonum descriptum in circulo, cuius centrum .l., quarum unaqueque habet basem tetragonam: et super ipsam eleuantur quatuor trigona equilatera;

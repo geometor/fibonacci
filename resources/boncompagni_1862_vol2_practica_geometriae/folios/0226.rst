@@ -1,0 +1,31 @@
+:folio: 0226
+:page: 219
+:unit: dist_08
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0226.g1.svg
+   :alt: Tall rectangle for Flos cubic x^3 + 2x^2 + 10x = 20
+
+que est inter radicem de 1/3 533., et 100. dragmas:
+et si á puncto .d. protrahatur cathetus .dh.; et uis inuenire longitudinem eius, pone ipsum rem, et accipe medietatem laterum .de. et .bc., et multiplica eam in rem; et que prouenerint, equabantur .10.,
+hoc est quadrilatero .dbce. Verbi gratia: quadratum lateris .de. est .100. minus radice 1/3 533.; quare quadratum medietatis lineę .de. est 25 minus radice 1/3 33.;
+ergo medietas lineę .de. est radix accepta sui quadrati; et medietas lateris .bc. est .5.; et sic pro medietate laterum .de. et .bc. habentur .25. minus radice 1/3 33., accepta eorum radice, et 5. dragmis;
+que multiplica per rem, hoc est per cathetum .dh. Et pro multiplicatione rei in .5. habebis 5. res; et pro multiplicatione rei in .25. minus radice 1/3 33., accepta eorum radice, habebis census .25. minus radice censuum census 1/3 33.,
+accepta eorum radice; que omnia equantur .10.: tolle quidem ab utraque parte .5. res, remanebunt .25. census minus radice censuum census 1/3 33., accepta eorum radice, equales .10. minus .5. rebus:
+multiplica itaque hec omnia in se, uenient .25. census minus radice censuum census 1/3 33. equales .25. censibus, et .100. dragmis minus 100. rebus: ergo adde utrique parti 100. res, et radicem censuum census 1/3 33.,
+et tolle ab utraque 25 census, remanebunt .100. dragme, et radix censuum census 1/3 33., que equantur .100. rebus: multiplica iterum .100., et radicem censuum census 1/3 33. in se,
+uenient census census 1/3 33., et .10000. dragme, et .200. radices censuum census 1/3 33, que equantur .10000. censibus, scilicet multiplicationi .100. rerum in se:
+reduc hec omnia ad censum census, quod est ut diuidas omnia que habes per 1/3 33., exibit census, et .300. dragme, et .6. radices censuum census 1/3 33.; que radices sunt una radix censuum census .1200.,
+que equantur 300 censibus; tolle ab utraque parte radicem censuum census 1200., remanebunt census census, et 300. dragme equales .300. censibus, diminuta ex eis radice .1200. censuum census:
+et sic reducta est hec questio ad unam ex sex regulis algebrę; quia est sicut quando dicitur: census et numerus equantur radicibus; quod uolo demonstrare per figuram. Pone pro censu census quadratum .ik.,
+cuius unumquodque latus est census; et ponam superficiem .lm. equalem .300. dragmis; et addam lineę .tm. lineam .mo., ut sit tota linea .to. 300.; et complebo superficiem .no.;
+erit ergo tota superficies .io. 300. census, cum .to. sit .300., et .it. sit census; et superficies .im. est sicut census census, et 300. dragme,
+et equantur 300 censibus minus radice 1200 censuum census. Quare superficies .no. est radix .1200. censuum census. Unde necesse est, ut linea .mo. sit radix .1200. dragmarum;
+quia cum ducitur census in radicem .1200. prouenit radix .1200. censuum census. Vnde si ex tota .to., que est .300., auferatur .mo., remanebit linea .tm. 300. minus radice .1200. dragmarum:
+diuidamus itaque eam in duo equa ad punctum .p., et erit .tp. 150., minus radice .300. dragmarum: linea igitur .tm. diuisa est in duo equalia ad punctum .p., et in duo inequalia ad punctum .k.
+Vnde si ex quadrato lineę .tp. auferatur superficies, que fit ex .tk. in .km., hoc est ex .lk. in .km., remanebit quadratum lineę .kp. Quare multiplicemus .tp., hoc est .150. minus radice .300. in se,
+uenient 22800. minus radice 6750000.; de quibus auferamus id quod prouenit ex .lk. in .km., quod est .300., remanebunt .22500. minus radice de 6750000. pro quadrato lineę .pk.;
+quorum radix si auferatur ex .tp., remanebit pro quantitate census .tk. 150. minus radice .300., et minus radice differentię, que est inter radicem .6750000., et dragmas .22500.;
+et hoc quod remanet, quod est census

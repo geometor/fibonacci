@@ -1,0 +1,34 @@
+:folio: 0122
+:page: 115
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0122.g1.svg
+   :alt: Geometric diagram on folio 0122 (figure 1)
+
+punctus .f. fuerit infra quodlibet ex quinque trigonis residuis, inuenies hec eadem euenire.
+
+**ET** si fuerit punctus aliquis datus infra trigonum, qui non sit in lineis descendentibus 
+ab angulis super dimidium laterum ipsius; et uolueris ipsum diuidere in duo equa cum linea transeunte per ipsum punctum; studebis per ea que dicta sunt inuenire angulum contentum ab inequalibus sectionibus; 
+quia circa ipsum que sequuntur operanda erunt. Verbi gratia: Esto trigonum .abg., in quo datus sit punctus .d., qui non sit in aliqua rectarum descendentium ab angulis super dimidias bases ipsius; 
+et uolumus diuidere triangulum .abg. in duas medietates cum linea transeunte per punctum .d. Deprehendantur primum ad oculum super latera casus linearum descendentium ab angulis per punctum .d., 
+ut habeatur notitia anguli contencti ab inequalibus sectionibus, qui sit angulus, qui ad .g., et uni laterum continentium ipsum super reliquum latus a puncto .d. equidistans trahatur, que sit recta .de.; 
+et applicetur ei superficies equalis medietati superficiei .bg. in .ag., que sit superficies .de. in .gz. hoc est dimidium multiplicationis .bg. in .ag., diuidatur per .de., et proueniet .gz. 
+Deinde linee .gz. applicabis paralilogramum deficiens figura tetragona, quod sit equale superficiei .ge. in .gz.; et hoc est quod diuidatur .gz. in duas partes, 
+quarum una multiplicata per aliam faciat equale multiplicationi .ge. in .gz.: quod aliter fieri non poterit nisi quadratum medietatis linee .gz. superhabundet superficiem .ge. in .gz.; 
+uel sit equale eius: fiat siquidem .zi. in .ig. sicut .ge. in .gz.; et copuletur recta .id., et emictatur in punctum .t. 
+Dico quidem trigonum .abg. in duo equa diuisum esse a linea .it. transeunte per punctum .d.; quod sic probatur: quoniam multiplicatio .zg. in .eg. equalis est multiplicationi .zi. in .ig., 
+erunt sicut .zg. ad .zi., ita .ig. ad .eg.; quare erit sicut .zg. ad aliam partem sui, scilicet ad .ig., ita .ig. erit ad aliam partem sui, scilicet ad .ie.: 
+sed sicut .gi. ad .ie., ita .gt. ad .de.; ergo est sicut .zg. ad .ig., ita .gt. ad .de.: quare multiplicatio .ig. in .gt. equalis est multiplicationi .zg. in .de.; 
+sed multiplicatio .zg. in .de. est medietas multiplicationis .ag. in .gb.; ergo et .ig. in .gt. est medietas multiplicationis .ag. in .bg.; quare trigonum .itg. dimidium est trigoni .abg., ut prediximus. 
+Et ut hec cum numeris ostendamus: sit latus .ab. 13., et .ag. 15., et .bg. 14; et protrahatur in ipso cathetus .ac., que erit .12. 
+Casus .bc. erit .5., et .cg. erit 9; et sit punctus .d. inter cathetum .ac., et latus .ag.; et sit elongatus a linea .cg. secundum quantitatem catheti .dk., que sit .3.; 
+et protrahatur linea .ed. in puncto .l.; et sit .dl. octaua et sexta decima pars unius: et quia linea .dl. equidistans est linee .ck., 
+et .dk. recte .lc., erit .lc. equalis .dk. et .dl. recte .kc.; ergo .lc. est .3., et .kc. est 3/16; remanebunt pro .al. nouem: 
+et quia in trigono .acg. protracta est linea .le. equidistans linee .cg., erunt sicut .al. ad .ac., ita .le. ad .cg.; quare .le. erunt 3/4 6; 
+de quibus si auferatur .ld., scilicet 3/16, remanebunt 9/16 6: in quem numerum si diuiserimus factum ex .ag. in dimidium .bg., scilicet .105., uenient 16 pro linea .gz. 
+Item quia est sicut .al. ad .ac., ita .ae. ad .ag.; erit ergo .ae. 1/4 11, remanebunt pro .eg. 3/4 3, scilicet quarta pars linee .ga.: in quibus si multiplicauerimus lineam .gz., uenient 60: 
+diuidenda est ergo linea .gz., scilicet .16. in duas partes; quarum una multiplicata per aliam faciet 60. Et ut hoc fiat, extrahe 60. 
+ex quadrato medietatis linee .gz., remanebunt 4; quorum radix, scilicet 2, addenda est super medietatem linee

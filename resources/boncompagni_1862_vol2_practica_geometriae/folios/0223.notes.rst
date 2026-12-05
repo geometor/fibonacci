@@ -1,0 +1,7 @@
+Folio 0223 (p. 216) — Philological & Structural Notes
+=====================================================
+
+- **Witness**: Baldassarre Boncompagni, *Scritti di Leonardo Pisano*, Vol. II (*Practica Geometriae ed Opuscoli*, Roma, 1862), scan ``0223`` (printed page ``216``).
+- **Classification**: ``body`` · Unit: ``dist_08`` · Language: ``la``.
+- **Summary**: Boncompagni Vol. II, p. 216; Practica Geometriae (dist_08).
+- **Calibrated Diagrams (2)**: ``0223.g1.svg`` (bbox ``[54, 278, 224, 224]``, ``publish_png: false``), ``0223.g2.svg`` (bbox ``[56, 542, 220, 228]``, ``publish_png: false``).

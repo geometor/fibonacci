@@ -1,0 +1,28 @@
+:folio: 0200
+:page: 193
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0200.g1.svg
+   :alt: Geometric diagram on folio 0200 (figure 1)
+
+medietas recti: est enim et angulus .iab. semirectus; et est rectus qui sub .aib.:
+quare trigona .abd. et .abi. sibi inuicem sunt similia: et habent unum angulum comunem, eum uidelicet qui sub .dba.: quare proportionaliter est ut .db. ad .ba., ita .ba. ad .bi.. Quare est sicut prima .db. ad tertiam .bi.,
+ita quadratum quod a prima .db. ad quadratum quod a secunda .ab.: est enim dyametro .db. equale unumquodque laterum tetragoni .efgh.; ergo est sicut .db. ad .bi., ita tetragonum quod a recta .ef. ad tetragonum quod a recta .ab.;
+est enim .db. ex .bi. dupla; quare et tetragonum quod a recta .ef. duplum eius quod a recta .ab.. Sed tetragonum quod a recta .ef. est tetragonum .efgh.; et tetragonum quod a recta .ab. est tetragonum .abcd.; ergo tetragonum .eg. duplum est tetragoni .abcd.; quod oportebat ostendere.
+
+**SI** in cubo describatur columna eiusdem altitudinis, et in columna spera, et in spera pyramidis columne duorum capitum, cuius due extremitates sint in centra circulorum basis et capitis columne;
+et eius uenter sit circulus secans columnam et speram in duo media; et sit ipse circulus equidistans circulis basis et capitis columne: et in ipsa pyramide describatur solidum octobasium triangularium, cuius uenter sit tetragonum cadens in superficie predicti circuli
+secantis columnam et speram in duo media, cuius tetragoni angulis ad centra columne circulorum basis et capitis ascendentis quatuor recte utrique facientes super ipsum tetragonum octo trigona
+equilatera et equianguia, quarum unumquodque latus est equale uniuscuiusque lateris ipsius tetragoni; erit proportio horum omnium corporum inter se sicut narro: proportio quidem cubi ad columnam est sicut .14. ad .11.;
+columne ad speram est sesqualtera; spere ad pyramidem dupla; pyramidis ad solidum octo basium est sicut .11. ad .7. Vnde colligetur, proportionem cubi ad speram esse sicut .21.
+ad .11.; ad pyramidem sicut .42. ad .11.; ad solidum octo basium sexcuplam: et proportionem columne ad pyramidem esse triplam, et ad solidum octobasium sicut
+.33. ad .7.; nec non et proportionem spere ad solidum octobasium sicut .22. ad .7. Ad hec autem omnia demonstranda adiaceat tetragonum .abcd.; et in ipso describatur circulus
+.efgh.; et eius centrum sit .i.; et eleuetur a puncto .i. super superficiem tetragoni .ac. orthogonaliter linea .ik., que sit equalis unicuique laterum tetragoni .ac.; et intelligam, tetragonum .ac. esse unam ex sex superficiebus continentibus cubum:
+et circulum .efgh. esse basem columne: et altitudinem utriusque corporis esse secundum quantitatem linee .ik.; quare .ik. erit axis columne: et .k. punctus erit centrum circuli capitis columne. Et quia ad habendam magnitudinem cubi oportet
+ut quadratum .ac. ducatur in altitudinem cubi, scilicet in .ik.; et ad habendam magnitudinem columne oportet ut area circuli .efgk. multiplicetur similiter per .ik.; erit ergo proportio cubi, cuius basis est tetragonum .ac., et altitudo .ik. ad columnam,
+cuius basis est circulus .efgh., et altitudo .ik. sicut tetragonum .ac. ad circulum .efgh.. Sed proportio tetragoni .ac. ad circulum .efgh. est sicut .14. ad .11., ut superius in inuentione embadi circulorum monstratum est; uel aliter protrahatur a centro .i. semidyameter .if.,
+et erit .if. medietas lateris .ab.; quare quadratum linee .if. quarta est quadrati linee .ab.. Sed ex quadrato linee .ab. prouenit tetragonum .ac.; ergo ex tetragono linee .if. prouenerit quarta tetragoni .ac.: quod quadratum si multiplicetur in 1/7 3,
+prouenient tres quarte et septimam quarte, hoc est 11/14 tetragoni .ac.; et ex quadrato linee .if. ducto in 1/7 3. prouenit circulus .efgh.; ergo

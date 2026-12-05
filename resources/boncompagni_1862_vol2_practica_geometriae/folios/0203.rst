@@ -1,0 +1,37 @@
+:folio: 0203
+:page: 196
+:unit: dist_06
+:kind: body
+:language: la
+:status: ok
+
+----
+
+.. _dist-06-dodeca-la:
+.. _unit-4-dodeca-la:
+
+Modus Dividendi Lineam Media et Extrema Proportione: Dodecaedrum et Ycosaedrum
+------------------------------------------------------------------------------
+
+*Versio Anglica*: :ref:`Extreme and Mean Ratio: Dodecahedron & Icosahedron (pp. 196–202) <dist-06-dodeca-en>` · *Commentarius*: :ref:`Notae ad Cordam Auream <dist-06-s3-notes>`
+
+.. picture:: /_static/figures/dodecahedron_golden_chord.svg
+   :alt: Modus Dividendi Lineam BE Media et Extrema Proportione
+   :caption: Divisio corde pentagoni BE = rad. 12 media et extrema proportione per perpendicularem / E C / = rad. 3, circulum ( C E ) et arcum ( B D ), efficiens latus dodecaedri / B G / = / A B / = / A E / = rad. 15 minus rad. 3.
+
+.. picture:: 0203.g1.svg
+   :alt: Geometric diagram on folio 0203 (figure 1)
+
+et ponamus eam esse ulnarum .6.; et abscidam ab ea lineam .ak., que sit tertia ex .ai.;
+et producam ad rectos angulos super lineam .ai. lineam .kl., et copulabo rectas .al. et .il.; et ab angulis penthagoni .abcde. ad centrum spere perducam lineas .bh. ch. dh. eh.; et erit pyramis .habcde., cuius basis est penthagonum .abcde., et summitas eius .h. duodecima pars totius
+solidi duodecim basium penthagonorum descripti in spera, cuius dyameter est .ai.; quia si a centro spere, quod est .h., ad omnes angulos duodecaedri ducantur recte, nimirum in duodecim pyramides equales totum corpus duodecaedri diuidetur, quarum una est pyramis .habcde.: quare si magnitudinem eius inuenerimus,
+et eius duodecuplum acceperimus, utique habebimus magnitudinem totius corporis. Vnde qualiter operari in his debeamus, indicemus. Primum considerandum est quod trigona .ali. et .alk. sibi inuicem sunt similia: habent enim angulos .a.l.i. et .akl. rectos:
+et angulum qui ad .a. comunem: reliquis ergo qui sub .alk. reliquo qui ad .i. equalis est: trigona enim similia circa comunem angulum habent latera proportionalia: quare est sicut .ia. ad .al., ita .al. ad .ak.:
+et quando tres recte proportionales sunt; erit sicut prima ad tertiam, ita quadratum quod a prima ad quadratum quod a secunda: ergo est sicut .ia. ad .ak., ita quadratum dyametri .ai. ad quadratum linee .al..:
+est enim .ai. ex .ak. tripla; quare et tetragonum ex .ai., quod est .36., triplum est tetragoni linee .al.; ergo tetragonum linee .al. est .12. Et est .al., ut in tertiodecimo libro **EVCLIDIS** habetur, latus cubi cadentis in spera, cuius dyameter est .ai..
+Nam latus cubi cadentis in spera est corda anguli penthagonici unius cuiusque penthagoni duodecim superficierum facientium solidum duodecim basium; ergo quadratum corde .be., que est corda anguli penthagonici .bae., est .12.:
+et ut inueniamus unum ex lateribus penthagoni .abcde., oportet ut corda .be. media et extrema proportione diuidatur; quia ut in tertiodecimo libro **EVCLIDIS** habetur corda anguli penthagonici media et extrema proportione diuisa; pars maior est latus penthagonicum.
+
+.. rubric:: *Modus diuidendi lineam media et extrema proportione.*
+
+Nam modus diuidendi cordam .be. media et extrema proportione est ut super quadratum eius, quod est .12., addamus quartam eius, erunt .15.;

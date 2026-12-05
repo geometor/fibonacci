@@ -1,0 +1,51 @@
+:folio: 0009
+:page: 2
+:unit: cap_01
+:kind: body
+:language: la
+:status: ok
+
+*Explicit prologus. Incipiunt capitula.*
+
+1. De cognitione nouem figurarum yndorum, et qualiter cum eis omnis numerus scribatur; et qui numeri, et qualiter retineri debeant in manibus, et de introductionibus abbaci.
+2. De multiplicatione integrorum numerorum.
+3. De additione ipsorum ad inuicem.
+4. De extractione minorum numerorum ex maioribus.
+5. De diuisione integrarum (*sic*) numerorum per integros.
+6. De multiplicatione integrarum (*sic*) numerorum cum ruptis atque ruptorum sine sanis.
+7. De additione ac extractione et diuisione numerorum integrarum cum ruptis atque partium numerorum in singulis partibus reductione.
+8. De emptione et uenditione rerum uenalium et similium.
+9. De baractis rerum uenalium et de emptione bolsonalie, et quibusdam regulis similibus.
+10. De societatibus factis inter consocios.
+11. De consolamine monetarum atque eorum regulis, que ad consolamen pertinent.
+12. De solutionibus multarum positarum questionum quas erraticas appellamus.
+13. De regula elcataym qualiter per ipsam fere omnes erratice questiones soluantur.
+14. De reperiendis radicibus quadratis et cubitis ex multiplicatione et diuisione seu extractione earum in se, et de tractatu binomiorum et recisorum et eorum radicum.
+15. De regulis proportionibus geometrie pertinentibus: de questionibus aliebre et almuchabale.
+
+----
+
+.. _cap-01-numerals-la:
+
+De Cognitione Novem Figurarum Yndorum et Zephiri
+------------------------------------------------
+
+*Versio Anglica*: :ref:`The Nine Indian Figures (pp. 2–7) <cap-01-numerals-en>` · *Commentarius*: :ref:`Notae de Notione Decimali <cap-01-s2-notes>`
+
+.. enunciation::
+
+   *Incipit primum capitulum.*
+
+   Nouem figure indorum he sunt:
+
+   .. math::
+
+      9 \quad 8 \quad 7 \quad 6 \quad 5 \quad 4 \quad 3 \quad 2 \quad 1
+
+Cum his itaque nouem figuris, et cum hoc signo 0, quod arabice :term:`zephirum` appellatur, scribitur quilibet numerus, ut inferius demonstratur.
+Nam numerus est unitatum perfusa collectio siue congregatio unitatum, que per suos in infinitum ascendit gradus. Ex quibus primus ex unitatibus, que sunt ab uno usque in decem, constat. Secundus ex decenis, que sunt a decem usque in centum, fit. Tertius fit ex centenis que sunt a centum usque in mille.
+Quartus fit ex millenis que sunt a mille usque in decem milia, et sic sequentium graduum in infinitum, quilibet ex decuplo sui antecedentis constat. Primus gradus in descriptione numerorum incipit a dextera. Secundus uero uersus sinistram sequitur primum. Tertius secundum sequitur. Quartus tertium, et quintus quartum, et semper sic uersus sinistram gradus gradum sequitur.
+Figura itaque que in primo reperitur gradu se ipsam representat, hoc est: si in primo gradu fuerit figura unitatis, unum representat; si binarii, duo; si ternarij, tria, et ita per ordinem que secuntur, usque si nouenarij: nouem figure quidem que in secundo gradu fuerint, tot decenas representant, quot in primo unitates;
+hoc est si figura unitatis secundum occupat gradum, denotat decem; si binarij, uiginti; si ternarij, triginta; si nouenarij, nonaginta.
+
+Figura namque que in tertio fuerit gradu, tot centenas denotat, quot in secundo decenas, uel in primo unitates, ut si figura unitatis centum; si binarij, ducenta; si ter-

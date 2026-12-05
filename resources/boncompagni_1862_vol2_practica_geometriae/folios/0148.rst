@@ -1,0 +1,40 @@
+:folio: 0148
+:page: 141
+:unit: dist_04
+:kind: body
+:language: la
+:status: ok
+
+.. picture:: 0148.g1.svg
+   :alt: Geometric diagram on folio 0148 (figure 1)
+
+.. picture:: 0148.g2.svg
+   :alt: Geometric diagram on folio 0148 (figure 2)
+
+.. picture:: 0148.g3.svg
+   :alt: Geometric diagram on folio 0148 (figure 3)
+
+.. picture:: 0148.g4.svg
+   :alt: Geometric diagram on folio 0148 (figure 4)
+
+.. picture:: 0148.g5.svg
+   :alt: Geometric diagram on folio 0148 (figure 5)
+
+et .tba.; quare est sicut .ct. ad .ta., ita trigonum .dcb. ad trigonum .abd. Sed .ct. ad .ta. est sicut .ez. ad .zi.; quare est sicut .ez. ad .zi., ita trigonum .bdc. ad trigonum .bda.
+Diuisum est ergo quadrilaterum .ac. in duo secundum proportionem datam, et ab angulo dato; quod oportebat facere. Sed non transeat dyameter .bd. per punctum .t.; oportet ut transeat aut inter .ct., aut inter .ta.:
+transeat primum inter .ct.: copulabo quidem rectas .bt. et .td.; et erit quadrilaterum .tbcd. ad quadrilaterum .tbad. sicut .ct. ad .ta., hoc est sicut .ez. ad .zi.:
+et ponam rectam .tk. equidistantem dyametro .bd.; et copulabo rectam .dk., et erit quadrilaterum .kbcd. equale quadrilatero .tbcd.; quod probabitur per ea que dicta sunt;
+quare erit sicut .ct. ad .ta., hoc est sicut .ez. ad .zi., ita quadrilaterum .kbcd. ad trigonum .dak.: factum est utique propositum.
+Et si secauerit dyameter .bd. inter .at., protrahetur á puncto .t. recta .tl. equidistans dyametro .bd.; et copulabitur recta .dl.; et erit rursus sicut .ct. ad .ta., hoc est sicut .ez. ad .zi., ita trigonum .dcl. ad quadrilaterum .abld.;
+quod probabitur per premissa. Et si hoc facere uolumus; super latus .ab. ponam .bl. ad .la. sicut .ez. ad .zi.; et producam .dm. equidistantem recte .ab.;
+et sit .mn. ad .nd. sicut .bl. ad .la.; et copulabo rectas .ln. et .nc. et .lc.; et ponam .no. equidistantem .lc.; et copulabo .ol.;
+et erit quadrilaterum .ob. ad quadrilaterum .oa. sicut .bl. ad .la., hoc est sicut .ez. ad .zi.; quod etiam probabitur per premissa:
+et si á puncto .l. equidistans linea non ceciderit infra quadrilaterum .ac., protraham lineam .cp. equidistantem linee .ab.; et ponam .cq. ad .qp. sicut .bl. ad .la.; et copulabo rectam .lq. et .dq. et .ld.;
+et per punctum .q. ponam rectam .qr. equidistantem linee .dl.; et copulabo rectam .lr.; et erit quadrilaterum .lbcr. ad quadrilaterum .alrd. sicut .bl. ad .la., hoc est sicut .ez. ad .zi.; quod probabitur per premissa.
+
+**VERVM** si quadrilaterum aliquod in plures partes, et in proportiones datas diuidere uis, qualiter hoc fieri debeat, ostendamus. Adiaceat quadrilaterum .abcd.; et in ipso protrahatur recta .dg. equidistans lateri .ab.;
+et proportiones date sint .ez. it.: in quibus proportionibus diuidam latus .ba. in puncta .k.l., hoc est sicut .ez. ad .zi., ita .bk. ad .kl.; et sicut .zi. ad .it., ita .kl. ad .la.:
+in quibus etiam proportionibus diuidam rectam .dg. super puncta .m.n.; et copulabo rectas .km. ln. cm. et .cn. et .ck. et .cl.; et per punctum .m. ducam rectam .mo. equidistantem recte .kc.;
+et per punctum .n. ducam rectam .np. equidistantem recte .cl.; et copulabo rectas .ko. et .lp., que diuidunt totum quadrilaterum .ac. in proportiones datas.
+Quod sic probatur. Quia est sicut .bk. ad .kl., ita .gm. ad .mn.; et sicut .kl. ad .la., ita .mn. ad .nd.
+Erit sicut .bk. ad .ka., ita .gm. ad .md.; quare erit sicut .gm.
