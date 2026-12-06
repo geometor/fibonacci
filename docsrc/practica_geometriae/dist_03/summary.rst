@@ -1,5 +1,5 @@
 :type: summary
-:title: SUMMARY — DISTINCTIO III: MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS
+:title: Summary — Distinction III: On Finding the Areas of All Fields
 :layout: book
 :canonical_id: Distinctio III (Summary)
 :breadcrumb_title: Summary
@@ -12,10 +12,10 @@
 .. _dist-03-summary:
 .. _unit-2-summary:
 
-SUMMARY — DISTINCTIO III: MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS
-==============================================================================
+Summary — Distinction III: On Finding the Areas of All Fields
+=============================================================
 
-.. rubric:: *Geometric Decompositions, Incenter Trigonometry, and Archimedean Circle Bounds*
+.. rubric:: *Geometric Decompositions, Heron's Incenter Proof, and Archimedean 96-gon Circle Bounds*
 
 :ref:`English Edition <dist-03-en>` · :ref:`Latin (1220 / Boncompagni 1862) <dist-03-la>` · :ref:`GEOMETOR Notes <dist-03-notes>`
 

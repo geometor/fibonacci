@@ -544,7 +544,9 @@ def assemble_edition(
         unit_dir = book_docsrc / slug
         order_val = int(umeta.get("order") or 1)
         canon_id = str(umeta.get("canonical_id") or slug)
-        crumb = str(umeta.get("breadcrumb_title") or canon_id)
+        crumb_default = str(umeta.get("breadcrumb_title") or canon_id)
+        crumb_en = str(umeta.get("breadcrumb_title_en") or crumb_default)
+        crumb_la = str(umeta.get("breadcrumb_title_la") or crumb_default)
         fids: list[str] = [str(f) for f in umeta.get("folios") or []]
         lead_folio = f"{cfg.edition_slug}:{fids[0]}" if fids else ""
         folios_csv = ", ".join(f"{cfg.folio_prefix}:{fid}" for fid in fids)
@@ -558,7 +560,7 @@ def assemble_edition(
                 ("title", str(umeta["title_en"])),
                 ("layout", "book"),
                 ("canonical_id", canon_id),
-                ("breadcrumb_title", crumb),
+                ("breadcrumb_title", crumb_en),
                 ("order", str(order_val)),
                 ("folio", lead_folio),
                 ("folios", folios_csv),
@@ -582,7 +584,7 @@ def assemble_edition(
                 ("title", str(umeta["title_la"])),
                 ("layout", "book"),
                 ("canonical_id", canon_id),
-                ("breadcrumb_title", crumb),
+                ("breadcrumb_title", crumb_la),
                 ("order", str(order_val)),
                 ("language", "la"),
                 ("folio", lead_folio),

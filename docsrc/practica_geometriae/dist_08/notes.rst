@@ -1,5 +1,5 @@
 :type: notes
-:title: NOTES — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)
+:title: Notes — Distinction VIII: On Certain Geometric Subtleties
 :layout: book
 :canonical_id: Distinctio VIII (Notes)
 :breadcrumb_title: Notes
@@ -12,8 +12,8 @@
 .. _dist-08-notes:
 .. _unit-5-notes:
 
-NOTES — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)
-===============================================================
+Notes — Distinction VIII: On Certain Geometric Subtleties
+=========================================================
 
 .. rubric:: *Philological Commentary, Classical Lineage, and Exact Symbolic Verification*
 

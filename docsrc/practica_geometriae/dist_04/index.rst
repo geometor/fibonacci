@@ -1,20 +1,20 @@
-:title: DISTINCTIO IV — DIVISION OF PLANAR FIGURES AMONG CONSORTS
+:title: Distinction IV: On the Division of Fields Among Partners
 :layout: book
 :canonical_id: Distinctio IV
-:breadcrumb_title: Distinctio IV
+:breadcrumb_title: Distinction IV
 :order: 4
 :folio: boncompagni_1862_vol2_practica_geometriae:0117
 :folios: pg:0117, pg:0118, pg:0119, pg:0120, pg:0121, pg:0122, pg:0123, pg:0124, pg:0125, pg:0126, pg:0127, pg:0128, pg:0129, pg:0130, pg:0131, pg:0132, pg:0133, pg:0134, pg:0135, pg:0136, pg:0137, pg:0138, pg:0139, pg:0140, pg:0141, pg:0142, pg:0143, pg:0144, pg:0145, pg:0146, pg:0147, pg:0148, pg:0149, pg:0150, pg:0151, pg:0152, pg:0153, pg:0154, pg:0155
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Division of triangles, quadrilaterals, polygons, and circles among partners and co-heirs, transmitting Euclid's lost On Divisions of Figures.
+:excerpt: Division of triangles, quadrilaterals, trapezoids, polygons, and circles among partners and co-heirs, transmitting Euclid's lost On Divisions of Figures.
 
 .. _dist-04-en:
 .. _unit-3-en:
 
-DISTINCTIO IV — DIVISION OF PLANAR FIGURES AMONG CONSORTS
-=========================================================
+Distinction IV: On the Division of Fields Among Partners
+========================================================
 
-.. rubric:: *Euclid's Lost Treatise On Divisions Transmitted & Expanded: Triangles, Centroids, Parallels, Trapezoids, and Circles*
+.. rubric:: *Here Begins the Fourth Distinction, on the Division of Fields Among Partners*
 
 **Source Text**: :cite:`fibonacci:pg-4`, :cite:`euclid:divisions` (*Boncompagni Vol. II, pp. 110–148 · fol. 67v–92v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-04-la>` · :ref:`Summary <dist-04-summary>` · :ref:`GEOMETOR Notes <dist-04-notes>`
 

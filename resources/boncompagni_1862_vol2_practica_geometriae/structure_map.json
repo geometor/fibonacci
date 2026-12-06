@@ -2122,7 +2122,9 @@
       "slug": "dist_01",
       "order": 1,
       "canonical_id": "Distinctio I",
-      "breadcrumb_title": "Distinctio I",
+      "breadcrumb_title": "Distinction I",
+      "breadcrumb_title_en": "Distinction I",
+      "breadcrumb_title_la": "Distinctio I",
       "pages": "1–18",
       "folios": [
         "0008",
@@ -2144,30 +2146,30 @@
         "0024",
         "0025"
       ],
-      "title_en": "DISTINCTIO I — PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS",
-      "rubric_en": "*Here Begins the Practice of Geometry Composed by Leonardo of Pisa, of the Sons of Bonaccio, in the Year 1220*",
+      "title_en": "Distinction I: On Multiplying the Widths of Fields",
+      "rubric_en": "*Prologue to Master Dominicus, Introductory Definitions, Pisan Metrology, and the Multiplication of Rectangular Fields*",
       "source_text_en": "**Source Text**: :cite:`fibonacci:pg-prol`, :cite:`fibonacci:pg-1` (*Boncompagni Vol. II, pp. 1–18 · Cod. Urb. Lat. 292, fol. 1r–11v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-01-la>` · :ref:`Summary <dist-01-summary>` · :ref:`GEOMETOR Notes <dist-01-notes>`",
-      "excerpt_en": "Epistle to Master Dominicus, introductory definitions, Pisan metrology, and multiplication of rectangular fields.",
+      "excerpt_en": "Epistle to Master Dominicus, introductory Euclidean definitions, Pisan agrarian metrology (pertica and stariorum), and multiplication of rectangular fields.",
       "anchors_en": [
         "dist-01-en",
         "unit-1-en"
       ],
-      "title_la": "DISTINCTIO I — PROLOGUS, MENSURAE PISANAE & DISTINCTIO PRIMA",
-      "rubric_la": "*Incipit Practica Geometriae Composita a Leonardo Pisano de Filiis Bonaccii Anno M.CC.XX*",
+      "title_la": "Distinctio I. De multiplicatione latitudinum camporum",
+      "rubric_la": "*Prologus ad Magistrum Dominicum, Introductoria, et Incipit Distinctio Prima de Multiplicatione Latitudinum Camporum Quadratorum*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 1–18 · Cod. Urb. Lat. 292, fol. 1r–11v*) · :ref:`English Translation <dist-01-en>` · :ref:`Summary <dist-01-summary>` · :ref:`GEOMETOR Notes <dist-01-notes>`",
       "excerpt_la": "Epistola ad Magistrum Dominicum, Introductoria, De Pertica Pisana, et Distinctio prima de multiplicatione latitudinum camporum.",
       "anchors_la": [
         "dist-01-la",
         "unit-1-la"
       ],
-      "title_summary": "SUMMARY — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS",
+      "title_summary": "Summary — Distinction I: On Multiplying the Widths of Fields",
       "rubric_summary": "*Mathematical Apparatus, Metrological Tables, and Theorem Decompositions*",
       "excerpt_summary": "Structured mathematical decomposition of Pisan agrarian metrology, the 6x6 pertica lattice, and Euclidean geometric algebra.",
       "anchors_summary": [
         "dist-01-summary",
         "unit-1-summary"
       ],
-      "title_notes": "NOTES — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS",
+      "title_notes": "Notes — Distinction I: On Multiplying the Widths of Fields",
       "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
       "excerpt_notes": "Philological and mathematical commentary on Fibonacci's prologue, Dominicus, Pisan metrology, and SymPy verification.",
       "anchors_notes": [
@@ -2179,7 +2181,9 @@
       "slug": "dist_02",
       "order": 2,
       "canonical_id": "Distinctio II",
-      "breadcrumb_title": "Distinctio II",
+      "breadcrumb_title": "Distinction II",
+      "breadcrumb_title_en": "Distinction II",
+      "breadcrumb_title_la": "Distinctio II",
       "pages": "18–30",
       "folios": [
         "0025",
@@ -2196,29 +2200,29 @@
         "0036",
         "0037"
       ],
-      "title_en": "DISTINCTIO II — ON THE FINDING OF ROOTS",
+      "title_en": "Distinction II: On Finding Square Roots",
       "rubric_en": "*Second Distinction: Here Begins the Chapter on Finding Square Roots*",
       "source_text_en": "**Source Text**: :cite:`fibonacci:pg-2` (*Boncompagni Vol. II, pp. 18–30 · fol. 11v–18v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-02-la>` · :ref:`Summary <dist-02-summary>` · :ref:`GEOMETOR Notes <dist-02-notes>`",
-      "excerpt_en": "Second Distinction: here begins the chapter on finding square roots, both in integers and in fractions.",
+      "excerpt_en": "Geometrical rules and positional extraction of square roots in integers, fractions, sexagesimals, and Pisan unciae.",
       "anchors_en": [
         "dist-02-en",
         "unit-1-dist2-en"
       ],
-      "title_la": "DISTINCTIO II — DE INVENTIONE RADICUM",
-      "rubric_la": "*Distinctio Secunda: Incipit Capitulum de Inuentione Radicum*",
+      "title_la": "Distinctio II. De inventione quadratarum radicum",
+      "rubric_la": "*Distinctio secunda: Incipit capitulum de inuenctione radicum*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 18–30 · Cod. Urb. Lat. 292, fol. 11v–18v*) · :ref:`English Translation <dist-02-en>` · :ref:`Summary <dist-02-summary>` · :ref:`GEOMETOR Notes <dist-02-notes>`",
-      "excerpt_la": "Distinctio secunda, Incipit capitulum de inuentione radicum quadratarum tam in integris quam in ruptis.",
+      "excerpt_la": "Distinctio secunda de quibusdam regulis geometricis et de inuentione quadratarum radicum tam in integris quam in ruptis.",
       "anchors_la": [
         "dist-02-la",
         "unit-1-dist2-la"
       ],
-      "title_summary": "SUMMARY — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS",
+      "title_summary": "Summary — Distinction II: On Finding Square Roots",
       "rubric_summary": "*Mathematical Apparatus and Algorithmic Root Formulations*",
       "excerpt_summary": "Mathematical decomposition of Hindu-Arabic square-root extraction, rational convergents, and agrarian root calculations.",
       "anchors_summary": [
         "dist-02-summary"
       ],
-      "title_notes": "NOTES — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS",
+      "title_notes": "Notes — Distinction II: On Finding Square Roots",
       "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
       "excerpt_notes": "Philological and mathematical commentary on square root algorithms, Heronian convergence, and SymPy exact rational evaluation.",
       "anchors_notes": [
@@ -2230,7 +2234,9 @@
       "slug": "dist_03",
       "order": 3,
       "canonical_id": "Distinctio III",
-      "breadcrumb_title": "Distinctio III",
+      "breadcrumb_title": "Distinction III",
+      "breadcrumb_title_en": "Distinction III",
+      "breadcrumb_title_la": "Distinctio III",
       "pages": "30–110",
       "folios": [
         "0037",
@@ -2315,31 +2321,31 @@
         "0116",
         "0117"
       ],
-      "title_en": "DISTINCTIO III — MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS",
-      "rubric_en": "*Scalene Altitudes, the Euclidean Incenter Proof of Heron's Formula, Quadrilaterals, and the 96-gon Circle Measurement*",
+      "title_en": "Distinction III: On Finding the Areas of All Fields",
+      "rubric_en": "*Here Begins the Third Distinction, on the Measurement of All Fields*",
       "source_text_en": "**Source Text**: :cite:`fibonacci:pg-3` (*Boncompagni Vol. II, pp. 30–110 · fol. 18v–67v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-03-la>` · :ref:`Summary <dist-03-summary>` · :ref:`GEOMETOR Notes <dist-03-notes>`",
-      "excerpt_en": "Scalene altitudes, the Euclidean incenter proof of Heron's formula, quadrilaterals, and the small-number 96-gon circle measurement.",
+      "excerpt_en": "Mensuration of triangles, quadrilaterals, polygons, circles, and mountain fields, including scalene altitudes, the Euclidean incenter proof of Heron's formula, and small-number 96-gon circle bounds.",
       "anchors_en": [
         "dist-03-en",
         "unit-2-en"
       ],
-      "title_la": "DISTINCTIO III — IN MENSURATIONE OMNIUM CAMPORUM",
-      "rubric_la": "*Distinctio Tertia: In Mensuratione Omnium Camporum Superficialium*",
+      "title_la": "Distinctio III. De inventione embadorum omnium camporum",
+      "rubric_la": "*Incipit distinctio tertia in mensuratione omnium camporum*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 30–110 · Cod. Urb. Lat. 292, fol. 18v–67v*) · :ref:`English Translation <dist-03-en>` · :ref:`Summary <dist-03-summary>` · :ref:`GEOMETOR Notes <dist-03-notes>`",
-      "excerpt_la": "Distinctio tertia: in mensuratione omnium camporum, demonstratio regulae Heronis per inscriptum circulum, et mensuratio circulorum.",
+      "excerpt_la": "Distinctio tertia de inuentione embadorum omnium camporum cuiuscunque formae: triangulorum, quadrilaterorum, multilaterorum, circulorum et montium.",
       "anchors_la": [
         "dist-03-la",
         "unit-2-la"
       ],
-      "title_summary": "SUMMARY — DISTINCTIO III: MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS",
-      "rubric_summary": "*Geometric Decompositions, Incenter Trigonometry, and Archimedean Circle Bounds*",
+      "title_summary": "Summary — Distinction III: On Finding the Areas of All Fields",
+      "rubric_summary": "*Geometric Decompositions, Heron's Incenter Proof, and Archimedean 96-gon Circle Bounds*",
       "excerpt_summary": "Mathematical decomposition of Heron's incenter proof, triangle cathetus calculations, quadrilateral formulas, and the 96-gon circle bounds.",
       "anchors_summary": [
         "dist-03-summary",
         "unit-2-summary"
       ],
-      "title_notes": "NOTES — DISTINCTIO III: MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS",
-      "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
+      "title_notes": "Notes — Distinction III: On Finding the Areas of All Fields",
+      "rubric_notes": "*Philological Commentary on Heron's Proof, Circle Bounds, and Exact Symbolic Verification*",
       "excerpt_notes": "Scholarly commentary on Heron's formula, the Banu Musa Arabic transmission, Archimedes' circle quadrature, and SymPy verification.",
       "anchors_notes": [
         "dist-03-notes",
@@ -2350,7 +2356,9 @@
       "slug": "dist_04",
       "order": 4,
       "canonical_id": "Distinctio IV",
-      "breadcrumb_title": "Distinctio IV",
+      "breadcrumb_title": "Distinction IV",
+      "breadcrumb_title_en": "Distinction IV",
+      "breadcrumb_title_la": "Distinctio IV",
       "pages": "110–148",
       "folios": [
         "0117",
@@ -2393,30 +2401,30 @@
         "0154",
         "0155"
       ],
-      "title_en": "DISTINCTIO IV — DIVISION OF PLANAR FIGURES AMONG CONSORTS",
-      "rubric_en": "*Euclid's Lost Treatise On Divisions Transmitted & Expanded: Triangles, Centroids, Parallels, Trapezoids, and Circles*",
+      "title_en": "Distinction IV: On the Division of Fields Among Partners",
+      "rubric_en": "*Here Begins the Fourth Distinction, on the Division of Fields Among Partners*",
       "source_text_en": "**Source Text**: :cite:`fibonacci:pg-4`, :cite:`euclid:divisions` (*Boncompagni Vol. II, pp. 110–148 · fol. 67v–92v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-04-la>` · :ref:`Summary <dist-04-summary>` · :ref:`GEOMETOR Notes <dist-04-notes>`",
-      "excerpt_en": "Division of triangles, quadrilaterals, polygons, and circles among partners and co-heirs, transmitting Euclid's lost On Divisions of Figures.",
+      "excerpt_en": "Division of triangles, quadrilaterals, trapezoids, polygons, and circles among partners and co-heirs, transmitting Euclid's lost On Divisions of Figures.",
       "anchors_en": [
         "dist-04-en",
         "unit-3-en"
       ],
-      "title_la": "DISTINCTIO IV — DE DIVISIONE CAMPORUM INTER CONSORTES",
-      "rubric_la": "*Liber Divisionum Euclidis Latinitate Donatus et Ampliatus: Trigoni, Quadrilatera, Trapezia et Circuli*",
+      "title_la": "Distinctio IV. De divisione camporum inter consortes",
+      "rubric_la": "*Incipit distinctio quarta de diuisione camporum inter consortes*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 110–148 · Cod. Urb. Lat. 292, fol. 67v–92v*) · :ref:`English Translation <dist-04-en>` · :ref:`Summary <dist-04-summary>` · :ref:`GEOMETOR Notes <dist-04-notes>`",
-      "excerpt_la": "Liber Divisionum Euclidis Latinitate donatus et ampliatus: trigoni, quadrilatera, trapezia et circuli.",
+      "excerpt_la": "Distinctio quarta de diuisione omnium camporum inter consortes: triangulorum, quadrilaterorum, multilaterorum et circulorum.",
       "anchors_la": [
         "dist-04-la",
         "unit-3-la"
       ],
-      "title_summary": "SUMMARY — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS",
-      "rubric_summary": "*Mathematical Apparatus and Exact Symbolic Decompositions*",
+      "title_summary": "Summary — Distinction IV: On the Division of Fields Among Partners",
+      "rubric_summary": "*Mathematical Apparatus and Exact Symbolic Decompositions of Euclid's On Divisions*",
       "excerpt_summary": "Mathematical decomposition of Euclid's On Divisions, side-point bisection, semicircle mean proportional, and centroid partition.",
       "anchors_summary": [
         "dist-04-summary",
         "unit-3-summary"
       ],
-      "title_notes": "NOTES — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS",
+      "title_notes": "Notes — Distinction IV: On the Division of Fields Among Partners",
       "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
       "excerpt_notes": "Scholarly commentary on Euclid's lost On Divisions, Savasorda's Hebrew treatise, Archimedes' statics, and SymPy verification.",
       "anchors_notes": [
@@ -2428,7 +2436,9 @@
       "slug": "dist_05",
       "order": 5,
       "canonical_id": "Distinctio V",
-      "breadcrumb_title": "Distinctio V",
+      "breadcrumb_title": "Distinction V",
+      "breadcrumb_title_en": "Distinction V",
+      "breadcrumb_title_la": "Distinctio V",
       "pages": "148–158",
       "folios": [
         "0155",
@@ -2443,29 +2453,29 @@
         "0164",
         "0165"
       ],
-      "title_en": "DISTINCTIO V — EXTRACTION OF CUBE ROOTS",
-      "rubric_en": "*On the Finding of Cube Roots (De Radicibus Cubicis Inveniendis) in Theory and Practice*",
+      "title_en": "Distinction V: On Finding Cube Roots",
+      "rubric_en": "*Here Begins the Fifth Distinction, on Finding Cube Roots*",
       "source_text_en": "**Source Text**: :cite:`fibonacci:pg-5` (*Boncompagni Vol. II, pp. 148–158 · fol. 92v–100r*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-05-la>` · :ref:`Summary <dist-05-summary>` · :ref:`GEOMETOR Notes <dist-05-notes>`",
       "excerpt_en": "Positional cube-root extraction from (a + b)^3 and rational approximation formulas for surd cube roots.",
       "anchors_en": [
         "dist-05-en",
         "unit-4-dist5-en"
       ],
-      "title_la": "DISTINCTIO V — DE RADICIBUS CUBICIS INVENIENDIS",
-      "rubric_la": "*Explicit Distinctio Quarta; Incipit Quinta de Radicibus Cubicis Inueniendis*",
+      "title_la": "Distinctio V. De radicibus cubicis inveniendis",
+      "rubric_la": "*Incipit quinta distinctio de radicibus cubicis inueniendis*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 148–158 · Cod. Urb. Lat. 292, fol. 92v–100r*) · :ref:`English Translation <dist-05-en>` · :ref:`Summary <dist-05-summary>` · :ref:`GEOMETOR Notes <dist-05-notes>`",
-      "excerpt_la": "Explicit distinctio quarta, incipit quinta de radicibus cubicis inueniendis tam in integris quam in surdis.",
+      "excerpt_la": "Distinctio quinta de radicibus cubicis inueniendis tam in integris quam in surdis.",
       "anchors_la": [
         "dist-05-la",
         "unit-4-dist5-la"
       ],
-      "title_summary": "SUMMARY — DISTINCTIO V: EXTRACTION OF CUBE ROOTS",
+      "title_summary": "Summary — Distinction V: On Finding Cube Roots",
       "rubric_summary": "*Mathematical Apparatus and Algorithmic Cube-Root Formulations*",
       "excerpt_summary": "Mathematical decomposition of cube root extraction, spatial partition of (a+b)^3, and rational bounds for surd cube roots.",
       "anchors_summary": [
         "dist-05-summary"
       ],
-      "title_notes": "NOTES — DISTINCTIO V: EXTRACTION OF CUBE ROOTS",
+      "title_notes": "Notes — Distinction V: On Finding Cube Roots",
       "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
       "excerpt_notes": "Philological and mathematical commentary on cube-root algorithms, the Liber Abaci connection, and SymPy evaluation.",
       "anchors_notes": [
@@ -2477,7 +2487,9 @@
       "slug": "dist_06",
       "order": 6,
       "canonical_id": "Distinctio VI",
-      "breadcrumb_title": "Distinctio VI",
+      "breadcrumb_title": "Distinction VI",
+      "breadcrumb_title_en": "Distinction VI",
+      "breadcrumb_title_la": "Distinctio VI",
       "pages": "158–202",
       "folios": [
         "0165",
@@ -2526,30 +2538,30 @@
         "0208",
         "0209"
       ],
-      "title_en": "DISTINCTIO VI — SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA",
-      "rubric_en": "*Prisms, Pyramids, Cones, Spheres, and the Inscription of the Five Platonic Solids in Sphere Diameter 6*",
+      "title_en": "Distinction VI: On Finding the Volumes of Solids",
+      "rubric_en": "*Here Begins the Sixth Distinction, on the Measurement of Solid Bodies*",
       "source_text_en": "**Source Text**: :cite:`fibonacci:pg-6` (*Boncompagni Vol. II, pp. 158–202 · fol. 100r–130v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-06-la>` · :ref:`Summary <dist-06-summary>` · :ref:`GEOMETOR Notes <dist-06-notes>`",
       "excerpt_en": "Mensuration of prisms, pyramids, cones, and spheres, and the inscription of the five Platonic solids inside a sphere of diameter 6.",
       "anchors_en": [
         "dist-06-en",
         "unit-4-en"
       ],
-      "title_la": "DISTINCTIO VI — IN DIMENSIONE CORPORUM ET QUINQUE CORPORIBUS",
-      "rubric_la": "*Incipit Distinctio VI in Dimensione Corporum et Quinque Corporibus Regularibus*",
+      "title_la": "Distinctio VI. De inventione embadorum omnium corporum",
+      "rubric_la": "*Incipit distinctio sexta in dimensione corporum*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 158–202 · Cod. Urb. Lat. 292, fol. 100r–130v*) · :ref:`English Translation <dist-06-en>` · :ref:`Summary <dist-06-summary>` · :ref:`GEOMETOR Notes <dist-06-notes>`",
-      "excerpt_la": "Incipit distinctio sexta in dimensione corporum: pyramidum, columne, spere, et quinque corporum regularium in spera descriptorum.",
+      "excerpt_la": "Distinctio sexta in dimensione corporum: solidorum, seratilium, pyramidum, columnarum, sphaerae, et quinque corporum regularium in sphaera descriptorum.",
       "anchors_la": [
         "dist-06-la",
         "unit-4-la"
       ],
-      "title_summary": "SUMMARY — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA",
-      "rubric_summary": "*Mathematical Apparatus and Exact Metric Decompositions in Sphere Diameter 6*",
+      "title_summary": "Summary — Distinction VI: On Finding the Volumes of Solids",
+      "rubric_summary": "*Mathematical Apparatus and Exact Metric Decompositions of the Five Regular Polyhedra in Sphere Diameter 6*",
       "excerpt_summary": "Mathematical table of the five Platonic solids in a sphere of diameter 6, edge quadrances, and volumes.",
       "anchors_summary": [
         "dist-06-summary",
         "unit-4-summary"
       ],
-      "title_notes": "NOTES — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA",
+      "title_notes": "Notes — Distinction VI: On Finding the Volumes of Solids",
       "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
       "excerpt_notes": "Philological commentary on Euclid Book XIII, Piero della Francesca, Luca Pacioli, and SymPy exact verification.",
       "anchors_notes": [
@@ -2561,7 +2573,9 @@
       "slug": "dist_07",
       "order": 7,
       "canonical_id": "Distinctio VII",
-      "breadcrumb_title": "Distinctio VII",
+      "breadcrumb_title": "Distinction VII",
+      "breadcrumb_title_en": "Distinction VII",
+      "breadcrumb_title_la": "Distinctio VII",
       "pages": "202–206",
       "folios": [
         "0209",
@@ -2570,29 +2584,29 @@
         "0212",
         "0213"
       ],
-      "title_en": "DISTINCTIO VII — SURVEYING WITH THE QUADRANS",
-      "rubric_en": "*On Finding the Heights of Elevated Things, Depths, and Planar Lengths*",
+      "title_en": "Distinction VII: On Measuring Lengths and Heights",
+      "rubric_en": "*Here Begins the Seventh Distinction, on Finding the Heights of Elevated Things, Depths, and Lengths of Planes*",
       "source_text_en": "**Source Text**: :cite:`fibonacci:pg-7` (*Boncompagni Vol. II, pp. 202–206 · fol. 131r–133v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-07-la>` · :ref:`Summary <dist-07-summary>` · :ref:`GEOMETOR Notes <dist-07-notes>`",
-      "excerpt_en": "Optical surveying of heights, depths, and planar distances with rods, strings, wooden triangles, and the quadrans.",
+      "excerpt_en": "Optical surveying of heights, depths, and planar distances with rods, strings, wooden triangles, and the quadrans shadow square.",
       "anchors_en": [
         "dist-07-en",
         "unit-5-dist7-en"
       ],
-      "title_la": "DISTINCTIO VII — DE ALTITUDINIBUS ET QUADRANTE",
-      "rubric_la": "*Incipit Septima Distinctio de Inuentione Altitudinum Rerum Eleuatarum*",
+      "title_la": "Distinctio VII. De inventione longitudinum et altitudinum",
+      "rubric_la": "*Incipit septima distinctio de inuentione altitudinum rerum eleuatarum, et profunditatum atque longitudinum planitierum*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 202–206 · Cod. Urb. Lat. 292, fol. 131r–133v*) · :ref:`English Translation <dist-07-en>` · :ref:`Summary <dist-07-summary>` · :ref:`GEOMETOR Notes <dist-07-notes>`",
-      "excerpt_la": "Incipit septima distinctio de inuentione altitudinum rerum eleuatarum, et profunditatum atque longitudinum planitierum.",
+      "excerpt_la": "Distinctio septima de inuentione altitudinum rerum eleuatarum, profunditatum atque longitudinum planitierum per hastas et quadrantem.",
       "anchors_la": [
         "dist-07-la",
         "unit-5-dist7-la"
       ],
-      "title_summary": "SUMMARY — DISTINCTIO VII: SURVEYING WITH THE QUADRANS",
-      "rubric_summary": "*Mathematical Apparatus and Altimetric Formulations*",
+      "title_summary": "Summary — Distinction VII: On Measuring Lengths and Heights",
+      "rubric_summary": "*Mathematical Apparatus and Altimetric Surveying with the Quadrans*",
       "excerpt_summary": "Mathematical decomposition of the 12x12 shadow square, optical triangle similarity, and altimetric surveying.",
       "anchors_summary": [
         "dist-07-summary"
       ],
-      "title_notes": "NOTES — DISTINCTIO VII: SURVEYING WITH THE QUADRANS",
+      "title_notes": "Notes — Distinction VII: On Measuring Lengths and Heights",
       "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
       "excerpt_notes": "Philological and mathematical commentary on the medieval quadrans, shadow scales, and optical triangle similarity.",
       "anchors_notes": [
@@ -2604,7 +2618,9 @@
       "slug": "dist_08",
       "order": 8,
       "canonical_id": "Distinctio VIII",
-      "breadcrumb_title": "Distinctio VIII",
+      "breadcrumb_title": "Distinction VIII",
+      "breadcrumb_title_en": "Distinction VIII",
+      "breadcrumb_title_la": "Distinctio VIII",
       "pages": "207–234",
       "folios": [
         "0214",
@@ -2634,30 +2650,30 @@
         "0240",
         "0241"
       ],
-      "title_en": "DISTINCTIO VIII — SUBTILITATES GEOMETRICAE & FLOS (1225)",
-      "rubric_en": "*Geometrical Subtleties of the Pentagon and Decagon, Al-Jabr Quartic, and the Flos Imperial Cubic*",
+      "title_en": "Distinction VIII: On Certain Geometric Subtleties",
+      "rubric_en": "*Here Begins the Eighth Distinction, on Certain Geometric Subtleties*",
       "source_text_en": "**Source Text**: :cite:`fibonacci:pg-8`, :cite:`fibonacci:flos` (*Boncompagni Vol. II, pp. 207–234 · fol. 134r–148v & Flos*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-08-la>` · :ref:`Summary <dist-08-summary>` · :ref:`GEOMETOR Notes <dist-08-notes>`",
-      "excerpt_en": "Subtilitates Geometricae, pentagon and decagon in circle d=10, Abu Kamil's quartic, and the Flos imperial cubic and congruum.",
+      "excerpt_en": "Geometric subtleties of the inscribed pentagon and decagon in a circle of diameter 10, Abū Kāmil's algebraic quartic, and the companion Flos (1225) imperial cubic and congruum problems.",
       "anchors_en": [
         "dist-08-en",
         "unit-5-en"
       ],
-      "title_la": "DISTINCTIO VIII — DE SUBTILITATIBUS GEOMETRICIS & FLOS (1225)",
-      "rubric_la": "*Incipit Distinctio Octaua de Quibusdam Subtilitatibus Geometricis, et Flos (1225)*",
+      "title_la": "Distinctio VIII. De quibusdam subtilitatibus geometricis",
+      "rubric_la": "*Incipit distinctio octaua de quibusdam subtilitatibus geometricis*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 207–234 · Cod. Urb. Lat. 292, fol. 134r–148v & Flos*) · :ref:`English Translation <dist-08-en>` · :ref:`Summary <dist-08-summary>` · :ref:`GEOMETOR Notes <dist-08-notes>`",
-      "excerpt_la": "Incipit distinctio octaua de quibusdam subtilitatibus geometricis, et Flos super solutionibus quarumdam questionum.",
+      "excerpt_la": "Distinctio octava de quibusdam subtilitatibus geometricis, una cum Flore Leonardi Bigolli Pisani super solutionibus quarumdam quaestionum.",
       "anchors_la": [
         "dist-08-la",
         "unit-5-la"
       ],
-      "title_summary": "SUMMARY — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)",
-      "rubric_summary": "*Mathematical Apparatus, Algebraic Equations, and Imperial Challenge Solutions*",
+      "title_summary": "Summary — Distinction VIII: On Certain Geometric Subtleties",
+      "rubric_summary": "*Mathematical Apparatus, Algebraic Equations, and the Flos Imperial Challenge Solutions*",
       "excerpt_summary": "Mathematical decomposition of the regular decagon and pentagon, Abu Kamil's quartic, and the Flos cubic equation.",
       "anchors_summary": [
         "dist-08-summary",
         "unit-5-summary"
       ],
-      "title_notes": "NOTES — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)",
+      "title_notes": "Notes — Distinction VIII: On Certain Geometric Subtleties",
       "rubric_notes": "*Philological Commentary, Classical Lineage, and Exact Symbolic Verification*",
       "excerpt_notes": "Philological commentary on Abu Kamil's algebra, Ptolemy's theorem, Euclid Book X irrationals, and the imperial court contest of 1225.",
       "anchors_notes": [

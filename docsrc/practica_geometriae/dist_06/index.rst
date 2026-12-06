@@ -1,7 +1,7 @@
-:title: DISTINCTIO VI — SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA
+:title: Distinction VI: On Finding the Volumes of Solids
 :layout: book
 :canonical_id: Distinctio VI
-:breadcrumb_title: Distinctio VI
+:breadcrumb_title: Distinction VI
 :order: 6
 :folio: boncompagni_1862_vol2_practica_geometriae:0165
 :folios: pg:0165, pg:0166, pg:0167, pg:0168, pg:0169, pg:0170, pg:0171, pg:0172, pg:0173, pg:0174, pg:0175, pg:0176, pg:0177, pg:0178, pg:0179, pg:0180, pg:0181, pg:0182, pg:0183, pg:0184, pg:0185, pg:0186, pg:0187, pg:0188, pg:0189, pg:0190, pg:0191, pg:0192, pg:0193, pg:0194, pg:0195, pg:0196, pg:0197, pg:0198, pg:0199, pg:0200, pg:0201, pg:0202, pg:0203, pg:0204, pg:0205, pg:0206, pg:0207, pg:0208, pg:0209
@@ -11,10 +11,10 @@
 .. _dist-06-en:
 .. _unit-4-en:
 
-DISTINCTIO VI — SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA
-==============================================================
+Distinction VI: On Finding the Volumes of Solids
+================================================
 
-.. rubric:: *Prisms, Pyramids, Cones, Spheres, and the Inscription of the Five Platonic Solids in Sphere Diameter 6*
+.. rubric:: *Here Begins the Sixth Distinction, on the Measurement of Solid Bodies*
 
 **Source Text**: :cite:`fibonacci:pg-6` (*Boncompagni Vol. II, pp. 158–202 · fol. 100r–130v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-06-la>` · :ref:`Summary <dist-06-summary>` · :ref:`GEOMETOR Notes <dist-06-notes>`
 

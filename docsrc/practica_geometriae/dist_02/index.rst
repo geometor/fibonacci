@@ -1,17 +1,17 @@
-:title: DISTINCTIO II — ON THE FINDING OF ROOTS
+:title: Distinction II: On Finding Square Roots
 :layout: book
 :canonical_id: Distinctio II
-:breadcrumb_title: Distinctio II
+:breadcrumb_title: Distinction II
 :order: 2
 :folio: boncompagni_1862_vol2_practica_geometriae:0025
 :folios: pg:0025, pg:0026, pg:0027, pg:0028, pg:0029, pg:0030, pg:0031, pg:0032, pg:0033, pg:0034, pg:0035, pg:0036, pg:0037
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Second Distinction: here begins the chapter on finding square roots, both in integers and in fractions.
+:excerpt: Geometrical rules and positional extraction of square roots in integers, fractions, sexagesimals, and Pisan unciae.
 
 .. _dist-02-en:
 .. _unit-1-dist2-en:
 
-DISTINCTIO II — ON THE FINDING OF ROOTS
+Distinction II: On Finding Square Roots
 =======================================
 
 .. rubric:: *Second Distinction: Here Begins the Chapter on Finding Square Roots*

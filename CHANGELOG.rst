@@ -1,3 +1,9 @@
+0.2.1 (2026-12-06)
+------------------
+
+- **Publication-Grade Authorial Title Parity**: Restored Leonardo Pisano's authentic Boncompagni (1857 / 1862) Latin rubrics in dignified Title Case across all 8 distinctions of *Practica Geometriae* and both chapters of *Liber Abbaci* (removing ALL-CAPS hybrid headings and ``(TEXTUS LATINUS)`` suffixes), paired with faithful direct English translations on ``index.rst`` and language-pure ``:breadcrumb_title:`` metadata (moving modern commentary glosses into ``:excerpt:``, ``summary.rst``, and ``notes.rst``).
+- Added permanent title-parity regression test in ``tests/test_assemble.py``; verified with ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0/0``), title-parity audit (``0`` issues), ``pytest`` (27 passed), ``ruff`` (0 issues), and clean Sphinx build (0 warnings).
+
 0.2.0 (2026-12-05)
 ------------------
 
