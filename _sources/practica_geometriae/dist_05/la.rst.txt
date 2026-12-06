@@ -1,5 +1,5 @@
 :type: la
-:title: DISTINCTIO V — DE RADICIBUS CUBICIS INVENIENDIS
+:title: Distinctio V. De radicibus cubicis inveniendis
 :layout: book
 :canonical_id: Distinctio V
 :breadcrumb_title: Distinctio V
@@ -8,15 +8,15 @@
 :folio: boncompagni_1862_vol2_practica_geometriae:0155
 :folios: pg:0155, pg:0156, pg:0157, pg:0158, pg:0159, pg:0160, pg:0161, pg:0162, pg:0163, pg:0164, pg:0165
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Explicit distinctio quarta, incipit quinta de radicibus cubicis inueniendis tam in integris quam in surdis.
+:excerpt: Distinctio quinta de radicibus cubicis inueniendis tam in integris quam in surdis.
 
 .. _dist-05-la:
 .. _unit-4-dist5-la:
 
-DISTINCTIO V — DE RADICIBUS CUBICIS INVENIENDIS
-===============================================
+Distinctio V. De radicibus cubicis inveniendis
+==============================================
 
-.. rubric:: *Explicit Distinctio Quarta; Incipit Quinta de Radicibus Cubicis Inueniendis*
+.. rubric:: *Incipit quinta distinctio de radicibus cubicis inueniendis*
 
 **Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 148–158 · Cod. Urb. Lat. 292, fol. 92v–100r*) · :ref:`English Translation <dist-05-en>` · :ref:`Summary <dist-05-summary>` · :ref:`GEOMETOR Notes <dist-05-notes>`
 

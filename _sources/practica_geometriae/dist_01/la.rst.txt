@@ -1,5 +1,5 @@
 :type: la
-:title: DISTINCTIO I — PROLOGUS, MENSURAE PISANAE & DISTINCTIO PRIMA
+:title: Distinctio I. De multiplicatione latitudinum camporum
 :layout: book
 :canonical_id: Distinctio I
 :breadcrumb_title: Distinctio I
@@ -13,10 +13,10 @@
 .. _dist-01-la:
 .. _unit-1-la:
 
-DISTINCTIO I — PROLOGUS, MENSURAE PISANAE & DISTINCTIO PRIMA
-============================================================
+Distinctio I. De multiplicatione latitudinum camporum
+=====================================================
 
-.. rubric:: *Incipit Practica Geometriae Composita a Leonardo Pisano de Filiis Bonaccii Anno M.CC.XX*
+.. rubric:: *Prologus ad Magistrum Dominicum, Introductoria, et Incipit Distinctio Prima de Multiplicatione Latitudinum Camporum Quadratorum*
 
 **Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 1–18 · Cod. Urb. Lat. 292, fol. 1r–11v*) · :ref:`English Translation <dist-01-en>` · :ref:`Summary <dist-01-summary>` · :ref:`GEOMETOR Notes <dist-01-notes>`
 

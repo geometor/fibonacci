@@ -1,5 +1,5 @@
 :type: notes
-:title: CAPITULUM I NOTES — SCHOLARLY & HISTORICAL COMMENTARY
+:title: Notes — Chapter I: On the Knowledge of the Nine Indian Figures
 :layout: book
 :canonical_id: Capitulum I (Notes)
 :breadcrumb_title: Notes
@@ -12,8 +12,8 @@
 .. _cap-01-notes:
 .. _liber-abbaci-cap1-notes:
 
-CAPITULUM I NOTES — SCHOLARLY & HISTORICAL COMMENTARY
-=====================================================
+Notes — Chapter I: On the Knowledge of the Nine Indian Figures
+==============================================================
 
 .. rubric:: *Michael Scot, the Pisan Factory at Bugia, and the Translatio Studii of Indo-Arabic Positional Arithmetic*
 

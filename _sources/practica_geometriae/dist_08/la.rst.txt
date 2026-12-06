@@ -1,5 +1,5 @@
 :type: la
-:title: DISTINCTIO VIII — DE SUBTILITATIBUS GEOMETRICIS & FLOS (1225)
+:title: Distinctio VIII. De quibusdam subtilitatibus geometricis
 :layout: book
 :canonical_id: Distinctio VIII
 :breadcrumb_title: Distinctio VIII
@@ -8,15 +8,15 @@
 :folio: boncompagni_1862_vol2_practica_geometriae:0214
 :folios: pg:0214, pg:0215, pg:0216, pg:0217, pg:0218, pg:0219, pg:0220, pg:0221, pg:0222, pg:0223, pg:0224, pg:0225, pg:0226, pg:0227, pg:0228, pg:0229, pg:0230, pg:0231, pg:0234, pg:0235, pg:0236, pg:0237, pg:0238, pg:0239, pg:0240, pg:0241
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Incipit distinctio octaua de quibusdam subtilitatibus geometricis, et Flos super solutionibus quarumdam questionum.
+:excerpt: Distinctio octava de quibusdam subtilitatibus geometricis, una cum Flore Leonardi Bigolli Pisani super solutionibus quarumdam quaestionum.
 
 .. _dist-08-la:
 .. _unit-5-la:
 
-DISTINCTIO VIII — DE SUBTILITATIBUS GEOMETRICIS & FLOS (1225)
-=============================================================
+Distinctio VIII. De quibusdam subtilitatibus geometricis
+========================================================
 
-.. rubric:: *Incipit Distinctio Octaua de Quibusdam Subtilitatibus Geometricis, et Flos (1225)*
+.. rubric:: *Incipit distinctio octaua de quibusdam subtilitatibus geometricis*
 
 **Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 207–234 · Cod. Urb. Lat. 292, fol. 134r–148v & Flos*) · :ref:`English Translation <dist-08-en>` · :ref:`Summary <dist-08-summary>` · :ref:`GEOMETOR Notes <dist-08-notes>`
 

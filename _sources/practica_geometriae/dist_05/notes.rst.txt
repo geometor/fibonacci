@@ -1,5 +1,5 @@
 :type: notes
-:title: NOTES — DISTINCTIO V: EXTRACTION OF CUBE ROOTS
+:title: Notes — Distinction V: On Finding Cube Roots
 :layout: book
 :canonical_id: Distinctio V (Notes)
 :breadcrumb_title: Notes
@@ -12,8 +12,8 @@
 .. _dist-05-notes:
 .. _unit-4-s1-notes:
 
-NOTES — DISTINCTIO V: EXTRACTION OF CUBE ROOTS
-==============================================
+Notes — Distinction V: On Finding Cube Roots
+============================================
 
 .. rubric:: *Philological Commentary, Classical Lineage, and Exact Symbolic Verification*
 

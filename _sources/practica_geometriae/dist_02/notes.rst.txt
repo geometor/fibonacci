@@ -1,5 +1,5 @@
 :type: notes
-:title: NOTES — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS
+:title: Notes — Distinction II: On Finding Square Roots
 :layout: book
 :canonical_id: Distinctio II (Notes)
 :breadcrumb_title: Notes
@@ -12,8 +12,8 @@
 .. _dist-02-notes:
 .. _unit-1-s4-notes:
 
-NOTES — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS
-=================================================
+Notes — Distinction II: On Finding Square Roots
+===============================================
 
 .. rubric:: *Philological Commentary, Classical Lineage, and Exact Symbolic Verification*
 

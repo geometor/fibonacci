@@ -1,23 +1,23 @@
 :type: la
-:title: CAPITULUM XII.7 — QUOT PARIA CONICULORUM (TEXTUS LATINUS)
+:title: Capitulum XII. Quot paria coniculorum in uno anno ex uno pario germinentur
 :layout: book
 :canonical_id: Capitulum XII.7
-:breadcrumb_title: Cap. XII.7
+:breadcrumb_title: Capitulum XII
 :order: 12
 :language: la
 :folio: boncompagni_1857_vol1_liber_abbaci:0289
 :folios: la:0289, la:0290
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Textus criticus Boncompagni de paribus coniculorum et serie numerorum Fibonacci in Liber Abbaci.
+:excerpt: De paribus coniculorum in uno anno ex uno pario germinatis (Capitulum XII, Pars VII) et descriptio seriei numerorum in margine codicis.
 
 .. _cap-12-la:
 .. _unit-5-rabbits-la:
 .. _liber-abbaci-cap12-la:
 
-CAPITULUM XII.7 — QUOT PARIA CONICULORUM (TEXTUS LATINUS)
-=========================================================
+Capitulum XII. Quot paria coniculorum in uno anno ex uno pario germinentur
+==========================================================================
 
-.. rubric:: *Quot Paria Coniculorum in Uno Anno Ex Uno Pario Germinentur et Descriptio Seriei Numerorum in Margine*
+.. rubric:: *Ex Capituli Duodecimi Parte Septima de Solutionibus Quarumdam Quaestionum Erraticarum*
 
 **Fons Criticus**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 283–284 · fol. 124r*) · :ref:`English Translation <cap-12-en>` · :ref:`Summary <cap-12-summary>` · :ref:`GEOMETOR Notes <cap-12-notes>`
 

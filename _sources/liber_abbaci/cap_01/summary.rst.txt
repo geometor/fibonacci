@@ -1,5 +1,5 @@
 :type: summary
-:title: CAPITULUM I SUMMARY — THE NINE HINDU NUMERALS & PLACE VALUE
+:title: Summary — Chapter I: On the Knowledge of the Nine Indian Figures
 :layout: book
 :canonical_id: Capitulum I (Summary)
 :breadcrumb_title: Summary
@@ -12,10 +12,10 @@
 .. _cap-01-summary:
 .. _liber-abbaci-cap1-summary:
 
-CAPITULUM I SUMMARY — THE NINE HINDU NUMERALS & PLACE VALUE
-===========================================================
+Summary — Chapter I: On the Knowledge of the Nine Indian Figures
+================================================================
 
-.. rubric:: *Structural Synopsis of Boncompagni Vol. I, pp. 1–7 (fol. 1r–4v)*
+.. rubric:: *Structural Synopsis of Hindu-Arabic Positional Place Value and Finger Reckoning (Boncompagni Vol. I, pp. 1–7)*
 
 :ref:`English Edition <cap-01-en>` · :ref:`Latin (1202/1228 / Boncompagni 1857) <cap-01-la>` · :ref:`GEOMETOR Notes <cap-01-notes>`
 

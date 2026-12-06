@@ -1,20 +1,20 @@
-:title: CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM
+:title: Chapter I: On the Knowledge of the Nine Indian Figures
 :layout: book
 :canonical_id: Capitulum I
-:breadcrumb_title: Cap. I
+:breadcrumb_title: Chapter I
 :order: 1
 :folio: boncompagni_1857_vol1_liber_abbaci:0008
 :folios: la:0008, la:0009, la:0010, la:0011, la:0012, la:0013, la:0014
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Prologue to Master Michael Scot, the fifteen chapters, the nine Indian figures with zephirum, place-value reading rules, finger reckoning, and elementary tables.
+:excerpt: Prologue to Master Michael Scot, the fifteen chapters, the nine Indian figures with zephirum (zero), positional place-value reading rules, finger reckoning, and elementary arithmetic tables.
 
 .. _cap-01-en:
 .. _liber-abbaci-cap1-en:
 
-CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM
-===================================================
+Chapter I: On the Knowledge of the Nine Indian Figures
+======================================================
 
-.. rubric:: *Prologue to Master Michael Scot, the Nine Indian Figures, Positional Place Value, Finger Reckoning, and Elementary Tables*
+.. rubric:: *Prologue to Master Michael Scot, Table of Fifteen Chapters, and Here Begins the First Chapter*
 
 **Source Text**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 1–7 · fol. 1r–4v*) · :ref:`Latin (1202/1228 / Boncompagni 1857) <cap-01-la>` · :ref:`Summary <cap-01-summary>` · :ref:`GEOMETOR Notes <cap-01-notes>`
 

@@ -1,5 +1,5 @@
 :type: summary
-:title: CAPITULUM XII.7 SUMMARY — THE RABBIT SEQUENCE & RECURRENCE
+:title: Summary — Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair
 :layout: book
 :canonical_id: Capitulum XII.7 (Summary)
 :breadcrumb_title: Summary
@@ -12,10 +12,10 @@
 .. _cap-12-summary:
 .. _liber-abbaci-cap12-summary:
 
-CAPITULUM XII.7 SUMMARY — THE RABBIT SEQUENCE & RECURRENCE
-==========================================================
+Summary — Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair
+===================================================================================
 
-.. rubric:: *Structural Synopsis of Boncompagni Vol. I, pp. 283–284 (fol. 124r)*
+.. rubric:: *The Rabbit Problem, Monthly Population Recurrence, and Convergence to the Golden Ratio (Boncompagni Vol. I, pp. 283–284)*
 
 :ref:`English Edition <cap-12-en>` · :ref:`Latin (1202/1228 / Boncompagni 1857) <cap-12-la>` · :ref:`GEOMETOR Notes <cap-12-notes>`
 

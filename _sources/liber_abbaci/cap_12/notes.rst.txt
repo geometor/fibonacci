@@ -1,5 +1,5 @@
 :type: notes
-:title: CAPITULUM XII.7 NOTES — MATHEMATICAL & PHILOLOGICAL COMMENTARY
+:title: Notes — Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair
 :layout: book
 :canonical_id: Capitulum XII.7 (Notes)
 :breadcrumb_title: Notes
@@ -13,10 +13,10 @@
 .. _unit-5-s4-notes:
 .. _liber-abbaci-cap12-notes:
 
-CAPITULUM XII.7 NOTES — MATHEMATICAL & PHILOLOGICAL COMMENTARY
-==============================================================
+Notes — Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair
+=================================================================================
 
-.. rubric:: *From the Medieval Rabbit Enclosure to Binet's Formula, Kepler's Golden Ratio Limit, and Modern GEOMETOR Modeling*
+.. rubric:: *From the Medieval Rabbit Problem to Binet's Formula, Kepler's Golden Ratio Limit, and Modern GEOMETOR Modeling*
 
 :ref:`English Edition <cap-12-en>` · :ref:`Latin (1202/1228 / Boncompagni 1857) <cap-12-la>` · :ref:`Summary <cap-12-summary>`
 

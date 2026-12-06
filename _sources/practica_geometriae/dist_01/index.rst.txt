@@ -1,20 +1,20 @@
-:title: DISTINCTIO I — PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS
+:title: Distinction I: On Multiplying the Widths of Fields
 :layout: book
 :canonical_id: Distinctio I
-:breadcrumb_title: Distinctio I
+:breadcrumb_title: Distinction I
 :order: 1
 :folio: boncompagni_1862_vol2_practica_geometriae:0008
 :folios: pg:0008, pg:0009, pg:0010, pg:0011, pg:0012, pg:0013, pg:0014, pg:0015, pg:0016, pg:0017, pg:0018, pg:0019, pg:0020, pg:0021, pg:0022, pg:0023, pg:0024, pg:0025
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Epistle to Master Dominicus, introductory definitions, Pisan metrology, and multiplication of rectangular fields.
+:excerpt: Epistle to Master Dominicus, introductory Euclidean definitions, Pisan agrarian metrology (pertica and stariorum), and multiplication of rectangular fields.
 
 .. _dist-01-en:
 .. _unit-1-en:
 
-DISTINCTIO I — PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS
-=============================================================
+Distinction I: On Multiplying the Widths of Fields
+==================================================
 
-.. rubric:: *Here Begins the Practice of Geometry Composed by Leonardo of Pisa, of the Sons of Bonaccio, in the Year 1220*
+.. rubric:: *Prologue to Master Dominicus, Introductory Definitions, Pisan Metrology, and the Multiplication of Rectangular Fields*
 
 **Source Text**: :cite:`fibonacci:pg-prol`, :cite:`fibonacci:pg-1` (*Boncompagni Vol. II, pp. 1–18 · Cod. Urb. Lat. 292, fol. 1r–11v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-01-la>` · :ref:`Summary <dist-01-summary>` · :ref:`GEOMETOR Notes <dist-01-notes>`
 

@@ -1,5 +1,5 @@
 :type: la
-:title: DISTINCTIO VII — DE ALTITUDINIBUS ET QUADRANTE
+:title: Distinctio VII. De inventione longitudinum et altitudinum
 :layout: book
 :canonical_id: Distinctio VII
 :breadcrumb_title: Distinctio VII
@@ -8,15 +8,15 @@
 :folio: boncompagni_1862_vol2_practica_geometriae:0209
 :folios: pg:0209, pg:0210, pg:0211, pg:0212, pg:0213
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Incipit septima distinctio de inuentione altitudinum rerum eleuatarum, et profunditatum atque longitudinum planitierum.
+:excerpt: Distinctio septima de inuentione altitudinum rerum eleuatarum, profunditatum atque longitudinum planitierum per hastas et quadrantem.
 
 .. _dist-07-la:
 .. _unit-5-dist7-la:
 
-DISTINCTIO VII — DE ALTITUDINIBUS ET QUADRANTE
-==============================================
+Distinctio VII. De inventione longitudinum et altitudinum
+=========================================================
 
-.. rubric:: *Incipit Septima Distinctio de Inuentione Altitudinum Rerum Eleuatarum*
+.. rubric:: *Incipit septima distinctio de inuentione altitudinum rerum eleuatarum, et profunditatum atque longitudinum planitierum*
 
 **Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 202–206 · Cod. Urb. Lat. 292, fol. 131r–133v*) · :ref:`English Translation <dist-07-en>` · :ref:`Summary <dist-07-summary>` · :ref:`GEOMETOR Notes <dist-07-notes>`
 

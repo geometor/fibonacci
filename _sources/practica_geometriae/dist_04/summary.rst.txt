@@ -1,5 +1,5 @@
 :type: summary
-:title: SUMMARY — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS
+:title: Summary — Distinction IV: On the Division of Fields Among Partners
 :layout: book
 :canonical_id: Distinctio IV (Summary)
 :breadcrumb_title: Summary
@@ -12,10 +12,10 @@
 .. _dist-04-summary:
 .. _unit-3-summary:
 
-SUMMARY — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS
+Summary — Distinction IV: On the Division of Fields Among Partners
 ==================================================================
 
-.. rubric:: *Mathematical Apparatus and Exact Symbolic Decompositions*
+.. rubric:: *Mathematical Apparatus and Exact Symbolic Decompositions of Euclid's On Divisions*
 
 :ref:`English Edition <dist-04-en>` · :ref:`Latin (1220 / Boncompagni 1862) <dist-04-la>` · :ref:`GEOMETOR Notes <dist-04-notes>`
 

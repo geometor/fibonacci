@@ -1,5 +1,5 @@
 :type: notes
-:title: NOTES — DISTINCTIO III: MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS
+:title: Notes — Distinction III: On Finding the Areas of All Fields
 :layout: book
 :canonical_id: Distinctio III (Notes)
 :breadcrumb_title: Notes
@@ -12,10 +12,10 @@
 .. _dist-03-notes:
 .. _unit-2-notes:
 
-NOTES — DISTINCTIO III: MENSURATION OF FIELDS, HERON'S PROOF & CIRCLE BOUNDS
-============================================================================
+Notes — Distinction III: On Finding the Areas of All Fields
+===========================================================
 
-.. rubric:: *Philological Commentary, Classical Lineage, and Exact Symbolic Verification*
+.. rubric:: *Philological Commentary on Heron's Proof, Circle Bounds, and Exact Symbolic Verification*
 
 :ref:`English Edition <dist-03-en>` · :ref:`Latin (1220 / Boncompagni 1862) <dist-03-la>` · :ref:`Summary <dist-03-summary>`
 

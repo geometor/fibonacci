@@ -25,8 +25,8 @@ Semantic Assembly & Graphics
 Specimen Pages
 --------------
 
-* :doc:`CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM </liber_abbaci/cap_01/index>` — Opening unit of the compiled Book Codex.
-* :doc:`CAPITULUM XII.7 — QUOT PARIA CONICULORUM (THE RABBIT PROBLEM) </liber_abbaci/cap_12/index>` — Synchronized parallel reading unit.
+* :doc:`Chapter I: On the Knowledge of the Nine Indian Figures </liber_abbaci/cap_01/index>` — Opening unit of the compiled Book Codex.
+* :doc:`Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair </liber_abbaci/cap_12/index>` — Synchronized parallel reading unit.
 
 Primary Witnesses & Critical Editions
 -------------------------------------

@@ -1,5 +1,5 @@
 :type: la
-:title: DISTINCTIO IV — DE DIVISIONE CAMPORUM INTER CONSORTES
+:title: Distinctio IV. De divisione camporum inter consortes
 :layout: book
 :canonical_id: Distinctio IV
 :breadcrumb_title: Distinctio IV
@@ -8,15 +8,15 @@
 :folio: boncompagni_1862_vol2_practica_geometriae:0117
 :folios: pg:0117, pg:0118, pg:0119, pg:0120, pg:0121, pg:0122, pg:0123, pg:0124, pg:0125, pg:0126, pg:0127, pg:0128, pg:0129, pg:0130, pg:0131, pg:0132, pg:0133, pg:0134, pg:0135, pg:0136, pg:0137, pg:0138, pg:0139, pg:0140, pg:0141, pg:0142, pg:0143, pg:0144, pg:0145, pg:0146, pg:0147, pg:0148, pg:0149, pg:0150, pg:0151, pg:0152, pg:0153, pg:0154, pg:0155
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Liber Divisionum Euclidis Latinitate donatus et ampliatus: trigoni, quadrilatera, trapezia et circuli.
+:excerpt: Distinctio quarta de diuisione omnium camporum inter consortes: triangulorum, quadrilaterorum, multilaterorum et circulorum.
 
 .. _dist-04-la:
 .. _unit-3-la:
 
-DISTINCTIO IV — DE DIVISIONE CAMPORUM INTER CONSORTES
-=====================================================
+Distinctio IV. De divisione camporum inter consortes
+====================================================
 
-.. rubric:: *Liber Divisionum Euclidis Latinitate Donatus et Ampliatus: Trigoni, Quadrilatera, Trapezia et Circuli*
+.. rubric:: *Incipit distinctio quarta de diuisione camporum inter consortes*
 
 **Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 110–148 · Cod. Urb. Lat. 292, fol. 67v–92v*) · :ref:`English Translation <dist-04-en>` · :ref:`Summary <dist-04-summary>` · :ref:`GEOMETOR Notes <dist-04-notes>`
 

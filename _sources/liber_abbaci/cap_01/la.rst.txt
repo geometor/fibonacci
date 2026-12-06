@@ -1,22 +1,22 @@
 :type: la
-:title: CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM
+:title: Capitulum I. De cognitione novem figurarum Indorum
 :layout: book
 :canonical_id: Capitulum I
-:breadcrumb_title: Cap. I
+:breadcrumb_title: Capitulum I
 :order: 1
 :language: la
 :folio: boncompagni_1857_vol1_liber_abbaci:0008
 :folios: la:0008, la:0009, la:0010, la:0011, la:0012, la:0013, la:0014
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Prologus ad Michaelem Scotum, tabula quindecim capitulorum, et de cognitione novem figurarum Yndorum cum zephiro.
+:excerpt: Prologus ad Magistrum Michaelem Scotum, tabula quindecim capitulorum, et de cognitione novem figurarum Indorum cum zephiro.
 
 .. _cap-01-la:
 .. _liber-abbaci-cap1-la:
 
-CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM
-===================================================
+Capitulum I. De cognitione novem figurarum Indorum
+==================================================
 
-.. rubric:: *Prologus ad Michaelem Scotum et Expositio Novem Figurarum Yndorum cum Zephiro*
+.. rubric:: *Prologus ad Michaelem Scotum, Tabula Quindecim Capitulorum, et Incipit Primum Capitulum*
 
 **Fons Criticus**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 1–7 · fol. 1r–4v*) · :ref:`English Translation <cap-01-en>` · :ref:`Summary <cap-01-summary>` · :ref:`GEOMETOR Notes <cap-01-notes>`
 

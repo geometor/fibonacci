@@ -1,20 +1,20 @@
-:title: DISTINCTIO VIII — SUBTILITATES GEOMETRICAE & FLOS (1225)
+:title: Distinction VIII: On Certain Geometric Subtleties
 :layout: book
 :canonical_id: Distinctio VIII
-:breadcrumb_title: Distinctio VIII
+:breadcrumb_title: Distinction VIII
 :order: 8
 :folio: boncompagni_1862_vol2_practica_geometriae:0214
 :folios: pg:0214, pg:0215, pg:0216, pg:0217, pg:0218, pg:0219, pg:0220, pg:0221, pg:0222, pg:0223, pg:0224, pg:0225, pg:0226, pg:0227, pg:0228, pg:0229, pg:0230, pg:0231, pg:0234, pg:0235, pg:0236, pg:0237, pg:0238, pg:0239, pg:0240, pg:0241
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Subtilitates Geometricae, pentagon and decagon in circle d=10, Abu Kamil's quartic, and the Flos imperial cubic and congruum.
+:excerpt: Geometric subtleties of the inscribed pentagon and decagon in a circle of diameter 10, Abū Kāmil's algebraic quartic, and the companion Flos (1225) imperial cubic and congruum problems.
 
 .. _dist-08-en:
 .. _unit-5-en:
 
-DISTINCTIO VIII — SUBTILITATES GEOMETRICAE & FLOS (1225)
-========================================================
+Distinction VIII: On Certain Geometric Subtleties
+=================================================
 
-.. rubric:: *Geometrical Subtleties of the Pentagon and Decagon, Al-Jabr Quartic, and the Flos Imperial Cubic*
+.. rubric:: *Here Begins the Eighth Distinction, on Certain Geometric Subtleties*
 
 **Source Text**: :cite:`fibonacci:pg-8`, :cite:`fibonacci:flos` (*Boncompagni Vol. II, pp. 207–234 · fol. 134r–148v & Flos*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-08-la>` · :ref:`Summary <dist-08-summary>` · :ref:`GEOMETOR Notes <dist-08-notes>`
 
@@ -29,8 +29,8 @@ DISTINCTIO VIII — SUBTILITATES GEOMETRICAE & FLOS (1225)
 .. picture:: 0214.g2.svg
    :alt: Regular pentagon abgde inscribed in circle with center c
 
-Distinctio VIII — *Subtilitates Geometricae*: Pentagon, Decagon & *Al-Jabr*
----------------------------------------------------------------------------
+On Certain Geometric Subtleties: Pentagon, Decagon, and Algebra
+---------------------------------------------------------------
 
 *Latin Locus*: :ref:`Distinctio VIII — De Subtilitatibus Geometricis (pp. 207–226) <dist-08-subtilitates-la>` · *Commentary*: :ref:`Notes on Abū Kāmil's Quartic & Euclid XIII.10 <dist-08-s2-notes>`
 
@@ -416,8 +416,8 @@ and :math:`20` seconds, and thirds for the quantity of *res*; whose root, as we 
 .. _dist-08-flos-en:
 .. _unit-5-flos-en:
 
-*Flos* (1225) — The Imperial Cubic & Book X Irrationals
--------------------------------------------------------
+*Flos*: On the Solutions of Certain Questions Pertaining to Number and Geometry
+-------------------------------------------------------------------------------
 
 *Latin Locus*: :ref:`Flos super Solutionibus Quarundam Questionum (pp. 227–234) <dist-08-flos-la>` · *Commentary*: :ref:`Notes on the Flos Cubic & Congruum <dist-08-s3-notes>`
 

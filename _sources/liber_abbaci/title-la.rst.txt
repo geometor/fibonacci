@@ -33,13 +33,13 @@ Liber Abbaci
 Conspectus Totius Operis
 ------------------------
 
-Capitulum I — De Novem Figuris Indorum
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Capitulum I. De cognitione novem figurarum Indorum
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :doc:`Latin <cap_01/la>` · :doc:`English <cap_01/index>` · :doc:`Summary <cap_01/summary>` · :doc:`Notes <cap_01/notes>`
 
-Capitulum XII — De Quaestionibus Arithmeticae et de Paribus Cuniculorum
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Capitulum XII. Quot paria coniculorum in uno anno ex uno pario germinentur
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :doc:`Latin <cap_12/la>` · :doc:`English <cap_12/index>` · :doc:`Summary <cap_12/summary>` · :doc:`Notes <cap_12/notes>`
 

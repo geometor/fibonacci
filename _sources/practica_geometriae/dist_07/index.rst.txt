@@ -1,20 +1,20 @@
-:title: DISTINCTIO VII — SURVEYING WITH THE QUADRANS
+:title: Distinction VII: On Measuring Lengths and Heights
 :layout: book
 :canonical_id: Distinctio VII
-:breadcrumb_title: Distinctio VII
+:breadcrumb_title: Distinction VII
 :order: 7
 :folio: boncompagni_1862_vol2_practica_geometriae:0209
 :folios: pg:0209, pg:0210, pg:0211, pg:0212, pg:0213
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Optical surveying of heights, depths, and planar distances with rods, strings, wooden triangles, and the quadrans.
+:excerpt: Optical surveying of heights, depths, and planar distances with rods, strings, wooden triangles, and the quadrans shadow square.
 
 .. _dist-07-en:
 .. _unit-5-dist7-en:
 
-DISTINCTIO VII — SURVEYING WITH THE QUADRANS
-============================================
+Distinction VII: On Measuring Lengths and Heights
+=================================================
 
-.. rubric:: *On Finding the Heights of Elevated Things, Depths, and Planar Lengths*
+.. rubric:: *Here Begins the Seventh Distinction, on Finding the Heights of Elevated Things, Depths, and Lengths of Planes*
 
 **Source Text**: :cite:`fibonacci:pg-7` (*Boncompagni Vol. II, pp. 202–206 · fol. 131r–133v*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-07-la>` · :ref:`Summary <dist-07-summary>` · :ref:`GEOMETOR Notes <dist-07-notes>`
 

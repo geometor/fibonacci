@@ -1,5 +1,5 @@
 :type: summary
-:title: SUMMARY — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS
+:title: Summary — Distinction II: On Finding Square Roots
 :layout: book
 :canonical_id: Distinctio II (Summary)
 :breadcrumb_title: Summary
@@ -11,8 +11,8 @@
 
 .. _dist-02-summary:
 
-SUMMARY — DISTINCTIO II: EXTRACTION OF SQUARE ROOTS
-===================================================
+Summary — Distinction II: On Finding Square Roots
+=================================================
 
 .. rubric:: *Mathematical Apparatus and Algorithmic Root Formulations*
 

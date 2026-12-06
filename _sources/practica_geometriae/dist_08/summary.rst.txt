@@ -1,5 +1,5 @@
 :type: summary
-:title: SUMMARY — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)
+:title: Summary — Distinction VIII: On Certain Geometric Subtleties
 :layout: book
 :canonical_id: Distinctio VIII (Summary)
 :breadcrumb_title: Summary
@@ -12,10 +12,10 @@
 .. _dist-08-summary:
 .. _unit-5-summary:
 
-SUMMARY — DISTINCTIO VIII: SUBTILITATES GEOMETRICAE & FLOS (1225)
-=================================================================
+Summary — Distinction VIII: On Certain Geometric Subtleties
+===========================================================
 
-.. rubric:: *Mathematical Apparatus, Algebraic Equations, and Imperial Challenge Solutions*
+.. rubric:: *Mathematical Apparatus, Algebraic Equations, and the Flos Imperial Challenge Solutions*
 
 :ref:`English Edition <dist-08-en>` · :ref:`Latin (1220 / Boncompagni 1862) <dist-08-la>` · :ref:`GEOMETOR Notes <dist-08-notes>`
 
