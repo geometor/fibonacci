@@ -26,8 +26,8 @@ Semantic Assembly & Graphics
 Specimen Pages
 --------------
 
-* :doc:`DISTINCTIO I — PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS </practica_geometriae/dist_01/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
-* :doc:`DISTINCTIO II — ON THE FINDING OF ROOTS </practica_geometriae/dist_02/index>` — Synchronized parallel reading unit.
+* :doc:`Distinction I: On Multiplying the Widths of Fields </practica_geometriae/dist_01/index>` — Calibrated ``.euclid-graphic`` vector diagram with interactive element highlights.
+* :doc:`Distinction II: On Finding Square Roots </practica_geometriae/dist_02/index>` — Synchronized parallel reading unit.
 
 Primary Witnesses & Critical Editions
 -------------------------------------

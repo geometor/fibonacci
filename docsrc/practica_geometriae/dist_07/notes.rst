@@ -1,5 +1,5 @@
 :type: notes
-:title: NOTES — DISTINCTIO VII: SURVEYING WITH THE QUADRANS
+:title: Notes — Distinction VII: On Measuring Lengths and Heights
 :layout: book
 :canonical_id: Distinctio VII (Notes)
 :breadcrumb_title: Notes
@@ -12,8 +12,8 @@
 .. _dist-07-notes:
 .. _unit-5-s1-notes:
 
-NOTES — DISTINCTIO VII: SURVEYING WITH THE QUADRANS
-===================================================
+Notes — Distinction VII: On Measuring Lengths and Heights
+=========================================================
 
 .. rubric:: *Philological Commentary, Classical Lineage, and Exact Symbolic Verification*
 

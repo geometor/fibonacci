@@ -1,5 +1,5 @@
 :type: la
-:title: DISTINCTIO II — DE INVENTIONE RADICUM
+:title: Distinctio II. De inventione quadratarum radicum
 :layout: book
 :canonical_id: Distinctio II
 :breadcrumb_title: Distinctio II
@@ -8,15 +8,15 @@
 :folio: boncompagni_1862_vol2_practica_geometriae:0025
 :folios: pg:0025, pg:0026, pg:0027, pg:0028, pg:0029, pg:0030, pg:0031, pg:0032, pg:0033, pg:0034, pg:0035, pg:0036, pg:0037
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: Distinctio secunda, Incipit capitulum de inuentione radicum quadratarum tam in integris quam in ruptis.
+:excerpt: Distinctio secunda de quibusdam regulis geometricis et de inuentione quadratarum radicum tam in integris quam in ruptis.
 
 .. _dist-02-la:
 .. _unit-1-dist2-la:
 
-DISTINCTIO II — DE INVENTIONE RADICUM
-=====================================
+Distinctio II. De inventione quadratarum radicum
+================================================
 
-.. rubric:: *Distinctio Secunda: Incipit Capitulum de Inuentione Radicum*
+.. rubric:: *Distinctio secunda: Incipit capitulum de inuenctione radicum*
 
 **Fons Criticus**: :cite:`boncompagni:1862` (*Scritti di Leonardo Pisano, Vol. II, pp. 18–30 · Cod. Urb. Lat. 292, fol. 11v–18v*) · :ref:`English Translation <dist-02-en>` · :ref:`Summary <dist-02-summary>` · :ref:`GEOMETOR Notes <dist-02-notes>`
 

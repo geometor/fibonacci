@@ -19,11 +19,11 @@ Books in This Collection
 
 .. card:: practica_geometriae/index
    :layout: hero
-   :highlights: Distinctio I (Pisan Metrology) <practica_geometriae/dist_01/index>, Symbolic Demos <demos/index>
+   :highlights: Distinction I (Pisan Metrology) <practica_geometriae/dist_01/index>, Symbolic Demos <demos/index>
 
 .. card:: liber_abbaci/index
    :layout: hero
-   :highlights: Chapter I (Nine Indian Figures) <liber_abbaci/cap_01/index>, Chapter XII.7 (The Rabbit Problem) <liber_abbaci/cap_12/index>
+   :highlights: Chapter I (Nine Indian Figures) <liber_abbaci/cap_01/index>, Chapter XII (The Rabbit Problem) <liber_abbaci/cap_12/index>
 
 Key Features
 ------------

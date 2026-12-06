@@ -1,5 +1,5 @@
 :type: notes
-:title: NOTES — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS
+:title: Notes — Distinction IV: On the Division of Fields Among Partners
 :layout: book
 :canonical_id: Distinctio IV (Notes)
 :breadcrumb_title: Notes
@@ -12,7 +12,7 @@
 .. _dist-04-notes:
 .. _unit-3-notes:
 
-NOTES — DISTINCTIO IV: DIVISION OF PLANAR FIGURES AMONG CONSORTS
+Notes — Distinction IV: On the Division of Fields Among Partners
 ================================================================
 
 .. rubric:: *Philological Commentary, Classical Lineage, and Exact Symbolic Verification*

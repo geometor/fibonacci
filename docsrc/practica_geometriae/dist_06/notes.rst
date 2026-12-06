@@ -1,5 +1,5 @@
 :type: notes
-:title: NOTES — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA
+:title: Notes — Distinction VI: On Finding the Volumes of Solids
 :layout: book
 :canonical_id: Distinctio VI (Notes)
 :breadcrumb_title: Notes
@@ -12,8 +12,8 @@
 .. _dist-06-notes:
 .. _unit-4-notes:
 
-NOTES — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA
-=====================================================================
+Notes — Distinction VI: On Finding the Volumes of Solids
+========================================================
 
 .. rubric:: *Philological Commentary, Classical Lineage, and Exact Symbolic Verification*
 

@@ -3338,7 +3338,9 @@
       "slug": "cap_01",
       "order": 1,
       "canonical_id": "Capitulum I",
-      "breadcrumb_title": "Cap. I",
+      "breadcrumb_title": "Chapter I",
+      "breadcrumb_title_en": "Chapter I",
+      "breadcrumb_title_la": "Capitulum I",
       "pages": "1–7",
       "folios": [
         "0008",
@@ -3349,30 +3351,30 @@
         "0013",
         "0014"
       ],
-      "title_en": "CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM",
-      "rubric_en": "*Prologue to Master Michael Scot, the Nine Indian Figures, Positional Place Value, Finger Reckoning, and Elementary Tables*",
+      "title_en": "Chapter I: On the Knowledge of the Nine Indian Figures",
+      "rubric_en": "*Prologue to Master Michael Scot, Table of Fifteen Chapters, and Here Begins the First Chapter*",
       "source_text_en": "**Source Text**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 1–7 · fol. 1r–4v*) · :ref:`Latin (1202/1228 / Boncompagni 1857) <cap-01-la>` · :ref:`Summary <cap-01-summary>` · :ref:`GEOMETOR Notes <cap-01-notes>`",
-      "excerpt_en": "Prologue to Master Michael Scot, the fifteen chapters, the nine Indian figures with zephirum, place-value reading rules, finger reckoning, and elementary tables.",
+      "excerpt_en": "Prologue to Master Michael Scot, the fifteen chapters, the nine Indian figures with zephirum (zero), positional place-value reading rules, finger reckoning, and elementary arithmetic tables.",
       "anchors_en": [
         "cap-01-en",
         "liber-abbaci-cap1-en"
       ],
-      "title_la": "CAPITULUM I — DE COGNITIONE NOVEM FIGURARUM INDORUM",
-      "rubric_la": "*Prologus ad Michaelem Scotum et Expositio Novem Figurarum Yndorum cum Zephiro*",
+      "title_la": "Capitulum I. De cognitione novem figurarum Indorum",
+      "rubric_la": "*Prologus ad Michaelem Scotum, Tabula Quindecim Capitulorum, et Incipit Primum Capitulum*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 1–7 · fol. 1r–4v*) · :ref:`English Translation <cap-01-en>` · :ref:`Summary <cap-01-summary>` · :ref:`GEOMETOR Notes <cap-01-notes>`",
-      "excerpt_la": "Prologus ad Michaelem Scotum, tabula quindecim capitulorum, et de cognitione novem figurarum Yndorum cum zephiro.",
+      "excerpt_la": "Prologus ad Magistrum Michaelem Scotum, tabula quindecim capitulorum, et de cognitione novem figurarum Indorum cum zephiro.",
       "anchors_la": [
         "cap-01-la",
         "liber-abbaci-cap1-la"
       ],
-      "title_summary": "CAPITULUM I SUMMARY — THE NINE HINDU NUMERALS & PLACE VALUE",
-      "rubric_summary": "*Structural Synopsis of Boncompagni Vol. I, pp. 1–7 (fol. 1r–4v)*",
+      "title_summary": "Summary — Chapter I: On the Knowledge of the Nine Indian Figures",
+      "rubric_summary": "*Structural Synopsis of Hindu-Arabic Positional Place Value and Finger Reckoning (Boncompagni Vol. I, pp. 1–7)*",
       "excerpt_summary": "Summary of Hindu-Arabic positional place value, zero as a place holder, and finger reckoning.",
       "anchors_summary": [
         "cap-01-summary",
         "liber-abbaci-cap1-summary"
       ],
-      "title_notes": "CAPITULUM I NOTES — SCHOLARLY & HISTORICAL COMMENTARY",
+      "title_notes": "Notes — Chapter I: On the Knowledge of the Nine Indian Figures",
       "rubric_notes": "*Michael Scot, the Pisan Factory at Bugia, and the Translatio Studii of Indo-Arabic Positional Arithmetic*",
       "excerpt_notes": "Scholarly analysis of Michael Scot, Bugia customs house, and the victory of Indo-Arabic numerals over the abacus.",
       "anchors_notes": [
@@ -3384,39 +3386,41 @@
       "slug": "cap_12",
       "order": 12,
       "canonical_id": "Capitulum XII.7",
-      "breadcrumb_title": "Cap. XII.7",
+      "breadcrumb_title": "Chapter XII",
+      "breadcrumb_title_en": "Chapter XII",
+      "breadcrumb_title_la": "Capitulum XII",
       "pages": "283–284",
       "folios": [
         "0289",
         "0290"
       ],
-      "title_en": "CAPITULUM XII.7 — QUOT PARIA CONICULORUM (THE RABBIT PROBLEM)",
-      "rubric_en": "*The Rabbit Problem, the Recurrence Sequence F(n+1) = F(n) + F(n-1), and the Asymptotic Limit to the Divine Proportion*",
+      "title_en": "Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair",
+      "rubric_en": "*From the Seventh Part of Chapter Twelve, on Solutions of Miscellaneous Questions*",
       "source_text_en": "**Source Text**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 283–284 · fol. 124r*) · :ref:`Latin (1202/1228 / Boncompagni 1857) <cap-12-la>` · :ref:`Summary <cap-12-summary>` · :ref:`GEOMETOR Notes <cap-12-notes>`",
-      "excerpt_en": "The rabbit problem of Liber Abbaci Chapter XII, introducing the Fibonacci recurrence sequence and its convergence to the golden ratio phi.",
+      "excerpt_en": "The Rabbit Problem (Chapter XII, Part 7): Leonardo Pisano's annual rabbit-breeding problem, introducing the Fibonacci recurrence sequence F(n+1) = F(n) + F(n-1) from 1 to 377 pairs and its convergence to the golden ratio phi.",
       "anchors_en": [
         "cap-12-en",
         "unit-5-rabbits-en",
         "liber-abbaci-cap12-en"
       ],
-      "title_la": "CAPITULUM XII.7 — QUOT PARIA CONICULORUM (TEXTUS LATINUS)",
-      "rubric_la": "*Quot Paria Coniculorum in Uno Anno Ex Uno Pario Germinentur et Descriptio Seriei Numerorum in Margine*",
+      "title_la": "Capitulum XII. Quot paria coniculorum in uno anno ex uno pario germinentur",
+      "rubric_la": "*Ex Capituli Duodecimi Parte Septima de Solutionibus Quarumdam Quaestionum Erraticarum*",
       "fons_criticus_la": "**Fons Criticus**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 283–284 · fol. 124r*) · :ref:`English Translation <cap-12-en>` · :ref:`Summary <cap-12-summary>` · :ref:`GEOMETOR Notes <cap-12-notes>`",
-      "excerpt_la": "Textus criticus Boncompagni de paribus coniculorum et serie numerorum Fibonacci in Liber Abbaci.",
+      "excerpt_la": "De paribus coniculorum in uno anno ex uno pario germinatis (Capitulum XII, Pars VII) et descriptio seriei numerorum in margine codicis.",
       "anchors_la": [
         "cap-12-la",
         "unit-5-rabbits-la",
         "liber-abbaci-cap12-la"
       ],
-      "title_summary": "CAPITULUM XII.7 SUMMARY — THE RABBIT SEQUENCE & RECURRENCE",
-      "rubric_summary": "*Structural Synopsis of Boncompagni Vol. I, pp. 283–284 (fol. 124r)*",
+      "title_summary": "Summary — Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair",
+      "rubric_summary": "*The Rabbit Problem, Monthly Population Recurrence, and Convergence to the Golden Ratio (Boncompagni Vol. I, pp. 283–284)*",
       "excerpt_summary": "Summary of the rabbit recurrence relation, monthly population growth, Cassini's identity, and convergence to the golden ratio.",
       "anchors_summary": [
         "cap-12-summary",
         "liber-abbaci-cap12-summary"
       ],
-      "title_notes": "CAPITULUM XII.7 NOTES — MATHEMATICAL & PHILOLOGICAL COMMENTARY",
-      "rubric_notes": "*From the Medieval Rabbit Enclosure to Binet's Formula, Kepler's Golden Ratio Limit, and Modern GEOMETOR Modeling*",
+      "title_notes": "Notes — Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair",
+      "rubric_notes": "*From the Medieval Rabbit Problem to Binet's Formula, Kepler's Golden Ratio Limit, and Modern GEOMETOR Modeling*",
       "excerpt_notes": "Mathematical commentary on the Fibonacci recurrence, Binet's formula, Cassini's identity, and SymPy verification in geometor.fibonacci.",
       "anchors_notes": [
         "cap-12-notes",

@@ -1,5 +1,5 @@
 :type: notes
-:title: NOTES — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS
+:title: Notes — Distinction I: On Multiplying the Widths of Fields
 :layout: book
 :canonical_id: Distinctio I (Notes)
 :breadcrumb_title: Notes
@@ -12,8 +12,8 @@
 .. _dist-01-notes:
 .. _unit-1-notes:
 
-NOTES — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS
-====================================================================
+Notes — Distinction I: On Multiplying the Widths of Fields
+==========================================================
 
 .. rubric:: *Philological Commentary, Classical Lineage, and Exact Symbolic Verification*
 

@@ -225,3 +225,69 @@ def test_codex_purity_zero_inline_folios_zero_py_file_zero_superseded_pngs() -> 
                 assert ".. folio::" not in txt, f"Forbidden inline .. folio:: in {rel}"
 
     assert svg_count == 370
+
+
+def _extract_h1(text: str) -> str:
+    """Return the first RST H1 title line from ``text``."""
+    lines = text.splitlines()
+    for i in range(len(lines) - 1):
+        line = lines[i].strip()
+        nxt = lines[i + 1].strip()
+        if line and len(nxt) >= 3 and set(nxt) == {"="}:
+            return line
+    return ""
+
+
+def _extract_meta(text: str, key: str) -> str:
+    """Return the value of RST metadata field ``:key:``."""
+    m = re.search(rf"^:{re.escape(key)}:\s*(.+)$", text, re.M)
+    return m.group(1).strip() if m else ""
+
+
+def test_publication_grade_title_parity_both_books() -> None:
+    """Verify authentic, non-ALL-CAPS Latin/English title & breadcrumb parity across all 10 units."""
+    book_specs = (
+        (PG_DOCSRC, [f"dist_{n:02d}" for n in range(1, 9)], "Distinction ", "Distinctio "),
+        (LA_DOCSRC, ["cap_01", "cap_12"], "Chapter ", "Capitulum "),
+    )
+    forbidden_re = re.compile(
+        r"(?:TEXTUS LATINUS|\(1225\)|\(THE RABBIT PROBLEM\)|HERON'S PROOF|CIRCLE BOUNDS|DE COGNITIONE NOVEM)",
+        re.I,
+    )
+
+    for book_root, slugs, en_prefix, la_prefix in book_specs:
+        for slug in slugs:
+            unit_dir = book_root / slug
+            en_txt = (unit_dir / "index.rst").read_text(encoding="utf-8")
+            la_txt = (unit_dir / "la.rst").read_text(encoding="utf-8")
+            sum_txt = (unit_dir / "summary.rst").read_text(encoding="utf-8")
+            notes_txt = (unit_dir / "notes.rst").read_text(encoding="utf-8")
+
+            en_h1 = _extract_h1(en_txt)
+            la_h1 = _extract_h1(la_txt)
+            sum_h1 = _extract_h1(sum_txt)
+            notes_h1 = _extract_h1(notes_txt)
+
+            assert en_h1.startswith(en_prefix), f"Unexpected EN H1 in {slug}: {en_h1!r}"
+            assert la_h1.startswith(la_prefix), f"Unexpected LA H1 in {slug}: {la_h1!r}"
+            assert sum_h1 == f"Summary — {en_h1}", f"Unexpected Summary H1 in {slug}: {sum_h1!r}"
+            assert notes_h1 == f"Notes — {en_h1}", f"Unexpected Notes H1 in {slug}: {notes_h1!r}"
+
+            for label, heading in (
+                ("en", en_h1),
+                ("la", la_h1),
+                ("summary", sum_h1),
+                ("notes", notes_h1),
+            ):
+                assert heading != heading.upper(), f"ALL-CAPS heading in {slug}/{label}: {heading!r}"
+                assert not (label == "en" and forbidden_re.search(heading)), (
+                    f"Impure EN heading in {slug}: {heading!r}"
+                )
+            assert "TEXTUS LATINUS" not in la_h1.upper()
+            assert "(1225)" not in la_h1
+            assert not la_h1.lower().startswith(en_h1[:18].lower()), (
+                f"LA H1 copies EN H1 in {slug}: {la_h1!r}"
+            )
+            assert _extract_meta(en_txt, "breadcrumb_title").startswith(en_prefix.strip())
+            assert _extract_meta(la_txt, "breadcrumb_title").startswith(la_prefix.strip())
+

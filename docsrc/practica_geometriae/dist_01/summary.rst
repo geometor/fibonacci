@@ -1,5 +1,5 @@
 :type: summary
-:title: SUMMARY — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS
+:title: Summary — Distinction I: On Multiplying the Widths of Fields
 :layout: book
 :canonical_id: Distinctio I (Summary)
 :breadcrumb_title: Summary
@@ -12,8 +12,8 @@
 .. _dist-01-summary:
 .. _unit-1-summary:
 
-SUMMARY — DISTINCTIO I: PROLOGUE, PISAN METROLOGY & RECTANGULAR FIELDS
-======================================================================
+Summary — Distinction I: On Multiplying the Widths of Fields
+============================================================
 
 .. rubric:: *Mathematical Apparatus, Metrological Tables, and Theorem Decompositions*
 

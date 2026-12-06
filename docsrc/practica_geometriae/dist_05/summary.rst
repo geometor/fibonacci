@@ -1,5 +1,5 @@
 :type: summary
-:title: SUMMARY — DISTINCTIO V: EXTRACTION OF CUBE ROOTS
+:title: Summary — Distinction V: On Finding Cube Roots
 :layout: book
 :canonical_id: Distinctio V (Summary)
 :breadcrumb_title: Summary
@@ -11,8 +11,8 @@
 
 .. _dist-05-summary:
 
-SUMMARY — DISTINCTIO V: EXTRACTION OF CUBE ROOTS
-================================================
+Summary — Distinction V: On Finding Cube Roots
+==============================================
 
 .. rubric:: *Mathematical Apparatus and Algorithmic Cube-Root Formulations*
 

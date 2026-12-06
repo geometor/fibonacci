@@ -1,7 +1,7 @@
-:title: DISTINCTIO V — EXTRACTION OF CUBE ROOTS
+:title: Distinction V: On Finding Cube Roots
 :layout: book
 :canonical_id: Distinctio V
-:breadcrumb_title: Distinctio V
+:breadcrumb_title: Distinction V
 :order: 5
 :folio: boncompagni_1862_vol2_practica_geometriae:0155
 :folios: pg:0155, pg:0156, pg:0157, pg:0158, pg:0159, pg:0160, pg:0161, pg:0162, pg:0163, pg:0164, pg:0165
@@ -11,10 +11,10 @@
 .. _dist-05-en:
 .. _unit-4-dist5-en:
 
-DISTINCTIO V — EXTRACTION OF CUBE ROOTS
-=======================================
+Distinction V: On Finding Cube Roots
+====================================
 
-.. rubric:: *On the Finding of Cube Roots (De Radicibus Cubicis Inveniendis) in Theory and Practice*
+.. rubric:: *Here Begins the Fifth Distinction, on Finding Cube Roots*
 
 **Source Text**: :cite:`fibonacci:pg-5` (*Boncompagni Vol. II, pp. 148–158 · fol. 92v–100r*) · :ref:`Latin (1220 / Boncompagni 1862) <dist-05-la>` · :ref:`Summary <dist-05-summary>` · :ref:`GEOMETOR Notes <dist-05-notes>`
 

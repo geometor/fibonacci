@@ -1,5 +1,5 @@
 :type: summary
-:title: SUMMARY — DISTINCTIO VII: SURVEYING WITH THE QUADRANS
+:title: Summary — Distinction VII: On Measuring Lengths and Heights
 :layout: book
 :canonical_id: Distinctio VII (Summary)
 :breadcrumb_title: Summary
@@ -11,10 +11,10 @@
 
 .. _dist-07-summary:
 
-SUMMARY — DISTINCTIO VII: SURVEYING WITH THE QUADRANS
-=====================================================
+Summary — Distinction VII: On Measuring Lengths and Heights
+===========================================================
 
-.. rubric:: *Mathematical Apparatus and Altimetric Formulations*
+.. rubric:: *Mathematical Apparatus and Altimetric Surveying with the Quadrans*
 
 :ref:`English Edition <dist-07-en>` · :ref:`Latin (1220 / Boncompagni 1862) <dist-07-la>` · :ref:`GEOMETOR Notes <dist-07-notes>`
 

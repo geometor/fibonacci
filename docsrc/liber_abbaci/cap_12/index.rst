@@ -1,21 +1,21 @@
-:title: CAPITULUM XII.7 — QUOT PARIA CONICULORUM (THE RABBIT PROBLEM)
+:title: Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair
 :layout: book
 :canonical_id: Capitulum XII.7
-:breadcrumb_title: Cap. XII.7
+:breadcrumb_title: Chapter XII
 :order: 12
 :folio: boncompagni_1857_vol1_liber_abbaci:0289
 :folios: la:0289, la:0290
 :tracks: English: index | Latin: la | Summary: summary | Notes: notes
-:excerpt: The rabbit problem of Liber Abbaci Chapter XII, introducing the Fibonacci recurrence sequence and its convergence to the golden ratio phi.
+:excerpt: The Rabbit Problem (Chapter XII, Part 7): Leonardo Pisano's annual rabbit-breeding problem, introducing the Fibonacci recurrence sequence F(n+1) = F(n) + F(n-1) from 1 to 377 pairs and its convergence to the golden ratio phi.
 
 .. _cap-12-en:
 .. _unit-5-rabbits-en:
 .. _liber-abbaci-cap12-en:
 
-CAPITULUM XII.7 — QUOT PARIA CONICULORUM (THE RABBIT PROBLEM)
-=============================================================
+Chapter XII: How Many Pairs of Rabbits Are Bred in One Year from One Pair
+=========================================================================
 
-.. rubric:: *The Rabbit Problem, the Recurrence Sequence F(n+1) = F(n) + F(n-1), and the Asymptotic Limit to the Divine Proportion*
+.. rubric:: *From the Seventh Part of Chapter Twelve, on Solutions of Miscellaneous Questions*
 
 **Source Text**: :cite:`boncompagni:1857` (*Il Liber Abbaci, Vol. I, pp. 283–284 · fol. 124r*) · :ref:`Latin (1202/1228 / Boncompagni 1857) <cap-12-la>` · :ref:`Summary <cap-12-summary>` · :ref:`GEOMETOR Notes <cap-12-notes>`
 

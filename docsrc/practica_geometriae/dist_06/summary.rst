@@ -1,5 +1,5 @@
 :type: summary
-:title: SUMMARY — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA
+:title: Summary — Distinction VI: On Finding the Volumes of Solids
 :layout: book
 :canonical_id: Distinctio VI (Summary)
 :breadcrumb_title: Summary
@@ -12,10 +12,10 @@
 .. _dist-06-summary:
 .. _unit-4-summary:
 
-SUMMARY — DISTINCTIO VI: SOLID MENSURATION & THE FIVE REGULAR POLYHEDRA
-=======================================================================
+Summary — Distinction VI: On Finding the Volumes of Solids
+==========================================================
 
-.. rubric:: *Mathematical Apparatus and Exact Metric Decompositions in Sphere Diameter 6*
+.. rubric:: *Mathematical Apparatus and Exact Metric Decompositions of the Five Regular Polyhedra in Sphere Diameter 6*
 
 :ref:`English Edition <dist-06-en>` · :ref:`Latin (1220 / Boncompagni 1862) <dist-06-la>` · :ref:`GEOMETOR Notes <dist-06-notes>`
 

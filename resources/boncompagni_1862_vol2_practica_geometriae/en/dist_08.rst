@@ -7,8 +7,8 @@
 .. picture:: 0214.g2.svg
    :alt: Regular pentagon abgde inscribed in circle with center c
 
-Distinctio VIII — *Subtilitates Geometricae*: Pentagon, Decagon & *Al-Jabr*
----------------------------------------------------------------------------
+On Certain Geometric Subtleties: Pentagon, Decagon, and Algebra
+---------------------------------------------------------------
 
 *Latin Locus*: :ref:`Distinctio VIII — De Subtilitatibus Geometricis (pp. 207–226) <dist-08-subtilitates-la>` · *Commentary*: :ref:`Notes on Abū Kāmil's Quartic & Euclid XIII.10 <dist-08-s2-notes>`
 
@@ -394,8 +394,8 @@ and :math:`20` seconds, and thirds for the quantity of *res*; whose root, as we 
 .. _dist-08-flos-en:
 .. _unit-5-flos-en:
 
-*Flos* (1225) — The Imperial Cubic & Book X Irrationals
--------------------------------------------------------
+*Flos*: On the Solutions of Certain Questions Pertaining to Number and Geometry
+-------------------------------------------------------------------------------
 
 *Latin Locus*: :ref:`Flos super Solutionibus Quarundam Questionum (pp. 227–234) <dist-08-flos-la>` · *Commentary*: :ref:`Notes on the Flos Cubic & Congruum <dist-08-s3-notes>`
 
