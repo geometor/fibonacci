@@ -1024,7 +1024,9 @@
       "description": "This concordance maps the principal propositions and algebraic constructions of Leonardo Pisano’s Practica Geometriae (1220), Flos (1225), and Liber Abaci (1202/1228) across ten sister repositories in the GEOMETOR Digital Scriptorium and…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
-      "image_alt": "Concordance",
+      "image": "https://geometor.github.io/fibonacci/_static/figures/dodecahedron_golden_chord.svg",
+      "image_alt": "Practice of Geometry",
+      "media_style": "vector",
       "labels": [
         "concordance"
       ]
@@ -1885,7 +1887,9 @@
       "description": "Every inline :term: tag across geometor-fibonacci links directly to its #term-<slug> anchor below.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
-      "image_alt": "Glossary",
+      "image": "https://geometor.github.io/fibonacci/_static/figures/dodecahedron_golden_chord.svg",
+      "image_alt": "Practice of Geometry",
+      "media_style": "vector",
       "labels": [
         "glossary",
         "glossarium-technicum",
@@ -2526,7 +2530,8 @@
       "description": "Author / Editor: Leonardo Pisano (ed. Baldassarre Boncompagni, 1862) Edition / Locus: Roma: Tipografia delle Scienze Matematiche e Fisiche, 1862 (Biblioteca Nazionale Centrale di Roma, CC Public Domain Mark 1.0…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
-      "image_alt": "Scritti di Leonardo Pisano — Vol. II: Practica Geometriae ed Opuscoli (boncompagni:1862)",
+      "image": "https://geometor.github.io/fibonacci/_static/figures/dodecahedron_golden_chord.svg",
+      "image_alt": "Practice of Geometry — Sources & Build",
       "facets": {
         "author": "Leonardo Pisano",
         "year": "1862",
@@ -2550,7 +2555,8 @@
       "description": "Boncompagni critical Latin edition of Practica Geometriae (Rome, 1862), 294 pp.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/fibonacci/_static/medallion.svg",
-      "image_alt": "Scritti di Leonardo Pisano — Vol. II: Practica Geometriae (1862)",
+      "image": "https://geometor.github.io/fibonacci/_static/figures/dodecahedron_golden_chord.svg",
+      "image_alt": "Practice of Geometry — Sources & Build",
       "facets": {
         "author": "Baldassarre Boncompagni (ed.)",
         "year": "1862",
